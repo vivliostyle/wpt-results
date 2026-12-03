@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 439
-- Entries with differences: 138 (improvement: 1, pending: 137, triaged: 0)
+- Compared entries: 441
+- Entries with differences: 133 (pending: 133, triaged: 0)
 - Entries with errors: 8 (pending: 8, triaged: 0)
 - Timeout entries: 8
 - Page count changed: 0
-- Screenshot mismatches: 10
-- Outcome summary: {"pass":293,"known-fail":128,"expected-change":5,"improvement":1,"error":8,"changed-fail":4}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":300,"known-fail":133,"error":8}
 
 ## Differences
 
@@ -387,13 +387,6 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/contain-layout-baseline-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0086] [WPT reftest] css/css-contain/contain-layout-baseline-005.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.009610430501488436, diffPixels=8058
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/contain-layout-baseline-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-layout-baseline-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0087] [WPT reftest] css/css-contain/contain-layout-baseline-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -456,7 +449,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/contain-paint-formatting-context-float-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-layout-formatting-context-float-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
+  stable page 1: diffRatio=0.005009159606136936, diffPixels=4200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-paint-formatting-context-float-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0121] [WPT reftest] css/css-contain/contain-layout-select-001.tentative.html
@@ -471,15 +464,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-layout-select-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00023853140981604457, diffPixels=200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/contain-layout-select-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0156] [WPT reftest] css/css-contain/contain-paint-change-opacity.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/reference/ref-filled-green-100px-square.xht (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-paint-change-opacity.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0171] [WPT reftest] css/css-contain/contain-paint-clip-019.html
   triage: pending
@@ -543,7 +527,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/contain-paint-formatting-context-float-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-paint-formatting-context-float-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
+  stable page 1: diffRatio=0.0026238455079764904, diffPixels=2200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-paint-formatting-context-float-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0219] [WPT reftest] css/css-contain/contain-size-052.html
@@ -571,20 +555,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-size-flexbox-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/contain-size-flexbox-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0271] [WPT reftest] css/css-contain/contain-size-select-001.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0002957789481718953, diffPixels=248
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/contain-size-select-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-size-select-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0272] [WPT reftest] css/css-contain/contain-size-select-002.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0002957789481718953, diffPixels=248
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/contain-size-select-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/contain-size-select-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0282] [WPT reftest] css/css-contain/contain-strict-011.html
   triage: pending
@@ -1301,13 +1271,6 @@
   stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-canvas-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0378] [WPT reftest] css/css-contain/content-visibility/content-visibility-fieldset-size.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0023077913899702315, diffPixels=1935
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-fieldset-size.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-fieldset-size.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0379] [WPT reftest] css/css-contain/content-visibility/content-visibility-hidden-and-float-inside-skipped-subtree.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -1431,16 +1394,16 @@
   reference: css/css-contain/content-visibility/content-visibility-video-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.041250429356537666, diffPixels=34587
+  canary page 1: diffRatio=0.04121584230211434, diffPixels=34558
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.041250429356537666, diffPixels=34587
+  stable page 1: diffRatio=0.04121584230211434, diffPixels=34558
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0402] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1453,7 +1416,7 @@
 
 - [0403] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1463,13 +1426,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0404] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-003.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.00006678879474849248, diffPixels=56
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0405] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-004.html
   triage: pending
@@ -1486,7 +1442,7 @@
 
 - [0406] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-005.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/spacer-with-popover-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1514,7 +1470,7 @@
 
 - [0408] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-hide-after-addition.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-hide-after-addition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1525,7 +1481,20 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0410] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-001.html
+- [0410] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-hide-with-dirty-slots.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-contain/content-visibility/container-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-hide-with-dirty-slots.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011841891840317533, diffPixels=9929
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-popover-top-layer-hide-with-dirty-slots.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011841891840317533, diffPixels=9929
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0412] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
@@ -1538,7 +1507,7 @@
   stable page 1: diffRatio=0.0009302724982825738, diffPixels=780
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0411] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-002.html
+- [0413] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
@@ -1551,7 +1520,7 @@
   stable page 1: diffRatio=0.0011532993664605756, diffPixels=967
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0412] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-003.html
+- [0414] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/content-with-top-layer-ref.html (==)
@@ -1564,7 +1533,7 @@
   stable page 1: diffRatio=0.0019654988168842074, diffPixels=1648
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-with-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0416] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-hide-after-addition.html
+- [0418] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-hide-after-addition.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-ref.html (==)
@@ -1577,7 +1546,7 @@
   stable page 1: diffRatio=0.000995868635981986, diffPixels=835
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0417] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-in-auto-subtree-removal.html
+- [0419] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-in-auto-subtree-removal.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/container-with-child-ref.html (==)
@@ -1590,7 +1559,7 @@
   stable page 1: diffRatio=0.003777144874437066, diffPixels=3167
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/container-with-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0418] [WPT reftest] css/css-contain/content-visibility/dynamic-change-paint-fully-obscuring-child-001.html
+- [0420] [WPT reftest] css/css-contain/content-visibility/dynamic-change-paint-fully-obscuring-child-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1603,7 +1572,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0419] [WPT reftest] css/css-contain/content-visibility/dynamic-change-with-slotted-text.html
+- [0421] [WPT reftest] css/css-contain/content-visibility/dynamic-change-with-slotted-text.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/dynamic-change-with-slotted-text-ref.html (==)
@@ -1616,7 +1585,7 @@
   stable page 1: diffRatio=0.0006333008930615984, diffPixels=531
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/dynamic-change-with-slotted-text-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0422] [WPT reftest] css/css-contain/content-visibility/scrollIntoView-target-with-contents-hidden.html
+- [0424] [WPT reftest] css/css-contain/content-visibility/scrollIntoView-target-with-contents-hidden.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/scrollIntoView-target-with-contents-hidden-ref.html (==)
@@ -1629,7 +1598,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/scrollIntoView-target-with-contents-hidden-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0423] [WPT reftest] css/css-contain/content-visibility/scrollIntoView-with-focus-target-with-contents-hidden.html
+- [0425] [WPT reftest] css/css-contain/content-visibility/scrollIntoView-with-focus-target-with-contents-hidden.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/content-visibility/scrollIntoView-with-focus-target-with-contents-hidden-ref.html (==)
@@ -1642,7 +1611,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/scrollIntoView-with-focus-target-with-contents-hidden-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0424] [WPT reftest] css/css-contain/counter-scoping-001.html
+- [0426] [WPT reftest] css/css-contain/counter-scoping-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/counter-scoping-001-ref.html (==)
@@ -1655,7 +1624,7 @@
   stable page 1: diffRatio=0.00004889893901228914, diffPixels=41
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/counter-scoping-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0425] [WPT reftest] css/css-contain/counter-scoping-002.html
+- [0427] [WPT reftest] css/css-contain/counter-scoping-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/counter-scoping-001-ref.html (==)
@@ -1668,7 +1637,7 @@
   stable page 1: diffRatio=0.000041742996717807804, diffPixels=35
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/counter-scoping-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0426] [WPT reftest] css/css-contain/counter-scoping-003.html
+- [0428] [WPT reftest] css/css-contain/counter-scoping-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/counter-scoping-003-ref.html (==)
@@ -1681,7 +1650,7 @@
   stable page 1: diffRatio=0.00012165101900618274, diffPixels=102
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/counter-scoping-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0427] [WPT reftest] css/css-contain/counter-scoping-004.html
+- [0429] [WPT reftest] css/css-contain/counter-scoping-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/counter-scoping-004-ref.html (==)
@@ -1694,7 +1663,7 @@
   stable page 1: diffRatio=0.00011688039080986184, diffPixels=98
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/counter-scoping-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0428] [WPT reftest] css/css-contain/counter-scoping-005.html
+- [0430] [WPT reftest] css/css-contain/counter-scoping-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/counter-scoping-005-ref.html (==)
@@ -1707,7 +1676,7 @@
   stable page 1: diffRatio=0.000052476910159529805, diffPixels=44
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/counter-scoping-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0430] [WPT reftest] css/css-contain/quote-scoping-001.html
+- [0432] [WPT reftest] css/css-contain/quote-scoping-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/quote-scoping-001-ref.html (==)
@@ -1720,7 +1689,7 @@
   stable page 1: diffRatio=0.000039357682619647354, diffPixels=33
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/quote-scoping-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0432] [WPT reftest] css/css-contain/quote-scoping-003.html
+- [0434] [WPT reftest] css/css-contain/quote-scoping-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/quote-scoping-003-ref.html (==)
@@ -1733,7 +1702,7 @@
   stable page 1: diffRatio=0.000039357682619647354, diffPixels=33
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/quote-scoping-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0435] [WPT reftest] css/css-contain/quote-scoping-invalidation-001.html
+- [0437] [WPT reftest] css/css-contain/quote-scoping-invalidation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/quote-scoping-invalidation-001-ref.html (==)
@@ -1746,7 +1715,7 @@
   stable page 1: diffRatio=0.00003458705442332646, diffPixels=29
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/quote-scoping-invalidation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0437] [WPT reftest] css/css-contain/quote-scoping-invalidation-003.html
+- [0439] [WPT reftest] css/css-contain/quote-scoping-invalidation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/quote-scoping-invalidation-003-ref.html (==)
@@ -1759,7 +1728,7 @@
   stable page 1: diffRatio=0.00007155942294481338, diffPixels=60
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/reference/quote-scoping-invalidation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0438] [WPT reftest] css/css-contain/quote-scoping-invalidation-004.html
+- [0440] [WPT reftest] css/css-contain/quote-scoping-invalidation-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-contain/reference/quote-scoping-invalidation-004-ref.html (==)
@@ -1806,11 +1775,17 @@
 
 - [0359] [WPT reftest] css/css-contain/content-visibility/content-visibility-083.html
   triage: pending
-  side: canary, stable
+  side: canary, canary-reference, stable, stable-reference
   canary timeout: true
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary-reference reference: css/css-contain/content-visibility/spacer-and-container-ref.html
+  canary-reference timeout: true
+  canary-reference error: TimeoutError: Timeout (10000ms): navigating to page 1
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  stable-reference reference: css/css-contain/content-visibility/spacer-and-container-ref.html
+  stable-reference timeout: true
+  stable-reference error: TimeoutError: Timeout (10000ms): navigating to page 1
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-083.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-083.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
@@ -1824,7 +1799,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-084.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-084.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0413] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-004.html
+- [0415] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-004.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1834,7 +1809,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-top-layer-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-top-layer-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0414] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-005.html
+- [0416] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-005.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1844,7 +1819,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-top-layer-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-with-top-layer-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0415] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-and-auto-descendant.html
+- [0417] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-top-layer-and-auto-descendant.html
   triage: pending
   side: canary, stable
   canary timeout: true

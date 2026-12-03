@@ -116,7 +116,7 @@
 
 - [0010] [WPT reftest] css/css-image-animation/image-animation-img-running-to-normal.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-image-animation/image-animation-img-running-to-normal-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-image-animation/image-animation-img-running-to-normal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -124,7 +124,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-image-animation/image-animation-img-running-to-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-image-animation/image-animation-img-running-to-normal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.015237386459048928, diffPixels=12776
+  stable page 1: diffRatio=0.015150322494466071, diffPixels=12703
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-image-animation/image-animation-img-running-to-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0011] [WPT reftest] css/css-image-animation/image-animation-img-running.html
@@ -207,7 +207,7 @@
 
 - [0018] [WPT reftest] css/css-image-animation/image-animation-stopped-reset-frame.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-image-animation/image-animation-stopped-reset-frame-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-image-animation/image-animation-stopped-reset-frame.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

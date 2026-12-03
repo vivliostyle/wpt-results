@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1049
-- Entries with differences: 66 (improvement: 2, pending: 64, triaged: 0)
+- Entries with differences: 63 (pending: 63, triaged: 0)
 - Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 3
-- Outcome summary: {"pass":961,"known-fail":63,"improvement":2,"error":1,"expected-change":1,"unchanged":21}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":964,"known-fail":63,"error":1,"unchanged":21}
 
 ## Differences
 
@@ -193,24 +193,6 @@
   stable page 1: diffRatio=0.043405560644225634, diffPixels=36394
   stable page 2: diffRatio=0.0547811235783528, diffPixels=45932
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/reference/flex-direction-with-element-insert.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0314] [WPT reftest] css/css-flexbox/flex-item-z-ordering-003.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/reference/ref-filled-green-100px-square.xht (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/flex-item-z-ordering-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0315] [WPT reftest] css/css-flexbox/flex-item-z-ordering-004.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/reference/ref-filled-green-100px-square.xht (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/flex-item-z-ordering-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00942199068773376, diffPixels=7900
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0383] [WPT reftest] css/css-flexbox/flexbox-align-self-baseline-horiz-001a.xhtml
   triage: pending
@@ -822,13 +804,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/remove-wrapped-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.011800148843599725, diffPixels=9894
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0971] [WPT reftest] css/css-flexbox/select-element-zero-height-002.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0054683325700328215, diffPixels=4585
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-flexbox/select-element-zero-height-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/select-element-zero-height-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [1017] [WPT reftest] css/css-flexbox/table-flex-item-borders-001.html
   triage: pending

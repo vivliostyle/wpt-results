@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 321
-- Entries with differences: 27 (improvement: 2, pending: 25, triaged: 0)
+- Entries with differences: 25 (pending: 25, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 2
-- Outcome summary: {"pass":294,"known-fail":25,"improvement":2}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":296,"known-fail":25}
 
 ## Differences
 
@@ -88,15 +88,6 @@
   stable page 1: diffRatio=0.031099725211815893, diffPixels=26076
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/border-color-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0022] [WPT reftest] css/css-color/canvas-change-opacity.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-color/greensquare-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/canvas-change-opacity.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/greensquare-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0033] [WPT reftest] css/css-color/color-mix-currentcolor-visited.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -148,15 +139,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/currentcolor-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000850364475994199, diffPixels=713
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/currentcolor-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0082] [WPT reftest] css/css-color/filters-under-will-change-opacity.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-color/composited-filters-under-opacity-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/filters-under-will-change-opacity.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.026834783604305013, diffPixels=22500
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-color/composited-filters-under-opacity-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0095] [WPT reftest] css/css-color/hsl-009.html
   triage: pending

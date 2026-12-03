@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 1582
-- Entries with differences: 418 (improvement: 1, pending: 417, triaged: 0)
-- Entries with errors: 10 (pending: 10, triaged: 0)
-- Timeout entries: 10
+- Compared entries: 1597
+- Entries with differences: 429 (pending: 429, triaged: 0)
+- Entries with errors: 0 (pending: 0, triaged: 0)
+- Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":1158,"known-fail":416,"error":4,"improvement":1,"regression":1,"unchanged":2}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":1166,"known-fail":429,"unchanged":2}
 
 ## Differences
 
@@ -192,17 +192,18 @@
   stable page 1: diffRatio=0.0003589897717731471, diffPixels=301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hanging-punctuation/reference/hanging-scrollable-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0042] [WPT reftest] css/css-text/hyphens/hyphenate-character-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0043] [WPT reftest] css/css-text/hyphens/hyphenate-character-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  reference: css/css-text/hyphens/reference/hyphenate-character-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.001299996183497443, diffPixels=1090
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/reference/hyphenate-character-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.001299996183497443, diffPixels=1090
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/reference/hyphenate-character-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0046] [WPT reftest] css/css-text/hyphens/hyphenate-character-005.html
   triage: pending
@@ -364,6 +365,19 @@
   stable page 1: diffRatio=0.002105039691626593, diffPixels=1765
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/i18n/reference/hyphens-i18n-auto-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0092] [WPT reftest] css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/hyphens/i18n/reference/hyphens-i18n-auto-006-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.008170893443248606, diffPixels=6851
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/i18n/reference/hyphens-i18n-auto-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.008170893443248606, diffPixels=6851
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/i18n/reference/hyphens-i18n-auto-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0093] [WPT reftest] css/css-text/hyphens/i18n/hyphens-i18n-manual-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -459,12 +473,6 @@
   stable page 1: diffRatio=0.00037807228455843066, diffPixels=317
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/i18n/reference/hyphens-i18n-auto-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0227] [WPT reftest] css/css-text/i18n/css3-text-line-break-opclns-166.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/i18n/css3-text-line-break-opclns-166.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/i18n/css3-text-line-break-opclns-166.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0258] [WPT reftest] css/css-text/letter-spacing/letter-spacing-200.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -559,8 +567,15 @@
 - [0269] [WPT reftest] css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  reference: css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00017889855736203343, diffPixels=150
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00017889855736203343, diffPixels=150
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0270] [WPT reftest] css/css-text/letter-spacing/letter-spacing-bidi-001.html
   triage: pending
@@ -640,7 +655,20 @@
   stable page 1: diffRatio=0.0005545855278223037, diffPixels=465
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-end-of-line-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0282] [WPT reftest] css/css-text/letter-spacing/letter-spacing-ligatures-001.html
+- [0283] [WPT reftest] css/css-text/letter-spacing/letter-spacing-hyphen-002.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-hyphen-002-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-hyphen-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0004055033966872758, diffPixels=340
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-hyphen-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-hyphen-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0004055033966872758, diffPixels=340
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-hyphen-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0284] [WPT reftest] css/css-text/letter-spacing/letter-spacing-ligatures-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/letter-spacing/reference/letter-spacing-ligatures-001-ref.html (==)
@@ -653,7 +681,7 @@
   stable page 1: diffRatio=0.0006225669796198764, diffPixels=522
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-ligatures-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0287] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-001.html
+- [0289] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/letter-spacing/reference/letter-spacing-nesting-001-ref.html (==)
@@ -666,7 +694,7 @@
   stable page 1: diffRatio=0.000551007556675063, diffPixels=462
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-nesting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0288] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-002.html
+- [0290] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/letter-spacing/reference/letter-spacing-nesting-002-ref.html (==)
@@ -679,7 +707,7 @@
   stable page 1: diffRatio=0.0005677047553621861, diffPixels=476
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-nesting-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0289] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-003.xht
+- [0291] [WPT reftest] css/css-text/letter-spacing/letter-spacing-nesting-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/letter-spacing/reference/letter-spacing-nesting-003-ref.xht (==)
@@ -692,7 +720,7 @@
   stable page 1: diffRatio=0.0025129284024120297, diffPixels=2107
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-nesting-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0290] [WPT reftest] css/css-text/letter-spacing/letter-spacing-percent-001.html
+- [0292] [WPT reftest] css/css-text/letter-spacing/letter-spacing-percent-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/letter-spacing/reference/letter-spacing-percent-001-ref.html (==)
@@ -705,7 +733,137 @@
   stable page 1: diffRatio=0.000021467826883444013, diffPixels=18
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-percent-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0296] [WPT reftest] css/css-text/line-break/line-break-anywhere-005.html
+- [0293] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0036364113426455994, diffPixels=3049
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0036364113426455994, diffPixels=3049
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0294] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-002.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-002-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0022147641401419737, diffPixels=1857
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0022147641401419737, diffPixels=1857
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0295] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-003.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-003-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0297] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-005.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-005-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0298] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-006.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-006-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00176513243263873, diffPixels=1480
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0299] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-007.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-007-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00019559575604915656, diffPixels=164
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00019559575604915656, diffPixels=164
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0300] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-008.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-008-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0004460537363560034, diffPixels=374
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0004460537363560034, diffPixels=374
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0301] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-end-009.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-end-009-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0089854782077704, diffPixels=7534
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-end-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0089854782077704, diffPixels=7534
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-end-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0304] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-start-003.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-start-003-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-start-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00031486146095717883, diffPixels=264
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-start-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-start-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00031486146095717883, diffPixels=264
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-start-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0305] [WPT reftest] css/css-text/letter-spacing/letter-spacing-trim-start-004.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/letter-spacing/reference/letter-spacing-trim-start-004-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-start-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.015981604457674988, diffPixels=13400
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-start-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-trim-start-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.015981604457674988, diffPixels=13400
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-trim-start-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0310] [WPT reftest] css/css-text/line-break/line-break-anywhere-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -718,7 +876,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0297] [WPT reftest] css/css-text/line-break/line-break-anywhere-006.html
+- [0311] [WPT reftest] css/css-text/line-break/line-break-anywhere-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -731,7 +889,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0298] [WPT reftest] css/css-text/line-break/line-break-anywhere-007.html
+- [0312] [WPT reftest] css/css-text/line-break/line-break-anywhere-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -744,7 +902,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0299] [WPT reftest] css/css-text/line-break/line-break-anywhere-008.html
+- [0313] [WPT reftest] css/css-text/line-break/line-break-anywhere-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -757,7 +915,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0300] [WPT reftest] css/css-text/line-break/line-break-anywhere-009.html
+- [0314] [WPT reftest] css/css-text/line-break/line-break-anywhere-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -770,7 +928,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0301] [WPT reftest] css/css-text/line-break/line-break-anywhere-010.html
+- [0315] [WPT reftest] css/css-text/line-break/line-break-anywhere-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -783,7 +941,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0302] [WPT reftest] css/css-text/line-break/line-break-anywhere-011.html
+- [0316] [WPT reftest] css/css-text/line-break/line-break-anywhere-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -796,7 +954,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0303] [WPT reftest] css/css-text/line-break/line-break-anywhere-012.html
+- [0317] [WPT reftest] css/css-text/line-break/line-break-anywhere-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -809,7 +967,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0316] [WPT reftest] css/css-text/line-break/line-break-anywhere-and-white-space-008.html
+- [0330] [WPT reftest] css/css-text/line-break/line-break-anywhere-and-white-space-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -822,7 +980,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0317] [WPT reftest] css/css-text/line-break/line-break-anywhere-and-white-space-009.html
+- [0331] [WPT reftest] css/css-text/line-break/line-break-anywhere-and-white-space-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -835,7 +993,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0322] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-005.html
+- [0336] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -848,7 +1006,7 @@
   stable page 1: diffRatio=0.00005963285245401114, diffPixels=50
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0325] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-008.html
+- [0339] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -861,7 +1019,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0326] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-009.html
+- [0340] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -874,7 +1032,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0328] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-011.html
+- [0342] [WPT reftest] css/css-text/line-break/line-break-anywhere-overrides-uax-behavior-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-anywhere-004-ref.html (==)
@@ -887,7 +1045,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-anywhere-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0344] [WPT reftest] css/css-text/line-break/line-break-loose-hyphens-001.html
+- [0358] [WPT reftest] css/css-text/line-break/line-break-loose-hyphens-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-loose-hyphens-001-ref.html (==)
@@ -900,7 +1058,7 @@
   stable page 1: diffRatio=0.001359629035951454, diffPixels=1140
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-loose-hyphens-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0361] [WPT reftest] css/css-text/line-break/line-break-quotation-double-001.html
+- [0375] [WPT reftest] css/css-text/line-break/line-break-quotation-double-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-break/reference/line-break-quotation-double-001-ref.html (==)
@@ -913,7 +1071,7 @@
   stable page 1: diffRatio=0.0009302724982825738, diffPixels=780
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-break/reference/line-break-quotation-double-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0399] [WPT reftest] css/css-text/line-breaking/line-breaking-019.html
+- [0413] [WPT reftest] css/css-text/line-breaking/line-breaking-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/reference/line-breaking-019-ref.html (==)
@@ -928,7 +1086,7 @@
   stable page 2: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-019-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0401] [WPT reftest] css/css-text/line-breaking/line-breaking-022.html
+- [0415] [WPT reftest] css/css-text/line-breaking/line-breaking-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/reference/line-reabking-022.html (==)
@@ -941,7 +1099,46 @@
   stable page 1: diffRatio=0.007305024425616365, diffPixels=6125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-reabking-022.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0412] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-003.html
+- [0421] [WPT reftest] css/css-text/line-breaking/line-breaking-030.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/line-breaking/reference/line-breaking-030-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-030.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0046060415235478205, diffPixels=3862
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-030.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0046060415235478205, diffPixels=3862
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0422] [WPT reftest] css/css-text/line-breaking/line-breaking-031.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/line-breaking/reference/line-breaking-030-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-031.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.008325938859629036, diffPixels=6981
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-031.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.008325938859629036, diffPixels=6981
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0423] [WPT reftest] css/css-text/line-breaking/line-breaking-032.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-text/line-breaking/reference/line-breaking-030-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-032.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00444145485077475, diffPixels=3724
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-032.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00444145485077475, diffPixels=3724
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0426] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -954,7 +1151,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0413] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-004.html
+- [0427] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -967,7 +1164,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0414] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-005.html
+- [0428] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -980,7 +1177,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0415] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-006.html
+- [0429] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -993,7 +1190,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0419] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-010.html
+- [0433] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1006,7 +1203,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0420] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-011.html
+- [0434] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1019,7 +1216,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0421] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-012.html
+- [0435] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1032,7 +1229,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0422] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-013.html
+- [0436] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1045,7 +1242,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0423] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-014.html
+- [0437] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1058,7 +1255,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0424] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-015.html
+- [0438] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1071,7 +1268,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0425] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-016.html
+- [0439] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1084,7 +1281,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0426] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-017.html
+- [0440] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1097,7 +1294,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0427] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-018.html
+- [0441] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1110,7 +1307,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0428] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-019.html
+- [0442] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1123,7 +1320,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0429] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-020.html
+- [0443] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1136,7 +1333,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0430] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-021.html
+- [0444] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1149,7 +1346,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0431] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-022.html
+- [0445] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1162,7 +1359,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0432] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-023.html
+- [0446] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1175,7 +1372,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0433] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-024.html
+- [0447] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-024.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1188,7 +1385,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0434] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-025.html
+- [0448] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-025.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1201,7 +1398,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0435] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-026.html
+- [0449] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1214,7 +1411,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0436] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-027.html
+- [0450] [WPT reftest] css/css-text/line-breaking/line-breaking-atomic-027.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1227,7 +1424,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0442] [WPT reftest] css/css-text/line-breaking/line-breaking-replaced-002.html
+- [0456] [WPT reftest] css/css-text/line-breaking/line-breaking-replaced-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/reference/line-breaking-replaced-002-ref.html (==)
@@ -1240,7 +1437,7 @@
   stable page 1: diffRatio=0.011792992901305244, diffPixels=9888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-replaced-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0443] [WPT reftest] css/css-text/line-breaking/line-breaking-replaced-003.html
+- [0457] [WPT reftest] css/css-text/line-breaking/line-breaking-replaced-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/reference/line-breaking-replaced-003-ref.html (==)
@@ -1253,7 +1450,7 @@
   stable page 1: diffRatio=0.011792992901305244, diffPixels=9888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/reference/line-breaking-replaced-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0448] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-currency-001.html
+- [0462] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-currency-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-currency-001-ref.html (==)
@@ -1266,7 +1463,7 @@
   stable page 1: diffRatio=0.0028110926646820853, diffPixels=2357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-currency-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0449] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-ignorable-1.html
+- [0463] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-ignorable-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-ignorable-1-ref.html (==)
@@ -1279,7 +1476,7 @@
   stable page 1: diffRatio=0.0021646725440806047, diffPixels=1815
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-ignorable-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0450] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-001.html
+- [0464] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-punctuation-001-ref.html (==)
@@ -1292,7 +1489,7 @@
   stable page 1: diffRatio=0.006032459354247767, diffPixels=5058
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-punctuation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0451] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-002.html
+- [0465] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-punctuation-002-ref.html (==)
@@ -1305,7 +1502,7 @@
   stable page 1: diffRatio=0.0004889893901228914, diffPixels=410
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-punctuation-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0452] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-003.html
+- [0466] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-punctuation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-punctuation-003-ref.html (==)
@@ -1318,7 +1515,7 @@
   stable page 1: diffRatio=0.00112467559728265, diffPixels=943
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-punctuation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0453] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-1.html
+- [0467] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-removable-ref.html (==)
@@ -1331,7 +1528,7 @@
   stable page 1: diffRatio=0.0001299996183497443, diffPixels=109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-removable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0454] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-2.html
+- [0468] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-removable-ref.html (==)
@@ -1344,7 +1541,7 @@
   stable page 1: diffRatio=0.0001299996183497443, diffPixels=109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-removable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0455] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-3.html
+- [0469] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-3.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-removable-ref.html (==)
@@ -1357,7 +1554,7 @@
   stable page 1: diffRatio=0.0001299996183497443, diffPixels=109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-removable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0456] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-4.html
+- [0470] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-removable-4.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-removable-ref.html (==)
@@ -1370,7 +1567,7 @@
   stable page 1: diffRatio=0.0001299996183497443, diffPixels=109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-removable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0457] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-001.html
+- [0471] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-001-ref.html (==)
@@ -1383,7 +1580,7 @@
   stable page 1: diffRatio=0.00040311808258911534, diffPixels=338
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0458] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-002.html
+- [0472] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-002-ref.html (==)
@@ -1396,7 +1593,7 @@
   stable page 1: diffRatio=0.0001144950767117014, diffPixels=96
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0459] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-003.html
+- [0473] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-003-ref.html (==)
@@ -1409,7 +1606,7 @@
   stable page 1: diffRatio=0.000395962140294634, diffPixels=332
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0464] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-008.html
+- [0478] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-008-ref.html (==)
@@ -1422,7 +1619,7 @@
   stable page 1: diffRatio=0.0003971547973437142, diffPixels=333
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0465] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-009.html
+- [0479] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-009-ref.html (==)
@@ -1435,7 +1632,7 @@
   stable page 1: diffRatio=0.0001144950767117014, diffPixels=96
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0466] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-010.html
+- [0480] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-010-ref.html (==)
@@ -1448,7 +1645,7 @@
   stable page 1: diffRatio=0.000395962140294634, diffPixels=332
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0471] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-015.html
+- [0485] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-015-ref.html (==)
@@ -1461,7 +1658,7 @@
   stable page 1: diffRatio=0.0003971547973437142, diffPixels=333
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-015-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0472] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-016.html
+- [0486] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-016-ref.html (==)
@@ -1474,7 +1671,7 @@
   stable page 1: diffRatio=0.00011568773376078162, diffPixels=97
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-016-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0473] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-017.html
+- [0487] [WPT reftest] css/css-text/line-breaking/segment-break-transformation-rules-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/line-breaking/segment-break-transformation-rules-017-ref.html (==)
@@ -1487,7 +1684,7 @@
   stable page 1: diffRatio=0.0003971547973437142, diffPixels=333
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/segment-break-transformation-rules-017-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0522] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-010.html
+- [0536] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1500,7 +1697,7 @@
   stable page 1: diffRatio=0.00005605488130677048, diffPixels=47
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0525] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-001.html
+- [0539] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1513,7 +1710,7 @@
   stable page 1: diffRatio=0.0001144950767117014, diffPixels=96
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0526] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-002.tentative.html
+- [0540] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-002.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1526,7 +1723,7 @@
   stable page 1: diffRatio=0.00022660483932524235, diffPixels=190
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0527] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-003.tentative.html
+- [0541] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-003.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1539,7 +1736,7 @@
   stable page 1: diffRatio=0.005903652392947103, diffPixels=4950
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0528] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-004.tentative.html
+- [0542] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-inline-004.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1552,7 +1749,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0536] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-007.html
+- [0550] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1565,7 +1762,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0537] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-008.html
+- [0551] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1578,7 +1775,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0539] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-010.html
+- [0553] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-break-word-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1591,7 +1788,7 @@
   stable page 1: diffRatio=0.00005605488130677048, diffPixels=47
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0550] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-min-content-size-007.html
+- [0564] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-min-content-size-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html (==)
@@ -1604,7 +1801,7 @@
   stable page 1: diffRatio=0.0001144950767117014, diffPixels=96
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-break-word-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0553] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-normal-keep-all-001.html
+- [0567] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-normal-keep-all-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/overflow-wrap/reference/overflow-wrap-normal-keep-all-001-ref.html (==)
@@ -1617,13 +1814,7 @@
   stable page 1: diffRatio=0.000417429967178078, diffPixels=350
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/reference/overflow-wrap-normal-keep-all-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0559] [WPT reftest] css/css-text/shaping/monospace-contextual-forms-incremental.html
-  triage: not-needed
-  outcome: improvement (baseline=ERROR, actual=PASS)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/shaping/monospace-contextual-forms-incremental.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/shaping/monospace-contextual-forms-incremental.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0586] [WPT reftest] css/css-text/shaping/shaping-009.html
+- [0600] [WPT reftest] css/css-text/shaping/shaping-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/shaping/reference/shaping-009-ref.html (==)
@@ -1636,7 +1827,7 @@
   stable page 1: diffRatio=0.00866465346156782, diffPixels=7265
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/shaping/reference/shaping-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0587] [WPT reftest] css/css-text/shaping/shaping-010.html
+- [0601] [WPT reftest] css/css-text/shaping/shaping-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/shaping/reference/shaping-010-ref.html (==)
@@ -1649,7 +1840,7 @@
   stable page 1: diffRatio=0.00866465346156782, diffPixels=7265
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/shaping/reference/shaping-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0588] [WPT reftest] css/css-text/shaping/shaping-011.html
+- [0602] [WPT reftest] css/css-text/shaping/shaping-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/shaping/reference/shaping-011-ref.html (==)
@@ -1662,7 +1853,7 @@
   stable page 1: diffRatio=0.008632451721242653, diffPixels=7238
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/shaping/reference/shaping-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0605] [WPT reftest] css/css-text/tab-size/tab-min-rendered-width-1.html
+- [0619] [WPT reftest] css/css-text/tab-size/tab-min-rendered-width-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/tab-size/tab-min-rendered-width-1-ref.html (==)
@@ -1675,7 +1866,7 @@
   stable page 1: diffRatio=0.000626144950767117, diffPixels=525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/tab-size/tab-min-rendered-width-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0618] [WPT reftest] css/css-text/tab-size/tab-size-spacing-001.html
+- [0632] [WPT reftest] css/css-text/tab-size/tab-size-spacing-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/tab-size/tab-size-spacing-001-ref.html (==)
@@ -1688,7 +1879,7 @@
   stable page 1: diffRatio=0.00020990764063811922, diffPixels=176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/tab-size/tab-size-spacing-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0662] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-001.html
+- [0676] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justify-tabs-001-ref.html (==)
@@ -1701,7 +1892,7 @@
   stable page 1: diffRatio=0.010844830547286466, diffPixels=9093
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justify-tabs-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0663] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-002.html
+- [0677] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html (==)
@@ -1714,7 +1905,7 @@
   stable page 1: diffRatio=0.007041447217769636, diffPixels=5904
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0664] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-003.html
+- [0678] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html (==)
@@ -1727,7 +1918,7 @@
   stable page 1: diffRatio=0.007041447217769636, diffPixels=5904
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0665] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-004.html
+- [0679] [WPT reftest] css/css-text/text-align/text-align-justify-tabs-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html (==)
@@ -1740,7 +1931,7 @@
   stable page 1: diffRatio=0.007041447217769636, diffPixels=5904
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justify-tabs-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0666] [WPT reftest] css/css-text/text-align/text-align-justifyall-001.html
+- [0680] [WPT reftest] css/css-text/text-align/text-align-justifyall-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-001.html (==)
@@ -1753,7 +1944,7 @@
   stable page 1: diffRatio=0.023643233340966338, diffPixels=19824
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0667] [WPT reftest] css/css-text/text-align/text-align-justifyall-002.html
+- [0681] [WPT reftest] css/css-text/text-align/text-align-justifyall-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-002.html (==)
@@ -1766,7 +1957,7 @@
   stable page 1: diffRatio=0.023670664453095184, diffPixels=19847
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0668] [WPT reftest] css/css-text/text-align/text-align-justifyall-003.html
+- [0682] [WPT reftest] css/css-text/text-align/text-align-justifyall-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-001.html (==)
@@ -1779,7 +1970,7 @@
   stable page 1: diffRatio=0.023643233340966338, diffPixels=19824
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0669] [WPT reftest] css/css-text/text-align/text-align-justifyall-004.html
+- [0683] [WPT reftest] css/css-text/text-align/text-align-justifyall-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-002.html (==)
@@ -1792,7 +1983,7 @@
   stable page 1: diffRatio=0.023809012670788488, diffPixels=19963
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0670] [WPT reftest] css/css-text/text-align/text-align-justifyall-005.html
+- [0684] [WPT reftest] css/css-text/text-align/text-align-justifyall-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-001.html (==)
@@ -1805,7 +1996,7 @@
   stable page 1: diffRatio=0.023643233340966338, diffPixels=19824
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0671] [WPT reftest] css/css-text/text-align/text-align-justifyall-006.html
+- [0685] [WPT reftest] css/css-text/text-align/text-align-justifyall-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/reference/text-align-justifyall-ref-002.html (==)
@@ -1818,7 +2009,7 @@
   stable page 1: diffRatio=0.023670664453095184, diffPixels=19847
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/reference/text-align-justifyall-ref-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0685] [WPT reftest] css/css-text/text-align/text-align-match-parent-01.html
+- [0699] [WPT reftest] css/css-text/text-align/text-align-match-parent-01.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/text-align-match-parent-ref.html (==)
@@ -1831,7 +2022,7 @@
   stable page 1: diffRatio=0.0007561445691168613, diffPixels=634
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/text-align-match-parent-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0686] [WPT reftest] css/css-text/text-align/text-align-match-parent-02.html
+- [0700] [WPT reftest] css/css-text/text-align/text-align-match-parent-02.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/text-align-match-parent-ref.html (==)
@@ -1844,7 +2035,7 @@
   stable page 1: diffRatio=0.0007561445691168613, diffPixels=634
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/text-align-match-parent-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0687] [WPT reftest] css/css-text/text-align/text-align-match-parent-03.html
+- [0701] [WPT reftest] css/css-text/text-align/text-align-match-parent-03.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/text-align-match-parent-ref.html (==)
@@ -1857,7 +2048,7 @@
   stable page 1: diffRatio=0.003129532096786505, diffPixels=2624
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/text-align-match-parent-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0688] [WPT reftest] css/css-text/text-align/text-align-match-parent-04.html
+- [0702] [WPT reftest] css/css-text/text-align/text-align-match-parent-04.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/text-align-match-parent-ref.html (==)
@@ -1870,7 +2061,7 @@
   stable page 1: diffRatio=0.0023089840470193117, diffPixels=1936
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/text-align-match-parent-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0689] [WPT reftest] css/css-text/text-align/text-align-match-parent-05.html
+- [0703] [WPT reftest] css/css-text/text-align/text-align-match-parent-05.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-align/text-align-match-parent-05-ref.html (==)
@@ -1883,7 +2074,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-align/text-align-match-parent-05-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0718] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-001.html
+- [0732] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-no-001-ref.html (==)
@@ -1896,7 +2087,7 @@
   stable page 1: diffRatio=0.0016899950385466757, diffPixels=1417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-no-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0719] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-001.html
+- [0733] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html (==)
@@ -1909,7 +2100,7 @@
   stable page 1: diffRatio=0.0005247691015952981, diffPixels=440
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0720] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-002.html
+- [0734] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html (==)
@@ -1922,7 +2113,7 @@
   stable page 1: diffRatio=0.000712016258300893, diffPixels=597
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0721] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-003.html
+- [0735] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html (==)
@@ -1935,7 +2126,7 @@
   stable page 1: diffRatio=0.000738254713380658, diffPixels=619
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0722] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-004.html
+- [0736] [WPT reftest] css/css-text/text-autospace/text-autospace-dynamic-text-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html (==)
@@ -1948,7 +2139,7 @@
   stable page 1: diffRatio=0.000979171437294863, diffPixels=821
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-dynamic-text-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0723] [WPT reftest] css/css-text/text-autospace/text-autospace-edit-001.html
+- [0737] [WPT reftest] css/css-text/text-autospace/text-autospace-edit-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-edit-001-ref.html (==)
@@ -1961,7 +2152,7 @@
   stable page 1: diffRatio=0.008816120906801008, diffPixels=7392
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-edit-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0724] [WPT reftest] css/css-text/text-autospace/text-autospace-elements-001.html
+- [0738] [WPT reftest] css/css-text/text-autospace/text-autospace-elements-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-elements-001-ref.html (==)
@@ -1974,7 +2165,7 @@
   stable page 1: diffRatio=0.000019082512785283566, diffPixels=16
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-elements-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0731] [WPT reftest] css/css-text/text-autospace/text-autospace-elements-007.html
+- [0745] [WPT reftest] css/css-text/text-autospace/text-autospace-elements-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-elements-007-ref.html (==)
@@ -1987,7 +2178,7 @@
   stable page 1: diffRatio=0.00015981604457674986, diffPixels=134
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-elements-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0737] [WPT reftest] css/css-text/text-autospace/text-autospace-no-001.html
+- [0751] [WPT reftest] css/css-text/text-autospace/text-autospace-no-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-no-001-ref.html (==)
@@ -2000,7 +2191,7 @@
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-no-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0739] [WPT reftest] css/css-text/text-autospace/text-autospace-size-001.html
+- [0753] [WPT reftest] css/css-text/text-autospace/text-autospace-size-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-autospace/text-autospace-size-001-ref.html (==)
@@ -2013,7 +2204,7 @@
   stable page 1: diffRatio=0.014800873979085565, diffPixels=12410
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-autospace/text-autospace-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0758] [WPT reftest] css/css-text/text-fit/grow-dynamic.html
+- [0772] [WPT reftest] css/css-text/text-fit/grow-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-fit/grow-dynamic-ref.html (==)
@@ -2026,7 +2217,7 @@
   stable page 1: diffRatio=0.013209869475612548, diffPixels=11076
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-fit/grow-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0764] [WPT reftest] css/css-text/text-fit/shrink-dynamic.html
+- [0778] [WPT reftest] css/css-text/text-fit/shrink-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-fit/shrink-dynamic-ref.html (==)
@@ -2039,7 +2230,7 @@
   stable page 1: diffRatio=0.011758405846881917, diffPixels=9859
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-fit/shrink-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0769] [WPT reftest] css/css-text/text-fit/text-decoration-skip-ink.html
+- [0783] [WPT reftest] css/css-text/text-fit/text-decoration-skip-ink.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-fit/text-decoration-skip-ink-ref.html (==)
@@ -2052,7 +2243,7 @@
   stable page 1: diffRatio=0.00008110067933745515, diffPixels=68
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-fit/text-decoration-skip-ink-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0770] [WPT reftest] css/css-text/text-fit/text-decoration-thickness.html
+- [0784] [WPT reftest] css/css-text/text-fit/text-decoration-thickness.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-fit/text-decoration-thickness-ref.html (==)
@@ -2065,7 +2256,7 @@
   stable page 1: diffRatio=0.00019082512785283565, diffPixels=160
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-fit/text-decoration-thickness-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0789] [WPT reftest] css/css-text/text-indent/below-float3.html
+- [0803] [WPT reftest] css/css-text/text-indent/below-float3.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2078,7 +2269,7 @@
   stable page 1: diffRatio=0.002638157392565453, diffPixels=2212
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0793] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-each-line-001.html
+- [0807] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-each-line-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/reference/text-indent-each-line-001-ref.html (==)
@@ -2091,7 +2282,7 @@
   stable page 1: diffRatio=0.000395962140294634, diffPixels=332
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/reference/text-indent-each-line-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0794] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-each-line-002.html
+- [0808] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-each-line-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/reference/text-indent-each-line-001-ref.html (==)
@@ -2104,7 +2295,7 @@
   stable page 1: diffRatio=0.000197981070147317, diffPixels=166
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/reference/text-indent-each-line-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0795] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-hanging-001.html
+- [0809] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-hanging-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/reference/text-indent-hanging-001-ref.html (==)
@@ -2117,7 +2308,7 @@
   stable page 1: diffRatio=0.000197981070147317, diffPixels=166
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/reference/text-indent-hanging-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0796] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-hanging-002.html
+- [0810] [WPT reftest] css/css-text/text-indent/text-indent-dynamic-hanging-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/reference/text-indent-hanging-001-ref.html (==)
@@ -2130,7 +2321,7 @@
   stable page 1: diffRatio=0.000395962140294634, diffPixels=332
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/reference/text-indent-hanging-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0797] [WPT reftest] css/css-text/text-indent/text-indent-each-line-after-block-level-box.html
+- [0811] [WPT reftest] css/css-text/text-indent/text-indent-each-line-after-block-level-box.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/text-indent-each-line-after-block-level-box-ref.html (==)
@@ -2143,7 +2334,7 @@
   stable page 1: diffRatio=0.0008837588733684452, diffPixels=741
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/text-indent-each-line-after-block-level-box-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0810] [WPT reftest] css/css-text/text-indent/text-indent-with-absolute-pos-child.html
+- [0824] [WPT reftest] css/css-text/text-indent/text-indent-with-absolute-pos-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-indent/reference/text-indent-with-absolute-pos-child-ref.html (==)
@@ -2156,7 +2347,7 @@
   stable page 1: diffRatio=0.010946206396458286, diffPixels=9178
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/reference/text-indent-with-absolute-pos-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0822] [WPT reftest] css/css-text/text-justify/text-justify-inter-character-cursive.html
+- [0836] [WPT reftest] css/css-text/text-justify/text-justify-inter-character-cursive.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-justify/text-justify-inter-character-cursive-ref.html (==)
@@ -2169,7 +2360,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-justify/text-justify-inter-character-cursive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0825] [WPT reftest] css/css-text/text-justify/text-justify-word-separators.html
+- [0839] [WPT reftest] css/css-text/text-justify/text-justify-word-separators.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-justify/text-justify-word-separators-ref.html (==)
@@ -2182,7 +2373,7 @@
   stable page 1: diffRatio=0.00428402412029616, diffPixels=3592
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-justify/text-justify-word-separators-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0829] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-dynamic-001.html
+- [0843] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-dynamic-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-spacing-trim/text-spacing-trim-space-all-001-ref.html?class=chws (==)
@@ -2195,16 +2386,20 @@
   stable page 1: diffRatio=0.0006917410884665293, diffPixels=580
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-space-all-001-ref.html?class=chws&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0832] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-fallback-001.html
+- [0846] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-fallback-001.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-spacing-trim/text-spacing-trim-fallback-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-fallback-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0006774292038775666, diffPixels=568
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-fallback-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-fallback-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0006774292038775666, diffPixels=568
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-fallback-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0834] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-feature-001.html
+- [0848] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-feature-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-spacing-trim/text-spacing-trim-feature-001-ref.html?class=htb&feature=halt (==)
@@ -2217,13 +2412,7 @@
   stable page 1: diffRatio=0.0013799042057858178, diffPixels=1157
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-feature-001-ref.html?class=htb&feature=halt&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0835] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-narrow-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-narrow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-narrow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0843] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-trim-all-001.html
+- [0857] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-trim-all-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-spacing-trim/text-spacing-trim-trim-all-001-ref.html?class=chws,htb (==)
@@ -2236,7 +2425,7 @@
   stable page 1: diffRatio=0.0022433879093198992, diffPixels=1881
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-trim-all-001-ref.html?class=chws,htb&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0860] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-026.html
+- [0874] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-capitalize-026-ref.html (==)
@@ -2249,7 +2438,7 @@
   stable page 1: diffRatio=0.0041731070147317, diffPixels=3499
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-capitalize-026-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0861] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-028.html
+- [0875] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-028.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-capitalize-028-ref.html (==)
@@ -2262,7 +2451,7 @@
   stable page 1: diffRatio=0.016242796351423554, diffPixels=13619
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-capitalize-028-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0866] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-034.html
+- [0880] [WPT reftest] css/css-text/text-transform/text-transform-capitalize-034.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/text-transform-capitalize-034-ref.html (==)
@@ -2275,7 +2464,7 @@
   stable page 1: diffRatio=0.00015743073047858942, diffPixels=132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-capitalize-034-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0868] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-001.html
+- [0882] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-001-ref.html (==)
@@ -2288,7 +2477,7 @@
   stable page 1: diffRatio=0.000583209297000229, diffPixels=489
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0869] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-002.html
+- [0883] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-002-ref.html (==)
@@ -2301,7 +2490,7 @@
   stable page 1: diffRatio=0.00047109953438668805, diffPixels=395
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0870] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-003.html
+- [0884] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-003-ref.html (==)
@@ -2314,7 +2503,7 @@
   stable page 1: diffRatio=0.0004937600183192122, diffPixels=414
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0871] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-004.html
+- [0885] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-004-ref.html (==)
@@ -2327,7 +2516,7 @@
   stable page 1: diffRatio=0.00022064155407984124, diffPixels=185
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0874] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-007.html
+- [0888] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-007-ref.html (==)
@@ -2340,7 +2529,7 @@
   stable page 1: diffRatio=0.0001824765285092741, diffPixels=153
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0875] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-008.html
+- [0889] [WPT reftest] css/css-text/text-transform/text-transform-full-size-kana-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-full-size-kana-008-ref.html (==)
@@ -2353,7 +2542,7 @@
   stable page 1: diffRatio=0.001150914052362415, diffPixels=965
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-full-size-kana-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0876] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-001.xht
+- [0890] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-fullwidth-001-ref.xht (==)
@@ -2366,7 +2555,7 @@
   stable page 1: diffRatio=0.05875744217998626, diffPixels=49266
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0877] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-002.xht
+- [0891] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/text-transform-fullwidth-002-ref.xht (==)
@@ -2379,7 +2568,7 @@
   stable page 1: diffRatio=0.0015743073047858943, diffPixels=1320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0878] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-004.xht
+- [0892] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/text-transform-fullwidth-004-ref.xht (==)
@@ -2392,7 +2581,7 @@
   stable page 1: diffRatio=0.00047109953438668805, diffPixels=395
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0879] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-005.xht
+- [0893] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/text-transform-fullwidth-005-ref.xht (==)
@@ -2405,13 +2594,20 @@
   stable page 1: diffRatio=0.000770456453705824, diffPixels=646
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-005-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0882] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-008.html
+- [0896] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  reference: css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0009064193573009694, diffPixels=760
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0009064193573009694, diffPixels=760
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0883] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-009.html
+- [0897] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-fullwidth-009-ref.html (==)
@@ -2424,7 +2620,7 @@
   stable page 1: diffRatio=0.0004293565376688802, diffPixels=360
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0884] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-010.html
+- [0898] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-fullwidth-010-ref.html (==)
@@ -2437,7 +2633,7 @@
   stable page 1: diffRatio=0.009745200748034501, diffPixels=8171
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0885] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-011.html
+- [0899] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-fullwidth-011-ref.html (==)
@@ -2450,7 +2646,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0886] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-012.html
+- [0900] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-fullwidth-012-ref.html (==)
@@ -2463,7 +2659,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0888] [WPT reftest] css/css-text/text-transform/text-transform-letter-spacing-002.html
+- [0902] [WPT reftest] css/css-text/text-transform/text-transform-letter-spacing-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/text-transform-letter-spacing-002-ref.html (==)
@@ -2476,7 +2672,7 @@
   stable page 1: diffRatio=0.0003756869704602702, diffPixels=315
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-letter-spacing-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0891] [WPT reftest] css/css-text/text-transform/text-transform-multiple-001.html
+- [0905] [WPT reftest] css/css-text/text-transform/text-transform-multiple-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-multiple-001-ref.html (==)
@@ -2489,7 +2685,7 @@
   stable page 1: diffRatio=0.004384207312418899, diffPixels=3676
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-multiple-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0896] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-001.html
+- [0910] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-tailoring-001-ref.html (==)
@@ -2502,7 +2698,7 @@
   stable page 1: diffRatio=0.00040311808258911534, diffPixels=338
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0897] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-001a.html
+- [0911] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-001a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-tailoring-001-ref.html (==)
@@ -2515,7 +2711,7 @@
   stable page 1: diffRatio=0.00040311808258911534, diffPixels=338
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0903] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-document-lang-dynamic.html
+- [0917] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-document-lang-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-tailoring-document-lang-dynamic-ref.html (==)
@@ -2528,7 +2724,7 @@
   stable page 1: diffRatio=0.00040311808258911534, diffPixels=338
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-document-lang-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0904] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-dynamic.html
+- [0918] [WPT reftest] css/css-text/text-transform/text-transform-tailoring-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html (==)
@@ -2541,7 +2737,7 @@
   stable page 1: diffRatio=0.0012212808182581482, diffPixels=1024
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0906] [WPT reftest] css/css-text/text-transform/text-transform-uppercase-dynamic.html
+- [0920] [WPT reftest] css/css-text/text-transform/text-transform-uppercase-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html (==)
@@ -2554,7 +2750,7 @@
   stable page 1: diffRatio=0.000015504541638042898, diffPixels=13
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0921] [WPT reftest] css/css-text/text-transform/text-transform-upperlower-016.html
+- [0935] [WPT reftest] css/css-text/text-transform/text-transform-upperlower-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/text-transform/reference/text-transform-upperlower-016-ref.html (==)
@@ -2567,7 +2763,7 @@
   stable page 1: diffRatio=0.009888319593924128, diffPixels=8291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-upperlower-016-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0957] [WPT reftest] css/css-text/white-space/break-spaces-003.html
+- [0971] [WPT reftest] css/css-text/white-space/break-spaces-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2580,7 +2776,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0960] [WPT reftest] css/css-text/white-space/break-spaces-006.html
+- [0974] [WPT reftest] css/css-text/white-space/break-spaces-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2593,7 +2789,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0961] [WPT reftest] css/css-text/white-space/break-spaces-007.html
+- [0975] [WPT reftest] css/css-text/white-space/break-spaces-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2606,7 +2802,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0962] [WPT reftest] css/css-text/white-space/break-spaces-008.html
+- [0976] [WPT reftest] css/css-text/white-space/break-spaces-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2619,7 +2815,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0963] [WPT reftest] css/css-text/white-space/break-spaces-009.html
+- [0977] [WPT reftest] css/css-text/white-space/break-spaces-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2632,7 +2828,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0965] [WPT reftest] css/css-text/white-space/break-spaces-011.html
+- [0979] [WPT reftest] css/css-text/white-space/break-spaces-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2645,7 +2841,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0968] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-001.html
+- [0982] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2658,7 +2854,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0969] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-002.html
+- [0983] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2671,7 +2867,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0970] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-003.html
+- [0984] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2684,7 +2880,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0974] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-007.html
+- [0988] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2697,7 +2893,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0975] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-008.html
+- [0989] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2710,7 +2906,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0976] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-009.html
+- [0990] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2723,7 +2919,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0977] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-010.html
+- [0991] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2736,7 +2932,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0978] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-011.html
+- [0992] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2749,7 +2945,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0981] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-014.html
+- [0995] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2762,7 +2958,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0983] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-016.html
+- [0997] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2775,7 +2971,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0984] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-017.html
+- [0998] [WPT reftest] css/css-text/white-space/break-spaces-before-first-char-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2788,7 +2984,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0986] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-001.html
+- [1000] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2801,7 +2997,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0987] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-002.html
+- [1001] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2814,7 +3010,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0988] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-003.html
+- [1002] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2827,7 +3023,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0992] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-007.html
+- [1006] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2840,7 +3036,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0993] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-008.html
+- [1007] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2853,7 +3049,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0994] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-009.html
+- [1008] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2866,7 +3062,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0995] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-010.html
+- [1009] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2879,7 +3075,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0996] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-011.html
+- [1010] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2892,7 +3088,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0999] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-014.html
+- [1013] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2905,7 +3101,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1001] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-016.html
+- [1015] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2918,7 +3114,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1002] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-017.html
+- [1016] [WPT reftest] css/css-text/white-space/break-spaces-before-first-ideographic-char-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2931,7 +3127,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1017] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-002.html
+- [1031] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2944,7 +3140,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1018] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-003.html
+- [1032] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2957,7 +3153,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1021] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-006.html
+- [1035] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2970,7 +3166,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1022] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-007.html
+- [1036] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2983,7 +3179,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1023] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-008.html
+- [1037] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -2996,7 +3192,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1024] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-009.html
+- [1038] [WPT reftest] css/css-text/white-space/break-spaces-with-ideographic-space-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3009,7 +3205,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1026] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-001.html
+- [1040] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3022,7 +3218,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1027] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-002.html
+- [1041] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3035,7 +3231,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1030] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-005.html
+- [1044] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3048,7 +3244,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1031] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-006.html
+- [1045] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3061,7 +3257,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1034] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-009.html
+- [1048] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3074,7 +3270,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1035] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-010.html
+- [1049] [WPT reftest] css/css-text/white-space/break-spaces-with-overflow-wrap-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3087,7 +3283,7 @@
   stable page 1: diffRatio=0.00011091710556446073, diffPixels=93
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1038] [WPT reftest] css/css-text/white-space/control-chars-001.html
+- [1052] [WPT reftest] css/css-text/white-space/control-chars-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3100,7 +3296,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1039] [WPT reftest] css/css-text/white-space/control-chars-002.html
+- [1053] [WPT reftest] css/css-text/white-space/control-chars-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3113,7 +3309,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1040] [WPT reftest] css/css-text/white-space/control-chars-003.html
+- [1054] [WPT reftest] css/css-text/white-space/control-chars-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3126,7 +3322,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1041] [WPT reftest] css/css-text/white-space/control-chars-004.html
+- [1055] [WPT reftest] css/css-text/white-space/control-chars-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3139,7 +3335,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1042] [WPT reftest] css/css-text/white-space/control-chars-005.html
+- [1056] [WPT reftest] css/css-text/white-space/control-chars-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3152,7 +3348,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1043] [WPT reftest] css/css-text/white-space/control-chars-006.html
+- [1057] [WPT reftest] css/css-text/white-space/control-chars-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3165,7 +3361,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1044] [WPT reftest] css/css-text/white-space/control-chars-007.html
+- [1058] [WPT reftest] css/css-text/white-space/control-chars-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3178,7 +3374,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1045] [WPT reftest] css/css-text/white-space/control-chars-008.html
+- [1059] [WPT reftest] css/css-text/white-space/control-chars-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3191,7 +3387,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1046] [WPT reftest] css/css-text/white-space/control-chars-00B.html
+- [1060] [WPT reftest] css/css-text/white-space/control-chars-00B.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3204,7 +3400,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1047] [WPT reftest] css/css-text/white-space/control-chars-00C.html
+- [1061] [WPT reftest] css/css-text/white-space/control-chars-00C.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3217,7 +3413,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1048] [WPT reftest] css/css-text/white-space/control-chars-00D.html
+- [1062] [WPT reftest] css/css-text/white-space/control-chars-00D.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-00D-ref.html (==)
@@ -3230,7 +3426,7 @@
   stable page 1: diffRatio=0.0020835718647431493, diffPixels=1747
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-00D-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1049] [WPT reftest] css/css-text/white-space/control-chars-00E.html
+- [1063] [WPT reftest] css/css-text/white-space/control-chars-00E.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3243,7 +3439,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1050] [WPT reftest] css/css-text/white-space/control-chars-00F.html
+- [1064] [WPT reftest] css/css-text/white-space/control-chars-00F.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3256,7 +3452,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1051] [WPT reftest] css/css-text/white-space/control-chars-010.html
+- [1065] [WPT reftest] css/css-text/white-space/control-chars-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3269,7 +3465,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1052] [WPT reftest] css/css-text/white-space/control-chars-011.html
+- [1066] [WPT reftest] css/css-text/white-space/control-chars-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3282,7 +3478,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1053] [WPT reftest] css/css-text/white-space/control-chars-012.html
+- [1067] [WPT reftest] css/css-text/white-space/control-chars-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3295,7 +3491,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1054] [WPT reftest] css/css-text/white-space/control-chars-013.html
+- [1068] [WPT reftest] css/css-text/white-space/control-chars-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3308,7 +3504,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1055] [WPT reftest] css/css-text/white-space/control-chars-014.html
+- [1069] [WPT reftest] css/css-text/white-space/control-chars-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3321,7 +3517,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1056] [WPT reftest] css/css-text/white-space/control-chars-015.html
+- [1070] [WPT reftest] css/css-text/white-space/control-chars-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3334,7 +3530,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1057] [WPT reftest] css/css-text/white-space/control-chars-016.html
+- [1071] [WPT reftest] css/css-text/white-space/control-chars-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3347,7 +3543,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1058] [WPT reftest] css/css-text/white-space/control-chars-017.html
+- [1072] [WPT reftest] css/css-text/white-space/control-chars-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3360,7 +3556,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1059] [WPT reftest] css/css-text/white-space/control-chars-018.html
+- [1073] [WPT reftest] css/css-text/white-space/control-chars-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3373,7 +3569,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1060] [WPT reftest] css/css-text/white-space/control-chars-019.html
+- [1074] [WPT reftest] css/css-text/white-space/control-chars-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3386,7 +3582,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1061] [WPT reftest] css/css-text/white-space/control-chars-01A.html
+- [1075] [WPT reftest] css/css-text/white-space/control-chars-01A.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3399,7 +3595,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1062] [WPT reftest] css/css-text/white-space/control-chars-01B.html
+- [1076] [WPT reftest] css/css-text/white-space/control-chars-01B.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3412,7 +3608,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1063] [WPT reftest] css/css-text/white-space/control-chars-01C.html
+- [1077] [WPT reftest] css/css-text/white-space/control-chars-01C.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3425,7 +3621,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1064] [WPT reftest] css/css-text/white-space/control-chars-01D.html
+- [1078] [WPT reftest] css/css-text/white-space/control-chars-01D.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3438,7 +3634,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1065] [WPT reftest] css/css-text/white-space/control-chars-01E.html
+- [1079] [WPT reftest] css/css-text/white-space/control-chars-01E.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3451,7 +3647,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1066] [WPT reftest] css/css-text/white-space/control-chars-01F.html
+- [1080] [WPT reftest] css/css-text/white-space/control-chars-01F.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3464,7 +3660,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1067] [WPT reftest] css/css-text/white-space/control-chars-07F.html
+- [1081] [WPT reftest] css/css-text/white-space/control-chars-07F.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3477,7 +3673,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1071] [WPT reftest] css/css-text/white-space/control-chars-083.html
+- [1085] [WPT reftest] css/css-text/white-space/control-chars-083.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3490,7 +3686,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1073] [WPT reftest] css/css-text/white-space/control-chars-085.html
+- [1087] [WPT reftest] css/css-text/white-space/control-chars-085.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3503,7 +3699,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1074] [WPT reftest] css/css-text/white-space/control-chars-086.html
+- [1088] [WPT reftest] css/css-text/white-space/control-chars-086.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3516,7 +3712,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1075] [WPT reftest] css/css-text/white-space/control-chars-087.html
+- [1089] [WPT reftest] css/css-text/white-space/control-chars-087.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3529,7 +3725,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1076] [WPT reftest] css/css-text/white-space/control-chars-088.html
+- [1090] [WPT reftest] css/css-text/white-space/control-chars-088.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3542,7 +3738,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1077] [WPT reftest] css/css-text/white-space/control-chars-089.html
+- [1091] [WPT reftest] css/css-text/white-space/control-chars-089.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3555,7 +3751,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1078] [WPT reftest] css/css-text/white-space/control-chars-08A.html
+- [1092] [WPT reftest] css/css-text/white-space/control-chars-08A.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3568,7 +3764,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1079] [WPT reftest] css/css-text/white-space/control-chars-08B.html
+- [1093] [WPT reftest] css/css-text/white-space/control-chars-08B.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3581,7 +3777,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1080] [WPT reftest] css/css-text/white-space/control-chars-08C.html
+- [1094] [WPT reftest] css/css-text/white-space/control-chars-08C.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3594,7 +3790,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1081] [WPT reftest] css/css-text/white-space/control-chars-08D.html
+- [1095] [WPT reftest] css/css-text/white-space/control-chars-08D.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3607,7 +3803,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1082] [WPT reftest] css/css-text/white-space/control-chars-08E.html
+- [1096] [WPT reftest] css/css-text/white-space/control-chars-08E.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3620,7 +3816,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1083] [WPT reftest] css/css-text/white-space/control-chars-08F.html
+- [1097] [WPT reftest] css/css-text/white-space/control-chars-08F.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3633,7 +3829,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1084] [WPT reftest] css/css-text/white-space/control-chars-090.html
+- [1098] [WPT reftest] css/css-text/white-space/control-chars-090.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3646,7 +3842,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1085] [WPT reftest] css/css-text/white-space/control-chars-091.html
+- [1099] [WPT reftest] css/css-text/white-space/control-chars-091.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3659,7 +3855,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1086] [WPT reftest] css/css-text/white-space/control-chars-092.html
+- [1100] [WPT reftest] css/css-text/white-space/control-chars-092.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3672,7 +3868,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1087] [WPT reftest] css/css-text/white-space/control-chars-093.html
+- [1101] [WPT reftest] css/css-text/white-space/control-chars-093.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3685,7 +3881,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1088] [WPT reftest] css/css-text/white-space/control-chars-094.html
+- [1102] [WPT reftest] css/css-text/white-space/control-chars-094.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3698,7 +3894,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1089] [WPT reftest] css/css-text/white-space/control-chars-095.html
+- [1103] [WPT reftest] css/css-text/white-space/control-chars-095.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3711,7 +3907,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1090] [WPT reftest] css/css-text/white-space/control-chars-096.html
+- [1104] [WPT reftest] css/css-text/white-space/control-chars-096.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3724,7 +3920,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1091] [WPT reftest] css/css-text/white-space/control-chars-097.html
+- [1105] [WPT reftest] css/css-text/white-space/control-chars-097.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3737,7 +3933,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1092] [WPT reftest] css/css-text/white-space/control-chars-098.html
+- [1106] [WPT reftest] css/css-text/white-space/control-chars-098.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3750,7 +3946,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1093] [WPT reftest] css/css-text/white-space/control-chars-099.html
+- [1107] [WPT reftest] css/css-text/white-space/control-chars-099.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3763,7 +3959,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1094] [WPT reftest] css/css-text/white-space/control-chars-09A.html
+- [1108] [WPT reftest] css/css-text/white-space/control-chars-09A.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3776,7 +3972,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1095] [WPT reftest] css/css-text/white-space/control-chars-09B.html
+- [1109] [WPT reftest] css/css-text/white-space/control-chars-09B.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3789,7 +3985,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1096] [WPT reftest] css/css-text/white-space/control-chars-09C.html
+- [1110] [WPT reftest] css/css-text/white-space/control-chars-09C.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3802,7 +3998,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1097] [WPT reftest] css/css-text/white-space/control-chars-09D.html
+- [1111] [WPT reftest] css/css-text/white-space/control-chars-09D.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3815,7 +4011,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1098] [WPT reftest] css/css-text/white-space/control-chars-09E.html
+- [1112] [WPT reftest] css/css-text/white-space/control-chars-09E.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3828,7 +4024,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1099] [WPT reftest] css/css-text/white-space/control-chars-09F.html
+- [1113] [WPT reftest] css/css-text/white-space/control-chars-09F.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/control-chars-000-ref.html (!=)
@@ -3841,7 +4037,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/control-chars-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1108] [WPT reftest] css/css-text/white-space/full-width-leading-spaces-004.html
+- [1122] [WPT reftest] css/css-text/white-space/full-width-leading-spaces-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3854,7 +4050,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1112] [WPT reftest] css/css-text/white-space/hanging-whitespace-003.tentative.html
+- [1126] [WPT reftest] css/css-text/white-space/hanging-whitespace-003.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -3867,7 +4063,7 @@
   stable page 1: diffRatio=0.0014908213113502787, diffPixels=1250
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1133] [WPT reftest] css/css-text/white-space/pre-wrap-008.html
+- [1147] [WPT reftest] css/css-text/white-space/pre-wrap-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3880,7 +4076,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1134] [WPT reftest] css/css-text/white-space/pre-wrap-009.html
+- [1148] [WPT reftest] css/css-text/white-space/pre-wrap-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3893,7 +4089,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1143] [WPT reftest] css/css-text/white-space/pre-wrap-018.html
+- [1157] [WPT reftest] css/css-text/white-space/pre-wrap-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/pre-wrap-018-ref.html (==)
@@ -3906,7 +4102,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/pre-wrap-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1164] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-001.html
+- [1178] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3919,7 +4115,7 @@
   stable page 1: diffRatio=0.00011688039080986184, diffPixels=98
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1165] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-002.html
+- [1179] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3932,7 +4128,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1166] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-003.html
+- [1180] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3945,7 +4141,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1175] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-012.html
+- [1189] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3958,7 +4154,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1176] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-013.html
+- [1190] [WPT reftest] css/css-text/white-space/pre-wrap-leading-spaces-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-break-spaces-005-ref.html (==)
@@ -3971,7 +4167,7 @@
   stable page 1: diffRatio=0.00011210976261354095, diffPixels=94
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-break-spaces-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1198] [WPT reftest] css/css-text/white-space/tab-stop-threshold-007.html
+- [1212] [WPT reftest] css/css-text/white-space/tab-stop-threshold-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/tab-stop-threshold-007-ref.html (==)
@@ -3984,7 +4180,7 @@
   stable page 1: diffRatio=0.0008384379055033967, diffPixels=703
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/tab-stop-threshold-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1202] [WPT reftest] css/css-text/white-space/text-wrap-balance-004.html
+- [1216] [WPT reftest] css/css-text/white-space/text-wrap-balance-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-004-ref.html (==)
@@ -3997,7 +4193,7 @@
   stable page 1: diffRatio=0.0019142145637737577, diffPixels=1605
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1214] [WPT reftest] css/css-text/white-space/text-wrap-balance-float-005.html
+- [1228] [WPT reftest] css/css-text/white-space/text-wrap-balance-float-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-float-005-ref.html (==)
@@ -4010,7 +4206,7 @@
   stable page 1: diffRatio=0.001080547286466682, diffPixels=906
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-float-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1217] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-002.html
+- [1232] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-002-ref.html (==)
@@ -4023,7 +4219,7 @@
   stable page 1: diffRatio=0.0004961453324173727, diffPixels=416
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1218] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-003.html
+- [1233] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-003-ref.html (==)
@@ -4036,7 +4232,7 @@
   stable page 1: diffRatio=0.0004687142202885276, diffPixels=393
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1219] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-004.html
+- [1234] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-004-ref.html (==)
@@ -4049,7 +4245,7 @@
   stable page 1: diffRatio=0.00022779749637432257, diffPixels=191
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1222] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-007.html
+- [1237] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-002-ref.html (==)
@@ -4062,7 +4258,7 @@
   stable page 1: diffRatio=0.0006762365468284863, diffPixels=567
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1223] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-008.html
+- [1238] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-008-ref.html (==)
@@ -4075,7 +4271,7 @@
   stable page 1: diffRatio=0.0031486146095717885, diffPixels=2640
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1224] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-009.html
+- [1239] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-009-ref.html (==)
@@ -4088,7 +4284,7 @@
   stable page 1: diffRatio=0.0054719105411800625, diffPixels=4588
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1225] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-010.html
+- [1240] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-010-ref.html (==)
@@ -4101,7 +4297,7 @@
   stable page 1: diffRatio=0.007456491870849553, diffPixels=6252
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1226] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-011.html
+- [1241] [WPT reftest] css/css-text/white-space/text-wrap-balance-line-clamp-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/text-wrap-balance-line-clamp-011-ref.html (==)
@@ -4114,7 +4310,7 @@
   stable page 1: diffRatio=0.0031867796351423556, diffPixels=2672
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/text-wrap-balance-line-clamp-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1244] [WPT reftest] css/css-text/white-space/textarea-pre-wrap-012.html
+- [1259] [WPT reftest] css/css-text/white-space/textarea-pre-wrap-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/pre-wrap-012-ref.html (==)
@@ -4127,7 +4323,7 @@
   stable page 1: diffRatio=0.0018128387146019388, diffPixels=1520
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/pre-wrap-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1247] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-001.html
+- [1262] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ideographic-space-001-ref.html (==)
@@ -4140,7 +4336,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ideographic-space-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1248] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-002.html
+- [1263] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ideographic-space-002-ref.html (==)
@@ -4153,7 +4349,7 @@
   stable page 1: diffRatio=0.0012880696130066407, diffPixels=1080
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ideographic-space-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1272] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-026.html
+- [1287] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ideographic-space-026-ref.html (==)
@@ -4166,7 +4362,7 @@
   stable page 1: diffRatio=0.0006106404091290741, diffPixels=512
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ideographic-space-026-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1273] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-027.html
+- [1288] [WPT reftest] css/css-text/white-space/trailing-ideographic-space-027.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ideographic-space-026-ref.html (==)
@@ -4179,7 +4375,7 @@
   stable page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ideographic-space-026-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1283] [WPT reftest] css/css-text/white-space/trailing-ogham-001.html
+- [1298] [WPT reftest] css/css-text/white-space/trailing-ogham-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ogham-001-ref.html (==)
@@ -4192,7 +4388,7 @@
   stable page 1: diffRatio=0.000658346691092283, diffPixels=552
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ogham-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1284] [WPT reftest] css/css-text/white-space/trailing-ogham-002.html
+- [1299] [WPT reftest] css/css-text/white-space/trailing-ogham-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ogham-001-ref.html (==)
@@ -4205,7 +4401,7 @@
   stable page 1: diffRatio=0.000658346691092283, diffPixels=552
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ogham-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1285] [WPT reftest] css/css-text/white-space/trailing-ogham-003.html
+- [1300] [WPT reftest] css/css-text/white-space/trailing-ogham-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-ogham-001-ref.html (==)
@@ -4218,7 +4414,7 @@
   stable page 1: diffRatio=0.000658346691092283, diffPixels=552
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-ogham-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1286] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-001.html
+- [1301] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html (==)
@@ -4231,7 +4427,7 @@
   stable page 1: diffRatio=0.0025343962292954736, diffPixels=2125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1287] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-002.html
+- [1302] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-other-space-separators-002-ref.html (==)
@@ -4244,7 +4440,7 @@
   stable page 1: diffRatio=0.007118969925959851, diffPixels=5969
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-other-space-separators-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1288] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-003.html
+- [1303] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html (==)
@@ -4257,7 +4453,7 @@
   stable page 1: diffRatio=0.0025343962292954736, diffPixels=2125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1289] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-004.html
+- [1304] [WPT reftest] css/css-text/white-space/trailing-other-space-separators-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html (==)
@@ -4270,7 +4466,7 @@
   stable page 1: diffRatio=0.0025343962292954736, diffPixels=2125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/trailing-other-space-separators-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1318] [WPT reftest] css/css-text/white-space/white-space-collapse-discard-001.xht
+- [1333] [WPT reftest] css/css-text/white-space/white-space-collapse-discard-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-collapse-discard-001-ref.xht (==)
@@ -4283,7 +4479,7 @@
   stable page 1: diffRatio=0.0016220135867491031, diffPixels=1360
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-collapse-discard-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1319] [WPT reftest] css/css-text/white-space/white-space-collapse-preserve-breaks-001.xht
+- [1334] [WPT reftest] css/css-text/white-space/white-space-collapse-preserve-breaks-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-collapse-preserve-breaks-001-ref.xht (==)
@@ -4296,7 +4492,7 @@
   stable page 1: diffRatio=0.008315204946187314, diffPixels=6972
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-collapse-preserve-breaks-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1371] [WPT reftest] css/css-text/white-space/white-space-trim-atomic-inline.html
+- [1386] [WPT reftest] css/css-text/white-space/white-space-trim-atomic-inline.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-atomic-inline-ref.html (==)
@@ -4309,7 +4505,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-atomic-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1372] [WPT reftest] css/css-text/white-space/white-space-trim-block-in-inline.html
+- [1387] [WPT reftest] css/css-text/white-space/white-space-trim-block-in-inline.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-block-in-inline-ref.html (==)
@@ -4322,7 +4518,7 @@
   stable page 1: diffRatio=0.00003339439737424624, diffPixels=28
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-block-in-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1374] [WPT reftest] css/css-text/white-space/white-space-trim-content.html
+- [1389] [WPT reftest] css/css-text/white-space/white-space-trim-content.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-content-ref.html (==)
@@ -4335,7 +4531,7 @@
   stable page 1: diffRatio=0.00046632890619036717, diffPixels=391
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-content-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1375] [WPT reftest] css/css-text/white-space/white-space-trim-discard-after.html
+- [1390] [WPT reftest] css/css-text/white-space/white-space-trim-discard-after.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-after-ref.html (==)
@@ -4348,7 +4544,7 @@
   stable page 1: diffRatio=0.00003339439737424624, diffPixels=28
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-after-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1376] [WPT reftest] css/css-text/white-space/white-space-trim-discard-before-after.html
+- [1391] [WPT reftest] css/css-text/white-space/white-space-trim-discard-before-after.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-before-after-ref.html (==)
@@ -4361,7 +4557,7 @@
   stable page 1: diffRatio=0.00008587130753377605, diffPixels=72
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-before-after-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1377] [WPT reftest] css/css-text/white-space/white-space-trim-discard-before.html
+- [1392] [WPT reftest] css/css-text/white-space/white-space-trim-discard-before.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-before-ref.html (==)
@@ -4374,7 +4570,7 @@
   stable page 1: diffRatio=0.00003339439737424624, diffPixels=28
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-before-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1378] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-001.xht
+- [1393] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-inner-001-ref.xht (==)
@@ -4387,7 +4583,7 @@
   stable page 1: diffRatio=0.0004579803068468056, diffPixels=384
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-inner-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1379] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-block.html
+- [1394] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-block.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-inner-block-ref.html (==)
@@ -4400,7 +4596,7 @@
   stable page 1: diffRatio=0.03424833982138768, diffPixels=28716
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-inner-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1380] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-preserved.html
+- [1395] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner-preserved.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-inner-preserved-ref.html (==)
@@ -4413,7 +4609,7 @@
   stable page 1: diffRatio=0.0010853179146630028, diffPixels=910
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-inner-preserved-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1381] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner.html
+- [1396] [WPT reftest] css/css-text/white-space/white-space-trim-discard-inner.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-discard-inner-ref.html (==)
@@ -4426,7 +4622,7 @@
   stable page 1: diffRatio=0.0004222005953743989, diffPixels=354
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-discard-inner-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1382] [WPT reftest] css/css-text/white-space/white-space-trim-dynamic.html
+- [1397] [WPT reftest] css/css-text/white-space/white-space-trim-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-dynamic-ref.html (==)
@@ -4439,7 +4635,7 @@
   stable page 1: diffRatio=0.00006917410884665292, diffPixels=58
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1383] [WPT reftest] css/css-text/white-space/white-space-trim-generated-content.html
+- [1398] [WPT reftest] css/css-text/white-space/white-space-trim-generated-content.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-generated-content-ref.html (==)
@@ -4452,7 +4648,7 @@
   stable page 1: diffRatio=0.0001299996183497443, diffPixels=109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-generated-content-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1384] [WPT reftest] css/css-text/white-space/white-space-trim-inline-block-dynamic.html
+- [1399] [WPT reftest] css/css-text/white-space/white-space-trim-inline-block-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-inline-block-dynamic-ref.html (==)
@@ -4465,7 +4661,7 @@
   stable page 1: diffRatio=0.00006917410884665292, diffPixels=58
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-inline-block-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1385] [WPT reftest] css/css-text/white-space/white-space-trim-inline-block.html
+- [1400] [WPT reftest] css/css-text/white-space/white-space-trim-inline-block.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-inline-block-ref.html (==)
@@ -4478,7 +4674,7 @@
   stable page 1: diffRatio=0.0001777059003129532, diffPixels=149
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-inline-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1386] [WPT reftest] css/css-text/white-space/white-space-trim-interaction.html
+- [1401] [WPT reftest] css/css-text/white-space/white-space-trim-interaction.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-interaction-ref.html (==)
@@ -4491,7 +4687,7 @@
   stable page 1: diffRatio=0.00003339439737424624, diffPixels=28
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-interaction-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1387] [WPT reftest] css/css-text/white-space/white-space-trim-nested.html
+- [1402] [WPT reftest] css/css-text/white-space/white-space-trim-nested.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-nested-ref.html (==)
@@ -4504,7 +4700,7 @@
   stable page 1: diffRatio=0.00040311808258911534, diffPixels=338
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1388] [WPT reftest] css/css-text/white-space/white-space-trim-rtl.html
+- [1403] [WPT reftest] css/css-text/white-space/white-space-trim-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-rtl-ref.html (==)
@@ -4517,7 +4713,7 @@
   stable page 1: diffRatio=0.0000727520799938936, diffPixels=61
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1389] [WPT reftest] css/css-text/white-space/white-space-trim-white-space.html
+- [1404] [WPT reftest] css/css-text/white-space/white-space-trim-white-space.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-white-space-ref.html (==)
@@ -4530,7 +4726,7 @@
   stable page 1: diffRatio=0.0001502747881841081, diffPixels=126
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-white-space-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1390] [WPT reftest] css/css-text/white-space/white-space-trim-wrap.html
+- [1405] [WPT reftest] css/css-text/white-space/white-space-trim-wrap.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-trim-wrap-ref.html (==)
@@ -4543,7 +4739,7 @@
   stable page 1: diffRatio=0.00039834745439279445, diffPixels=334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-trim-wrap-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1392] [WPT reftest] css/css-text/white-space/white-space-vs-joiners-002.html
+- [1407] [WPT reftest] css/css-text/white-space/white-space-vs-joiners-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/white-space-vs-joiners-002-ref.html (==)
@@ -4556,7 +4752,7 @@
   stable page 1: diffRatio=0.0008682543317304022, diffPixels=728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/white-space-vs-joiners-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1401] [WPT reftest] css/css-text/white-space/ws-break-spaces-applies-to-007.html
+- [1416] [WPT reftest] css/css-text/white-space/ws-break-spaces-applies-to-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/white-space/reference/ws-break-spaces-applies-to-006-ref.html (==)
@@ -4569,7 +4765,7 @@
   stable page 1: diffRatio=0.0025236623158537514, diffPixels=2116
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/white-space/reference/ws-break-spaces-applies-to-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1432] [WPT reftest] css/css-text/word-break/word-break-break-all-004.html
+- [1447] [WPT reftest] css/css-text/word-break/word-break-break-all-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-ref-004.html (==)
@@ -4582,7 +4778,7 @@
   stable page 1: diffRatio=0.0002957789481718953, diffPixels=248
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-ref-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1434] [WPT reftest] css/css-text/word-break/word-break-break-all-006.html
+- [1449] [WPT reftest] css/css-text/word-break/word-break-break-all-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-ref-006.html (==)
@@ -4595,7 +4791,7 @@
   stable page 1: diffRatio=0.0008300893061598351, diffPixels=696
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-ref-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1436] [WPT reftest] css/css-text/word-break/word-break-break-all-008.html
+- [1451] [WPT reftest] css/css-text/word-break/word-break-break-all-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-ref-008.html (==)
@@ -4608,7 +4804,7 @@
   stable page 1: diffRatio=0.0009076120143500496, diffPixels=761
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-ref-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1437] [WPT reftest] css/css-text/word-break/word-break-break-all-010.html
+- [1452] [WPT reftest] css/css-text/word-break/word-break-break-all-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4621,7 +4817,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1439] [WPT reftest] css/css-text/word-break/word-break-break-all-012.html
+- [1454] [WPT reftest] css/css-text/word-break/word-break-break-all-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4634,7 +4830,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1442] [WPT reftest] css/css-text/word-break/word-break-break-all-015.html
+- [1457] [WPT reftest] css/css-text/word-break/word-break-break-all-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4647,7 +4843,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1443] [WPT reftest] css/css-text/word-break/word-break-break-all-016.html
+- [1458] [WPT reftest] css/css-text/word-break/word-break-break-all-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4660,7 +4856,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1444] [WPT reftest] css/css-text/word-break/word-break-break-all-017.html
+- [1459] [WPT reftest] css/css-text/word-break/word-break-break-all-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4673,7 +4869,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1445] [WPT reftest] css/css-text/word-break/word-break-break-all-018.html
+- [1460] [WPT reftest] css/css-text/word-break/word-break-break-all-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4686,7 +4882,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1446] [WPT reftest] css/css-text/word-break/word-break-break-all-019.html
+- [1461] [WPT reftest] css/css-text/word-break/word-break-break-all-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4699,7 +4895,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1448] [WPT reftest] css/css-text/word-break/word-break-break-all-021.html
+- [1463] [WPT reftest] css/css-text/word-break/word-break-break-all-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4712,7 +4908,7 @@
   stable page 1: diffRatio=0.000054862224257690255, diffPixels=46
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1449] [WPT reftest] css/css-text/word-break/word-break-break-all-022.html
+- [1464] [WPT reftest] css/css-text/word-break/word-break-break-all-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4725,7 +4921,7 @@
   stable page 1: diffRatio=0.00008229333638653537, diffPixels=69
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1450] [WPT reftest] css/css-text/word-break/word-break-break-all-023.html
+- [1465] [WPT reftest] css/css-text/word-break/word-break-break-all-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4738,7 +4934,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1453] [WPT reftest] css/css-text/word-break/word-break-break-all-026.html
+- [1468] [WPT reftest] css/css-text/word-break/word-break-break-all-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4751,7 +4947,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1454] [WPT reftest] css/css-text/word-break/word-break-break-all-027.html
+- [1469] [WPT reftest] css/css-text/word-break/word-break-break-all-027.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4764,7 +4960,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1457] [WPT reftest] css/css-text/word-break/word-break-break-all-030.html
+- [1472] [WPT reftest] css/css-text/word-break/word-break-break-all-030.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4777,7 +4973,7 @@
   stable page 1: diffRatio=0.00005605488130677048, diffPixels=47
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1465] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-004.tentative.html
+- [1480] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-004.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-inline-004-ref.html (==)
@@ -4790,7 +4986,7 @@
   stable page 1: diffRatio=0.00005605488130677048, diffPixels=47
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-inline-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1468] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-007.tentative.html
+- [1483] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-007.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-inline-007-ref.html (==)
@@ -4803,7 +4999,7 @@
   stable page 1: diffRatio=0.00005963285245401114, diffPixels=50
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-inline-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1470] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-009.html
+- [1485] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4816,7 +5012,7 @@
   stable page 1: diffRatio=0.00022660483932524235, diffPixels=190
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1471] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-010.tentative.html
+- [1486] [WPT reftest] css/css-text/word-break/word-break-break-all-inline-010.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4829,7 +5025,7 @@
   stable page 1: diffRatio=0.005903652392947103, diffPixels=4950
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1474] [WPT reftest] css/css-text/word-break/word-break-keep-all-001.html
+- [1489] [WPT reftest] css/css-text/word-break/word-break-keep-all-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-keep-all-ref-001.html (==)
@@ -4842,7 +5038,7 @@
   stable page 1: diffRatio=0.010735106098771086, diffPixels=9001
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-keep-all-ref-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1475] [WPT reftest] css/css-text/word-break/word-break-keep-all-002.html
+- [1490] [WPT reftest] css/css-text/word-break/word-break-keep-all-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-keep-all-ref-002.html (==)
@@ -4855,7 +5051,7 @@
   stable page 1: diffRatio=0.018507652087626898, diffPixels=15518
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-keep-all-ref-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1476] [WPT reftest] css/css-text/word-break/word-break-keep-all-003.html
+- [1491] [WPT reftest] css/css-text/word-break/word-break-keep-all-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-keep-all-ref-003.html (==)
@@ -4868,7 +5064,7 @@
   stable page 1: diffRatio=0.009998044042439508, diffPixels=8383
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-keep-all-ref-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1483] [WPT reftest] css/css-text/word-break/word-break-keep-all-011.html
+- [1498] [WPT reftest] css/css-text/word-break/word-break-keep-all-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-keep-all-011-ref.html (==)
@@ -4881,7 +5077,7 @@
   stable page 1: diffRatio=0.0004997233035646134, diffPixels=419
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-keep-all-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1486] [WPT reftest] css/css-text/word-break/word-break-manual-001.html
+- [1501] [WPT reftest] css/css-text/word-break/word-break-manual-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-manual-001-ref.html (==)
@@ -4894,7 +5090,7 @@
   stable page 1: diffRatio=0.01643004350812915, diffPixels=13776
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-manual-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1490] [WPT reftest] css/css-text/word-break/word-break-min-content-004.html
+- [1505] [WPT reftest] css/css-text/word-break/word-break-min-content-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-break-all-010-ref.html (==)
@@ -4907,7 +5103,7 @@
   stable page 1: diffRatio=0.0001144950767117014, diffPixels=96
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-break-all-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1510] [WPT reftest] css/css-text/word-break/word-break-normal-tdd-000.html
+- [1525] [WPT reftest] css/css-text/word-break/word-break-normal-tdd-000.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-break/reference/word-break-normal-tdd-ref-000.html (==)
@@ -4920,7 +5116,7 @@
   stable page 1: diffRatio=0.00685181474696588, diffPixels=5745
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-break/reference/word-break-normal-tdd-ref-000.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1514] [WPT reftest] css/css-text/word-space-transform/word-space-transform-001.html
+- [1529] [WPT reftest] css/css-text/word-space-transform/word-space-transform-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-001-ref.html (==)
@@ -4933,7 +5129,7 @@
   stable page 1: diffRatio=0.00031009083276085795, diffPixels=260
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1515] [WPT reftest] css/css-text/word-space-transform/word-space-transform-002.html
+- [1530] [WPT reftest] css/css-text/word-space-transform/word-space-transform-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-002-ref.html (==)
@@ -4946,7 +5142,7 @@
   stable page 1: diffRatio=0.00023137546752156324, diffPixels=194
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1516] [WPT reftest] css/css-text/word-space-transform/word-space-transform-003.html
+- [1531] [WPT reftest] css/css-text/word-space-transform/word-space-transform-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-001-ref.html (==)
@@ -4959,7 +5155,7 @@
   stable page 1: diffRatio=0.002226690710632776, diffPixels=1867
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1517] [WPT reftest] css/css-text/word-space-transform/word-space-transform-004.html
+- [1532] [WPT reftest] css/css-text/word-space-transform/word-space-transform-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-004-ref.html (==)
@@ -4972,7 +5168,7 @@
   stable page 1: diffRatio=0.00010137584917181895, diffPixels=85
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1518] [WPT reftest] css/css-text/word-space-transform/word-space-transform-005.html
+- [1533] [WPT reftest] css/css-text/word-space-transform/word-space-transform-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-004-ref.html (==)
@@ -4985,7 +5181,7 @@
   stable page 1: diffRatio=0.00010137584917181895, diffPixels=85
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1519] [WPT reftest] css/css-text/word-space-transform/word-space-transform-006.html
+- [1534] [WPT reftest] css/css-text/word-space-transform/word-space-transform-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-002-ref.html (==)
@@ -4998,7 +5194,7 @@
   stable page 1: diffRatio=0.00023137546752156324, diffPixels=194
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1520] [WPT reftest] css/css-text/word-space-transform/word-space-transform-007.html
+- [1535] [WPT reftest] css/css-text/word-space-transform/word-space-transform-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-007-ref.html (==)
@@ -5011,7 +5207,7 @@
   stable page 1: diffRatio=0.0006273376078161973, diffPixels=526
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1521] [WPT reftest] css/css-text/word-space-transform/word-space-transform-008.html
+- [1536] [WPT reftest] css/css-text/word-space-transform/word-space-transform-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-008-ref.html (==)
@@ -5024,7 +5220,7 @@
   stable page 1: diffRatio=0.003007881077780322, diffPixels=2522
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1522] [WPT reftest] css/css-text/word-space-transform/word-space-transform-009.html
+- [1537] [WPT reftest] css/css-text/word-space-transform/word-space-transform-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-009-ref.html (==)
@@ -5037,7 +5233,7 @@
   stable page 1: diffRatio=0.0020036638424547745, diffPixels=1680
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1523] [WPT reftest] css/css-text/word-space-transform/word-space-transform-010.html
+- [1538] [WPT reftest] css/css-text/word-space-transform/word-space-transform-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-010-ref.html (==)
@@ -5050,7 +5246,7 @@
   stable page 1: diffRatio=0.024052314708800857, diffPixels=20167
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1524] [WPT reftest] css/css-text/word-space-transform/word-space-transform-011.html
+- [1539] [WPT reftest] css/css-text/word-space-transform/word-space-transform-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-011-ref.html (==)
@@ -5063,7 +5259,7 @@
   stable page 1: diffRatio=0.02482277116250668, diffPixels=20813
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1525] [WPT reftest] css/css-text/word-space-transform/word-space-transform-012.html
+- [1540] [WPT reftest] css/css-text/word-space-transform/word-space-transform-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-012-ref.html (==)
@@ -5076,7 +5272,7 @@
   stable page 1: diffRatio=0.010432171208304709, diffPixels=8747
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1526] [WPT reftest] css/css-text/word-space-transform/word-space-transform-013.html
+- [1541] [WPT reftest] css/css-text/word-space-transform/word-space-transform-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-013-ref.html (==)
@@ -5089,7 +5285,7 @@
   stable page 1: diffRatio=0.007206033890542707, diffPixels=6042
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1527] [WPT reftest] css/css-text/word-space-transform/word-space-transform-014.html
+- [1542] [WPT reftest] css/css-text/word-space-transform/word-space-transform-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-014-ref.html (==)
@@ -5102,7 +5298,7 @@
   stable page 1: diffRatio=0.004700261430425158, diffPixels=3941
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1528] [WPT reftest] css/css-text/word-space-transform/word-space-transform-016.html
+- [1543] [WPT reftest] css/css-text/word-space-transform/word-space-transform-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-016-a-ref.html (==)
@@ -5120,7 +5316,7 @@
   stable page 1 (css/css-text/word-space-transform/reference/word-space-transform-016-b-ref.html): diffRatio=0.001428803144798107, diffPixels=1198
   stable reference render (css/css-text/word-space-transform/reference/word-space-transform-016-b-ref.html): https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-016-b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1529] [WPT reftest] css/css-text/word-space-transform/word-space-transform-017.html
+- [1544] [WPT reftest] css/css-text/word-space-transform/word-space-transform-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-017-ref.html (==)
@@ -5133,7 +5329,7 @@
   stable page 1: diffRatio=0.011790607587207083, diffPixels=9886
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-017-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1530] [WPT reftest] css/css-text/word-space-transform/word-space-transform-018.html
+- [1545] [WPT reftest] css/css-text/word-space-transform/word-space-transform-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-018-ref.html (==)
@@ -5146,7 +5342,7 @@
   stable page 1: diffRatio=0.002376965498816884, diffPixels=1993
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1531] [WPT reftest] css/css-text/word-space-transform/word-space-transform-019.html
+- [1546] [WPT reftest] css/css-text/word-space-transform/word-space-transform-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-019-a-ref.html (==)
@@ -5164,7 +5360,7 @@
   stable page 1 (css/css-text/word-space-transform/reference/word-space-transform-019-b-ref.html): diffRatio=0.005782001373940921, diffPixels=4848
   stable reference render (css/css-text/word-space-transform/reference/word-space-transform-019-b-ref.html): https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-019-b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1535] [WPT reftest] css/css-text/word-space-transform/word-space-transform-023.html
+- [1550] [WPT reftest] css/css-text/word-space-transform/word-space-transform-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-022-ref.html (==)
@@ -5177,7 +5373,7 @@
   stable page 1: diffRatio=0.0012606385008777955, diffPixels=1057
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-022-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1542] [WPT reftest] css/css-text/word-space-transform/word-space-transform-030.html
+- [1557] [WPT reftest] css/css-text/word-space-transform/word-space-transform-030.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-space-transform/reference/word-space-transform-030-ref.html (==)
@@ -5190,7 +5386,7 @@
   stable page 1: diffRatio=0.009616393786733837, diffPixels=8063
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-space-transform/reference/word-space-transform-030-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1546] [WPT reftest] css/css-text/word-spacing/word-spacing-animating-font-size.html
+- [1561] [WPT reftest] css/css-text/word-spacing/word-spacing-animating-font-size.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-spacing/reference/word-spacing-animating-font-size-ref.html (==)
@@ -5203,7 +5399,7 @@
   stable page 1: diffRatio=0.00001669719868712312, diffPixels=14
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-spacing/reference/word-spacing-animating-font-size-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1549] [WPT reftest] css/css-text/word-spacing/word-spacing-combining-mark-002.html
+- [1564] [WPT reftest] css/css-text/word-spacing/word-spacing-combining-mark-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/word-spacing/reference/word-spacing-combining-mark-002-ref.html (==)
@@ -5216,7 +5412,7 @@
   stable page 1: diffRatio=0.004725307228455843, diffPixels=3962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/word-spacing/reference/word-spacing-combining-mark-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1553] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-block-child.html
+- [1568] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-block-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-block-child-ref.html (==)
@@ -5229,7 +5425,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-block-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1554] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-break-all.html
+- [1569] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-break-all.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-break-all-ref.html (==)
@@ -5242,7 +5438,7 @@
   stable page 1: diffRatio=0.0009064193573009694, diffPixels=760
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-break-all-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1555] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-break-before-then-inside.html
+- [1570] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-break-before-then-inside.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-break-before-then-inside-ref.html (==)
@@ -5255,7 +5451,7 @@
   stable page 1: diffRatio=0.0019070586214792763, diffPixels=1599
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-break-before-then-inside-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1556] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-dynamic.html
+- [1571] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-dynamic-ref.html (==)
@@ -5268,7 +5464,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1558] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-block-child.html
+- [1573] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-block-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-inline-block-child-ref.html (==)
@@ -5281,7 +5477,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-inline-block-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1559] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-flex-child.html
+- [1574] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-flex-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-inline-flex-child-ref.html (==)
@@ -5294,7 +5490,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-inline-flex-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1560] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-grid-child.html
+- [1575] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-grid-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-inline-grid-child-ref.html (==)
@@ -5307,7 +5503,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-inline-grid-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1561] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-table-child.html
+- [1576] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-inline-table-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-inline-table-child-ref.html (==)
@@ -5320,7 +5516,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-inline-table-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1562] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-keeps-box-together.html
+- [1577] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-keeps-box-together.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-keeps-box-together-ref.html (==)
@@ -5333,7 +5529,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-keeps-box-together-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1564] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-line-break-anywhere.html
+- [1579] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-line-break-anywhere.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-line-break-anywhere-ref.html (==)
@@ -5346,7 +5542,7 @@
   stable page 1: diffRatio=0.0009064193573009694, diffPixels=760
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-line-break-anywhere-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1565] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-auto.html
+- [1580] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-auto.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-nested-auto-ref.html (==)
@@ -5359,7 +5555,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-nested-auto-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1566] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-deep.html
+- [1581] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-deep.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-nested-deep-ref.html (==)
@@ -5372,7 +5568,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-nested-deep-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1567] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-only.html
+- [1582] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested-only.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-nested-only-ref.html (==)
@@ -5385,7 +5581,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-nested-only-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1568] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested.html
+- [1583] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-nested.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-nested-ref.html (==)
@@ -5398,7 +5594,7 @@
   stable page 1: diffRatio=0.0018605449965651477, diffPixels=1560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1573] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-siblings.html
+- [1588] [WPT reftest] css/css-text/wrap-inside/wrap-inside-avoid-siblings.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/wrap-inside/wrap-inside-avoid-siblings-ref.html (==)
@@ -5411,7 +5607,7 @@
   stable page 1: diffRatio=0.0019082512785283565, diffPixels=1600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/wrap-inside/wrap-inside-avoid-siblings-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1576] [WPT reftest] css/css-text/writing-system/writing-system-line-break-001.html
+- [1591] [WPT reftest] css/css-text/writing-system/writing-system-line-break-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/writing-system/reference/writing-system-line-break-001-ref.html (==)
@@ -5424,7 +5620,7 @@
   stable page 1: diffRatio=0.0006631173192886039, diffPixels=556
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/writing-system/reference/writing-system-line-break-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1577] [WPT reftest] css/css-text/writing-system/writing-system-line-break-002.html
+- [1592] [WPT reftest] css/css-text/writing-system/writing-system-line-break-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/writing-system/reference/writing-system-line-break-002-ref.html (==)
@@ -5437,7 +5633,7 @@
   stable page 1: diffRatio=0.00004770628196320891, diffPixels=40
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/writing-system/reference/writing-system-line-break-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1578] [WPT reftest] css/css-text/writing-system/writing-system-segment-break-001.html
+- [1593] [WPT reftest] css/css-text/writing-system/writing-system-segment-break-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/writing-system/reference/writing-system-segment-break-001-ref.html (==)
@@ -5450,7 +5646,7 @@
   stable page 1: diffRatio=0.0003291733455461415, diffPixels=276
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/writing-system/reference/writing-system-segment-break-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1579] [WPT reftest] css/css-text/writing-system/writing-system-text-transform-001.html
+- [1594] [WPT reftest] css/css-text/writing-system/writing-system-text-transform-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-text/writing-system/reference/writing-system-text-transform-001-ref.html (==)
@@ -5462,118 +5658,4 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/writing-system/writing-system-text-transform-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000019082512785283566, diffPixels=16
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/writing-system/reference/writing-system-text-transform-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-## Errors
-
-- [0042] [WPT reftest] css/css-text/hyphens/hyphenate-character-001.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/hyphens/reference/hyphenate-character-001-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/hyphens/reference/hyphenate-character-001-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/reference/hyphenate-character-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0043] [WPT reftest] css/css-text/hyphens/hyphenate-character-002.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/hyphens/reference/hyphenate-character-001-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/hyphens/reference/hyphenate-character-001-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/hyphenate-character-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/reference/hyphenate-character-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0092] [WPT reftest] css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/hyphens/i18n/hyphens-i18n-auto-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0227] [WPT reftest] css/css-text/i18n/css3-text-line-break-opclns-166.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/i18n/reference/css3-text-line-break-opclns-166-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/i18n/reference/css3-text-line-break-opclns-166-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/i18n/css3-text-line-break-opclns-166.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/i18n/reference/css3-text-line-break-opclns-166-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0269] [WPT reftest] css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/letter-spacing-bengali-yaphala-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/letter-spacing/reference/letter-spacing-bengali-yaphala-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0446] [WPT reftest] css/css-text/line-breaking/line-breaking-replaced-006.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-replaced-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/line-breaking/line-breaking-replaced-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0521] [WPT reftest] css/css-text/overflow-wrap/overflow-wrap-anywhere-009.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/overflow-wrap/overflow-wrap-anywhere-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/overflow-wrap/overflow-wrap-anywhere-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0788] [WPT reftest] css/css-text/text-indent/below-float2.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-indent/below-float2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-indent/below-float2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0835] [WPT reftest] css/css-text/text-spacing-trim/text-spacing-trim-narrow-001.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/text-spacing-trim/text-spacing-trim-narrow-001-ref.html?class=chws,htb
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/text-spacing-trim/text-spacing-trim-narrow-001-ref.html?class=chws,htb
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-narrow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-spacing-trim/text-spacing-trim-narrow-001-ref.html?class=chws,htb&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0882] [WPT reftest] css/css-text/text-transform/text-transform-fullwidth-008.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/text-transform-fullwidth-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-fullwidth-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

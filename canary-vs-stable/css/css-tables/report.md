@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 178
-- Entries with differences: 36 (improvement: 1, pending: 35, triaged: 0)
-- Entries with errors: 3 (pending: 3, triaged: 0)
-- Timeout entries: 3
+- Entries with differences: 32 (pending: 32, triaged: 0)
+- Entries with errors: 0 (pending: 0, triaged: 0)
+- Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 9
-- Outcome summary: {"known-fail":27,"pass":139,"expected-change":5,"changed-fail":3,"improvement":1,"error":3}
+- Screenshot mismatches: 0
+- Outcome summary: {"known-fail":32,"pass":146}
 
 ## Differences
 
@@ -49,23 +49,9 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0026] [WPT reftest] css/css-tables/calc-percent-plus-0px-auto.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0029947618502404395, diffPixels=2511
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/calc-percent-plus-0px-auto.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/calc-percent-plus-0px-auto.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0027] [WPT reftest] css/css-tables/calc-percent-plus-0px-fixed.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0027097168155102666, diffPixels=2272
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/calc-percent-plus-0px-fixed.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/calc-percent-plus-0px-fixed.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0029] [WPT reftest] css/css-tables/col-definite-max-size-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/col-definite-max-size-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-max-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -73,12 +59,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-max-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-max-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.007910894206549118, diffPixels=6633
+  stable page 1: diffRatio=0.0033310911380810626, diffPixels=2793
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-max-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0030] [WPT reftest] css/css-tables/col-definite-min-size-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/col-definite-size-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-min-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -86,12 +72,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-min-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0016446740706816273, diffPixels=1379
+  stable page 1: diffRatio=0.0005462369284787421, diffPixels=458
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0031] [WPT reftest] css/css-tables/col-definite-size-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/col-definite-size-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -99,7 +85,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/col-definite-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-size-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0002134856117853599, diffPixels=179
+  stable page 1: diffRatio=0.00006917410884665292, diffPixels=58
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/col-definite-size-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0033] [WPT reftest] css/css-tables/collapsed-border-background-inset.html
@@ -127,15 +113,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/collapsed-border-partial-invalidation-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0005092645599572552, diffPixels=427
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/collapsed-border-partial-invalidation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0043] [WPT reftest] css/css-tables/collapsed-border-remove-cell.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-tables/collapsed-border-remove-cell-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/collapsed-border-remove-cell.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0002444946950614457, diffPixels=205
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/collapsed-border-remove-cell-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0048] [WPT reftest] css/css-tables/colspan-004.html
   triage: pending
@@ -201,13 +178,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/insert-after-col.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.07573372261659415, diffPixels=63500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/insert-after-col-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0076] [WPT reftest] css/css-tables/insert-after-colgroup.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0018366918555835431, diffPixels=1540
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/insert-after-colgroup.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/insert-after-colgroup.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0083] [WPT reftest] css/css-tables/paint/col-change-span-bg-invalidation-001.html
   triage: pending
@@ -326,20 +296,6 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-child-overflow-measure-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0121] [WPT reftest] css/css-tables/table-cell-overflow-explicit-height-001.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.012057762766201054, diffPixels=10110
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/table-cell-overflow-explicit-height-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-overflow-explicit-height-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0122] [WPT reftest] css/css-tables/table-cell-overflow-explicit-height-002.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.012057762766201054, diffPixels=10110
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/table-cell-overflow-explicit-height-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-overflow-explicit-height-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0125] [WPT reftest] css/css-tables/table-cell-width-0.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -405,6 +361,19 @@
   stable page 1: diffRatio=0.005667506297229219, diffPixels=4752
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/toggle-row-display-property-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0167] [WPT reftest] css/css-tables/visibility-collapse-colspan-003.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-tables/visibility-collapse-colspan-003-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00032082474620257997, diffPixels=269
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00032082474620257997, diffPixels=269
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0168] [WPT reftest] css/css-tables/visibility-collapse-rowspan-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -417,6 +386,19 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-rowspan-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0005879799251965499, diffPixels=493
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-rowspan-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0170] [WPT reftest] css/css-tables/whitespace-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-tables/whitespace-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/whitespace-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.016019769483245554, diffPixels=13432
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/whitespace-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/whitespace-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.016019769483245554, diffPixels=13432
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/whitespace-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0175] [WPT print-reftest] css/css-tables/table-cell-percent-height-row-groups-print.html
   triage: pending
@@ -445,36 +427,4 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-percent-height-rowspan-fragmented-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 2: diffRatio=0.08680555555555555, diffPixels=8000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-percent-height-rowspan-fragmented-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-## Errors
-
-- [0167] [WPT reftest] css/css-tables/visibility-collapse-colspan-003.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0170] [WPT reftest] css/css-tables/whitespace-001.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/whitespace-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/whitespace-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0172] [WPT reftest] css/css-tables/zero-rowspan-002.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-tables/zero-rowspan-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/zero-rowspan-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

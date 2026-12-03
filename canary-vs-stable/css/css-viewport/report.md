@@ -1,18 +1,18 @@
 # canary vs stable comparison report
 
 - Compared entries: 113
-- Entries with differences: 31 (pending: 31, triaged: 0)
+- Entries with differences: 29 (pending: 29, triaged: 0)
 - Entries with errors: 2 (pending: 2, triaged: 0)
 - Timeout entries: 2
-- Page count changed: 2
-- Screenshot mismatches: 3
-- Outcome summary: {"pass":80,"changed-fail":1,"known-fail":28,"error":2,"expected-change":2}
+- Page count changed: 0
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":82,"known-fail":29,"error":2}
 
 ## Differences
 
 - [0002] [WPT reftest] css/css-viewport/zoom/animation-range.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-viewport/zoom/reference/animation-range-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-viewport/zoom/animation-range.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -23,9 +23,8 @@
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-viewport/zoom/animation-range.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 2: diffRatio=0.01192657049080223, diffPixels=10000
-  stable page 4: diffRatio=0.01192657049080223, diffPixels=10000
-  stable page 7: diffRatio=0.01192657049080223, diffPixels=10000
-  stable page 8: diffRatio=0.01192657049080223, diffPixels=10000
+  stable page 3: diffRatio=0.01192657049080223, diffPixels=10000
+  stable page 5: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-viewport/zoom/reference/animation-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0008] [WPT reftest] css/css-viewport/zoom/block-step-size.html
@@ -264,22 +263,6 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-viewport/zoom/matrix-zoom-anim-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0077] [WPT reftest] css/css-viewport/zoom/scroll-margin.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.08737405541561713, diffPixels=73260
-  page 2: diffRatio=0.08737405541561713, diffPixels=73260
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-viewport/zoom/scroll-margin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-viewport/zoom/scroll-margin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0078] [WPT reftest] css/css-viewport/zoom/scroll-padding.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page count: canary=11, stable=10
-  page 10: diffRatio=0.09829402335699565, diffPixels=82416
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-viewport/zoom/scroll-padding.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-viewport/zoom/scroll-padding.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0086] [WPT reftest] css/css-viewport/zoom/svg-font-relative-units.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -432,7 +415,7 @@
   triage: pending
   side: canary, stable
   canary timeout: true
-  canary error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-viewport/zoom/iframe-zoom.sub.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

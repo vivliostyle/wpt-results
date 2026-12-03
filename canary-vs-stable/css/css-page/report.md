@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 249
-- Entries with differences: 120 (improvement: 3, pending: 117, triaged: 0)
-- Entries with errors: 2 (pending: 2, triaged: 0)
-- Timeout entries: 2
-- Page count changed: 2
-- Screenshot mismatches: 7
-- Outcome summary: {"pass":108,"known-fail":110,"expected-change":2,"regression":2,"improvement":3,"changed-fail":3,"error":2,"unchanged":19}
+- Compared entries: 251
+- Entries with differences: 117 (pending: 117, triaged: 0)
+- Entries with errors: 0 (pending: 0, triaged: 0)
+- Timeout entries: 0
+- Page count changed: 0
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":114,"known-fail":117,"unchanged":20}
 
 ## Differences
 
@@ -247,13 +247,6 @@
   stable selected pages: test=[1], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/fixedpos-with-abspos-with-link-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0024] [WPT print-reftest] css/css-page/fixedpos-with-iframe-print.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.0012296294176017098, diffPixels=1031
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/fixedpos-with-iframe-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/fixedpos-with-iframe-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0025] [WPT print-reftest] css/css-page/fixedpos-with-link-with-inline-child-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -347,12 +340,16 @@
 
 - [0036] [WPT print-reftest] css/css-page/margin-boxes/content-002-print.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/margin-boxes/content-002-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-002-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0015218303946263644, diffPixels=1276
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/margin-boxes/content-002-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0015218303946263644, diffPixels=1276
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/margin-boxes/content-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0040] [WPT print-reftest] css/css-page/margin-boxes/content-006-print.html
   triage: pending
@@ -705,15 +702,6 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-013-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0084] [WPT print-reftest] css/css-page/monolithic-overflow-014-print.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-page/monolithic-overflow-014-print-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-014-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.013088218456606366, diffPixels=10974
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-014-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0085] [WPT print-reftest] css/css-page/monolithic-overflow-015-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -751,24 +739,22 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-017-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-017-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable selected pages: test=[1, 2], reference=[1, 2, 3]
+  stable page 1: diffRatio=0.014915369055797267, diffPixels=12506
+  stable page 2: diffRatio=0.018321597587970383, diffPixels=15362
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-017-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0089] [WPT print-reftest] css/css-page/monolithic-overflow-019-print.html
-  triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.20074803450118311, diffPixels=168320
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-019-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-019-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0091] [WPT print-reftest] css/css-page/monolithic-overflow-021-print.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/monolithic-overflow-021-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-021-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1, 2], reference=[1]
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-021-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-021-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2], reference=[1]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-021-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0094] [WPT print-reftest] css/css-page/monolithic-overflow-024-print.html
   triage: pending
@@ -865,7 +851,7 @@
 
 - [0102] [WPT print-reftest] css/css-page/monolithic-overflow-032-print.tentative.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/monolithic-overflow-032-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-032-print.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -873,7 +859,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/monolithic-overflow-032-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-032-print.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable selected pages: test=[1], reference=[1, 2, 3, 4, 5, 6]
+  stable selected pages: test=[1, 2, 3], reference=[1, 2, 3, 4, 5, 6]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/monolithic-overflow-032-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0103] [WPT print-reftest] css/css-page/page-background-001-print.html
@@ -1044,24 +1030,6 @@
   stable selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3, 4, 5, 6, 7]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-007-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0136] [WPT print-reftest] css/css-page/page-margin-auto-negative-print.tentative.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-page/page-margin-auto-negative-print-ref.tentative.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-auto-negative-print.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.14365555555555556, diffPixels=12929
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-auto-negative-print-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0138] [WPT print-reftest] css/css-page/page-margin-negative-print.tentative.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-page/page-margin-negative-print-ref.tentative.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-negative-print.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.14365555555555556, diffPixels=12929
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-negative-print-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0142] [WPT print-reftest] css/css-page/page-name-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -1209,7 +1177,33 @@
   stable page 3: diffRatio=0.0001884398137546752, diffPixels=158
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-margin-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0171] [WPT print-reftest] css/css-page/page-name-orthogonal-writing-001-print.html
+- [0171] [WPT print-reftest] css/css-page/page-name-multicol-001-print.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-page/page-name-multicol-001-print-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-multicol-001-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3]
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-multicol-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-multicol-001-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-multicol-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0172] [WPT print-reftest] css/css-page/page-name-multicol-002-print.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-page/page-name-multicol-002-print-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-multicol-002-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary selected pages: test=[1, 2, 3], reference=[1, 2]
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-multicol-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-multicol-002-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2, 3], reference=[1, 2]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-multicol-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0173] [WPT print-reftest] css/css-page/page-name-orthogonal-writing-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-orthogonal-writing-001-print-ref.html (==)
@@ -1222,7 +1216,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-orthogonal-writing-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0173] [WPT print-reftest] css/css-page/page-name-orthogonal-writing-003-print.html
+- [0175] [WPT print-reftest] css/css-page/page-name-orthogonal-writing-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-orthogonal-writing-003-print-ref.html (==)
@@ -1235,7 +1229,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-orthogonal-writing-003-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0177] [WPT print-reftest] css/css-page/page-name-propagated-003-print.html
+- [0179] [WPT print-reftest] css/css-page/page-name-propagated-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-propagated-003-print-ref.html (==)
@@ -1248,7 +1242,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-propagated-003-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0179] [WPT print-reftest] css/css-page/page-name-propagated-005-print.html
+- [0181] [WPT print-reftest] css/css-page/page-name-propagated-005-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-propagated-005-print-ref.html (==)
@@ -1261,7 +1255,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-propagated-005-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0180] [WPT print-reftest] css/css-page/page-name-propagated-006-print.html
+- [0182] [WPT print-reftest] css/css-page/page-name-propagated-006-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-propagated-006-print-ref.html (==)
@@ -1274,7 +1268,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-propagated-006-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0190] [WPT print-reftest] css/css-page/page-name-unnamed-trailing-001-print.html
+- [0192] [WPT print-reftest] css/css-page/page-name-unnamed-trailing-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-unnamed-trailing-001-print-ref.html (==)
@@ -1287,7 +1281,7 @@
   stable selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-unnamed-trailing-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0191] [WPT print-reftest] css/css-page/page-name-zero-height-001-print.html
+- [0193] [WPT print-reftest] css/css-page/page-name-zero-height-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-name-zero-height-001-print-ref.html (==)
@@ -1300,7 +1294,7 @@
   stable selected pages: test=[1, 2, 3, 4, 5, 6], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-zero-height-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0192] [WPT print-reftest] css/css-page/page-orientation-on-landscape-001-print.html
+- [0194] [WPT print-reftest] css/css-page/page-orientation-on-landscape-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-orientation-portrait-ref.html (==)
@@ -1313,7 +1307,7 @@
   stable test page 2 vs reference page 1: diffRatio=0.025868731394550034, diffPixels=21690
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-orientation-portrait-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0193] [WPT print-reftest] css/css-page/page-orientation-on-portrait-001-print.html
+- [0195] [WPT print-reftest] css/css-page/page-orientation-on-portrait-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-orientation-landscape-ref.html (==)
@@ -1326,7 +1320,7 @@
   stable test page 2 vs reference page 1: diffRatio=0.013471061369361118, diffPixels=11295
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-orientation-landscape-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0196] [WPT print-reftest] css/css-page/page-orientation-on-square-001-print.html
+- [0198] [WPT print-reftest] css/css-page/page-orientation-on-square-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-orientation-square-ref.html (==)
@@ -1339,18 +1333,18 @@
   stable test page 2 vs reference page 1: diffRatio=0.12261284722222222, diffPixels=10170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-orientation-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0206] [WPT print-reftest] css/css-page/page-size-007-print.html
+- [0208] [WPT print-reftest] css/css-page/page-size-007-print.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-007-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-size-007-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.108125, diffPixels=3460
-  canary page 2: diffRatio=0.50375, diffPixels=16120
-  canary page 3: diffRatio=0.16825, diffPixels=2692
-  canary page 4: diffRatio=0.505375, diffPixels=8086
-  canary page 5: diffRatio=0.0443125, diffPixels=11344
-  canary page 6: diffRatio=0.50028125, diffPixels=128072
+  canary page 1: diffRatio=0.8875, diffPixels=28400
+  canary page 2: diffRatio=0.39521875, diffPixels=12647
+  canary page 3: diffRatio=0.82, diffPixels=13120
+  canary page 4: diffRatio=0.33125, diffPixels=5300
+  canary page 5: diffRatio=0.955, diffPixels=244480
+  canary page 6: diffRatio=0.45558984375, diffPixels=116631
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-size-007-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-007-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1362,18 +1356,18 @@
   stable page 6: diffRatio=0.45558984375, diffPixels=116631
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-007-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0207] [WPT print-reftest] css/css-page/page-size-008-print.html
+- [0209] [WPT print-reftest] css/css-page/page-size-008-print.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-008-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-size-008-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04441796875, diffPixels=11371
-  canary page 2: diffRatio=0.50045703125, diffPixels=128117
-  canary page 3: diffRatio=0.1065, diffPixels=3408
-  canary page 4: diffRatio=0.5026875, diffPixels=16086
-  canary page 5: diffRatio=0.1695625, diffPixels=2713
-  canary page 6: diffRatio=0.5045, diffPixels=8072
+  canary page 1: diffRatio=0.955, diffPixels=244480
+  canary page 2: diffRatio=0.45594140625, diffPixels=116721
+  canary page 3: diffRatio=0.8875, diffPixels=28400
+  canary page 4: diffRatio=0.393125, diffPixels=12580
+  canary page 5: diffRatio=0.82, diffPixels=13120
+  canary page 6: diffRatio=0.3294375, diffPixels=5271
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-size-008-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-008-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1385,7 +1379,7 @@
   stable page 6: diffRatio=0.3294375, diffPixels=5271
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-008-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0208] [WPT print-reftest] css/css-page/page-size-009-print.html
+- [0210] [WPT print-reftest] css/css-page/page-size-009-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-009-print-ref.html (==)
@@ -1398,7 +1392,7 @@
   stable page 2: diffRatio=0.6666666666666666, diffPixels=80000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-009-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0212] [WPT print-reftest] css/css-page/page-size-013-print.html
+- [0214] [WPT print-reftest] css/css-page/page-size-013-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-013-print-ref.html (==)
@@ -1413,7 +1407,7 @@
   stable page 2: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-013-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0213] [WPT print-reftest] css/css-page/page-size-014-print.html
+- [0215] [WPT print-reftest] css/css-page/page-size-014-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-014-print-ref.html (==)
@@ -1428,7 +1422,7 @@
   stable page 2: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-014-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0214] [WPT print-reftest] css/css-page/page-size-015-print.tentative.html
+- [0216] [WPT print-reftest] css/css-page/page-size-015-print.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-015-print-ref.html (==)
@@ -1441,7 +1435,7 @@
   stable page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-015-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0215] [WPT print-reftest] css/css-page/page-size-016-print.tentative.html
+- [0217] [WPT print-reftest] css/css-page/page-size-016-print.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-016-print-ref.html (==)
@@ -1454,7 +1448,7 @@
   stable page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-016-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0216] [WPT print-reftest] css/css-page/page-size-017-print.tentative.html
+- [0218] [WPT print-reftest] css/css-page/page-size-017-print.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-size-017-print-ref.html (==)
@@ -1467,7 +1461,7 @@
   stable page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-size-017-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0217] [WPT print-reftest] css/css-page/page-visibility-hidden-001-print.html
+- [0219] [WPT print-reftest] css/css-page/page-visibility-hidden-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-visibility-hidden-001-print-ref.html (==)
@@ -1480,7 +1474,7 @@
   stable page 1: diffRatio=0.00046036562094496603, diffPixels=386
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-visibility-hidden-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0218] [WPT print-reftest] css/css-page/pseudo-first-margin-001-print.html
+- [0220] [WPT print-reftest] css/css-page/pseudo-first-margin-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/pseudo-first-margin-print-ref.html (==)
@@ -1493,7 +1487,7 @@
   stable page 1: diffRatio=0.0003768796275093504, diffPixels=316
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/pseudo-first-margin-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0219] [WPT print-reftest] css/css-page/pseudo-first-margin-002-print.html
+- [0221] [WPT print-reftest] css/css-page/pseudo-first-margin-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/pseudo-first-margin-print-ref.html (==)
@@ -1506,7 +1500,7 @@
   stable page 1: diffRatio=0.0003768796275093504, diffPixels=316
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/pseudo-first-margin-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0220] [WPT print-reftest] css/css-page/pseudo-first-margin-003-print.html
+- [0222] [WPT print-reftest] css/css-page/pseudo-first-margin-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/pseudo-first-margin-print-ref.html (==)
@@ -1519,7 +1513,7 @@
   stable page 1: diffRatio=0.0003768796275093504, diffPixels=316
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/pseudo-first-margin-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0221] [WPT print-reftest] css/css-page/pseudo-first-margin-004-print.html
+- [0223] [WPT print-reftest] css/css-page/pseudo-first-margin-004-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/pseudo-first-margin-print-ref.html (==)
@@ -1532,7 +1526,7 @@
   stable page 1: diffRatio=0.0003768796275093504, diffPixels=316
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/pseudo-first-margin-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0222] [WPT print-reftest] css/css-page/remote-origin-iframe-print.html
+- [0224] [WPT print-reftest] css/css-page/remote-origin-iframe-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/remote-origin-iframe-print-ref.html (==)
@@ -1545,7 +1539,7 @@
   stable page 1: diffRatio=0.00008467865048469583, diffPixels=71
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/remote-origin-iframe-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0223] [WPT print-reftest] css/css-page/root-element-display-none-print.html
+- [0225] [WPT print-reftest] css/css-page/root-element-display-none-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/reference/blank-print-ref.html (==)
@@ -1558,7 +1552,7 @@
   stable page 1: diffRatio=1, diffPixels=838464
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/reference/blank-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0226] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-001-print.html
+- [0228] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/tentative/safe-printable-inset-001-print-ref.html (==)
@@ -1571,7 +1565,7 @@
   stable page 1: diffRatio=0.19302558010838866, diffPixels=161845
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/tentative/safe-printable-inset-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0227] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-002-print.html
+- [0229] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/tentative/safe-printable-inset-002-print-ref.html (==)
@@ -1584,7 +1578,7 @@
   stable page 1: diffRatio=0.09849796771238836, diffPixels=82587
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/tentative/safe-printable-inset-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0228] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-003-print.html
+- [0230] [WPT print-reftest] css/css-page/tentative/safe-printable-inset-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/tentative/safe-printable-inset-003-print-ref.html (==)
@@ -1596,26 +1590,4 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/tentative/safe-printable-inset-003-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.3566, diffPixels=35660
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/tentative/safe-printable-inset-003-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-## Errors
-
-- [0182] [WPT print-reftest] css/css-page/page-name-propagated-008-print.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-propagated-008-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-propagated-008-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0235] [WPT manual] css/css-page/page-name-000.xht
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-name-000.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-name-000.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

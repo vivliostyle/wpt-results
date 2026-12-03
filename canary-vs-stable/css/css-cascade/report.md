@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 52
+- Compared entries: 53
 - Entries with differences: 19 (pending: 19, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":19,"pass":32,"unchanged":1}
+- Outcome summary: {"known-fail":19,"pass":33,"unchanged":1}
 
 ## Differences
 
@@ -127,7 +127,7 @@
   stable page 1: diffRatio=0.08330709487825357, diffPixels=69850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-cascade/scope-part-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0038] [WPT reftest] css/css-cascade/scope-pseudo-element.html
+- [0039] [WPT reftest] css/css-cascade/scope-pseudo-element.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-cascade/scope-pseudo-element-ref.html (==)
@@ -140,7 +140,7 @@
   stable page 1: diffRatio=0.006651448362720403, diffPixels=5577
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-cascade/scope-pseudo-element-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0039] [WPT reftest] css/css-cascade/scope-shadow-sharing.html
+- [0040] [WPT reftest] css/css-cascade/scope-shadow-sharing.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-cascade/scope-shadow-sharing-ref.html (==)
@@ -153,7 +153,7 @@
   stable page 1: diffRatio=0.04846958247462026, diffPixels=40640
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-cascade/scope-shadow-sharing-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0040] [WPT reftest] css/css-cascade/scope-slotted.html
+- [0041] [WPT reftest] css/css-cascade/scope-slotted.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-cascade/scope-slotted-ref.html (==)
@@ -166,7 +166,7 @@
   stable page 1: diffRatio=0.0028516430043508127, diffPixels=2391
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-cascade/scope-slotted-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0041] [WPT reftest] css/css-cascade/scope-ua-shadow-host.html
+- [0042] [WPT reftest] css/css-cascade/scope-ua-shadow-host.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -179,7 +179,7 @@
   stable page 1: diffRatio=0.01273161399893138, diffPixels=10675
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0042] [WPT reftest] css/css-cascade/scope-visited.html
+- [0043] [WPT reftest] css/css-cascade/scope-visited.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-cascade/scope-visited-ref.html (==)
@@ -192,7 +192,7 @@
   stable page 1: diffRatio=0.008209058468819174, diffPixels=6883
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-cascade/scope-visited-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0045] [WPT print-reftest] css/css-cascade/scope-implicit-001-print.html
+- [0046] [WPT print-reftest] css/css-cascade/scope-implicit-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -205,7 +205,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0046] [WPT print-reftest] css/css-cascade/scope-implicit-002-print.html
+- [0047] [WPT print-reftest] css/css-cascade/scope-implicit-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -218,7 +218,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0048] [WPT print-reftest] css/css-cascade/scope-implicit-004-print.xhtml
+- [0049] [WPT print-reftest] css/css-cascade/scope-implicit-004-print.xhtml
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -231,7 +231,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0049] [WPT print-reftest] css/css-cascade/scope-implicit-005-print.html
+- [0050] [WPT print-reftest] css/css-cascade/scope-implicit-005-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -244,7 +244,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0050] [WPT print-reftest] css/css-cascade/scope-implicit-006-print.html
+- [0051] [WPT print-reftest] css/css-cascade/scope-implicit-006-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)

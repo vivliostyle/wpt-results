@@ -1,18 +1,18 @@
 # canary vs stable comparison report
 
-- Compared entries: 241
-- Entries with differences: 132 (improvement: 7, pending: 125, triaged: 0)
+- Compared entries: 247
+- Entries with differences: 130 (pending: 130, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
-- Page count changed: 21
-- Screenshot mismatches: 45
-- Outcome summary: {"changed-fail":36,"pass":109,"known-fail":86,"regression":3,"improvement":7}
+- Page count changed: 0
+- Screenshot mismatches: 0
+- Outcome summary: {"known-fail":130,"pass":117}
 
 ## Differences
 
 - [0001] [WPT reftest] css/css-anchor-position/anchor-abspos-to-fixedpos-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-abspos-to-fixedpos-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -20,12 +20,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.005951358674910312, diffPixels=4990
+  stable page 1: diffRatio=0.005951358674910312, diffPixels=4990
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0002] [WPT reftest] css/css-anchor-position/anchor-abspos-to-fixedpos-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-abspos-to-fixedpos-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -33,12 +33,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.005951358674910312, diffPixels=4990
+  stable page 1: diffRatio=0.005951358674910312, diffPixels=4990
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0003] [WPT reftest] css/css-anchor-position/anchor-abspos-to-fixedpos-003.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-abspos-to-fixedpos-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -46,7 +46,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-abspos-to-fixedpos-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.005951358674910312, diffPixels=4990
+  stable page 1: diffRatio=0.005951358674910312, diffPixels=4990
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-abspos-to-fixedpos-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0012] [WPT reftest] css/css-anchor-position/anchor-center-safe-rtl.html
@@ -61,16 +61,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-center-safe-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0013882528051293794, diffPixels=1164
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-center-safe-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0014] [WPT reftest] css/css-anchor-position/anchor-center-scroll-001.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/css-anchor-position/anchor-center-scroll-001-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-center-scroll-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0029816426227005574, diffPixels=2500
-  canary page 2: diffRatio=0.0029816426227005574, diffPixels=2500
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-center-scroll-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0015] [WPT reftest] css/css-anchor-position/anchor-center-scroll-002.html
   triage: pending
@@ -100,7 +90,7 @@
 
 - [0017] [WPT reftest] css/css-anchor-position/anchor-center-scroll-horizontal-wm-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-center-scroll-horizontal-wm-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-center-scroll-horizontal-wm-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -113,7 +103,7 @@
 
 - [0018] [WPT reftest] css/css-anchor-position/anchor-center-scroll-vertical-wm-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-center-scroll-vertical-wm-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-center-scroll-vertical-wm-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -154,7 +144,7 @@
 
 - [0023] [WPT reftest] css/css-anchor-position/anchor-fixedpos-nested-scroll-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-fixedpos-nested-scroll-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-fixedpos-nested-scroll-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -162,7 +152,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-fixedpos-nested-scroll-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-fixedpos-nested-scroll-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
+  stable page 2: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-fixedpos-nested-scroll-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0029] [WPT reftest] css/css-anchor-position/anchor-name-dynamic-reflow-root.html
@@ -245,7 +235,7 @@
 
 - [0060] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -253,13 +243,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  stable page 2: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0061] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -267,12 +256,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0062] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-003.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -280,13 +269,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  stable page 2: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0063] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-004.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -294,12 +282,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0064] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-005.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -307,12 +295,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0065] [WPT reftest] css/css-anchor-position/anchor-position-top-layer-006.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-position-top-layer-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -320,7 +308,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-position-top-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0066] [WPT reftest] css/css-anchor-position/anchor-scope-scroll.html
@@ -455,7 +443,7 @@
 
 - [0077] [WPT reftest] css/css-anchor-position/anchor-scroll-fixedpos-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-scroll-fixedpos-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -463,13 +451,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  stable page 2: diffRatio=0.02385314098160446, diffPixels=20000
+  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0080] [WPT reftest] css/css-anchor-position/anchor-scroll-fixedpos-nested-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-nested-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -477,13 +464,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-nested-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.008944927868101672, diffPixels=7500
-  stable page 2: diffRatio=0.0028504503473017325, diffPixels=2390
+  stable page 1: diffRatio=0.017889855736203344, diffPixels=15000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0081] [WPT reftest] css/css-anchor-position/anchor-scroll-fixedpos-nested-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-nested-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -491,8 +477,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-fixedpos-nested-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.003935768261964736, diffPixels=3300
-  stable page 2: diffRatio=0.006445118693229525, diffPixels=5404
+  stable page 2: diffRatio=0.008944927868101672, diffPixels=7500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-fixedpos-nested-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0082] [WPT reftest] css/css-anchor-position/anchor-scroll-fixedpos.html
@@ -642,7 +627,7 @@
 
 - [0094] [WPT reftest] css/css-anchor-position/anchor-scroll-to-sticky-005.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-scroll-to-sticky-005-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-to-sticky-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -655,7 +640,7 @@
 
 - [0095] [WPT reftest] css/css-anchor-position/anchor-scroll-to-sticky-006.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/anchor-scroll-to-sticky-005-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/anchor-scroll-to-sticky-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1045,7 +1030,7 @@
 
 - [0151] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1053,8 +1038,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0027836615525532404, diffPixels=2334
-  stable page 2: diffRatio=0.0056531944126402564, diffPixels=4740
+  stable page 1: diffRatio=0.002740725898786352, diffPixels=2298
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0152] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-003-ltr.html
@@ -1085,7 +1069,7 @@
 
 - [0154] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-ltr.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-004-ltr-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1093,13 +1077,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.002633386764369132, diffPixels=2208
-  stable page 2: diffRatio=0.005395580490038928, diffPixels=4524
+  stable page 1: diffRatio=0.0028015514082894437, diffPixels=2349
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0155] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-rtl.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-004-rtl-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1107,8 +1090,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0016530226700251888, diffPixels=1386
-  stable page 2: diffRatio=0.0056531944126402564, diffPixels=4740
+  stable page 1: diffRatio=0.002772927639111518, diffPixels=2325
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0156] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-005-ltr.html
@@ -1139,7 +1121,7 @@
 
 - [0158] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-ltr.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-006-ltr-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1147,13 +1129,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.004007327684909549, diffPixels=3360
-  stable page 2: diffRatio=0.0056531944126402564, diffPixels=4740
+  stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0159] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-rtl.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-006-rtl-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1161,8 +1142,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.004007327684909549, diffPixels=3360
-  stable page 2: diffRatio=0.0056531944126402564, diffPixels=4740
+  stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0160] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-007-ltr.html
@@ -1193,7 +1173,7 @@
 
 - [0162] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-ltr.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-008-ltr-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1201,13 +1181,12 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-ltr.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00024330203801236548, diffPixels=204
-  stable page 2: diffRatio=0.005395580490038928, diffPixels=4524
+  stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0163] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-rtl.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-008-rtl-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1215,8 +1194,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-rtl.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00024330203801236548, diffPixels=204
-  stable page 2: diffRatio=0.005395580490038928, diffPixels=4524
+  stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0165] [WPT reftest] css/css-anchor-position/position-area-pseudo-element-implicit-anchor-dynamic.html
@@ -1247,7 +1225,7 @@
 
 - [0168] [WPT reftest] css/css-anchor-position/position-area-scrolling-004.tentative.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-area-scrolling-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1273,7 +1251,7 @@
 
 - [0173] [WPT reftest] css/css-anchor-position/position-try-fallbacks-004.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-try-fallbacks-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1281,19 +1259,19 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-fallbacks-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0176] [WPT reftest] css/css-anchor-position/position-try-order-include-base.html
+- [0176] [WPT reftest] css/css-anchor-position/position-try-order-include-base-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-try-order-include-base.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-try-order-include-base-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.012130514846194948, diffPixels=10171
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-order-include-base.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-order-include-base-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.012130514846194948, diffPixels=10171
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
@@ -1310,18 +1288,9 @@
   stable page 1: diffRatio=0.007513739409205404, diffPixels=6300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-order-logical-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0178] [WPT reftest] css/css-anchor-position/position-try-switch-from-fixed-anchor.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-try-switch-from-fixed-anchor-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-switch-from-fixed-anchor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.005963285245401115, diffPixels=5000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-switch-from-fixed-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0179] [WPT reftest] css/css-anchor-position/position-try-switch-to-fixed-anchor.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-try-switch-to-fixed-anchor-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-try-switch-to-fixed-anchor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1329,64 +1298,23 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-try-switch-to-fixed-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-switch-to-fixed-anchor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.005963285245401115, diffPixels=5000
+  stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-switch-to-fixed-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0187] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html (==)
+- [0184] [WPT reftest] css/css-anchor-position/position-visibility-anchor-valid.tentative.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-anchor-position/position-visibility-anchor-valid-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-valid.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011636754827875734, diffPixels=9757
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-valid-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-valid.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011636754827875734, diffPixels=9757
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-valid-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0189] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-chained-001.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-chained-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023201950232806655, diffPixels=19454
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0190] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-chained-002.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-chained-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023442866956720862, diffPixels=19656
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0191] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-chained-003.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-chained-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.034634760705289674, diffPixels=29040
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-after-scroll-out-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0193] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-change-anchor.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-change-anchor-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-change-anchor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.035305033966872755, diffPixels=29602
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-change-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0194] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-change-css-visibility.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-anchor-position/position-visibility-anchor-visible-change-css-visibility-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-change-css-visibility.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-change-css-visibility-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0200] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container.html
+- [0201] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container-ref.html (==)
@@ -1399,7 +1327,20 @@
   stable page 1: diffRatio=0.02350369246622395, diffPixels=19707
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0201] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-position-fixed.html
+- [0202] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-popover.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-popover.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.028595145408747424, diffPixels=23976
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-popover.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.028595145408747424, diffPixels=23976
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0203] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-position-fixed.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1412,7 +1353,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0202] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.html
+- [0204] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1425,7 +1366,7 @@
   stable page 1: diffRatio=0.02869175062972292, diffPixels=24057
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0203] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.tentative.html
+- [0205] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1438,7 +1379,20 @@
   stable page 1: diffRatio=0.02869175062972292, diffPixels=24057
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0204] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-with-position.html
+- [0206] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-transform.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-transform.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-transform.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0207] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-with-position.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-with-position-ref.html (==)
@@ -1451,7 +1405,7 @@
   stable page 1: diffRatio=0.011727396763605832, diffPixels=9833
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-with-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0205] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible.html
+- [0208] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1464,7 +1418,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0206] [WPT reftest] css/css-anchor-position/position-visibility-initial.html
+- [0209] [WPT reftest] css/css-anchor-position/position-visibility-initial.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-initial-ref.html (==)
@@ -1477,7 +1431,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-initial-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0208] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll-002.html
+- [0211] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html (==)
@@ -1490,7 +1444,7 @@
   stable page 1: diffRatio=0.017704993893595908, diffPixels=14845
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0209] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll.html
+- [0212] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html (==)
@@ -1503,7 +1457,7 @@
   stable page 1: diffRatio=0.011865744981299137, diffPixels=9949
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0213] [WPT reftest] css/css-anchor-position/position-visibility-remove-anchor-visible.html
+- [0216] [WPT reftest] css/css-anchor-position/position-visibility-remove-anchor-visible.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-remove-anchor-visible-ref.html (==)
@@ -1516,7 +1470,7 @@
   stable page 1: diffRatio=0.02481800053431036, diffPixels=20809
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-remove-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0215] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor-center.html
+- [0218] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor-center.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -1529,7 +1483,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0216] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor.html
+- [0219] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -1542,7 +1496,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0217] [WPT reftest] css/css-anchor-position/pseudo-element-with-slotted-anchor.html
+- [0220] [WPT reftest] css/css-anchor-position/pseudo-element-with-slotted-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/pseudo-element-with-slotted-anchor-ref.html (==)
@@ -1555,9 +1509,9 @@
   stable page 1: diffRatio=0.013958858102434928, diffPixels=11704
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/pseudo-element-with-slotted-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0218] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-000.html
+- [0221] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-000.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-000-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-000.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1566,33 +1520,43 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-000.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.004643013892069308, diffPixels=3893
-  stable page 2: diffRatio=0.007244198916113274, diffPixels=6074
+  stable page 1: diffRatio=0.004918517670406839, diffPixels=4124
+  stable page 2: diffRatio=0.006406953667658958, diffPixels=5372
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0219] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-001.html
+- [0222] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-001.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002120544233264636, diffPixels=1778
   canary page 2: diffRatio=0.007935940004579803, diffPixels=6654
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.002120544233264636, diffPixels=1778
+  stable page 2: diffRatio=0.007935940004579803, diffPixels=6654
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0220] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-002.html
+- [0223] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-002.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002120544233264636, diffPixels=1778
   canary page 2: diffRatio=0.007935940004579803, diffPixels=6654
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.002120544233264636, diffPixels=1778
+  stable page 2: diffRatio=0.007935940004579803, diffPixels=6654
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0221] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-003.html
+- [0224] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-003.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1601,12 +1565,13 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.014168765743073047, diffPixels=11880
+  stable page 1: diffRatio=0.006597778795511793, diffPixels=5532
+  stable page 2: diffRatio=0.0110177658194031, diffPixels=9238
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0222] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-004.html
+- [0225] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-004.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-004-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1615,12 +1580,13 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 2: diffRatio=0.014168765743073047, diffPixels=11880
+  stable page 1: diffRatio=0.006597778795511793, diffPixels=5532
+  stable page 2: diffRatio=0.0110177658194031, diffPixels=9238
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0223] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-005.html
+- [0226] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-005.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-005-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1629,13 +1595,13 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0022612777650561026, diffPixels=1896
-  stable page 2: diffRatio=0.01274354056942218, diffPixels=10685
+  stable page 1: diffRatio=0.003365678192504389, diffPixels=2822
+  stable page 2: diffRatio=0.012885466758262729, diffPixels=10804
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0224] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-006.html
+- [0227] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-006.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-006-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1644,13 +1610,13 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0022612777650561026, diffPixels=1896
-  stable page 2: diffRatio=0.01274354056942218, diffPixels=10685
+  stable page 1: diffRatio=0.003365678192504389, diffPixels=2822
+  stable page 2: diffRatio=0.012885466758262729, diffPixels=10804
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0235] [WPT reftest] css/css-anchor-position/transform-018.html
+- [0238] [WPT reftest] css/css-anchor-position/transform-018.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1661,9 +1627,9 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0236] [WPT reftest] css/css-anchor-position/transform-020.html
+- [0239] [WPT reftest] css/css-anchor-position/transform-020.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-020.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1674,9 +1640,9 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0237] [WPT reftest] css/css-anchor-position/transform-022.html
+- [0240] [WPT reftest] css/css-anchor-position/transform-022.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-022.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1687,9 +1653,9 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0238] [WPT reftest] css/css-anchor-position/transform-024.html
+- [0241] [WPT reftest] css/css-anchor-position/transform-024.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-024.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1700,7 +1666,46 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0239] [WPT reftest] css/css-anchor-position/under-invalidation.html
+- [0242] [WPT reftest] css/css-anchor-position/transform-026.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-026.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary selected pages: test=[1, 2], reference=[1]
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/transform-026.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2], reference=[1]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0243] [WPT reftest] css/css-anchor-position/transform-027.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary selected pages: test=[1, 2], reference=[1]
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/transform-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2], reference=[1]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0244] [WPT reftest] css/css-anchor-position/transform-028.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/transform-028.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary selected pages: test=[1, 2], reference=[1]
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/transform-028.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable selected pages: test=[1, 2], reference=[1]
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0245] [WPT reftest] css/css-anchor-position/under-invalidation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)

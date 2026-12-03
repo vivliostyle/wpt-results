@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 226
-- Entries with differences: 124 (improvement: 2, pending: 122, triaged: 0)
+- Entries with differences: 121 (pending: 121, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 16
-- Outcome summary: {"pass":101,"known-fail":108,"changed-fail":1,"regression":13,"improvement":2,"unchanged":1}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":104,"known-fail":121,"unchanged":1}
 
 ## Differences
 
@@ -103,7 +103,7 @@
 
 - [0015] [WPT reftest] css/css-display/display-contents-dynamic-fieldset-legend-001.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-dynamic-fieldset-legend-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-fieldset-legend-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -111,62 +111,86 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-fieldset-legend-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-fieldset-legend-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.05148104152354782, diffPixels=43165
+  stable page 1: diffRatio=0.0494380199984734, diffPixels=41452
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-fieldset-legend-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0016] [WPT reftest] css/css-display/display-contents-dynamic-flex-001-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0005283470727425387, diffPixels=443
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0005283470727425387, diffPixels=443
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0017] [WPT reftest] css/css-display/display-contents-dynamic-flex-001-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0005283470727425387, diffPixels=443
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0005283470727425387, diffPixels=443
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0018] [WPT reftest] css/css-display/display-contents-dynamic-flex-002-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-002-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002733569956491871, diffPixels=2292
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-002-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.002733569956491871, diffPixels=2292
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0019] [WPT reftest] css/css-display/display-contents-dynamic-flex-002-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-002-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002733569956491871, diffPixels=2292
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-002-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.002733569956491871, diffPixels=2292
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0020] [WPT reftest] css/css-display/display-contents-dynamic-flex-003-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-003-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0038749427524616444, diffPixels=3249
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-003-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0038749427524616444, diffPixels=3249
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0021] [WPT reftest] css/css-display/display-contents-dynamic-flex-003-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-flex-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-003-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0038749427524616444, diffPixels=3249
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-flex-003-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0038749427524616444, diffPixels=3249
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-flex-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0022] [WPT reftest] css/css-display/display-contents-dynamic-generated-content-fieldset-001.html
   triage: pending
@@ -183,21 +207,29 @@
 
 - [0023] [WPT reftest] css/css-display/display-contents-dynamic-inline-flex-001-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-inline-flex-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-inline-flex-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016721051828104724, diffPixels=1402
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-inline-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-inline-flex-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0016721051828104724, diffPixels=1402
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-inline-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0024] [WPT reftest] css/css-display/display-contents-dynamic-inline-flex-001-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-inline-flex-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-inline-flex-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016721051828104724, diffPixels=1402
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-inline-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-inline-flex-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0016721051828104724, diffPixels=1402
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-inline-flex-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0025] [WPT reftest] css/css-display/display-contents-dynamic-inline-parent-style.html
   triage: pending
@@ -214,39 +246,55 @@
 
 - [0026] [WPT reftest] css/css-display/display-contents-dynamic-list-001-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-list-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-list-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.21540459697732997, diffPixels=180609
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-list-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-list-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.21540459697732997, diffPixels=180609
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-list-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0027] [WPT reftest] css/css-display/display-contents-dynamic-list-001-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-list-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-list-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.21540459697732997, diffPixels=180609
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-list-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-list-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.21540459697732997, diffPixels=180609
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-list-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0028] [WPT reftest] css/css-display/display-contents-dynamic-multicol-001-inline.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-multicol-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-multicol-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.019389025646897182, diffPixels=16257
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-multicol-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-multicol-001-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.019389025646897182, diffPixels=16257
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-multicol-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0029] [WPT reftest] css/css-display/display-contents-dynamic-multicol-001-none.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-multicol-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-dynamic-multicol-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.019389025646897182, diffPixels=16257
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-multicol-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-dynamic-multicol-001-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.019389025646897182, diffPixels=16257
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-multicol-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0030] [WPT reftest] css/css-display/display-contents-dynamic-pseudo-insertion-001.html
   triage: pending
@@ -378,15 +426,6 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-pass-no-red-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0055] [WPT reftest] css/css-display/display-contents-root-background.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/css-display/display-contents-root-background-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-root-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6390375734676742, diffPixels=535810
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-root-background-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0056] [WPT reftest] css/css-display/display-contents-shadow-dom-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -504,15 +543,6 @@
   stable page 1: diffRatio=0.00012165101900618274, diffPixels=102
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-flow-root-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0080] [WPT reftest] css/css-display/display-flow-root-dynamic.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-display/display-flow-root-dynamic-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-flow-root-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0000942199068773376, diffPixels=79
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-flow-root-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0081] [WPT reftest] css/css-display/display-flow-root-list-item-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -563,15 +593,6 @@
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-table-cell-dynamic-replaced.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0090] [WPT reftest] css/css-display/order-dynamic.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/reference/ref-filled-green-200px-square.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/order-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.09541256392641784, diffPixels=80000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0105] [WPT reftest] css/css-display/run-in/run-in-abspos-between-001.xht
