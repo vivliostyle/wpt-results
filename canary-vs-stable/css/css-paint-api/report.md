@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 115
-- Entries with differences: 19 (pending: 19, triaged: 0)
+- Compared entries: 116
+- Entries with differences: 20 (pending: 20, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":96,"known-fail":19}
+- Outcome summary: {"pass":96,"known-fail":20}
 
 ## Differences
 
@@ -23,7 +23,20 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/color-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0016] [WPT reftest] css/css-paint-api/geometry-border-image-005.https.html
+- [0006] [WPT reftest] css/css-paint-api/custom-property-animation-cancel.https.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-paint-api/one-custom-property-animation-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-paint-api/custom-property-animation-cancel.https.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0029816426227005574, diffPixels=2500
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-paint-api/one-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/custom-property-animation-cancel.https.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/one-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0017] [WPT reftest] css/css-paint-api/geometry-border-image-005.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/geometry-border-image-005-ref.html (==)
@@ -36,7 +49,7 @@
   stable page 1: diffRatio=0.012837760476299519, diffPixels=10764
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/geometry-border-image-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0019] [WPT reftest] css/css-paint-api/hidpi/canvas-transform.https.html
+- [0020] [WPT reftest] css/css-paint-api/hidpi/canvas-transform.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/hidpi/canvas-transform-ref.html (==)
@@ -49,7 +62,7 @@
   stable page 1: diffRatio=0.01729352721166323, diffPixels=14500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/hidpi/canvas-transform-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0020] [WPT reftest] css/css-paint-api/hidpi/device-pixel-ratio.https.html
+- [0021] [WPT reftest] css/css-paint-api/hidpi/device-pixel-ratio.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/hidpi/device-pixel-ratio-ref.html (==)
@@ -62,7 +75,7 @@
   stable page 1: diffRatio=0.02012608770322876, diffPixels=16875
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/hidpi/device-pixel-ratio-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0026] [WPT reftest] css/css-paint-api/one-custom-property-animation-half-opaque.https.html
+- [0027] [WPT reftest] css/css-paint-api/one-custom-property-animation-half-opaque.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/one-custom-property-animation-half-opaque-ref.html (==)
@@ -75,7 +88,7 @@
   stable page 1: diffRatio=0.2981642622700557, diffPixels=250000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/one-custom-property-animation-half-opaque-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0027] [WPT reftest] css/css-paint-api/one-custom-property-animation.https.html
+- [0028] [WPT reftest] css/css-paint-api/one-custom-property-animation.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/one-custom-property-animation-ref.html (==)
@@ -88,7 +101,7 @@
   stable page 1: diffRatio=0.003499255782001374, diffPixels=2934
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/one-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0029] [WPT reftest] css/css-paint-api/paint-arguments.https.html
+- [0030] [WPT reftest] css/css-paint-api/paint-arguments.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint-arguments-ref.html (==)
@@ -101,7 +114,7 @@
   stable page 1: diffRatio=0.008587130753377605, diffPixels=7200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint-arguments-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0030] [WPT reftest] css/css-paint-api/paint-function-arguments-var.https.html
+- [0031] [WPT reftest] css/css-paint-api/paint-function-arguments-var.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint-function-arguments-ref.html (==)
@@ -114,7 +127,7 @@
   stable page 1: diffRatio=0.014908213113502785, diffPixels=12500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint-function-arguments-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0031] [WPT reftest] css/css-paint-api/paint-function-arguments.https.html
+- [0032] [WPT reftest] css/css-paint-api/paint-function-arguments.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint-function-arguments-ref.html (==)
@@ -127,7 +140,7 @@
   stable page 1: diffRatio=0.014908213113502785, diffPixels=12500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint-function-arguments-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0039] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.high.https.html
+- [0040] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.high.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint2d-imageSmoothingQuality.high-ref.html (==)
@@ -140,7 +153,7 @@
   stable page 1: diffRatio=0.033481461338829094, diffPixels=28073
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint2d-imageSmoothingQuality.high-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0040] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.low.https.html
+- [0041] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.low.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint2d-imageSmoothingQuality.low-ref.html (==)
@@ -153,7 +166,7 @@
   stable page 1: diffRatio=0.033481461338829094, diffPixels=28073
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint2d-imageSmoothingQuality.low-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0041] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.med.https.html
+- [0042] [WPT reftest] css/css-paint-api/paint2d-imageSmoothingQuality.med.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/paint2d-imageSmoothingQuality.med-ref.html (==)
@@ -166,7 +179,7 @@
   stable page 1: diffRatio=0.033481461338829094, diffPixels=28073
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/paint2d-imageSmoothingQuality.med-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0048] [WPT reftest] css/css-paint-api/parse-input-arguments-001.https.html
+- [0049] [WPT reftest] css/css-paint-api/parse-input-arguments-001.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/parse-input-arguments-ref.html (==)
@@ -179,7 +192,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/parse-input-arguments-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0065] [WPT reftest] css/css-paint-api/parse-input-arguments-018.https.html
+- [0066] [WPT reftest] css/css-paint-api/parse-input-arguments-018.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/parse-input-arguments-018-ref.html (==)
@@ -192,7 +205,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/parse-input-arguments-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0108] [WPT reftest] css/css-paint-api/style-before-pseudo.https.html
+- [0109] [WPT reftest] css/css-paint-api/style-before-pseudo.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/style-before-pseudo-ref.html (==)
@@ -205,7 +218,7 @@
   stable page 1: diffRatio=0.00035779711472406687, diffPixels=300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/style-before-pseudo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0109] [WPT reftest] css/css-paint-api/style-first-letter-pseudo.https.html
+- [0110] [WPT reftest] css/css-paint-api/style-first-letter-pseudo.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/style-first-letter-pseudo-ref.html (==)
@@ -218,7 +231,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/style-first-letter-pseudo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0111] [WPT reftest] css/css-paint-api/two-custom-property-animation.https.html
+- [0112] [WPT reftest] css/css-paint-api/two-custom-property-animation.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/two-custom-property-animation-ref.html (==)
@@ -231,7 +244,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/two-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0112] [WPT reftest] css/css-paint-api/two-element-custom-property-animation.https.html
+- [0113] [WPT reftest] css/css-paint-api/two-element-custom-property-animation.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/two-element-custom-property-animation-ref.html (==)
@@ -244,7 +257,7 @@
   stable page 1: diffRatio=0.05963285245401114, diffPixels=50000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-paint-api/two-element-custom-property-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0113] [WPT reftest] css/css-paint-api/two-element-one-custom-property-animation.https.html
+- [0114] [WPT reftest] css/css-paint-api/two-element-one-custom-property-animation.https.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-paint-api/two-element-one-custom-property-animation-ref.html (==)

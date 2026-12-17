@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":114,"known-fail":117,"unchanged":20}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":114,"known-fail":116,"changed-fail":1,"unchanged":20}
 
 ## Differences
 
@@ -991,11 +991,11 @@
 
 - [0131] [WPT print-reftest] css/css-page/page-margin-004-print.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-page/page-margin-004-print-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-margin-004-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6164444444444445, diffPixels=55480
+  canary page 1: diffRatio=0.6186666666666667, diffPixels=55680
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/page-margin-004-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/page-margin-004-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

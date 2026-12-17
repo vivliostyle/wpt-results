@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 337
-- Entries with differences: 249 (improvement: 1, pending: 248, triaged: 0)
+- Compared entries: 338
+- Entries with differences: 250 (improvement: 2, pending: 248, triaged: 0)
 - Entries with errors: 2 (pending: 2, triaged: 0)
 - Timeout entries: 2
 - Page count changed: 0
-- Screenshot mismatches: 12
-- Outcome summary: {"pass":85,"known-fail":237,"regression":4,"changed-fail":7,"error":2,"improvement":1,"unchanged":1}
+- Screenshot mismatches: 14
+- Outcome summary: {"pass":85,"known-fail":236,"changed-fail":9,"error":2,"regression":3,"improvement":2,"unchanged":1}
 
 ## Differences
 
@@ -64,7 +64,7 @@
 
 - [0010] [WPT reftest] css/css-view-transitions/auto-name-from-id.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/auto-name-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/auto-name-from-id.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -72,7 +72,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/auto-name-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/auto-name-from-id.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6401992214334784, diffPixels=536784
+  stable page 1: diffRatio=0.6403184871383863, diffPixels=536884
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/auto-name-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0011] [WPT reftest] css/css-view-transitions/auto-name.html
@@ -150,7 +150,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/capture-with-visibility-hidden-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/capture-with-visibility-hidden-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6283919166475842, diffPixels=526884
+  stable page 1: diffRatio=0.6279303583695901, diffPixels=526497
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/capture-with-visibility-hidden-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0023] [WPT reftest] css/css-view-transitions/capture-with-visibility-mixed-descendants.html
@@ -261,7 +261,7 @@
 
 - [0032] [WPT reftest] css/css-view-transitions/content-with-inline-child.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/content-with-inline-child-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/content-with-inline-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -584,15 +584,6 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/hit-test-unrelated-element-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0063] [WPT reftest] css/css-view-transitions/html-becomes-fixed.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/css-view-transitions/html-becomes-fixed-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/html-becomes-fixed.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00003458705442332646, diffPixels=29
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/html-becomes-fixed-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0064] [WPT reftest] css/css-view-transitions/iframe-and-main-frame-transition-new-main-new-iframe.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -647,7 +638,7 @@
 
 - [0068] [WPT reftest] css/css-view-transitions/iframe-and-main-frame-transition-old-main.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/iframe-and-main-frame-transition-old-main-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/iframe-and-main-frame-transition-old-main.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -781,7 +772,7 @@
   reference: css/css-view-transitions/inline-with-offset-from-containing-block-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/inline-with-offset-from-containing-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6432333409663384, diffPixels=539328
+  canary page 1: diffRatio=0.6431295798030685, diffPixels=539241
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/inline-with-offset-from-containing-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/inline-with-offset-from-containing-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -790,11 +781,11 @@
 
 - [0082] [WPT reftest] css/css-view-transitions/japanese-tag.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/japanese-tag-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/japanese-tag.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.638825280512938, diffPixels=535632
+  canary page 1: diffRatio=0.6374024406533852, diffPixels=534439
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/japanese-tag-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/japanese-tag.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1097,7 +1088,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/multiline-span-with-overflowing-text-and-box-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/multiline-span-with-overflowing-text-and-box-decorations.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6207768013892069, diffPixels=520499
+  stable page 1: diffRatio=0.6209437733760782, diffPixels=520639
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/multiline-span-with-overflowing-text-and-box-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0108] [WPT reftest] css/css-view-transitions/names-are-tree-scoped.html
@@ -1132,7 +1123,7 @@
   reference: css/css-view-transitions/navigation/root-element-transition-iframe-with-startVT-on-main-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/navigation/root-element-transition-iframe-with-startVT-on-main.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6127442561636516, diffPixels=513764
+  canary page 1: diffRatio=0.6127657239905351, diffPixels=513782
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/navigation/root-element-transition-iframe-with-startVT-on-main-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/navigation/root-element-transition-iframe-with-startVT-on-main.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1232,7 +1223,7 @@
 
 - [0142] [WPT reftest] css/css-view-transitions/nested/rounded-border-clipper.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/nested/rounded-border-clipper-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/nested/rounded-border-clipper.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1240,7 +1231,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/nested/rounded-border-clipper-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/nested/rounded-border-clipper.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011637947484924815, diffPixels=9758
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/nested/rounded-border-clipper-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0143] [WPT reftest] css/css-view-transitions/nested-elements-in-overflow.html
@@ -1258,7 +1249,7 @@
 
 - [0145] [WPT reftest] css/css-view-transitions/new-content-ancestor-clipped-2.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/new-content-ancestor-clipped-2-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1266,7 +1257,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.5924929394702695, diffPixels=496784
+  stable page 1: diffRatio=0.6133644378291734, diffPixels=514284
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0146] [WPT reftest] css/css-view-transitions/new-content-ancestor-clipped.html
@@ -1275,11 +1266,11 @@
   reference: css/css-view-transitions/new-content-ancestor-clipped-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.5716214411113656, diffPixels=479284
+  canary page 1: diffRatio=0.5507499427524617, diffPixels=461784
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.5716214411113656, diffPixels=479284
+  stable page 1: diffRatio=0.5507499427524617, diffPixels=461784
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-ancestor-clipped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0147] [WPT reftest] css/css-view-transitions/new-content-captures-clip-path.html
@@ -1318,7 +1309,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-captures-positioned-spans-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-captures-positioned-spans.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6414801351041906, diffPixels=537858
+  stable page 1: diffRatio=0.6414789424471414, diffPixels=537857
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-captures-positioned-spans-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0151] [WPT reftest] css/css-view-transitions/new-content-captures-root.html
@@ -1375,15 +1366,15 @@
 
 - [0155] [WPT reftest] css/css-view-transitions/new-content-container-writing-modes.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/new-content-container-writing-modes-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-container-writing-modes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6391818849706129, diffPixels=535931
+  canary page 1: diffRatio=0.6393178478742081, diffPixels=536045
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-container-writing-modes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-container-writing-modes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6389648213876803, diffPixels=535749
+  stable page 1: diffRatio=0.6393178478742081, diffPixels=536045
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-container-writing-modes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0156] [WPT reftest] css/css-view-transitions/new-content-element-writing-modes.html
@@ -1401,7 +1392,7 @@
 
 - [0157] [WPT reftest] css/css-view-transitions/new-content-escapes-clip-with-abspos-child.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/content-escapes-clip-with-abspos-child-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-escapes-clip-with-abspos-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1409,7 +1400,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/content-escapes-clip-with-abspos-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-escapes-clip-with-abspos-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6283919166475842, diffPixels=526884
+  stable page 1: diffRatio=0.6286471452560873, diffPixels=527098
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/content-escapes-clip-with-abspos-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0158] [WPT reftest] css/css-view-transitions/new-content-flat-transform-ancestor.html
@@ -1483,7 +1474,7 @@
   reference: css/css-view-transitions/new-content-is-empty-div-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-is-empty-div.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.6401992214334784, diffPixels=536784
+  canary page 1: diffRatio=0.6400501393023433, diffPixels=536659
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-is-empty-div-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-is-empty-div.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1492,15 +1483,15 @@
 
 - [0164] [WPT reftest] css/css-view-transitions/new-content-is-inline.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/new-content-is-inline-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-is-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.9347568887871155, diffPixels=783760
+  canary page 1: diffRatio=0.9347664300435081, diffPixels=783768
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-is-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-is-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.9347807419280971, diffPixels=783780
+  stable page 1: diffRatio=0.9347819345851461, diffPixels=783781
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-is-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0165] [WPT reftest] css/css-view-transitions/new-content-object-fit-fill.html
@@ -1552,7 +1543,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-content-object-view-box-clip-path-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-object-view-box-clip-path.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6264681608274177, diffPixels=525271
+  stable page 1: diffRatio=0.6268414624837798, diffPixels=525584
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-content-object-view-box-clip-path-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0169] [WPT reftest] css/css-view-transitions/new-content-object-view-box-overflow-clipped.html
@@ -1700,11 +1691,11 @@
 
 - [0181] [WPT reftest] css/css-view-transitions/new-root-vertical-writing-mode.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/new-root-vertical-writing-mode-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-root-vertical-writing-mode.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011264645828562705, diffPixels=9445
+  canary page 1: diffRatio=0.01402564689718342, diffPixels=11760
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/new-root-vertical-writing-mode-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/new-root-vertical-writing-mode.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1825,7 +1816,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/old-content-captures-opacity-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/old-content-captures-opacity.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.6271801770857186, diffPixels=525868
+  stable page 1: diffRatio=0.627335222502099, diffPixels=525998
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/old-content-captures-opacity-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0193] [WPT reftest] css/css-view-transitions/old-content-captures-root.html
@@ -1938,11 +1929,11 @@
   reference: css/css-view-transitions/old-content-is-inline-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/old-content-is-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.9343764311884589, diffPixels=783441
+  canary page 1: diffRatio=0.9343752385314098, diffPixels=783440
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/old-content-is-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/old-content-is-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.9343656972750172, diffPixels=783432
+  stable page 1: diffRatio=0.9343513853904282, diffPixels=783420
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/old-content-is-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0202] [WPT reftest] css/css-view-transitions/old-content-object-fit-fill.html
@@ -1955,7 +1946,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/content-object-fit-fill-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/old-content-object-fit-fill.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.637844916418594, diffPixels=534810
+  stable page 1: diffRatio=0.6383148232959316, diffPixels=535204
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/content-object-fit-fill-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0203] [WPT reftest] css/css-view-transitions/old-content-object-fit-none.html
@@ -2099,11 +2090,11 @@
 
 - [0214] [WPT reftest] css/css-view-transitions/paint-holding-in-iframe-named-element.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/paint-holding-in-iframe-named-element-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-named-element.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.05319250438897794, diffPixels=44600
+  canary page 1: diffRatio=0.005486222425769025, diffPixels=4600
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-named-element-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-named-element.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -2112,7 +2103,7 @@
 
 - [0215] [WPT reftest] css/css-view-transitions/paint-holding-in-iframe-no-captured-elements.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/paint-holding-in-iframe-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-no-captured-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -2120,13 +2111,17 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-no-captured-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.05848909434394321, diffPixels=49041
+  stable page 1: diffRatio=0.005486222425769025, diffPixels=4600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0216] [WPT reftest] css/css-view-transitions/paint-holding-in-iframe-overlap.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/paint-holding-in-iframe-overlap-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-overlap.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.04770628196320892, diffPixels=40000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-overlap-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/paint-holding-in-iframe-overlap.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
@@ -2570,7 +2565,16 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/ancestor-display-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0259] [WPT reftest] css/css-view-transitions/scoped/clip-on-target-in-callback-2.html
+- [0257] [WPT reftest] css/css-view-transitions/scoped/auto-nesting.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-view-transitions/scoped/auto-nesting-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/auto-nesting.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0017889855736203343, diffPixels=1500
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/auto-nesting-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0260] [WPT reftest] css/css-view-transitions/scoped/clip-on-target-in-callback-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/clip-on-target-in-callback-2-ref.html (==)
@@ -2583,7 +2587,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/clip-on-target-in-callback-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0262] [WPT reftest] css/css-view-transitions/scoped/display-change-during-transition.html
+- [0263] [WPT reftest] css/css-view-transitions/scoped/display-change-during-transition.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/display-change-during-transition-ref.html (==)
@@ -2596,7 +2600,7 @@
   stable page 1: diffRatio=0.03733016563621098, diffPixels=31300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/display-change-during-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0263] [WPT reftest] css/css-view-transitions/scoped/display-change.html
+- [0264] [WPT reftest] css/css-view-transitions/scoped/display-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/content-ref.html (==)
@@ -2609,7 +2613,7 @@
   stable page 1: diffRatio=0.01610087016258301, diffPixels=13500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/content-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0265] [WPT reftest] css/css-view-transitions/scoped/from-scale-zero.html
+- [0266] [WPT reftest] css/css-view-transitions/scoped/from-scale-zero.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/from-scale-zero-ref.html (==)
@@ -2622,20 +2626,20 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/from-scale-zero-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0268] [WPT reftest] css/css-view-transitions/scoped/mask-image-capture.html
+- [0269] [WPT reftest] css/css-view-transitions/scoped/mask-image-capture.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/mask-image-capture-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/mask-image-capture.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00572475383558507, diffPixels=4800
+  canary page 1: diffRatio=0.0056531944126402564, diffPixels=4740
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/mask-image-capture-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/mask-image-capture.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00572475383558507, diffPixels=4800
+  stable page 1: diffRatio=0.0056531944126402564, diffPixels=4740
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/mask-image-capture-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0269] [WPT reftest] css/css-view-transitions/scoped/mask-image-overlay.html
+- [0270] [WPT reftest] css/css-view-transitions/scoped/mask-image-overlay.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/mask-image-overlay-ref.html (==)
@@ -2648,7 +2652,7 @@
   stable page 1: diffRatio=0.01144950767117014, diffPixels=9600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/mask-image-overlay-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0271] [WPT reftest] css/css-view-transitions/scoped/new-content.html
+- [0272] [WPT reftest] css/css-view-transitions/scoped/new-content.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/content-ref.html (==)
@@ -2661,7 +2665,7 @@
   stable page 1: diffRatio=0.01610087016258301, diffPixels=13500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/content-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0272] [WPT reftest] css/css-view-transitions/scoped/old-content.html
+- [0273] [WPT reftest] css/css-view-transitions/scoped/old-content.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/content-ref.html (==)
@@ -2674,7 +2678,7 @@
   stable page 1: diffRatio=0.01610087016258301, diffPixels=13500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/content-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0274] [WPT reftest] css/css-view-transitions/scoped/paint-order.html
+- [0275] [WPT reftest] css/css-view-transitions/scoped/paint-order.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/paint-order-ref.html (==)
@@ -2687,7 +2691,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/paint-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0278] [WPT reftest] css/css-view-transitions/scoped/scope-background-stable-under-ancestor-clip.html
+- [0279] [WPT reftest] css/css-view-transitions/scoped/scope-background-stable-under-ancestor-clip.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-background-stable-under-ancestor-clip-ref.html (==)
@@ -2700,7 +2704,7 @@
   stable page 1: diffRatio=0.014311884588962674, diffPixels=12000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-background-stable-under-ancestor-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0279] [WPT reftest] css/css-view-transitions/scoped/scope-containment-pseudo-border.html
+- [0280] [WPT reftest] css/css-view-transitions/scoped/scope-containment-pseudo-border.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-containment-pseudo-border-ref.html (==)
@@ -2713,7 +2717,7 @@
   stable page 1: diffRatio=0.012408403938630639, diffPixels=10404
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-containment-pseudo-border-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0280] [WPT reftest] css/css-view-transitions/scoped/scope-during-transition-2.html
+- [0281] [WPT reftest] css/css-view-transitions/scoped/scope-during-transition-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-during-transition-2-ref.html (==)
@@ -2726,7 +2730,7 @@
   stable page 1: diffRatio=0.09803640943439432, diffPixels=82200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-during-transition-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0281] [WPT reftest] css/css-view-transitions/scoped/scope-mathml-root.html
+- [0282] [WPT reftest] css/css-view-transitions/scoped/scope-mathml-root.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-green-box-ref.html (==)
@@ -2739,20 +2743,20 @@
   stable page 1: diffRatio=0.011412535302648652, diffPixels=9569
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-green-box-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0282] [WPT reftest] css/css-view-transitions/scoped/scope-replaced-elements.html
+- [0283] [WPT reftest] css/css-view-transitions/scoped/scope-replaced-elements.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-replaced-elements-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/scope-replaced-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.06869704602702084, diffPixels=57600
+  canary page 1: diffRatio=0.0683738359667201, diffPixels=57329
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/scope-replaced-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-replaced-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.06869704602702084, diffPixels=57600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-replaced-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0283] [WPT reftest] css/css-view-transitions/scoped/scope-svg-root.html
+- [0284] [WPT reftest] css/css-view-transitions/scoped/scope-svg-root.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scope-green-box-ref.html (==)
@@ -2765,20 +2769,20 @@
   stable page 1: diffRatio=0.01144950767117014, diffPixels=9600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scope-green-box-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0286] [WPT reftest] css/css-view-transitions/scoped/scroller-with-child.html
+- [0287] [WPT reftest] css/css-view-transitions/scoped/scroller-with-child.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/scroller-with-child-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/scroller-with-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.02552166819326769, diffPixels=21399
+  canary page 1: diffRatio=0.00042339325242347914, diffPixels=355
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/scoped/scroller-with-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scroller-with-child.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00042339325242347914, diffPixels=355
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/scroller-with-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0288] [WPT reftest] css/css-view-transitions/scoped/shadow-roots-cross-tree-morph.tentative.html
+- [0289] [WPT reftest] css/css-view-transitions/scoped/shadow-roots-cross-tree-morph.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/shadow-roots-cross-tree-morph-ref.html (==)
@@ -2791,7 +2795,16 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/shadow-roots-cross-tree-morph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0291] [WPT reftest] css/css-view-transitions/scoped/to-scale-zero.html
+- [0290] [WPT reftest] css/css-view-transitions/scoped/shadow-roots-nested-groups.tentative.html
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
+  reference: css/css-view-transitions/scoped/shadow-roots-nested-groups-ref.html (==)
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/shadow-roots-nested-groups.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/shadow-roots-nested-groups-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0292] [WPT reftest] css/css-view-transitions/scoped/to-scale-zero.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/empty-ref.html (==)
@@ -2804,7 +2817,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/empty-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0292] [WPT reftest] css/css-view-transitions/scoped/transform-clip.html
+- [0293] [WPT reftest] css/css-view-transitions/scoped/transform-clip.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/scoped/transform-clip-ref.html (==)
@@ -2817,7 +2830,7 @@
   stable page 1: diffRatio=0.006309155789634379, diffPixels=5290
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/scoped/transform-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0296] [WPT reftest] css/css-view-transitions/set-current-time-transform.html
+- [0297] [WPT reftest] css/css-view-transitions/set-current-time-transform.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/set-current-time-transform-ref.html (==)
@@ -2830,7 +2843,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/set-current-time-transform-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0297] [WPT reftest] css/css-view-transitions/set-current-time.html
+- [0298] [WPT reftest] css/css-view-transitions/set-current-time.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/set-current-time-ref.html (==)
@@ -2843,7 +2856,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/set-current-time-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0298] [WPT reftest] css/css-view-transitions/set-universal-specificity.html
+- [0299] [WPT reftest] css/css-view-transitions/set-universal-specificity.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/set-universal-specificity-ref.html (==)
@@ -2856,7 +2869,7 @@
   stable page 1: diffRatio=0.6306818181818182, diffPixels=528804
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/set-universal-specificity-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0299] [WPT reftest] css/css-view-transitions/shadow-part-with-class-inside-shadow-important.html
+- [0300] [WPT reftest] css/css-view-transitions/shadow-part-with-class-inside-shadow-important.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/names-are-tree-scoped-ref.html (==)
@@ -2869,7 +2882,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/names-are-tree-scoped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0300] [WPT reftest] css/css-view-transitions/shadow-part-with-class-inside-shadow.html
+- [0301] [WPT reftest] css/css-view-transitions/shadow-part-with-class-inside-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/names-are-tree-scoped-ref.html (==)
@@ -2882,7 +2895,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/names-are-tree-scoped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0301] [WPT reftest] css/css-view-transitions/shadow-part-with-class.html
+- [0302] [WPT reftest] css/css-view-transitions/shadow-part-with-class.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/names-are-tree-scoped-ref.html (==)
@@ -2895,7 +2908,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/names-are-tree-scoped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0302] [WPT reftest] css/css-view-transitions/shadow-part-with-name-nested.html
+- [0303] [WPT reftest] css/css-view-transitions/shadow-part-with-name-nested.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/names-are-tree-scoped-ref.html (==)
@@ -2908,7 +2921,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/names-are-tree-scoped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0304] [WPT reftest] css/css-view-transitions/shadow-part-with-name.html
+- [0305] [WPT reftest] css/css-view-transitions/shadow-part-with-name.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/names-are-tree-scoped-ref.html (==)
@@ -2921,7 +2934,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/names-are-tree-scoped-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0305] [WPT reftest] css/css-view-transitions/sibling-frames-transition.html
+- [0306] [WPT reftest] css/css-view-transitions/sibling-frames-transition.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/sibling-frames-transition-ref.html (==)
@@ -2934,7 +2947,7 @@
   stable page 1: diffRatio=0.42515361422792153, diffPixels=356476
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/sibling-frames-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0306] [WPT reftest] css/css-view-transitions/small-scale.html
+- [0307] [WPT reftest] css/css-view-transitions/small-scale.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/small-scale-ref.html (==)
@@ -2947,7 +2960,7 @@
   stable page 1: diffRatio=0.6281533852377681, diffPixels=526684
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/small-scale-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0307] [WPT reftest] css/css-view-transitions/snapshot-containing-block-absolute.html
+- [0308] [WPT reftest] css/css-view-transitions/snapshot-containing-block-absolute.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/snapshot-containing-block-absolute-ref.html (==)
@@ -2960,7 +2973,7 @@
   stable page 1: diffRatio=0.2636654644683612, diffPixels=221074
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/snapshot-containing-block-absolute-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0308] [WPT reftest] css/css-view-transitions/snapshot-containing-block-includes-scrollbar-gutter.html
+- [0309] [WPT reftest] css/css-view-transitions/snapshot-containing-block-includes-scrollbar-gutter.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/snapshot-containing-block-includes-scrollbar-gutter-ref.html (==)
@@ -2973,7 +2986,7 @@
   stable page 1: diffRatio=0.9862904072208228, diffPixels=826969
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/snapshot-containing-block-includes-scrollbar-gutter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0310] [WPT reftest] css/css-view-transitions/snapshot-containing-block-static.html
+- [0311] [WPT reftest] css/css-view-transitions/snapshot-containing-block-static.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/snapshot-containing-block-static-ref.html (==)
@@ -2986,7 +2999,7 @@
   stable page 1: diffRatio=0.03001917792534921, diffPixels=25170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/snapshot-containing-block-static-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0311] [WPT reftest] css/css-view-transitions/span-with-overflowing-text-and-box-decorations.html
+- [0312] [WPT reftest] css/css-view-transitions/span-with-overflowing-text-and-box-decorations.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/span-with-overflowing-text-and-box-decorations-ref.html (==)
@@ -2999,7 +3012,7 @@
   stable page 1: diffRatio=0.6224906495687352, diffPixels=521936
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/span-with-overflowing-text-and-box-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0312] [WPT reftest] css/css-view-transitions/span-with-overflowing-text-hidden.html
+- [0313] [WPT reftest] css/css-view-transitions/span-with-overflowing-text-hidden.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/span-with-overflowing-text-hidden-ref.html (==)
@@ -3012,7 +3025,7 @@
   stable page 1: diffRatio=0.627305406075872, diffPixels=525973
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/span-with-overflowing-text-hidden-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0313] [WPT reftest] css/css-view-transitions/span-with-overflowing-text.html
+- [0314] [WPT reftest] css/css-view-transitions/span-with-overflowing-text.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/span-with-overflowing-text-ref.html (==)
@@ -3025,7 +3038,7 @@
   stable page 1: diffRatio=0.6264777020838104, diffPixels=525279
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/span-with-overflowing-text-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0314] [WPT reftest] css/css-view-transitions/table-caption.html
+- [0315] [WPT reftest] css/css-view-transitions/table-caption.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/table-caption-ref.html (==)
@@ -3038,7 +3051,7 @@
   stable page 1: diffRatio=0.639421609037478, diffPixels=536132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/table-caption-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0315] [WPT reftest] css/css-view-transitions/transform-origin-view-transition-group.html
+- [0316] [WPT reftest] css/css-view-transitions/transform-origin-view-transition-group.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/transform-origin-view-transition-group-ref.html (==)
@@ -3051,16 +3064,16 @@
   stable page 1: diffRatio=0.035099896954430956, diffPixels=29430
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/transform-origin-view-transition-group-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0322] [WPT reftest] css/css-view-transitions/view-transition-name-removed-mid-transition.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+- [0323] [WPT reftest] css/css-view-transitions/view-transition-name-removed-mid-transition.html
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-view-transitions/view-transition-name-removed-mid-transition-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/view-transition-name-removed-mid-transition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/view-transition-name-removed-mid-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-name-removed-mid-transition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-name-removed-mid-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0323] [WPT reftest] css/css-view-transitions/view-transition-name-stacking-context-dynamic.html
+- [0324] [WPT reftest] css/css-view-transitions/view-transition-name-stacking-context-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -3073,7 +3086,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0324] [WPT reftest] css/css-view-transitions/view-transition-types-match-early-mutation.html
+- [0325] [WPT reftest] css/css-view-transitions/view-transition-types-match-early-mutation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-one-green-square-ref.html (==)
@@ -3086,7 +3099,7 @@
   stable page 1: diffRatio=0.6403184871383863, diffPixels=536884
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-one-green-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0325] [WPT reftest] css/css-view-transitions/view-transition-types-match-early.html
+- [0326] [WPT reftest] css/css-view-transitions/view-transition-types-match-early.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-one-green-square-ref.html (==)
@@ -3099,7 +3112,7 @@
   stable page 1: diffRatio=0.6403184871383863, diffPixels=536884
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-one-green-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0326] [WPT reftest] css/css-view-transitions/view-transition-types-match-late-mutation.html
+- [0327] [WPT reftest] css/css-view-transitions/view-transition-types-match-late-mutation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-one-green-square-ref.html (==)
@@ -3112,7 +3125,7 @@
   stable page 1: diffRatio=0.6283919166475842, diffPixels=526884
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-one-green-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0327] [WPT reftest] css/css-view-transitions/view-transition-types-matches-case-sensitive.html
+- [0328] [WPT reftest] css/css-view-transitions/view-transition-types-matches-case-sensitive.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-matches-case-sensitive-ref.html (==)
@@ -3125,7 +3138,7 @@
   stable page 1: diffRatio=0.6404377528432944, diffPixels=536984
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-matches-case-sensitive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0328] [WPT reftest] css/css-view-transitions/view-transition-types-matches.html
+- [0329] [WPT reftest] css/css-view-transitions/view-transition-types-matches.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-matches-ref.html (==)
@@ -3138,7 +3151,7 @@
   stable page 1: diffRatio=0.5451444546217846, diffPixels=457084
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-matches-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0330] [WPT reftest] css/css-view-transitions/view-transition-types-reserved-mutation.html
+- [0331] [WPT reftest] css/css-view-transitions/view-transition-types-reserved-mutation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-reserved-ref.html (==)
@@ -3151,7 +3164,7 @@
   stable page 1: diffRatio=0.616703877566598, diffPixels=517084
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-reserved-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0331] [WPT reftest] css/css-view-transitions/view-transition-types-reserved.html
+- [0332] [WPT reftest] css/css-view-transitions/view-transition-types-reserved.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-reserved-ref.html (==)
@@ -3164,7 +3177,7 @@
   stable page 1: diffRatio=0.616703877566598, diffPixels=517084
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-reserved-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0332] [WPT reftest] css/css-view-transitions/view-transition-types-stay.html
+- [0333] [WPT reftest] css/css-view-transitions/view-transition-types-stay.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-types-one-green-square-ref.html (==)
@@ -3177,20 +3190,20 @@
   stable page 1: diffRatio=0.6403184871383863, diffPixels=536884
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-types-one-green-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0333] [WPT reftest] css/css-view-transitions/view-transition-waituntil-animation-manipulation.html
+- [0334] [WPT reftest] css/css-view-transitions/view-transition-waituntil-animation-manipulation.html
   triage: pending
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/view-transition-waituntil-animation-manipulation-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/view-transition-waituntil-animation-manipulation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.9862486642241051, diffPixels=826934
+  canary page 1: diffRatio=0.9862951778490192, diffPixels=826973
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-view-transitions/view-transition-waituntil-animation-manipulation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-waituntil-animation-manipulation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.9862808659644302, diffPixels=826961
+  stable page 1: diffRatio=0.9862784806503321, diffPixels=826959
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/view-transition-waituntil-animation-manipulation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0334] [WPT reftest] css/css-view-transitions/web-animations-api-parse-pseudo-argument.html
+- [0335] [WPT reftest] css/css-view-transitions/web-animations-api-parse-pseudo-argument.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/web-animations-api-ref.html?first-pseudo=::view-transition-group(      first ) (==)
@@ -3203,7 +3216,7 @@
   stable page 1: diffRatio=0.02981642622700557, diffPixels=25000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/web-animations-api-ref.html?first-pseudo=::view-transition-group(%20%20%20%20%20%20first%20)&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0335] [WPT reftest] css/css-view-transitions/web-animations-api.html
+- [0336] [WPT reftest] css/css-view-transitions/web-animations-api.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/web-animations-api-ref.html (==)
@@ -3216,7 +3229,7 @@
   stable page 1: diffRatio=0.02981642622700557, diffPixels=25000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-view-transitions/web-animations-api-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0336] [WPT reftest] css/css-view-transitions/writing-mode-container-resize.html
+- [0337] [WPT reftest] css/css-view-transitions/writing-mode-container-resize.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-view-transitions/writing-mode-container-resize-ref.html (==)

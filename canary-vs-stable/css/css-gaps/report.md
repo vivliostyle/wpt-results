@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 578
-- Entries with differences: 236 (pending: 236, triaged: 0)
+- Compared entries: 583
+- Entries with differences: 240 (pending: 240, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":342,"known-fail":236}
+- Outcome summary: {"pass":343,"known-fail":240}
 
 ## Differences
 
@@ -48,19 +48,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/flex/flex-gap-decorations-023.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.002504579803068468, diffPixels=2100
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/agnostic/gap-decorations-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0071] [WPT reftest] css/css-gaps/flex/flex-gap-decorations-070.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-gaps/flex/flex-gap-decorations-070-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/flex/flex-gap-decorations-070.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.002385314098160446, diffPixels=2000
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/flex/flex-gap-decorations-070-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/flex/flex-gap-decorations-070.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/flex/flex-gap-decorations-070-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0083] [WPT reftest] css/css-gaps/flex/flex-gap-decorations-overlap-join-wrap-reverse.html
   triage: pending
@@ -1869,7 +1856,72 @@
   stable page 1: diffRatio=0.03244027173498206, diffPixels=27200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0433] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-001.html
+- [0433] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0353026486527746, diffPixels=29600
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0353026486527746, diffPixels=29600
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0434] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.05486222425769025, diffPixels=46000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.05486222425769025, diffPixels=46000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0435] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0615411037325395, diffPixels=51600
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0615411037325395, diffPixels=51600
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0436] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.026119189374856883, diffPixels=21900
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.026119189374856883, diffPixels=21900
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0437] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.04245859094725594, diffPixels=35600
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.04245859094725594, diffPixels=35600
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0438] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-001-ref.html (==)
@@ -1882,7 +1934,7 @@
   stable page 1: diffRatio=0.02900541943363102, diffPixels=24320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0434] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-002.html
+- [0439] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-002-ref.html (==)
@@ -1895,7 +1947,7 @@
   stable page 1: diffRatio=0.02060911380810625, diffPixels=17280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0435] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-003.html
+- [0440] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-003-ref.html (==)
@@ -1908,7 +1960,7 @@
   stable page 1: diffRatio=0.02824211892221968, diffPixels=23680
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0436] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-004.html
+- [0441] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-004-ref.html (==)
@@ -1921,7 +1973,7 @@
   stable page 1: diffRatio=0.02805129379436684, diffPixels=23520
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0437] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-005.html
+- [0442] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-005-ref.html (==)
@@ -1934,7 +1986,7 @@
   stable page 1: diffRatio=0.03124761468590184, diffPixels=26200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0438] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-006.html
+- [0443] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-006-ref.html (==)
@@ -1947,7 +1999,7 @@
   stable page 1: diffRatio=0.026906343027249827, diffPixels=22560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0439] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-007.html
+- [0444] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-007-ref.html (==)
@@ -1960,7 +2012,7 @@
   stable page 1: diffRatio=0.02079993893595909, diffPixels=17440
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0440] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-008.html
+- [0445] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-008-ref.html (==)
@@ -1973,7 +2025,7 @@
   stable page 1: diffRatio=0.02847110907564308, diffPixels=23872
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0441] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-009.html
+- [0446] [WPT reftest] css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-009-ref.html (==)
@@ -1986,7 +2038,7 @@
   stable page 1: diffRatio=0.041180062590641935, diffPixels=34528
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0442] [WPT reftest] css/css-gaps/grid-lanes/gap-decorations-rule-visibility-items-normal-001.html
+- [0447] [WPT reftest] css/css-gaps/grid-lanes/gap-decorations-rule-visibility-items-normal-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/gap-decorations-rule-visibility-items-normal-001-ref.html (==)
@@ -1999,7 +2051,7 @@
   stable page 1: diffRatio=0.002690634302724983, diffPixels=2256
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/gap-decorations-rule-visibility-items-normal-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0443] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-001.html
+- [0448] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-001-ref.html (==)
@@ -2012,7 +2064,7 @@
   stable page 1: diffRatio=0.002542744828639035, diffPixels=2132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0444] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-002.html
+- [0449] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-002-ref.html (==)
@@ -2025,7 +2077,7 @@
   stable page 1: diffRatio=0.003697236852148691, diffPixels=3100
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0445] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-003.html
+- [0450] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-003-ref.html (==)
@@ -2038,7 +2090,7 @@
   stable page 1: diffRatio=0.004409253110449584, diffPixels=3697
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0446] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-004.html
+- [0451] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-004-ref.html (==)
@@ -2051,7 +2103,7 @@
   stable page 1: diffRatio=0.0027097168155102666, diffPixels=2272
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0447] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-005.html
+- [0452] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-005-ref.html (==)
@@ -2064,7 +2116,7 @@
   stable page 1: diffRatio=0.0023411857873444773, diffPixels=1963
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0448] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-006.html
+- [0453] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-006-ref.html (==)
@@ -2077,7 +2129,7 @@
   stable page 1: diffRatio=0.004071731165559881, diffPixels=3414
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0449] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-007.html
+- [0454] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-007-ref.html (==)
@@ -2090,7 +2142,7 @@
   stable page 1: diffRatio=0.003114027555148462, diffPixels=2611
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0450] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-008.html
+- [0455] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-008-ref.html (==)
@@ -2103,7 +2155,7 @@
   stable page 1: diffRatio=0.001364399664147775, diffPixels=1144
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0451] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-009.html
+- [0456] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-009-ref.html (==)
@@ -2116,7 +2168,7 @@
   stable page 1: diffRatio=0.0026715517899396995, diffPixels=2240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0452] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-010.html
+- [0457] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-010-ref.html (==)
@@ -2129,7 +2181,7 @@
   stable page 1: diffRatio=0.0038928326081978477, diffPixels=3264
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0453] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-011.html
+- [0458] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-011-ref.html (==)
@@ -2142,7 +2194,7 @@
   stable page 1: diffRatio=0.0024258644378291733, diffPixels=2034
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0454] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-012.html
+- [0459] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-012-ref.html (==)
@@ -2155,7 +2207,7 @@
   stable page 1: diffRatio=0.003091367071215938, diffPixels=2592
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0455] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-013.html
+- [0460] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-013-ref.html (==)
@@ -2168,7 +2220,7 @@
   stable page 1: diffRatio=0.0017174261506755209, diffPixels=1440
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0456] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-014.html
+- [0461] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-014-ref.html (==)
@@ -2181,7 +2233,7 @@
   stable page 1: diffRatio=0.0018128387146019388, diffPixels=1520
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0457] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-015.tentative.html
+- [0462] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-015.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-015-ref.html (==)
@@ -2194,7 +2246,7 @@
   stable page 1: diffRatio=0.004157602473093657, diffPixels=3486
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-015-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0458] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-016.tentative.html
+- [0463] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-016.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-016-ref.html (==)
@@ -2207,7 +2259,7 @@
   stable page 1: diffRatio=0.004100354934737806, diffPixels=3438
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-016-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0459] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-017.html
+- [0464] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-017-ref.html (==)
@@ -2220,7 +2272,7 @@
   stable page 1: diffRatio=0.0017973341729638959, diffPixels=1507
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-017-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0460] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-018.html
+- [0465] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-018-ref.html (==)
@@ -2233,7 +2285,7 @@
   stable page 1: diffRatio=0.0018128387146019388, diffPixels=1520
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0461] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-019.html
+- [0466] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-019-ref.html (==)
@@ -2246,7 +2298,7 @@
   stable page 1: diffRatio=0.000572475383558507, diffPixels=480
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-019-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0462] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-020.tentative.html
+- [0467] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-020.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-020-ref.html (==)
@@ -2259,7 +2311,7 @@
   stable page 1: diffRatio=0.0017174261506755209, diffPixels=1440
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-020-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0463] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-021.html
+- [0468] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-021-ref.html (==)
@@ -2272,7 +2324,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-021-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0464] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-022.html
+- [0469] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-022-ref.html (==)
@@ -2285,7 +2337,7 @@
   stable page 1: diffRatio=0.0019082512785283565, diffPixels=1600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-022-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0465] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-023.html
+- [0470] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-023-ref.html (==)
@@ -2298,7 +2350,7 @@
   stable page 1: diffRatio=0.009064193573009693, diffPixels=7600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-023-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0466] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-024.html
+- [0471] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-024.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-024-ref.html (==)
@@ -2311,7 +2363,7 @@
   stable page 1: diffRatio=0.00925501870086253, diffPixels=7760
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-024-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0467] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-aligned-spanners.html
+- [0472] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-aligned-spanners.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-aligned-spanners-ref.html (==)
@@ -2324,7 +2376,7 @@
   stable page 1: diffRatio=0.12880696130066407, diffPixels=108000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-aligned-spanners-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0468] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-leading.html
+- [0473] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-leading.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-leading-ref.html (==)
@@ -2337,7 +2389,7 @@
   stable page 1: diffRatio=0.002242195252270819, diffPixels=1880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-leading-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0469] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-list.html
+- [0474] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-list.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-list-ref.html (==)
@@ -2350,7 +2402,7 @@
   stable page 1: diffRatio=0.002814670635829326, diffPixels=2360
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-list-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0470] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-middle.html
+- [0475] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-middle.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-middle-ref.html (==)
@@ -2363,7 +2415,7 @@
   stable page 1: diffRatio=0.0015743073047858943, diffPixels=1320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-middle-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0471] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-visibility-items.html
+- [0476] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-visibility-items.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-visibility-items-ref.html (==)
@@ -2376,7 +2428,7 @@
   stable page 1: diffRatio=0.009541256392641783, diffPixels=8000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-visibility-items-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0472] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-break-normal.html
+- [0477] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-break-normal.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-break-normal-ref.html (==)
@@ -2389,7 +2441,7 @@
   stable page 1: diffRatio=0.00219448897030761, diffPixels=1840
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-break-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0473] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-cap-vs-junction.html
+- [0478] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-cap-vs-junction.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-cap-vs-junction-ref.html (==)
@@ -2402,7 +2454,7 @@
   stable page 1: diffRatio=0.0022994427906266697, diffPixels=1928
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-cap-vs-junction-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0474] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-track-reverse.tentative.html
+- [0479] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-track-reverse.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-track-reverse-ref.html (==)
@@ -2415,7 +2467,7 @@
   stable page 1: diffRatio=0.029959545072895197, diffPixels=25120
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-track-reverse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0475] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join.html
+- [0480] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-ref.html (==)
@@ -2428,7 +2480,7 @@
   stable page 1: diffRatio=0.0031867796351423556, diffPixels=2672
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0476] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-negative.html
+- [0481] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-negative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-negative-ref.html (==)
@@ -2441,7 +2493,7 @@
   stable page 1: diffRatio=0.00031009083276085795, diffPixels=260
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-negative-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0477] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlapping-gutters-percentage.html
+- [0482] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-overlapping-gutters-percentage.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-overlapping-gutters-percentage-ref.html (==)
@@ -2454,7 +2506,7 @@
   stable page 1: diffRatio=0.001144950767117014, diffPixels=960
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-overlapping-gutters-percentage-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0478] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-percentage.html
+- [0483] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-inset-percentage.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-inset-percentage-ref.html (==)
@@ -2467,7 +2519,7 @@
   stable page 1: diffRatio=0.001192657049080223, diffPixels=1000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-inset-percentage-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0479] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-fill-reverse.tentative.html
+- [0484] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-fill-reverse.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-fill-reverse-ref.html (==)
@@ -2480,7 +2532,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-fill-reverse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0480] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-fill-track-reverse.tentative.html
+- [0485] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-fill-track-reverse.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-fill-track-reverse-ref.html (==)
@@ -2493,7 +2545,7 @@
   stable page 1: diffRatio=0.002766964353866117, diffPixels=2320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-fill-track-reverse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0481] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-repeat-integer-stacking.html
+- [0486] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-repeat-integer-stacking.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-repeat-integer-stacking-ref.html (==)
@@ -2506,7 +2558,7 @@
   stable page 1: diffRatio=0.0034348523013510417, diffPixels=2880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-repeat-integer-stacking-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0482] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-fill-reverse.tentative.html
+- [0487] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-fill-reverse.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-fill-reverse-ref.html (==)
@@ -2519,7 +2571,7 @@
   stable page 1: diffRatio=0.0014311884588962675, diffPixels=1200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-fill-reverse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0483] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-rtl.html
+- [0488] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-ref.html (==)
@@ -2532,7 +2584,7 @@
   stable page 1: diffRatio=0.0014311884588962675, diffPixels=1200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0484] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-stacking-axis.html
+- [0489] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-stacking-axis.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-stacking-axis-ref.html (==)
@@ -2545,7 +2597,7 @@
   stable page 1: diffRatio=0.0007633005114113426, diffPixels=640
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-stacking-axis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0485] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-track-reverse.tentative.html
+- [0490] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-list-track-reverse.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-list-track-reverse-ref.html (==)
@@ -2558,7 +2610,7 @@
   stable page 1: diffRatio=0.000572475383558507, diffPixels=480
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-list-track-reverse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0486] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-overlap-column-over-row.html
+- [0491] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-overlap-column-over-row.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-overlap-column-over-row-ref.html (==)
@@ -2571,7 +2623,7 @@
   stable page 1: diffRatio=0.0016792611251049538, diffPixels=1408
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-overlap-column-over-row-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0487] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-001.html
+- [0492] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-001-ref.html (==)
@@ -2584,7 +2636,7 @@
   stable page 1: diffRatio=0.0014311884588962675, diffPixels=1200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0488] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-002.html
+- [0493] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-002-ref.html (==)
@@ -2597,7 +2649,7 @@
   stable page 1: diffRatio=0.02719258071902908, diffPixels=22800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-all-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0489] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-001.html
+- [0494] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-001-ref.html (==)
@@ -2610,7 +2662,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0490] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002.html
+- [0495] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002-ref.html (==)
@@ -2623,7 +2675,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0491] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-003.html
+- [0496] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-003-ref.html (==)
@@ -2636,7 +2688,7 @@
   stable page 1: diffRatio=0.07442179986260591, diffPixels=62400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0492] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-004.html
+- [0497] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-004-ref.html (==)
@@ -2649,7 +2701,7 @@
   stable page 1: diffRatio=0.0003816502557056713, diffPixels=320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0493] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-005.html
+- [0498] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-005-ref.html (==)
@@ -2662,7 +2714,7 @@
   stable page 1: diffRatio=0.036733837111670865, diffPixels=30800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0494] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-006.html
+- [0499] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-006-ref.html (==)
@@ -2675,7 +2727,7 @@
   stable page 1: diffRatio=0.026715517899396992, diffPixels=22400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0495] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-007.html
+- [0500] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-007-ref.html (==)
@@ -2688,7 +2740,7 @@
   stable page 1: diffRatio=0.07346767422334173, diffPixels=61600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0496] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-008.html
+- [0501] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-008-ref.html (==)
@@ -2701,7 +2753,7 @@
   stable page 1: diffRatio=0.07518510037401725, diffPixels=63040
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0497] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-001.html
+- [0502] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-001-ref.html (==)
@@ -2714,7 +2766,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0498] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002.html
+- [0503] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002-ref.html (==)
@@ -2727,7 +2779,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0499] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-003.html
+- [0504] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-003-ref.html (==)
@@ -2740,7 +2792,7 @@
   stable page 1: diffRatio=0.015743073047858942, diffPixels=13200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0500] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-004.html
+- [0505] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-004-ref.html (==)
@@ -2753,7 +2805,7 @@
   stable page 1: diffRatio=0.07446950614456911, diffPixels=62440
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0501] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-005.html
+- [0506] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-005-ref.html (==)
@@ -2766,7 +2818,7 @@
   stable page 1: diffRatio=0.0010495382031905961, diffPixels=880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0503] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-007.html
+- [0508] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-007-ref.html (==)
@@ -2779,7 +2831,7 @@
   stable page 1: diffRatio=0.036733837111670865, diffPixels=30800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0504] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-008.html
+- [0509] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-008-ref.html (==)
@@ -2792,7 +2844,7 @@
   stable page 1: diffRatio=0.026715517899396992, diffPixels=22400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0505] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-009.html
+- [0510] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-009-ref.html (==)
@@ -2805,7 +2857,7 @@
   stable page 1: diffRatio=0.07346767422334173, diffPixels=61600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0506] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-010.html
+- [0511] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-010-ref.html (==)
@@ -2818,7 +2870,7 @@
   stable page 1: diffRatio=0.036733837111670865, diffPixels=30800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0507] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-011.html
+- [0512] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-011-ref.html (==)
@@ -2831,7 +2883,7 @@
   stable page 1: diffRatio=0.07499427524616442, diffPixels=62880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0508] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-012.tentative.html
+- [0513] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-012.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-012-ref.html (==)
@@ -2844,7 +2896,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0509] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-self-alignment.html
+- [0514] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-self-alignment.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-self-alignment-ref.html (==)
@@ -2857,7 +2909,7 @@
   stable page 1: diffRatio=0.09603274559193954, diffPixels=80520
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-self-alignment-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0510] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-empty-all.html
+- [0515] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-empty-all.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-empty-all-ref.html (==)
@@ -2870,7 +2922,7 @@
   stable page 1: diffRatio=0.001144950767117014, diffPixels=960
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-empty-all-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0513] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-repaint-all-to-around.html
+- [0518] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-repaint-all-to-around.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002-ref.html (==)
@@ -2883,7 +2935,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-around-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0514] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-repaint-normal-to-between.html
+- [0519] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-repaint-normal-to-between.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002-ref.html (==)
@@ -2896,7 +2948,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-rule-visibility-items-between-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0515] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-spanner-after-empty-lanes.html
+- [0520] [WPT reftest] css/css-gaps/grid-lanes/row-gap-decorations-spanner-after-empty-lanes.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-gap-decorations-spanner-after-empty-lanes-ref.html (==)
@@ -2909,7 +2961,7 @@
   stable page 1: diffRatio=0.001144950767117014, diffPixels=960
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-gap-decorations-spanner-after-empty-lanes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0516] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-auto-placement-decorations.html
+- [0521] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-auto-placement-decorations.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-auto-placement-decorations-ref.html (==)
@@ -2922,7 +2974,7 @@
   stable page 1: diffRatio=0.00176513243263873, diffPixels=1480
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-auto-placement-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0517] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-empty-decorations.html
+- [0522] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-empty-decorations.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-empty-decorations-ref.html (==)
@@ -2935,7 +2987,7 @@
   stable page 1: diffRatio=0.006998511564002748, diffPixels=5868
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-empty-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0518] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-gap-override-decorations.html
+- [0523] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-gap-override-decorations.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-gap-override-decorations-ref.html (==)
@@ -2948,7 +3000,7 @@
   stable page 1: diffRatio=0.0009541256392641783, diffPixels=800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-gap-override-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0519] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-nested-decorations.html
+- [0524] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-nested-decorations.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-nested-decorations-ref.html (==)
@@ -2961,7 +3013,7 @@
   stable page 1: diffRatio=0.01635848408518434, diffPixels=13716
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-nested-decorations-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0520] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-parent-rule-break-none.html
+- [0525] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-parent-rule-break-none.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-parent-rule-break-none-ref.html (==)
@@ -2974,7 +3026,7 @@
   stable page 1: diffRatio=0.007251354858407755, diffPixels=6080
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-parent-rule-break-none-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0521] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-rule-visibility-around-parent-between.html
+- [0526] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-rule-visibility-around-parent-between.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-rule-visibility-around-parent-between-ref.html (==)
@@ -2987,7 +3039,7 @@
   stable page 1: diffRatio=0.004436684222578429, diffPixels=3720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-rule-visibility-around-parent-between-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0522] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-rule-visibility-between.html
+- [0527] [WPT reftest] css/css-gaps/grid-lanes/row-subgrid-rule-visibility-between.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/grid-lanes/row-subgrid-rule-visibility-between-ref.html (==)
@@ -3000,7 +3052,7 @@
   stable page 1: diffRatio=0.0007155942294481337, diffPixels=600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/grid-lanes/row-subgrid-rule-visibility-between-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0529] [WPT reftest] css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-overlap-join.html
+- [0534] [WPT reftest] css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-overlap-join.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-overlap-join-ref.html (==)
@@ -3013,7 +3065,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-overlap-join-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0538] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-007.html
+- [0543] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/multicol/multicol-gap-decorations-007-ref.html (==)
@@ -3026,7 +3078,7 @@
   stable page 1: diffRatio=0.06856585375162201, diffPixels=57490
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/multicol/multicol-gap-decorations-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0549] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-018.html
+- [0554] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/multicol/multicol-gap-decorations-018-ref.html (==)
@@ -3039,7 +3091,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/multicol/multicol-gap-decorations-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0552] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-021.html
+- [0557] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -3052,7 +3104,7 @@
   stable page 1: diffRatio=0.0035779711472406685, diffPixels=3000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0557] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-026.html
+- [0562] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/multicol/multicol-gap-decorations-026-ref.html (==)
@@ -3065,7 +3117,7 @@
   stable page 1: diffRatio=0.000706052973055492, diffPixels=592
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-gaps/multicol/multicol-gap-decorations-026-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0575] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-overlap-join-spanner.html
+- [0580] [WPT reftest] css/css-gaps/multicol/multicol-gap-decorations-overlap-join-spanner.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-gaps/multicol/multicol-gap-decorations-overlap-join-spanner-ref.html (==)

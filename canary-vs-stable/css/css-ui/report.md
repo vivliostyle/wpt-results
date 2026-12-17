@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1196
-- Entries with differences: 132 (pending: 132, triaged: 0)
+- Entries with differences: 131 (pending: 131, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":834,"known-fail":131,"unchanged":230,"changed":1}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":834,"known-fail":131,"unchanged":231}
 
 ## Differences
 
@@ -16,11 +16,11 @@
   reference: css/css-ui/accentcolor-dynamic-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-currentcolor-color-accentcolor-rendering-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.024796532707426915, diffPixels=20791
+  canary page 1: diffRatio=0.024808459277917715, diffPixels=20801
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/accent-color-currentcolor-color-accentcolor-rendering-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.024796532707426915, diffPixels=20791
+  stable page 1: diffRatio=0.024808459277917715, diffPixels=20801
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0003] [WPT reftest] css/css-ui/accent-color-invalidation-currentcolor.html
@@ -42,11 +42,11 @@
   reference: css/css-ui/accentcolor-dynamic-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.024796532707426915, diffPixels=20791
+  canary page 1: diffRatio=0.024808459277917715, diffPixels=20801
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/accentcolor-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.024796532707426915, diffPixels=20791
+  stable page 1: diffRatio=0.024808459277917715, diffPixels=20801
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0015] [WPT reftest] css/css-ui/appearance-invalidate-author-styling-001.html
@@ -1722,11 +1722,4 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/resize-generated-content.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000021467826883444013, diffPixels=18
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [1184] [WPT manual] css/css-ui/resize-010.html
-  triage: pending
-  outcome: changed (baseline=MANUAL, actual=MANUAL)
-  page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/resize-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ui/resize-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 1049
+- Compared entries: 1051
 - Entries with differences: 63 (pending: 63, triaged: 0)
 - Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":964,"known-fail":63,"error":1,"unchanged":21}
+- Outcome summary: {"pass":966,"known-fail":63,"error":1,"unchanged":21}
 
 ## Differences
 
@@ -805,7 +805,7 @@
   stable page 1: diffRatio=0.011800148843599725, diffPixels=9894
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1017] [WPT reftest] css/css-flexbox/table-flex-item-borders-001.html
+- [1019] [WPT reftest] css/css-flexbox/table-flex-item-borders-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-flexbox/table-flex-item-borders-001-ref.html (==)
@@ -818,7 +818,7 @@
   stable page 1: diffRatio=0.0031009083276085795, diffPixels=2600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/table-flex-item-borders-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1028] [WPT print-reftest] css/css-flexbox/inline-flexbox-vertical-rl-image-flexitem-crash-print.html
+- [1030] [WPT print-reftest] css/css-flexbox/inline-flexbox-vertical-rl-image-flexitem-crash-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: common/blank.html (!=)

@@ -1,14 +1,21 @@
 # canary vs stable comparison report
 
 - Compared entries: 60
-- Entries with differences: 9 (pending: 9, triaged: 0)
+- Entries with differences: 10 (pending: 10, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":51,"known-fail":9}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":50,"expected-change":1,"known-fail":9}
 
 ## Differences
+
+- [0046] [WPT reftest] css/compositing/mix-blend-mode/mix-blend-mode-video-sibling.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.18000534310357988, diffPixels=150928
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/compositing/mix-blend-mode/mix-blend-mode-video-sibling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/compositing/mix-blend-mode/mix-blend-mode-video-sibling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0047] [WPT reftest] css/compositing/mix-blend-mode/mix-blend-mode-video.html
   triage: pending

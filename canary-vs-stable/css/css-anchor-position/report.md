@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 247
-- Entries with differences: 130 (pending: 130, triaged: 0)
+- Compared entries: 248
+- Entries with differences: 131 (pending: 131, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":130,"pass":117}
+- Outcome summary: {"known-fail":131,"pass":117}
 
 ## Differences
 
@@ -781,7 +781,20 @@
   stable page 1: diffRatio=0.00047706281963208914, diffPixels=400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/anchor-scroll-update-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0115] [WPT reftest] css/css-anchor-position/container-queries/anchored-fallback-color-change.html
+- [0115] [WPT reftest] css/css-anchor-position/chained-anchor-through-ancestor-scrolled.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-anchor-position/chained-anchor-through-ancestor-scrolled.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/chained-anchor-through-ancestor-scrolled.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0116] [WPT reftest] css/css-anchor-position/container-queries/anchored-fallback-color-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -794,7 +807,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0116] [WPT reftest] css/css-anchor-position/container-queries/anchored-fallback-style-containment.html
+- [0117] [WPT reftest] css/css-anchor-position/container-queries/anchored-fallback-style-containment.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/container-queries/anchored-fallback-style-containment-ref.html (==)
@@ -807,7 +820,7 @@
   stable page 1: diffRatio=0.00003220174032516602, diffPixels=27
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/container-queries/anchored-fallback-style-containment-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0117] [WPT reftest] css/css-anchor-position/grid-lanes-position-area-basic.html
+- [0118] [WPT reftest] css/css-anchor-position/grid-lanes-position-area-basic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/grid-lanes-position-area-basic-ref.html (==)
@@ -820,7 +833,7 @@
   stable page 1: diffRatio=0.0017782516601786123, diffPixels=1491
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/grid-lanes-position-area-basic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0119] [WPT reftest] css/css-anchor-position/inherit-height-from-fallback.html
+- [0120] [WPT reftest] css/css-anchor-position/inherit-height-from-fallback.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -833,7 +846,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0121] [WPT reftest] css/css-anchor-position/position-anchor-001.html
+- [0122] [WPT reftest] css/css-anchor-position/position-anchor-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-ref.html (==)
@@ -846,7 +859,7 @@
   stable page 1: diffRatio=0.02338323410426685, diffPixels=19606
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0122] [WPT reftest] css/css-anchor-position/position-anchor-002.html
+- [0123] [WPT reftest] css/css-anchor-position/position-anchor-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-ref.html (==)
@@ -859,7 +872,7 @@
   stable page 1: diffRatio=0.02338323410426685, diffPixels=19606
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0123] [WPT reftest] css/css-anchor-position/position-anchor-004.html
+- [0124] [WPT reftest] css/css-anchor-position/position-anchor-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-ref.html (==)
@@ -872,7 +885,7 @@
   stable page 1: diffRatio=0.04914462636439967, diffPixels=41206
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0125] [WPT reftest] css/css-anchor-position/position-anchor-auto-pseudo-element-implicit-001.html
+- [0126] [WPT reftest] css/css-anchor-position/position-anchor-auto-pseudo-element-implicit-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -885,7 +898,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0126] [WPT reftest] css/css-anchor-position/position-anchor-auto-pseudo-element-implicit-002.html
+- [0127] [WPT reftest] css/css-anchor-position/position-anchor-auto-pseudo-element-implicit-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -898,7 +911,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0129] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-dynamic.html
+- [0130] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-match-parent-dynamic-ref.html (==)
@@ -911,7 +924,7 @@
   stable page 1: diffRatio=0.0014311884588962675, diffPixels=1200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-match-parent-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0130] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-rendering.html
+- [0131] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-rendering.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-match-parent-rendering-ref.html (==)
@@ -924,7 +937,7 @@
   stable page 1: diffRatio=0.007155942294481337, diffPixels=6000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-match-parent-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0131] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-shadow.html
+- [0132] [WPT reftest] css/css-anchor-position/position-anchor-match-parent-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-match-parent-shadow-ref.html (==)
@@ -937,7 +950,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-match-parent-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0135] [WPT reftest] css/css-anchor-position/position-anchor-normal-001.html
+- [0136] [WPT reftest] css/css-anchor-position/position-anchor-normal-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -950,7 +963,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0136] [WPT reftest] css/css-anchor-position/position-anchor-normal-pseudo-element-implicit-001.html
+- [0137] [WPT reftest] css/css-anchor-position/position-anchor-normal-pseudo-element-implicit-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -963,7 +976,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0138] [WPT reftest] css/css-anchor-position/position-anchor-normal-pseudo-element-implicit-003.html
+- [0139] [WPT reftest] css/css-anchor-position/position-anchor-normal-pseudo-element-implicit-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -976,7 +989,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0139] [WPT reftest] css/css-anchor-position/position-anchor-target-with-children.html
+- [0140] [WPT reftest] css/css-anchor-position/position-anchor-target-with-children.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-anchor-target-with-children-ref.html (==)
@@ -989,7 +1002,7 @@
   stable page 1: diffRatio=0.05741451034272193, diffPixels=48140
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-anchor-target-with-children-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0140] [WPT reftest] css/css-anchor-position/position-area-abs-inline-container.html
+- [0141] [WPT reftest] css/css-anchor-position/position-area-abs-inline-container.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-inline-container-ref.html (==)
@@ -1002,7 +1015,7 @@
   stable page 1: diffRatio=0.0951728398595527, diffPixels=79799
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-inline-container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0143] [WPT reftest] css/css-anchor-position/position-area-anchor-002.html
+- [0144] [WPT reftest] css/css-anchor-position/position-area-anchor-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-anchor-002-ref.html (==)
@@ -1015,7 +1028,7 @@
   stable page 1: diffRatio=0.004293565376688803, diffPixels=3600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-anchor-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0150] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-001.html
+- [0151] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-001-ref.html (==)
@@ -1028,7 +1041,7 @@
   stable page 1: diffRatio=0.002740725898786352, diffPixels=2298
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0151] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-002.html
+- [0152] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-002-ref.html (==)
@@ -1041,7 +1054,7 @@
   stable page 1: diffRatio=0.002740725898786352, diffPixels=2298
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0152] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-003-ltr.html
+- [0153] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-003-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-003-ltr-ref.html (==)
@@ -1054,7 +1067,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-003-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0153] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-003-rtl.html
+- [0154] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-003-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-003-rtl-ref.html (==)
@@ -1067,7 +1080,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-003-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0154] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-ltr.html
+- [0155] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-004-ltr-ref.html (==)
@@ -1080,7 +1093,7 @@
   stable page 1: diffRatio=0.0028015514082894437, diffPixels=2349
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0155] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-rtl.html
+- [0156] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-004-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-004-rtl-ref.html (==)
@@ -1093,7 +1106,7 @@
   stable page 1: diffRatio=0.002772927639111518, diffPixels=2325
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-004-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0156] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-005-ltr.html
+- [0157] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-005-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-005-ltr-ref.html (==)
@@ -1106,7 +1119,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-005-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0157] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-005-rtl.html
+- [0158] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-005-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-005-rtl-ref.html (==)
@@ -1119,7 +1132,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-005-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0158] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-ltr.html
+- [0159] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-006-ltr-ref.html (==)
@@ -1132,7 +1145,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0159] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-rtl.html
+- [0160] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-006-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-006-rtl-ref.html (==)
@@ -1145,7 +1158,7 @@
   stable page 1: diffRatio=0.005108150141210595, diffPixels=4283
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-006-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0160] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-007-ltr.html
+- [0161] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-007-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-007-ltr-ref.html (==)
@@ -1158,7 +1171,7 @@
   stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-007-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0161] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-007-rtl.html
+- [0162] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-007-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-007-rtl-ref.html (==)
@@ -1171,7 +1184,7 @@
   stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-007-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0162] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-ltr.html
+- [0163] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-008-ltr-ref.html (==)
@@ -1184,7 +1197,7 @@
   stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0163] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-rtl.html
+- [0164] [WPT reftest] css/css-anchor-position/position-area-overflow-icb-008-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-overflow-icb-008-rtl-ref.html (==)
@@ -1197,7 +1210,7 @@
   stable page 1: diffRatio=0.0004973379894664529, diffPixels=417
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-overflow-icb-008-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0165] [WPT reftest] css/css-anchor-position/position-area-pseudo-element-implicit-anchor-dynamic.html
+- [0166] [WPT reftest] css/css-anchor-position/position-area-pseudo-element-implicit-anchor-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-pseudo-element-implicit-anchor-ref.html (==)
@@ -1210,7 +1223,7 @@
   stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-pseudo-element-implicit-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0166] [WPT reftest] css/css-anchor-position/position-area-pseudo-element-implicit-anchor.html
+- [0167] [WPT reftest] css/css-anchor-position/position-area-pseudo-element-implicit-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-area-pseudo-element-implicit-anchor-ref.html (==)
@@ -1223,7 +1236,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-area-pseudo-element-implicit-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0168] [WPT reftest] css/css-anchor-position/position-area-scrolling-004.tentative.html
+- [0169] [WPT reftest] css/css-anchor-position/position-area-scrolling-004.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1236,7 +1249,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0169] [WPT reftest] css/css-anchor-position/position-area-visibility-change.html
+- [0170] [WPT reftest] css/css-anchor-position/position-area-visibility-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/reference/position-area-visibility-change-ref.html (==)
@@ -1249,7 +1262,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/reference/position-area-visibility-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0173] [WPT reftest] css/css-anchor-position/position-try-fallbacks-004.html
+- [0174] [WPT reftest] css/css-anchor-position/position-try-fallbacks-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1262,7 +1275,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0176] [WPT reftest] css/css-anchor-position/position-try-order-include-base-001.html
+- [0177] [WPT reftest] css/css-anchor-position/position-try-order-include-base-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1275,7 +1288,7 @@
   stable page 1: diffRatio=0.012130514846194948, diffPixels=10171
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0177] [WPT reftest] css/css-anchor-position/position-try-order-logical.html
+- [0178] [WPT reftest] css/css-anchor-position/position-try-order-logical.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-try-order-logical-ref.html (==)
@@ -1288,7 +1301,7 @@
   stable page 1: diffRatio=0.007513739409205404, diffPixels=6300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-order-logical-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0179] [WPT reftest] css/css-anchor-position/position-try-switch-to-fixed-anchor.html
+- [0180] [WPT reftest] css/css-anchor-position/position-try-switch-to-fixed-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-try-switch-to-fixed-anchor-ref.html (==)
@@ -1301,7 +1314,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-try-switch-to-fixed-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0184] [WPT reftest] css/css-anchor-position/position-visibility-anchor-valid.tentative.html
+- [0185] [WPT reftest] css/css-anchor-position/position-visibility-anchor-valid.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-valid-ref.html (==)
@@ -1314,7 +1327,7 @@
   stable page 1: diffRatio=0.011636754827875734, diffPixels=9757
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-valid-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0201] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container.html
+- [0202] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container-ref.html (==)
@@ -1327,7 +1340,7 @@
   stable page 1: diffRatio=0.02350369246622395, diffPixels=19707
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0202] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-popover.html
+- [0203] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-popover.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1340,7 +1353,7 @@
   stable page 1: diffRatio=0.028595145408747424, diffPixels=23976
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0203] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-position-fixed.html
+- [0204] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-position-fixed.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1353,7 +1366,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0204] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.html
+- [0205] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1366,7 +1379,7 @@
   stable page 1: diffRatio=0.02869175062972292, diffPixels=24057
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0205] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.tentative.html
+- [0206] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-stacked-child.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1379,7 +1392,7 @@
   stable page 1: diffRatio=0.02869175062972292, diffPixels=24057
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0206] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-transform.html
+- [0207] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-transform.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1392,7 +1405,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0207] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-with-position.html
+- [0208] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible-with-position.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-with-position-ref.html (==)
@@ -1405,7 +1418,7 @@
   stable page 1: diffRatio=0.011727396763605832, diffPixels=9833
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-with-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0208] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible.html
+- [0209] [WPT reftest] css/css-anchor-position/position-visibility-anchor-visible.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-anchor-visible-ref.html (==)
@@ -1418,7 +1431,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0209] [WPT reftest] css/css-anchor-position/position-visibility-initial.html
+- [0210] [WPT reftest] css/css-anchor-position/position-visibility-initial.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-initial-ref.html (==)
@@ -1431,7 +1444,7 @@
   stable page 1: diffRatio=0.023473876039996948, diffPixels=19682
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-initial-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0211] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll-002.html
+- [0212] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html (==)
@@ -1444,7 +1457,7 @@
   stable page 1: diffRatio=0.017704993893595908, diffPixels=14845
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0212] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll.html
+- [0213] [WPT reftest] css/css-anchor-position/position-visibility-no-overflow-scroll.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html (==)
@@ -1457,7 +1470,7 @@
   stable page 1: diffRatio=0.011865744981299137, diffPixels=9949
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-no-overflow-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0216] [WPT reftest] css/css-anchor-position/position-visibility-remove-anchor-visible.html
+- [0217] [WPT reftest] css/css-anchor-position/position-visibility-remove-anchor-visible.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/position-visibility-remove-anchor-visible-ref.html (==)
@@ -1470,7 +1483,7 @@
   stable page 1: diffRatio=0.02481800053431036, diffPixels=20809
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/position-visibility-remove-anchor-visible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0218] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor-center.html
+- [0219] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor-center.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -1483,7 +1496,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0219] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor.html
+- [0220] [WPT reftest] css/css-anchor-position/pseudo-element-implicit-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -1496,7 +1509,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0220] [WPT reftest] css/css-anchor-position/pseudo-element-with-slotted-anchor.html
+- [0221] [WPT reftest] css/css-anchor-position/pseudo-element-with-slotted-anchor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/pseudo-element-with-slotted-anchor-ref.html (==)
@@ -1509,7 +1522,7 @@
   stable page 1: diffRatio=0.013958858102434928, diffPixels=11704
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/pseudo-element-with-slotted-anchor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0221] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-000.html
+- [0222] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-000.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-000-ref.html (==)
@@ -1524,7 +1537,7 @@
   stable page 2: diffRatio=0.006406953667658958, diffPixels=5372
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0222] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-001.html
+- [0223] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-001-ref.html (==)
@@ -1539,7 +1552,7 @@
   stable page 2: diffRatio=0.007935940004579803, diffPixels=6654
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0223] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-002.html
+- [0224] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-002-ref.html (==)
@@ -1554,7 +1567,7 @@
   stable page 2: diffRatio=0.007935940004579803, diffPixels=6654
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0224] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-003.html
+- [0225] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-003-ref.html (==)
@@ -1569,7 +1582,7 @@
   stable page 2: diffRatio=0.0110177658194031, diffPixels=9238
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0225] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-004.html
+- [0226] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-004-ref.html (==)
@@ -1584,7 +1597,7 @@
   stable page 2: diffRatio=0.0110177658194031, diffPixels=9238
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0226] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-005.html
+- [0227] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-005-ref.html (==)
@@ -1599,7 +1612,7 @@
   stable page 2: diffRatio=0.012885466758262729, diffPixels=10804
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0227] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-006.html
+- [0228] [WPT reftest] css/css-anchor-position/scroll-to-anchored-fixed-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-anchor-position/scroll-to-anchored-fixed-006-ref.html (==)
@@ -1614,7 +1627,7 @@
   stable page 2: diffRatio=0.012885466758262729, diffPixels=10804
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-anchor-position/scroll-to-anchored-fixed-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0238] [WPT reftest] css/css-anchor-position/transform-018.html
+- [0239] [WPT reftest] css/css-anchor-position/transform-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1627,7 +1640,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0239] [WPT reftest] css/css-anchor-position/transform-020.html
+- [0240] [WPT reftest] css/css-anchor-position/transform-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1640,7 +1653,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0240] [WPT reftest] css/css-anchor-position/transform-022.html
+- [0241] [WPT reftest] css/css-anchor-position/transform-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1653,7 +1666,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0241] [WPT reftest] css/css-anchor-position/transform-024.html
+- [0242] [WPT reftest] css/css-anchor-position/transform-024.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1666,7 +1679,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0242] [WPT reftest] css/css-anchor-position/transform-026.html
+- [0243] [WPT reftest] css/css-anchor-position/transform-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1679,7 +1692,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0243] [WPT reftest] css/css-anchor-position/transform-027.html
+- [0244] [WPT reftest] css/css-anchor-position/transform-027.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1692,7 +1705,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0244] [WPT reftest] css/css-anchor-position/transform-028.html
+- [0245] [WPT reftest] css/css-anchor-position/transform-028.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1705,7 +1718,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0245] [WPT reftest] css/css-anchor-position/under-invalidation.html
+- [0246] [WPT reftest] css/css-anchor-position/under-invalidation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)

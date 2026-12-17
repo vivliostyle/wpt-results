@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 143
-- Entries with differences: 68 (pending: 68, triaged: 0)
+- Compared entries: 144
+- Entries with differences: 69 (pending: 69, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":75,"known-fail":68}
+- Outcome summary: {"pass":75,"known-fail":69}
 
 ## Differences
 
@@ -55,11 +55,11 @@
   reference: css/css-ruby/break-within-bases/basic-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ruby/break-within-bases/basic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.1346796046103351, diffPixels=112924
+  canary page 1: diffRatio=0.13184585146172048, diffPixels=110548
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ruby/break-within-bases/basic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/break-within-bases/basic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.1346796046103351, diffPixels=112924
+  stable page 1: diffRatio=0.13184585146172048, diffPixels=110548
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/break-within-bases/basic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0010] [WPT reftest] css/css-ruby/break-within-bases/no-break-opportunity-at-end.html
@@ -699,7 +699,20 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-line-break-suppression-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0087] [WPT reftest] css/css-ruby/ruby-overhang-dynamic.html
+- [0083] [WPT reftest] css/css-ruby/ruby-line-break-suppression-006.tentative.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-ruby/ruby-line-break-suppression-006-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ruby/ruby-line-break-suppression-006.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0036900809098542094, diffPixels=3094
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-ruby/ruby-line-break-suppression-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-line-break-suppression-006.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0036900809098542094, diffPixels=3094
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-line-break-suppression-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0088] [WPT reftest] css/css-ruby/ruby-overhang-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-dynamic-ref.html (==)
@@ -712,7 +725,7 @@
   stable page 1: diffRatio=0.0002671551789939699, diffPixels=224
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0094] [WPT reftest] css/css-ruby/ruby-overhang-spaces-006.html
+- [0095] [WPT reftest] css/css-ruby/ruby-overhang-spaces-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-006-ref.html (==)
@@ -725,7 +738,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0095] [WPT reftest] css/css-ruby/ruby-overhang-spaces-007.html
+- [0096] [WPT reftest] css/css-ruby/ruby-overhang-spaces-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-006-ref.html (==)
@@ -738,7 +751,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0099] [WPT reftest] css/css-ruby/ruby-overhang-spaces-011.html
+- [0100] [WPT reftest] css/css-ruby/ruby-overhang-spaces-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-011-ref.html (==)
@@ -751,7 +764,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0105] [WPT reftest] css/css-ruby/ruby-overhang-spaces-017.html
+- [0106] [WPT reftest] css/css-ruby/ruby-overhang-spaces-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-017-ref.html (==)
@@ -764,7 +777,7 @@
   stable page 1: diffRatio=0.00004651362491412869, diffPixels=39
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-017-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0106] [WPT reftest] css/css-ruby/ruby-overhang-spaces-018.html
+- [0107] [WPT reftest] css/css-ruby/ruby-overhang-spaces-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-018-ref.html (==)
@@ -777,7 +790,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0107] [WPT reftest] css/css-ruby/ruby-overhang-spaces-019.html
+- [0108] [WPT reftest] css/css-ruby/ruby-overhang-spaces-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-019-ref.html (==)
@@ -790,7 +803,7 @@
   stable page 1: diffRatio=0.00018366918555835432, diffPixels=154
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-019-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0123] [WPT reftest] css/css-ruby/ruby-overhang-spaces-vertical-004.html
+- [0124] [WPT reftest] css/css-ruby/ruby-overhang-spaces-vertical-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-vertical-004-ref.html (==)
@@ -803,7 +816,7 @@
   stable page 1: diffRatio=0.0019977005572093735, diffPixels=1675
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-vertical-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0125] [WPT reftest] css/css-ruby/ruby-overhang-spaces-vertical-006.html
+- [0126] [WPT reftest] css/css-ruby/ruby-overhang-spaces-vertical-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-overhang-spaces-vertical-006-ref.html (==)
@@ -816,7 +829,7 @@
   stable page 1: diffRatio=0.0014132986031600641, diffPixels=1185
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-overhang-spaces-vertical-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0127] [WPT reftest] css/css-ruby/ruby-reflow-001-transparentruby.html
+- [0128] [WPT reftest] css/css-ruby/ruby-reflow-001-transparentruby.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-reflow-001-noruby.html (==)
@@ -829,7 +842,7 @@
   stable page 1: diffRatio=0.0005772460117548279, diffPixels=484
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-reflow-001-noruby.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0128] [WPT reftest] css/css-ruby/ruby-span-001.html
+- [0129] [WPT reftest] css/css-ruby/ruby-span-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-span-001-ref.html (==)
@@ -842,7 +855,7 @@
   stable page 1: diffRatio=0.0007310987710861766, diffPixels=613
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-span-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0132] [WPT reftest] css/css-ruby/ruby-text-collapse.html
+- [0133] [WPT reftest] css/css-ruby/ruby-text-collapse.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-text-collapse-ref.html (==)
@@ -855,7 +868,7 @@
   stable page 1: diffRatio=0.00007752270819021449, diffPixels=65
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-text-collapse-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0137] [WPT reftest] css/css-ruby/ruby-text-dynamic-style.html
+- [0138] [WPT reftest] css/css-ruby/ruby-text-dynamic-style.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/reference/ruby-text-dynamic-style-ref.html (==)
@@ -868,7 +881,7 @@
   stable page 1: diffRatio=0.00028862300587741396, diffPixels=242
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/reference/ruby-text-dynamic-style-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0138] [WPT reftest] css/css-ruby/ruby-whitespace-001.html
+- [0139] [WPT reftest] css/css-ruby/ruby-whitespace-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-whitespace-001-ref.html (==)
@@ -881,7 +894,7 @@
   stable page 1: diffRatio=0.0018987100221357148, diffPixels=1592
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-ruby/ruby-whitespace-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0139] [WPT reftest] css/css-ruby/ruby-whitespace-002.html
+- [0140] [WPT reftest] css/css-ruby/ruby-whitespace-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ruby/ruby-whitespace-002-ref.html (==)

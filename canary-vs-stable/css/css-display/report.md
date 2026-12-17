@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 226
-- Entries with differences: 121 (pending: 121, triaged: 0)
+- Compared entries: 227
+- Entries with differences: 122 (pending: 122, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":104,"known-fail":121,"unchanged":1}
+- Outcome summary: {"pass":104,"known-fail":122,"unchanged":1}
 
 ## Differences
 
@@ -595,7 +595,20 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0105] [WPT reftest] css/css-display/run-in/run-in-abspos-between-001.xht
+- [0089] [WPT reftest] css/css-display/display-visibility/tentative/display-visibility-none-rendering.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-display/display-visibility/tentative/display-visibility-none-rendering-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-visibility/tentative/display-visibility-none-rendering.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-visibility/tentative/display-visibility-none-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-visibility/tentative/display-visibility-none-rendering.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-visibility/tentative/display-visibility-none-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0106] [WPT reftest] css/css-display/run-in/run-in-abspos-between-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -608,7 +621,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0106] [WPT reftest] css/css-display/run-in/run-in-abspos-between-002.xht
+- [0107] [WPT reftest] css/css-display/run-in/run-in-abspos-between-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -621,7 +634,7 @@
   stable page 1: diffRatio=0.012454917563544768, diffPixels=10443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0107] [WPT reftest] css/css-display/run-in/run-in-abspos-between-003.xht
+- [0108] [WPT reftest] css/css-display/run-in/run-in-abspos-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -634,7 +647,7 @@
   stable page 1: diffRatio=0.01150556255247691, diffPixels=9647
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0108] [WPT reftest] css/css-display/run-in/run-in-basic-001.xht
+- [0109] [WPT reftest] css/css-display/run-in/run-in-basic-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -647,7 +660,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0109] [WPT reftest] css/css-display/run-in/run-in-basic-002.xht
+- [0110] [WPT reftest] css/css-display/run-in/run-in-basic-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -660,7 +673,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0110] [WPT reftest] css/css-display/run-in/run-in-basic-003.xht
+- [0111] [WPT reftest] css/css-display/run-in/run-in-basic-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -673,7 +686,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0111] [WPT reftest] css/css-display/run-in/run-in-basic-004.xht
+- [0112] [WPT reftest] css/css-display/run-in/run-in-basic-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -686,7 +699,7 @@
   stable page 1: diffRatio=0.012075652621937256, diffPixels=10125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0112] [WPT reftest] css/css-display/run-in/run-in-basic-005.xht
+- [0113] [WPT reftest] css/css-display/run-in/run-in-basic-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-block-ref.xht (==)
@@ -699,7 +712,7 @@
   stable page 1: diffRatio=0.003773566903289825, diffPixels=3164
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-block-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0113] [WPT reftest] css/css-display/run-in/run-in-basic-006.xht
+- [0114] [WPT reftest] css/css-display/run-in/run-in-basic-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -712,7 +725,7 @@
   stable page 1: diffRatio=0.01214840470193115, diffPixels=10186
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0114] [WPT reftest] css/css-display/run-in/run-in-basic-007.xht
+- [0115] [WPT reftest] css/css-display/run-in/run-in-basic-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-007-ref.xht (==)
@@ -725,7 +738,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0115] [WPT reftest] css/css-display/run-in/run-in-basic-008.xht
+- [0116] [WPT reftest] css/css-display/run-in/run-in-basic-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -738,7 +751,7 @@
   stable page 1: diffRatio=0.012229505381268605, diffPixels=10254
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0116] [WPT reftest] css/css-display/run-in/run-in-basic-009.xht
+- [0117] [WPT reftest] css/css-display/run-in/run-in-basic-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -751,7 +764,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0117] [WPT reftest] css/css-display/run-in/run-in-basic-010.xht
+- [0118] [WPT reftest] css/css-display/run-in/run-in-basic-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -764,7 +777,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0118] [WPT reftest] css/css-display/run-in/run-in-basic-011.xht
+- [0119] [WPT reftest] css/css-display/run-in/run-in-basic-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -777,7 +790,7 @@
   stable page 1: diffRatio=0.006495210289290894, diffPixels=5446
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0119] [WPT reftest] css/css-display/run-in/run-in-basic-012.xht
+- [0120] [WPT reftest] css/css-display/run-in/run-in-basic-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -790,7 +803,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0120] [WPT reftest] css/css-display/run-in/run-in-basic-013.xht
+- [0121] [WPT reftest] css/css-display/run-in/run-in-basic-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -803,7 +816,7 @@
   stable page 1: diffRatio=0.012075652621937256, diffPixels=10125
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0122] [WPT reftest] css/css-display/run-in/run-in-basic-015.xht
+- [0123] [WPT reftest] css/css-display/run-in/run-in-basic-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-pre-ref.xht (==)
@@ -816,7 +829,7 @@
   stable page 1: diffRatio=0.011324278681016717, diffPixels=9495
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-pre-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0125] [WPT reftest] css/css-display/run-in/run-in-basic-018.xht
+- [0126] [WPT reftest] css/css-display/run-in/run-in-basic-018.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -829,7 +842,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0128] [WPT reftest] css/css-display/run-in/run-in-block-between-003.xht
+- [0129] [WPT reftest] css/css-display/run-in/run-in-block-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -842,7 +855,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0129] [WPT reftest] css/css-display/run-in/run-in-breaking-001.xht
+- [0130] [WPT reftest] css/css-display/run-in/run-in-breaking-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-breaking-001-ref.xht (==)
@@ -855,7 +868,7 @@
   stable page 1: diffRatio=0.025185338905427068, diffPixels=21117
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-breaking-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0130] [WPT reftest] css/css-display/run-in/run-in-breaking-002.xht
+- [0131] [WPT reftest] css/css-display/run-in/run-in-breaking-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-breaking-002-ref.xht (==)
@@ -868,7 +881,7 @@
   stable page 1: diffRatio=0.023481031982291428, diffPixels=19688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-breaking-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0131] [WPT reftest] css/css-display/run-in/run-in-clear-001.xht
+- [0132] [WPT reftest] css/css-display/run-in/run-in-clear-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -881,7 +894,7 @@
   stable page 1: diffRatio=0.011476938783298985, diffPixels=9623
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0132] [WPT reftest] css/css-display/run-in/run-in-clear-002.xht
+- [0133] [WPT reftest] css/css-display/run-in/run-in-clear-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -894,7 +907,7 @@
   stable page 1: diffRatio=0.0003387146019387833, diffPixels=284
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0133] [WPT reftest] css/css-display/run-in/run-in-contains-abspos-001.xht
+- [0134] [WPT reftest] css/css-display/run-in/run-in-contains-abspos-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -907,7 +920,7 @@
   stable page 1: diffRatio=0.012141248759636668, diffPixels=10180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0136] [WPT reftest] css/css-display/run-in/run-in-contains-block-003.xht
+- [0137] [WPT reftest] css/css-display/run-in/run-in-contains-block-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -920,7 +933,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0138] [WPT reftest] css/css-display/run-in/run-in-contains-block-005.xht
+- [0139] [WPT reftest] css/css-display/run-in/run-in-contains-block-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -933,7 +946,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0141] [WPT reftest] css/css-display/run-in/run-in-contains-block-inside-inline-003.xht
+- [0142] [WPT reftest] css/css-display/run-in/run-in-contains-block-inside-inline-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -946,7 +959,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0142] [WPT reftest] css/css-display/run-in/run-in-contains-float-001.xht
+- [0143] [WPT reftest] css/css-display/run-in/run-in-contains-float-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -959,7 +972,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0143] [WPT reftest] css/css-display/run-in/run-in-contains-inline-001.xht
+- [0144] [WPT reftest] css/css-display/run-in/run-in-contains-inline-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -972,7 +985,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0144] [WPT reftest] css/css-display/run-in/run-in-contains-inline-002.xht
+- [0145] [WPT reftest] css/css-display/run-in/run-in-contains-inline-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -985,7 +998,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0145] [WPT reftest] css/css-display/run-in/run-in-contains-inline-003.xht
+- [0146] [WPT reftest] css/css-display/run-in/run-in-contains-inline-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -998,7 +1011,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0146] [WPT reftest] css/css-display/run-in/run-in-contains-inline-004.xht
+- [0147] [WPT reftest] css/css-display/run-in/run-in-contains-inline-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1011,7 +1024,7 @@
   stable page 1: diffRatio=0.012084001221280819, diffPixels=10132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0147] [WPT reftest] css/css-display/run-in/run-in-contains-inline-005.xht
+- [0148] [WPT reftest] css/css-display/run-in/run-in-contains-inline-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1024,7 +1037,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0148] [WPT reftest] css/css-display/run-in/run-in-contains-inline-006.xht
+- [0149] [WPT reftest] css/css-display/run-in/run-in-contains-inline-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1037,7 +1050,7 @@
   stable page 1: diffRatio=0.01198501068620716, diffPixels=10049
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0149] [WPT reftest] css/css-display/run-in/run-in-contains-inline-007.xht
+- [0150] [WPT reftest] css/css-display/run-in/run-in-contains-inline-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1050,7 +1063,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0150] [WPT reftest] css/css-display/run-in/run-in-contains-inline-block-001.xht
+- [0151] [WPT reftest] css/css-display/run-in/run-in-contains-inline-block-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1063,7 +1076,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0151] [WPT reftest] css/css-display/run-in/run-in-contains-inline-table-001.xht
+- [0152] [WPT reftest] css/css-display/run-in/run-in-contains-inline-table-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1076,7 +1089,7 @@
   stable page 1: diffRatio=0.012136478131440347, diffPixels=10176
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0154] [WPT reftest] css/css-display/run-in/run-in-contains-relpos-block-003.xht
+- [0155] [WPT reftest] css/css-display/run-in/run-in-contains-relpos-block-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1089,7 +1102,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0157] [WPT reftest] css/css-display/run-in/run-in-contains-run-in-003.xht
+- [0158] [WPT reftest] css/css-display/run-in/run-in-contains-run-in-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1102,7 +1115,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0160] [WPT reftest] css/css-display/run-in/run-in-contains-table-003.xht
+- [0161] [WPT reftest] css/css-display/run-in/run-in-contains-table-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1115,7 +1128,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0161] [WPT reftest] css/css-display/run-in/run-in-contains-table-caption-001.xht
+- [0162] [WPT reftest] css/css-display/run-in/run-in-contains-table-caption-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1128,7 +1141,7 @@
   stable page 1: diffRatio=0.012285560262575376, diffPixels=10301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0162] [WPT reftest] css/css-display/run-in/run-in-contains-table-cell-001.xht
+- [0163] [WPT reftest] css/css-display/run-in/run-in-contains-table-cell-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1141,7 +1154,7 @@
   stable page 1: diffRatio=0.012285560262575376, diffPixels=10301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0163] [WPT reftest] css/css-display/run-in/run-in-contains-table-column-001.xht
+- [0164] [WPT reftest] css/css-display/run-in/run-in-contains-table-column-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1154,7 +1167,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0164] [WPT reftest] css/css-display/run-in/run-in-contains-table-column-group-001.xht
+- [0165] [WPT reftest] css/css-display/run-in/run-in-contains-table-column-group-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1167,7 +1180,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0167] [WPT reftest] css/css-display/run-in/run-in-contains-table-inside-inline-003.xht
+- [0168] [WPT reftest] css/css-display/run-in/run-in-contains-table-inside-inline-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1180,7 +1193,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0168] [WPT reftest] css/css-display/run-in/run-in-contains-table-row-001.xht
+- [0169] [WPT reftest] css/css-display/run-in/run-in-contains-table-row-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1193,7 +1206,7 @@
   stable page 1: diffRatio=0.012285560262575376, diffPixels=10301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0169] [WPT reftest] css/css-display/run-in/run-in-contains-table-row-group-001.xht
+- [0170] [WPT reftest] css/css-display/run-in/run-in-contains-table-row-group-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1206,7 +1219,7 @@
   stable page 1: diffRatio=0.012285560262575376, diffPixels=10301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0170] [WPT reftest] css/css-display/run-in/run-in-display-none-between-001.xht
+- [0171] [WPT reftest] css/css-display/run-in/run-in-display-none-between-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1219,7 +1232,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0171] [WPT reftest] css/css-display/run-in/run-in-display-none-between-002.xht
+- [0172] [WPT reftest] css/css-display/run-in/run-in-display-none-between-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1232,7 +1245,7 @@
   stable page 1: diffRatio=0.012454917563544768, diffPixels=10443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0172] [WPT reftest] css/css-display/run-in/run-in-display-none-between-003.xht
+- [0173] [WPT reftest] css/css-display/run-in/run-in-display-none-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1245,7 +1258,7 @@
   stable page 1: diffRatio=0.01150556255247691, diffPixels=9647
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0173] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-001.xht
+- [0174] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1258,7 +1271,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0174] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-002.xht
+- [0175] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1271,7 +1284,7 @@
   stable page 1: diffRatio=0.012454917563544768, diffPixels=10443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0175] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-003.xht
+- [0176] [WPT reftest] css/css-display/run-in/run-in-fixedpos-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1284,7 +1297,7 @@
   stable page 1: diffRatio=0.01150556255247691, diffPixels=9647
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0176] [WPT reftest] css/css-display/run-in/run-in-float-between-001.xht
+- [0177] [WPT reftest] css/css-display/run-in/run-in-float-between-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1297,7 +1310,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0177] [WPT reftest] css/css-display/run-in/run-in-float-between-002.xht
+- [0178] [WPT reftest] css/css-display/run-in/run-in-float-between-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1310,7 +1323,7 @@
   stable page 1: diffRatio=0.012454917563544768, diffPixels=10443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0178] [WPT reftest] css/css-display/run-in/run-in-float-between-003.xht
+- [0179] [WPT reftest] css/css-display/run-in/run-in-float-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1323,7 +1336,7 @@
   stable page 1: diffRatio=0.01145427829936646, diffPixels=9604
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0179] [WPT reftest] css/css-display/run-in/run-in-inherit-001.xht
+- [0180] [WPT reftest] css/css-display/run-in/run-in-inherit-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-inherit-001-ref.xht (==)
@@ -1336,7 +1349,7 @@
   stable page 1: diffRatio=0.044243998549729026, diffPixels=37097
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-inherit-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0182] [WPT reftest] css/css-display/run-in/run-in-inline-between-003.xht
+- [0183] [WPT reftest] css/css-display/run-in/run-in-inline-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1349,7 +1362,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0185] [WPT reftest] css/css-display/run-in/run-in-inline-block-between-003.xht
+- [0186] [WPT reftest] css/css-display/run-in/run-in-inline-block-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1362,7 +1375,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0188] [WPT reftest] css/css-display/run-in/run-in-inline-table-between-003.xht
+- [0189] [WPT reftest] css/css-display/run-in/run-in-inline-table-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1375,7 +1388,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0189] [WPT reftest] css/css-display/run-in/run-in-listitem-between-001.xht
+- [0190] [WPT reftest] css/css-display/run-in/run-in-listitem-between-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1388,7 +1401,7 @@
   stable page 1: diffRatio=0.011695195023280666, diffPixels=9806
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0191] [WPT reftest] css/css-display/run-in/run-in-listitem-between-003.xht
+- [0192] [WPT reftest] css/css-display/run-in/run-in-listitem-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1401,7 +1414,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0194] [WPT reftest] css/css-display/run-in/run-in-relpos-between-003.xht
+- [0195] [WPT reftest] css/css-display/run-in/run-in-relpos-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1414,7 +1427,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0195] [WPT reftest] css/css-display/run-in/run-in-replaced-001.xht
+- [0196] [WPT reftest] css/css-display/run-in/run-in-replaced-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-replaced-001-ref.xht (==)
@@ -1427,7 +1440,7 @@
   stable page 1: diffRatio=0.018686550644988933, diffPixels=15668
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-replaced-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0198] [WPT reftest] css/css-display/run-in/run-in-restyle-003.xht
+- [0199] [WPT reftest] css/css-display/run-in/run-in-restyle-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1440,7 +1453,7 @@
   stable page 1: diffRatio=0.013865830852606672, diffPixels=11626
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0201] [WPT reftest] css/css-display/run-in/run-in-run-in-between-003.xht
+- [0202] [WPT reftest] css/css-display/run-in/run-in-run-in-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1453,7 +1466,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0202] [WPT reftest] css/css-display/run-in/run-in-run-in-between-004.xht
+- [0203] [WPT reftest] css/css-display/run-in/run-in-run-in-between-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1466,7 +1479,7 @@
   stable page 1: diffRatio=0.011476938783298985, diffPixels=9623
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0203] [WPT reftest] css/css-display/run-in/run-in-run-in-between-005.xht
+- [0204] [WPT reftest] css/css-display/run-in/run-in-run-in-between-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1479,7 +1492,7 @@
   stable page 1: diffRatio=0.011476938783298985, diffPixels=9623
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0204] [WPT reftest] css/css-display/run-in/run-in-run-in-between-006.xht
+- [0205] [WPT reftest] css/css-display/run-in/run-in-run-in-between-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1492,7 +1505,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0205] [WPT reftest] css/css-display/run-in/run-in-run-in-between-007.xht
+- [0206] [WPT reftest] css/css-display/run-in/run-in-run-in-between-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1505,7 +1518,7 @@
   stable page 1: diffRatio=0.012004093198992443, diffPixels=10065
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0206] [WPT reftest] css/css-display/run-in/run-in-run-in-between-008.xht
+- [0207] [WPT reftest] css/css-display/run-in/run-in-run-in-between-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-text-ref.xht (==)
@@ -1518,7 +1531,7 @@
   stable page 1: diffRatio=0.0005271544156934586, diffPixels=442
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0209] [WPT reftest] css/css-display/run-in/run-in-table-between-003.xht
+- [0210] [WPT reftest] css/css-display/run-in/run-in-table-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1531,7 +1544,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0212] [WPT reftest] css/css-display/run-in/run-in-table-cell-between-003.xht
+- [0213] [WPT reftest] css/css-display/run-in/run-in-table-cell-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1544,7 +1557,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0215] [WPT reftest] css/css-display/run-in/run-in-table-row-between-003.xht
+- [0216] [WPT reftest] css/css-display/run-in/run-in-table-row-between-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1557,7 +1570,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0219] [WPT reftest] css/css-display/run-in/run-in-text-between-004.xht
+- [0220] [WPT reftest] css/css-display/run-in/run-in-text-between-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)
@@ -1570,7 +1583,7 @@
   stable page 1: diffRatio=0.012137670788489428, diffPixels=10177
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/run-in/run-in-basic-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0220] [WPT reftest] css/css-display/run-in/run-in-text-between-005.xht
+- [0221] [WPT reftest] css/css-display/run-in/run-in-text-between-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/run-in/run-in-basic-ref.xht (==)

@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 114
-- Entries with differences: 93 (pending: 93, triaged: 0)
+- Compared entries: 117
+- Entries with differences: 95 (pending: 95, triaged: 0)
 - Entries with errors: 2 (pending: 2, triaged: 0)
 - Timeout entries: 1
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":93,"pass":19,"error":2}
+- Outcome summary: {"known-fail":95,"pass":20,"error":2}
 
 ## Differences
 
@@ -855,7 +855,20 @@
   stable page 1: diffRatio=0.009962264330967101, diffPixels=8353
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-display-types-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0074] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-iframe-003.html
+- [0072] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0032249446607129227, diffPixels=2704
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0032249446607129227, diffPixels=2704
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-glyph-overhang-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0075] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-iframe-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-iframe-003-ref.html (==)
@@ -868,7 +881,7 @@
   stable page 1: diffRatio=0.00035779711472406687, diffPixels=300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-iframe-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0075] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-iframe-004.html
+- [0076] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-iframe-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-iframe-004-ref.html (==)
@@ -881,7 +894,7 @@
   stable page 1: diffRatio=0.00035779711472406687, diffPixels=300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-iframe-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0078] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-inheritance-001.html
+- [0079] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-inheritance-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-inheritance-001-ref.html (==)
@@ -894,7 +907,7 @@
   stable page 1: diffRatio=0.0007728417678039845, diffPixels=648
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-inheritance-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0079] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-inheritance-002.html
+- [0080] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-inheritance-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-inheritance-001-ref.html (==)
@@ -907,7 +920,7 @@
   stable page 1: diffRatio=0.0007728417678039845, diffPixels=648
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-inheritance-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0081] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-insert-node-001.html
+- [0082] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-insert-node-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-insert-node-001-ref.html (==)
@@ -920,7 +933,7 @@
   stable page 1: diffRatio=0.00011568773376078162, diffPixels=97
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-insert-node-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0082] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-insert-node-002.html
+- [0083] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-insert-node-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-insert-node-001-ref.html (==)
@@ -933,7 +946,7 @@
   stable page 1: diffRatio=0.00023376078161972368, diffPixels=196
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-insert-node-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0083] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-001.html
+- [0084] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -946,7 +959,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0085] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-003.html
+- [0086] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -959,7 +972,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0086] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-004.html
+- [0087] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -972,7 +985,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0087] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-005.html
+- [0088] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -985,7 +998,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0088] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-006.html
+- [0089] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -998,7 +1011,7 @@
   stable page 1: diffRatio=0.001144950767117014, diffPixels=960
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0089] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-007.html
+- [0090] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-invalidation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-invalidation-007-ref.html (==)
@@ -1011,7 +1024,7 @@
   stable page 1: diffRatio=0.0005283470727425387, diffPixels=443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-invalidation-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0092] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-002.html
+- [0093] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-002-ref.html (==)
@@ -1024,7 +1037,7 @@
   stable page 1: diffRatio=0.03790860430501489, diffPixels=31785
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0093] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-003.html
+- [0094] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-003-ref.html (==)
@@ -1037,7 +1050,7 @@
   stable page 1: diffRatio=0.00760199603083734, diffPixels=6374
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0094] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-001.html
+- [0095] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -1050,7 +1063,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0095] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-002.html
+- [0096] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -1063,7 +1076,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0096] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-003.html
+- [0097] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-prioritization-003-ref.html (==)
@@ -1076,7 +1089,7 @@
   stable page 1: diffRatio=0.0014693534844668346, diffPixels=1232
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-prioritization-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0097] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-004.html
+- [0098] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-prioritization-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-prioritization-004-ref.html (==)
@@ -1089,7 +1102,7 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-prioritization-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0098] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-priority-text-decoration-001.html
+- [0099] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-priority-text-decoration-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-priority-text-decoration-001-ref.html (==)
@@ -1102,7 +1115,7 @@
   stable page 1: diffRatio=0.0006917410884665293, diffPixels=580
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-priority-text-decoration-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0099] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-selection-text-decoration-currentcolor.html
+- [0100] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-selection-text-decoration-currentcolor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-selection-text-decoration-currentcolor-ref.html (==)
@@ -1115,7 +1128,7 @@
   stable page 1: diffRatio=0.005077141057934509, diffPixels=4257
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-selection-text-decoration-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0101] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-002.html
+- [0102] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -1128,7 +1141,7 @@
   stable page 1: diffRatio=0.0010149511487672696, diffPixels=851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0103] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-004.html
+- [0104] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-staticrange-004-ref.html (==)
@@ -1141,7 +1154,7 @@
   stable page 1: diffRatio=0.003552925349209984, diffPixels=2979
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-staticrange-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0104] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-005.html
+- [0105] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -1154,7 +1167,7 @@
   stable page 1: diffRatio=0.0010173364628654302, diffPixels=853
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0105] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-006.html
+- [0106] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-001-ref.html (==)
@@ -1167,7 +1180,20 @@
   stable page 1: diffRatio=0.0011032077703992062, diffPixels=925
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0108] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-text-shadow-invalidation.html
+- [0109] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0001502747881841081, diffPixels=126
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0001502747881841081, diffPixels=126
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-decoration-fractional-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0111] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-text-shadow-invalidation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-text-shadow-ref.html (==)
@@ -1180,7 +1206,7 @@
   stable page 1: diffRatio=0.001053116174337837, diffPixels=883
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0109] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-text-shadow.html
+- [0112] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-text-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-text-shadow-ref.html (==)
@@ -1193,7 +1219,7 @@
   stable page 1: diffRatio=0.001053116174337837, diffPixels=883
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-text-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0111] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-two-highlights-same-range-002.html
+- [0114] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-two-highlights-same-range-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/custom-highlight-painting-two-highlights-same-range-002-ref.html (==)
@@ -1206,7 +1232,7 @@
   stable page 1: diffRatio=0.0006213743225707961, diffPixels=521
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/custom-highlight-painting-two-highlights-same-range-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0114] [WPT reftest] css/css-highlight-api/painting/invalidation/css-highlight-invalidation-001.html
+- [0117] [WPT reftest] css/css-highlight-api/painting/invalidation/css-highlight-invalidation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-highlight-api/painting/invalidation/css-highlight-invalidation-001-ref.html (==)
@@ -1231,7 +1257,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/painting/css-target-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/painting/css-target-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0102] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-003.html
+- [0103] [WPT reftest] css/css-highlight-api/painting/custom-highlight-painting-staticrange-003.html
   triage: pending
   side: canary, stable
   canary timeout: false

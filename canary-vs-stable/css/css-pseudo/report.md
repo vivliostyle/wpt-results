@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 287
-- Entries with differences: 136 (pending: 136, triaged: 0)
+- Compared entries: 288
+- Entries with differences: 138 (pending: 138, triaged: 0)
 - Entries with errors: 23 (pending: 23, triaged: 0)
 - Timeout entries: 23
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"known-fail":136,"pass":121,"error":23,"unchanged":7}
+- Screenshot mismatches: 4
+- Outcome summary: {"known-fail":134,"pass":120,"changed-fail":3,"error":23,"regression":1,"unchanged":7}
 
 ## Differences
 
@@ -166,7 +166,20 @@
   stable page 1: diffRatio=0.00015385275933134875, diffPixels=129
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0023] [WPT reftest] css/css-pseudo/before-dynamic-display-none.html
+- [0022] [WPT reftest] css/css-pseudo/before-after-marker-sheet-dynamic.html
+  triage: pending
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-pseudo/before-after-marker-sheet-dynamic-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00024807266620868637, diffPixels=208
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0002588065796504084, diffPixels=217
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0024] [WPT reftest] css/css-pseudo/before-dynamic-display-none.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_pass_below.html (==)
@@ -179,7 +192,7 @@
   stable page 1: diffRatio=0.011677305167544462, diffPixels=9791
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_pass_below.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0025] [WPT reftest] css/css-pseudo/file-selector-button-001.html
+- [0026] [WPT reftest] css/css-pseudo/file-selector-button-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/file-selector-button-001-notref.html (!=)
@@ -192,7 +205,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0026] [WPT reftest] css/css-pseudo/file-selector-button-after-part.html
+- [0027] [WPT reftest] css/css-pseudo/file-selector-button-after-part.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/file-selector-button-001-notref.html (!=)
@@ -205,7 +218,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0032] [WPT reftest] css/css-pseudo/first-letter-005.html
+- [0033] [WPT reftest] css/css-pseudo/first-letter-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-005-ref.html (==)
@@ -218,7 +231,7 @@
   stable page 1: diffRatio=0.0006714659186321654, diffPixels=563
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0033] [WPT reftest] css/css-pseudo/first-letter-and-sibling-display-change.html
+- [0034] [WPT reftest] css/css-pseudo/first-letter-and-sibling-display-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-block-to-inline-ref.html (==)
@@ -231,7 +244,7 @@
   stable page 1: diffRatio=0.00009064193573009694, diffPixels=76
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0034] [WPT reftest] css/css-pseudo/first-letter-and-whitespace.html
+- [0035] [WPT reftest] css/css-pseudo/first-letter-and-whitespace.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-and-whitespace-ref.html (==)
@@ -244,7 +257,7 @@
   stable page 1: diffRatio=0.00005844019540493092, diffPixels=49
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0035] [WPT reftest] css/css-pseudo/first-letter-background-image-dynamic.html
+- [0036] [WPT reftest] css/css-pseudo/first-letter-background-image-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-background-image-ref.html (==)
@@ -257,7 +270,7 @@
   stable page 1: diffRatio=0.00017293527211663232, diffPixels=145
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0037] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-multi.html
+- [0038] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-multi.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-multi-ref.html (==)
@@ -270,7 +283,7 @@
   stable page 1: diffRatio=0.00034229257308602396, diffPixels=287
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0038] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-on-block.html
+- [0039] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-on-block.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-on-block-ref.html (==)
@@ -283,7 +296,7 @@
   stable page 1: diffRatio=0.00015266010228226853, diffPixels=128
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0039] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-punctuation.html
+- [0040] [WPT reftest] css/css-pseudo/first-letter-before-dynamic-punctuation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-punctuation-ref.html (==)
@@ -296,7 +309,7 @@
   stable page 1: diffRatio=0.00025284329440500725, diffPixels=212
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0040] [WPT reftest] css/css-pseudo/first-letter-before-dynamic.html
+- [0041] [WPT reftest] css/css-pseudo/first-letter-before-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-ref.html (==)
@@ -309,7 +322,7 @@
   stable page 1: diffRatio=0.00012403633310434318, diffPixels=104
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0041] [WPT reftest] css/css-pseudo/first-letter-block-to-inline.html
+- [0042] [WPT reftest] css/css-pseudo/first-letter-block-to-inline.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-block-to-inline-ref.html (==)
@@ -322,7 +335,7 @@
   stable page 1: diffRatio=0.00041027402488359667, diffPixels=344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0042] [WPT reftest] css/css-pseudo/first-letter-c0.tentative.html
+- [0043] [WPT reftest] css/css-pseudo/first-letter-c0.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-c0.tentative-ref.html (==)
@@ -335,7 +348,7 @@
   stable page 1: diffRatio=0.0014836653690557973, diffPixels=1244
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0044] [WPT reftest] css/css-pseudo/first-letter-digraph-document-lang-dynamic.html
+- [0045] [WPT reftest] css/css-pseudo/first-letter-digraph-document-lang-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-digraph-document-lang-dynamic-ref.html (==)
@@ -348,7 +361,7 @@
   stable page 1: diffRatio=0.00005844019540493092, diffPixels=49
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-document-lang-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0045] [WPT reftest] css/css-pseudo/first-letter-digraph-dynamic.html
+- [0046] [WPT reftest] css/css-pseudo/first-letter-digraph-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-digraph-dynamic-ref.html (==)
@@ -361,7 +374,7 @@
   stable page 1: diffRatio=0.00017532058621479277, diffPixels=147
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0046] [WPT reftest] css/css-pseudo/first-letter-digraph.html
+- [0047] [WPT reftest] css/css-pseudo/first-letter-digraph.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-digraph-ref.html (==)
@@ -374,7 +387,7 @@
   stable page 1: diffRatio=0.00030174223341729637, diffPixels=253
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0047] [WPT reftest] css/css-pseudo/first-letter-exclude-block-child-marker.html
+- [0048] [WPT reftest] css/css-pseudo/first-letter-exclude-block-child-marker.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-exclude-block-child-marker-ref.html (==)
@@ -387,7 +400,7 @@
   stable page 1: diffRatio=0.00012403633310434318, diffPixels=104
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-exclude-block-child-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0048] [WPT reftest] css/css-pseudo/first-letter-exclude-inline-child-marker.html
+- [0049] [WPT reftest] css/css-pseudo/first-letter-exclude-inline-child-marker.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-exclude-inline-child-marker-ref.html (==)
@@ -400,7 +413,7 @@
   stable page 1: diffRatio=0.0000572475383558507, diffPixels=48
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-exclude-inline-child-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0050] [WPT reftest] css/css-pseudo/first-letter-float-insert-text-before.html
+- [0051] [WPT reftest] css/css-pseudo/first-letter-float-insert-text-before.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-float-insert-text-before-ref.html (==)
@@ -413,7 +426,7 @@
   stable page 1: diffRatio=0.0007990802228837493, diffPixels=670
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0051] [WPT reftest] css/css-pseudo/first-letter-hi-001.html
+- [0052] [WPT reftest] css/css-pseudo/first-letter-hi-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-hi-001-ref.html (==)
@@ -426,7 +439,7 @@
   stable page 1: diffRatio=0.0019881593008167315, diffPixels=1667
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-hi-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0052] [WPT reftest] css/css-pseudo/first-letter-hi-002.html
+- [0053] [WPT reftest] css/css-pseudo/first-letter-hi-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-hi-002-ref.html (==)
@@ -439,7 +452,7 @@
   stable page 1: diffRatio=0.0020334802686817802, diffPixels=1705
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-hi-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0053] [WPT reftest] css/css-pseudo/first-letter-input-textarea.tentative.html
+- [0054] [WPT reftest] css/css-pseudo/first-letter-input-textarea.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/input-textarea-ref.html (==)
@@ -452,7 +465,7 @@
   stable page 1: diffRatio=0.0002719258071902908, diffPixels=228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/input-textarea-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0054] [WPT reftest] css/css-pseudo/first-letter-insert-text-node-dynamic.html
+- [0055] [WPT reftest] css/css-pseudo/first-letter-insert-text-node-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-insert-text-node-dynamic-ref.html (==)
@@ -465,7 +478,7 @@
   stable page 1: diffRatio=0.0030532020456453704, diffPixels=2560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0060] [WPT reftest] css/css-pseudo/first-letter-punctuation-dynamic.html
+- [0061] [WPT reftest] css/css-pseudo/first-letter-punctuation-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-punctuation-dynamic-ref.html (==)
@@ -478,7 +491,7 @@
   stable page 1: diffRatio=0.00009302724982825738, diffPixels=78
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0062] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span-nested.html
+- [0063] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span-nested.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-skip-empty-span-nested-ref.html (==)
@@ -491,7 +504,7 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0063] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span.html
+- [0064] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-skip-empty-span-ref.html (==)
@@ -504,7 +517,7 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0065] [WPT reftest] css/css-pseudo/first-letter-text-and-display-change.html
+- [0066] [WPT reftest] css/css-pseudo/first-letter-text-and-display-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_letter_uppercase.html (==)
@@ -517,7 +530,7 @@
   stable page 1: diffRatio=0.0005199984733989772, diffPixels=436
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_letter_uppercase.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0066] [WPT reftest] css/css-pseudo/first-letter-trailing-punctuation.html
+- [0067] [WPT reftest] css/css-pseudo/first-letter-trailing-punctuation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-trailing-punctuation-ref.html (==)
@@ -530,7 +543,7 @@
   stable page 1: diffRatio=0.002547515456835356, diffPixels=2136
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-trailing-punctuation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0067] [WPT reftest] css/css-pseudo/first-letter-width-2.html
+- [0068] [WPT reftest] css/css-pseudo/first-letter-width-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-width-2-ref.html (==)
@@ -543,7 +556,7 @@
   stable page 1: diffRatio=0.0006440348065033203, diffPixels=540
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-width-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0070] [WPT reftest] css/css-pseudo/first-letter-with-preceding-new-line.html
+- [0071] [WPT reftest] css/css-pseudo/first-letter-with-preceding-new-line.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-with-preceding-new-line-ref.html (==)
@@ -556,7 +569,7 @@
   stable page 1: diffRatio=0.00176513243263873, diffPixels=1480
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/first-letter-with-preceding-new-line-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0071] [WPT reftest] css/css-pseudo/first-letter-with-quote.html
+- [0072] [WPT reftest] css/css-pseudo/first-letter-with-quote.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-with-quote-ref.html (==)
@@ -569,7 +582,7 @@
   stable page 1: diffRatio=0.0000035779711472406687, diffPixels=3
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0072] [WPT reftest] css/css-pseudo/first-letter-with-span.html
+- [0073] [WPT reftest] css/css-pseudo/first-letter-with-span.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-with-span-ref.html (==)
@@ -582,7 +595,7 @@
   stable page 1: diffRatio=0.000005963285245401114, diffPixels=5
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-with-span-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0073] [WPT reftest] css/css-pseudo/first-line-and-marker.html
+- [0074] [WPT reftest] css/css-pseudo/first-line-and-marker.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-and-marker-ref.html (==)
@@ -595,7 +608,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-and-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0075] [WPT reftest] css/css-pseudo/first-line-below-float.html
+- [0076] [WPT reftest] css/css-pseudo/first-line-below-float.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -608,7 +621,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0076] [WPT reftest] css/css-pseudo/first-line-change-inline-color-nested.html
+- [0077] [WPT reftest] css/css-pseudo/first-line-change-inline-color-nested.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-change-inline-color-nested-ref.html (==)
@@ -621,7 +634,7 @@
   stable page 1: diffRatio=0.00037926494160751085, diffPixels=318
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0077] [WPT reftest] css/css-pseudo/first-line-change-inline-color.html
+- [0078] [WPT reftest] css/css-pseudo/first-line-change-inline-color.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-change-inline-color-ref.html (==)
@@ -634,7 +647,7 @@
   stable page 1: diffRatio=0.00037926494160751085, diffPixels=318
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0080] [WPT reftest] css/css-pseudo/first-line-inherited-with-transition.html
+- [0081] [WPT reftest] css/css-pseudo/first-line-inherited-with-transition.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-inherited-with-transition-ref.html (==)
@@ -647,7 +660,7 @@
   stable page 1: diffRatio=0.0031009083276085795, diffPixels=2600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0082] [WPT reftest] css/css-pseudo/first-line-input-textarea.tentative.html
+- [0083] [WPT reftest] css/css-pseudo/first-line-input-textarea.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/input-textarea-ref.html (==)
@@ -660,7 +673,7 @@
   stable page 1: diffRatio=0.0002707331501412106, diffPixels=227
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/input-textarea-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0083] [WPT reftest] css/css-pseudo/first-line-insert-text-node-dynamic.html
+- [0084] [WPT reftest] css/css-pseudo/first-line-insert-text-node-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-insert-text-node-dynamic-ref.html (==)
@@ -673,7 +686,7 @@
   stable page 1: diffRatio=0.0007072456301045722, diffPixels=593
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0086] [WPT reftest] css/css-pseudo/first-line-nested-gcs.html
+- [0087] [WPT reftest] css/css-pseudo/first-line-nested-gcs.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-green-ref.html (==)
@@ -686,7 +699,7 @@
   stable page 1: diffRatio=0.0003816502557056713, diffPixels=320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-green-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0087] [WPT reftest] css/css-pseudo/first-line-on-ancestor-block.html
+- [0088] [WPT reftest] css/css-pseudo/first-line-on-ancestor-block.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-on-ancestor-block-ref.html (==)
@@ -699,7 +712,7 @@
   stable page 1: diffRatio=0.0004007327684909549, diffPixels=336
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-on-ancestor-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0088] [WPT reftest] css/css-pseudo/first-line-on-list-item-with-block-children.html
+- [0089] [WPT reftest] css/css-pseudo/first-line-on-list-item-with-block-children.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-on-list-item-with-block-children-ref.html (==)
@@ -712,7 +725,7 @@
   stable page 1: diffRatio=0.0008479791618960385, diffPixels=711
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-on-list-item-with-block-children-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0093] [WPT reftest] css/css-pseudo/first-line-with-before-after.html
+- [0094] [WPT reftest] css/css-pseudo/first-line-with-before-after.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-before-after-ref.html (==)
@@ -725,7 +738,7 @@
   stable page 1: diffRatio=0.0032762289138233724, diffPixels=2747
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-with-before-after-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0095] [WPT reftest] css/css-pseudo/first-line-with-inline-block.html
+- [0096] [WPT reftest] css/css-pseudo/first-line-with-inline-block.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-line-with-inline-block-ref.html (==)
@@ -738,7 +751,7 @@
   stable page 1: diffRatio=0.00011926570490802228, diffPixels=100
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/first-line-with-inline-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0096] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow-and-nested-div.html
+- [0097] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow-and-nested-div.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-out-of-flow-ref.html (==)
@@ -751,7 +764,7 @@
   stable page 1: diffRatio=0.0004090813678345164, diffPixels=343
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0097] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow-and-nested-span.html
+- [0098] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow-and-nested-span.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-out-of-flow-ref.html (==)
@@ -764,7 +777,7 @@
   stable page 1: diffRatio=0.0004090813678345164, diffPixels=343
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0098] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow.html
+- [0099] [WPT reftest] css/css-pseudo/first-line-with-out-of-flow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-out-of-flow-ref.html (==)
@@ -777,7 +790,7 @@
   stable page 1: diffRatio=0.0004007327684909549, diffPixels=336
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0100] [WPT reftest] css/css-pseudo/grammar-error-001.html
+- [0101] [WPT reftest] css/css-pseudo/grammar-error-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/grammar-error-001-ref.html (==)
@@ -790,7 +803,7 @@
   stable page 1: diffRatio=0.0011318315395771315, diffPixels=949
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/grammar-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0101] [WPT reftest] css/css-pseudo/grammar-spelling-errors-001.html
+- [0102] [WPT reftest] css/css-pseudo/grammar-spelling-errors-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/grammar-spelling-errors-001-ref.html (==)
@@ -803,7 +816,7 @@
   stable page 1: diffRatio=0.010033823753911915, diffPixels=8413
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0102] [WPT reftest] css/css-pseudo/grammar-spelling-errors-002.html
+- [0103] [WPT reftest] css/css-pseudo/grammar-spelling-errors-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/grammar-spelling-errors-002-ref.html (==)
@@ -816,7 +829,7 @@
   stable page 1: diffRatio=0.0067730993817265855, diffPixels=5679
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0103] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-001.html
+- [0104] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html (==)
@@ -829,7 +842,7 @@
   stable page 1: diffRatio=0.013665464468361194, diffPixels=11458
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0104] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-002.html
+- [0105] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html (==)
@@ -842,7 +855,7 @@
   stable page 1: diffRatio=0.013665464468361194, diffPixels=11458
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0105] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-004.html
+- [0106] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-004-ref.html (==)
@@ -855,7 +868,7 @@
   stable page 1: diffRatio=0.01364757461262499, diffPixels=11443
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0106] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-005.html
+- [0107] [WPT reftest] css/css-pseudo/highlight-cascade/cascade-highlight-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-005-ref.html (==)
@@ -868,7 +881,7 @@
   stable page 1: diffRatio=0.01477225020990764, diffPixels=12386
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0113] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001.html
+- [0114] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001-ref.html (==)
@@ -881,7 +894,7 @@
   stable page 1: diffRatio=0.0034324669872528813, diffPixels=2878
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0114] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002.html
+- [0115] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002-ref.html (==)
@@ -894,7 +907,7 @@
   stable page 1: diffRatio=0.006556035798793985, diffPixels=5497
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0115] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001.html
+- [0116] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001-ref.html (==)
@@ -907,7 +920,7 @@
   stable page 1: diffRatio=0.00022660483932524235, diffPixels=190
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0116] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002.html
+- [0117] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002-ref.html (==)
@@ -920,7 +933,7 @@
   stable page 1: diffRatio=0.0009600889245095795, diffPixels=805
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0118] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002.html
+- [0119] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002-ref.html (==)
@@ -933,7 +946,7 @@
   stable page 1: diffRatio=0.00015981604457674986, diffPixels=134
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0131] [WPT reftest] css/css-pseudo/highlight-painting-001.html
+- [0132] [WPT reftest] css/css-pseudo/highlight-painting-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-001-ref.html (==)
@@ -946,7 +959,7 @@
   stable page 1: diffRatio=0.018282239905350738, diffPixels=15329
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0132] [WPT reftest] css/css-pseudo/highlight-painting-002.html
+- [0133] [WPT reftest] css/css-pseudo/highlight-painting-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-002-ref.html (==)
@@ -959,7 +972,7 @@
   stable page 1: diffRatio=0.019020494618731395, diffPixels=15948
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0133] [WPT reftest] css/css-pseudo/highlight-painting-003.html
+- [0134] [WPT reftest] css/css-pseudo/highlight-painting-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-003-ref.html (==)
@@ -972,7 +985,7 @@
   stable page 1: diffRatio=0.020931131211357912, diffPixels=17550
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0134] [WPT reftest] css/css-pseudo/highlight-painting-004.html
+- [0135] [WPT reftest] css/css-pseudo/highlight-painting-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-004-ref1.html (==)
@@ -995,7 +1008,7 @@
   stable page 1 (css/css-pseudo/highlight-painting-004-ref3.html): diffRatio=0.02032049080222884, diffPixels=17038
   stable reference render (css/css-pseudo/highlight-painting-004-ref3.html): https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0135] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-001.html
+- [0136] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-001-ref.html (==)
@@ -1008,7 +1021,7 @@
   stable page 1: diffRatio=0.0008408232196015571, diffPixels=705
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0136] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-001a.html
+- [0137] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-001a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-001a-ref.html (==)
@@ -1021,7 +1034,7 @@
   stable page 1: diffRatio=0.0008432085336997176, diffPixels=707
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0137] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002.html
+- [0138] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002-ref.html (==)
@@ -1034,7 +1047,7 @@
   stable page 1: diffRatio=0.0008300893061598351, diffPixels=696
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0138] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002a.html
+- [0139] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002a-ref.html (==)
@@ -1047,7 +1060,7 @@
   stable page 1: diffRatio=0.0008408232196015571, diffPixels=705
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0139] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002b.html
+- [0140] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-002b.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002b-ref.html (==)
@@ -1060,7 +1073,7 @@
   stable page 1: diffRatio=0.0008300893061598351, diffPixels=696
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0140] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003.html
+- [0141] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003-ref.html (==)
@@ -1073,7 +1086,7 @@
   stable page 1: diffRatio=0.0008754102740248836, diffPixels=734
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0141] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003a.html
+- [0142] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003a-ref.html (==)
@@ -1086,7 +1099,7 @@
   stable page 1: diffRatio=0.0008599057323868407, diffPixels=721
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0142] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003b.html
+- [0143] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-003b.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003b-ref.html (==)
@@ -1099,7 +1112,7 @@
   stable page 1: diffRatio=0.0008789882451721243, diffPixels=737
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0143] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004.html
+- [0144] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004-ref.html (==)
@@ -1112,7 +1125,7 @@
   stable page 1: diffRatio=0.0011210976261354095, diffPixels=940
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0144] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004a.html
+- [0145] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004a-ref.html (==)
@@ -1125,7 +1138,7 @@
   stable page 1: diffRatio=0.0009696301809022212, diffPixels=813
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0145] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004b.html
+- [0146] [WPT reftest] css/css-pseudo/highlight-painting-currentcolor-004b.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004b-ref.html (==)
@@ -1138,7 +1151,7 @@
   stable page 1: diffRatio=0.0011222902831844897, diffPixels=941
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0149] [WPT reftest] css/css-pseudo/highlight-painting-soft-hyphens-001.html
+- [0150] [WPT reftest] css/css-pseudo/highlight-painting-soft-hyphens-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-soft-hyphens-001-ref.html (==)
@@ -1151,7 +1164,7 @@
   stable page 1: diffRatio=0.000020275169834363788, diffPixels=17
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0152] [WPT reftest] css/css-pseudo/highlight-styling-003.html
+- [0153] [WPT reftest] css/css-pseudo/highlight-styling-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-styling-003-ref.html (==)
@@ -1164,7 +1177,7 @@
   stable page 1: diffRatio=0.005947780703763072, diffPixels=4987
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-styling-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0153] [WPT reftest] css/css-pseudo/highlight-styling-004.html
+- [0154] [WPT reftest] css/css-pseudo/highlight-styling-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-styling-004-ref.html (==)
@@ -1177,7 +1190,7 @@
   stable page 1: diffRatio=0.00017412792916571255, diffPixels=146
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-styling-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0157] [WPT reftest] css/css-pseudo/marker-and-other-pseudo-elements.html
+- [0158] [WPT reftest] css/css-pseudo/marker-and-other-pseudo-elements.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-and-other-pseudo-elements-ref.html (==)
@@ -1190,7 +1203,7 @@
   stable page 1: diffRatio=0.00006559613769941226, diffPixels=55
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0158] [WPT reftest] css/css-pseudo/marker-animate-002.html
+- [0159] [WPT reftest] css/css-pseudo/marker-animate-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-animate-002-ref.html (==)
@@ -1203,7 +1216,7 @@
   stable page 1: diffRatio=0.000010733913441722006, diffPixels=9
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-animate-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0171] [WPT reftest] css/css-pseudo/marker-content-012.html
+- [0172] [WPT reftest] css/css-pseudo/marker-content-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-content-012-ref.html (==)
@@ -1216,20 +1229,20 @@
   stable page 1: diffRatio=0.007949059232119686, diffPixels=6665
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-content-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0172] [WPT reftest] css/css-pseudo/marker-content-013.html
+- [0173] [WPT reftest] css/css-pseudo/marker-content-013.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-content-013-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0034658613846271277, diffPixels=2906
+  canary page 1: diffRatio=0.002006049156552935, diffPixels=1682
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-content-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0034658613846271277, diffPixels=2906
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-content-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0178] [WPT reftest] css/css-pseudo/marker-content-019.html
+- [0179] [WPT reftest] css/css-pseudo/marker-content-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-content-019-ref.html (==)
@@ -1242,7 +1255,7 @@
   stable page 1: diffRatio=0.014546838027631478, diffPixels=12197
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-content-019-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0185] [WPT reftest] css/css-pseudo/marker-font-properties.html
+- [0186] [WPT reftest] css/css-pseudo/marker-font-properties.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-font-properties-ref.html (==)
@@ -1255,20 +1268,29 @@
   stable page 1: diffRatio=0.00004889893901228914, diffPixels=41
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-font-properties-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0189] [WPT reftest] css/css-pseudo/marker-font-variant-numeric-normal.html
+- [0188] [WPT reftest] css/css-pseudo/marker-font-variant-numeric-default.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-pseudo/marker-font-variant-numeric-default-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-default.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.015960136630791544, diffPixels=13382
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-default-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0190] [WPT reftest] css/css-pseudo/marker-font-variant-numeric-normal.html
+  triage: pending
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-font-variant-numeric-normal-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0010984371422028852, diffPixels=921
+  canary page 1: diffRatio=0.01705857377299443, diffPixels=14303
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0010984371422028852, diffPixels=921
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0193] [WPT reftest] css/css-pseudo/marker-intrinsic-contribution-002.html
+- [0194] [WPT reftest] css/css-pseudo/marker-intrinsic-contribution-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-intrinsic-contribution-002-ref.html (==)
@@ -1281,7 +1303,7 @@
   stable page 1: diffRatio=0.0011377948248225327, diffPixels=954
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0194] [WPT reftest] css/css-pseudo/marker-letter-spacing.html
+- [0195] [WPT reftest] css/css-pseudo/marker-letter-spacing.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-letter-spacing-ref-001.html (==)
@@ -1299,7 +1321,7 @@
   stable page 1 (css/css-pseudo/marker-letter-spacing-ref-002.html): diffRatio=0.011585470574765284, diffPixels=9714
   stable reference render (css/css-pseudo/marker-letter-spacing-ref-002.html): https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-letter-spacing-ref-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0195] [WPT reftest] css/css-pseudo/marker-line-break.html
+- [0196] [WPT reftest] css/css-pseudo/marker-line-break.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-break-ref.html (==)
@@ -1312,7 +1334,7 @@
   stable page 1: diffRatio=0.00027908174948477213, diffPixels=234
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0196] [WPT reftest] css/css-pseudo/marker-line-height.html
+- [0197] [WPT reftest] css/css-pseudo/marker-line-height.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-height-ref.html (==)
@@ -1325,7 +1347,7 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-line-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0198] [WPT reftest] css/css-pseudo/marker-overflow-wrap.html
+- [0199] [WPT reftest] css/css-pseudo/marker-overflow-wrap.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-break-ref.html (==)
@@ -1338,7 +1360,7 @@
   stable page 1: diffRatio=0.00027908174948477213, diffPixels=234
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0204] [WPT reftest] css/css-pseudo/marker-text-combine-upright-dynamic.html
+- [0205] [WPT reftest] css/css-pseudo/marker-text-combine-upright-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-combine-upright-002-ref.html (==)
@@ -1351,7 +1373,7 @@
   stable page 1: diffRatio=0.0013894454621784596, diffPixels=1165
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0206] [WPT reftest] css/css-pseudo/marker-text-decoration-skip-ink.html
+- [0207] [WPT reftest] css/css-pseudo/marker-text-decoration-skip-ink.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-decoration-skip-ink-ref.html (==)
@@ -1364,7 +1386,7 @@
   stable page 1: diffRatio=0.0000727520799938936, diffPixels=61
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0210] [WPT reftest] css/css-pseudo/marker-text-transform-dynamic.html
+- [0211] [WPT reftest] css/css-pseudo/marker-text-transform-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-transform-dynamic-ref.html (==)
@@ -1377,7 +1399,7 @@
   stable page 1: diffRatio=0.0002719258071902908, diffPixels=228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0217] [WPT reftest] css/css-pseudo/marker-word-break.html
+- [0218] [WPT reftest] css/css-pseudo/marker-word-break.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-word-break-ref.html (==)
@@ -1390,7 +1412,7 @@
   stable page 1: diffRatio=0.00014788947408594764, diffPixels=124
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-word-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0218] [WPT reftest] css/css-pseudo/marker-word-spacing.html
+- [0219] [WPT reftest] css/css-pseudo/marker-word-spacing.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-word-spacing-ref.html (==)
@@ -1403,7 +1425,7 @@
   stable page 1: diffRatio=0.008199517212426533, diffPixels=6875
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/marker-word-spacing-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0221] [WPT reftest] css/css-pseudo/placeholder-input-number.html
+- [0222] [WPT reftest] css/css-pseudo/placeholder-input-number.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/placeholder-input-number-notref.html (!=)
@@ -1416,7 +1438,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/placeholder-input-number-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0223] [WPT reftest] css/css-pseudo/relative-box-order-of-pseudo-elements.html
+- [0224] [WPT reftest] css/css-pseudo/relative-box-order-of-pseudo-elements.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/relative-box-order-of-pseudo-elements-ref.html (==)
@@ -1429,7 +1451,7 @@
   stable page 1: diffRatio=0.007155942294481337, diffPixels=6000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0224] [WPT reftest] css/css-pseudo/selection-background-color-001.html
+- [0225] [WPT reftest] css/css-pseudo/selection-background-color-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1442,7 +1464,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0227] [WPT reftest] css/css-pseudo/selection-background-color-transparent.html
+- [0228] [WPT reftest] css/css-pseudo/selection-background-color-transparent.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-background-color-transparent-notref.html (!=)
@@ -1455,7 +1477,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0228] [WPT reftest] css/css-pseudo/selection-background-painting-order.html
+- [0229] [WPT reftest] css/css-pseudo/selection-background-painting-order.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-background-painting-order-ref1.html (==)
@@ -1473,7 +1495,7 @@
   stable page 1 (css/css-pseudo/selection-background-painting-order-ref2.html): diffRatio=0.006483283718800092, diffPixels=5436
   stable reference render (css/css-pseudo/selection-background-painting-order-ref2.html): https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order-ref2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0229] [WPT reftest] css/css-pseudo/selection-contenteditable-011.html
+- [0230] [WPT reftest] css/css-pseudo/selection-contenteditable-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-contenteditable-011-ref.html (==)
@@ -1486,7 +1508,7 @@
   stable page 1: diffRatio=0.015180138920693077, diffPixels=12728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-contenteditable-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0230] [WPT reftest] css/css-pseudo/selection-input-011.html
+- [0231] [WPT reftest] css/css-pseudo/selection-input-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-input-011-ref.html (==)
@@ -1499,7 +1521,7 @@
   stable page 1: diffRatio=0.02300158384856118, diffPixels=19286
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-input-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0231] [WPT reftest] css/css-pseudo/selection-intercharacter-011.html
+- [0232] [WPT reftest] css/css-pseudo/selection-intercharacter-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-intercharacter-011-ref.html (==)
@@ -1512,7 +1534,7 @@
   stable page 1: diffRatio=0.033163021906724675, diffPixels=27806
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0232] [WPT reftest] css/css-pseudo/selection-intercharacter-012.html
+- [0233] [WPT reftest] css/css-pseudo/selection-intercharacter-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-intercharacter-012-ref.html (==)
@@ -1525,7 +1547,7 @@
   stable page 1: diffRatio=0.03709759751164033, diffPixels=31105
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0236] [WPT reftest] css/css-pseudo/selection-originating-decoration-color.html
+- [0237] [WPT reftest] css/css-pseudo/selection-originating-decoration-color.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-originating-decoration-color-ref.html (==)
@@ -1538,7 +1560,7 @@
   stable page 1: diffRatio=0.007411170902984505, diffPixels=6214
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0238] [WPT reftest] css/css-pseudo/selection-originating-underline-order.html
+- [0239] [WPT reftest] css/css-pseudo/selection-originating-underline-order.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-originating-underline-order-ref.html (==)
@@ -1551,7 +1573,7 @@
   stable page 1: diffRatio=0.007537592550187009, diffPixels=6320
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0239] [WPT reftest] css/css-pseudo/selection-over-highlight-001.html
+- [0240] [WPT reftest] css/css-pseudo/selection-over-highlight-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-over-highlight-001-ref.html (==)
@@ -1564,7 +1586,7 @@
   stable page 1: diffRatio=0.005443286772002137, diffPixels=4564
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0240] [WPT reftest] css/css-pseudo/selection-overlay-and-grammar-001.html
+- [0241] [WPT reftest] css/css-pseudo/selection-overlay-and-grammar-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-overlay-and-grammar-001-ref.html (==)
@@ -1577,7 +1599,7 @@
   stable page 1: diffRatio=0.04395060491565529, diffPixels=36851
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-grammar-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0241] [WPT reftest] css/css-pseudo/selection-overlay-and-spelling-001.html
+- [0242] [WPT reftest] css/css-pseudo/selection-overlay-and-spelling-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-overlay-and-spelling-001-ref.html (==)
@@ -1590,7 +1612,7 @@
   stable page 1: diffRatio=0.022342044500419815, diffPixels=18733
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-spelling-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0243] [WPT reftest] css/css-pseudo/selection-text-decoration-currentcolor.html
+- [0244] [WPT reftest] css/css-pseudo/selection-text-decoration-currentcolor.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-text-decoration-currentcolor-ref.html (==)
@@ -1603,7 +1625,7 @@
   stable page 1: diffRatio=0.0036566865124799636, diffPixels=3066
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0244] [WPT reftest] css/css-pseudo/selection-textarea-011.html
+- [0245] [WPT reftest] css/css-pseudo/selection-textarea-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-textarea-011-ref.html (==)
@@ -1616,7 +1638,7 @@
   stable page 1: diffRatio=0.028067990993053966, diffPixels=23534
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/selection-textarea-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0246] [WPT reftest] css/css-pseudo/selection-transparent-text-ua-background.html
+- [0247] [WPT reftest] css/css-pseudo/selection-transparent-text-ua-background.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-transparent-text-invisible-ref.html (!=)
@@ -1629,7 +1651,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-invisible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0247] [WPT reftest] css/css-pseudo/slider/slider-fill-001.html
+- [0248] [WPT reftest] css/css-pseudo/slider/slider-fill-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-001-notref.html (!=)
@@ -1642,7 +1664,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0248] [WPT reftest] css/css-pseudo/slider/slider-fill-002.html
+- [0249] [WPT reftest] css/css-pseudo/slider/slider-fill-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-002-notref.html (!=)
@@ -1655,7 +1677,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0249] [WPT reftest] css/css-pseudo/slider/slider-fill-003.html
+- [0250] [WPT reftest] css/css-pseudo/slider/slider-fill-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-003-notref.html (!=)
@@ -1668,7 +1690,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0250] [WPT reftest] css/css-pseudo/slider/slider-thumb-001.html
+- [0251] [WPT reftest] css/css-pseudo/slider/slider-thumb-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-thumb-001-notref.html (!=)
@@ -1681,7 +1703,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0251] [WPT reftest] css/css-pseudo/slider/slider-track-001.html
+- [0252] [WPT reftest] css/css-pseudo/slider/slider-track-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-001-notref.html (!=)
@@ -1694,7 +1716,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0252] [WPT reftest] css/css-pseudo/slider/slider-track-002.html
+- [0253] [WPT reftest] css/css-pseudo/slider/slider-track-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-002-notref.html (!=)
@@ -1707,7 +1729,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0253] [WPT reftest] css/css-pseudo/slider/slider-track-003.html
+- [0254] [WPT reftest] css/css-pseudo/slider/slider-track-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-003-notref.html (!=)
@@ -1720,7 +1742,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0254] [WPT reftest] css/css-pseudo/spelling-error-001.html
+- [0255] [WPT reftest] css/css-pseudo/spelling-error-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/spelling-error-001-ref.html (==)
@@ -1733,7 +1755,7 @@
   stable page 1: diffRatio=0.0007322914281352569, diffPixels=614
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/spelling-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0256] [WPT reftest] css/css-pseudo/svg-text-selection-002.html
+- [0257] [WPT reftest] css/css-pseudo/svg-text-selection-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-002-ref.html (==)
@@ -1746,7 +1768,7 @@
   stable page 1: diffRatio=0.0022004522555530114, diffPixels=1845
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0257] [WPT reftest] css/css-pseudo/svg-text-selection-fill-only.html
+- [0258] [WPT reftest] css/css-pseudo/svg-text-selection-fill-only.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
@@ -1759,7 +1781,7 @@
   stable page 1: diffRatio=0.001037611632699794, diffPixels=870
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0258] [WPT reftest] css/css-pseudo/svg-text-selection-shadow.html
+- [0259] [WPT reftest] css/css-pseudo/svg-text-selection-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-shadow-ref.html (==)
@@ -1772,7 +1794,7 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0259] [WPT reftest] css/css-pseudo/svg-text-selection-stroke-only.html
+- [0260] [WPT reftest] css/css-pseudo/svg-text-selection-stroke-only.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
@@ -1785,7 +1807,7 @@
   stable page 1: diffRatio=0.00032201740325166016, diffPixels=270
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0260] [WPT reftest] css/css-pseudo/svg-text-selection-transparent-background.html
+- [0261] [WPT reftest] css/css-pseudo/svg-text-selection-transparent-background.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
@@ -1800,7 +1822,7 @@
 
 ## Errors
 
-- [0056] [WPT reftest] css/css-pseudo/first-letter-of-html-root-refcrash.html
+- [0057] [WPT reftest] css/css-pseudo/first-letter-of-html-root-refcrash.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1810,14 +1832,14 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-of-html-root-refcrash.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-of-html-root-refcrash.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0124] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html
+- [0125] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html
   triage: pending
   side: canary, canary-reference, stable, stable-reference
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary timeout: false
+  canary error: Error: page.addStyleTag: Execution context was destroyed, most likely because of a navigation
   canary-reference reference: css/css-pseudo/highlight-cascade/highlight-paired-cascade-004-notref.html
   canary-reference timeout: true
-  canary-reference error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable-reference reference: css/css-pseudo/highlight-cascade/highlight-paired-cascade-004-notref.html
@@ -1826,7 +1848,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0147] [WPT reftest] css/css-pseudo/highlight-painting-shadows-horizontal.html
+- [0148] [WPT reftest] css/css-pseudo/highlight-painting-shadows-horizontal.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1836,7 +1858,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0148] [WPT reftest] css/css-pseudo/highlight-painting-shadows-vertical.html
+- [0149] [WPT reftest] css/css-pseudo/highlight-painting-shadows-vertical.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1846,7 +1868,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0261] [WPT reftest] css/css-pseudo/target-text-001.html
+- [0262] [WPT reftest] css/css-pseudo/target-text-001.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1856,7 +1878,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0262] [WPT reftest] css/css-pseudo/target-text-002.html
+- [0263] [WPT reftest] css/css-pseudo/target-text-002.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1866,17 +1888,17 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0263] [WPT reftest] css/css-pseudo/target-text-003.html
+- [0264] [WPT reftest] css/css-pseudo/target-text-003.html
   triage: pending
   side: canary, stable
   canary timeout: true
-  canary error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0264] [WPT reftest] css/css-pseudo/target-text-004.html
+- [0265] [WPT reftest] css/css-pseudo/target-text-004.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1886,7 +1908,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0265] [WPT reftest] css/css-pseudo/target-text-005.html
+- [0266] [WPT reftest] css/css-pseudo/target-text-005.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1896,7 +1918,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0266] [WPT reftest] css/css-pseudo/target-text-006.html
+- [0267] [WPT reftest] css/css-pseudo/target-text-006.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1906,7 +1928,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0267] [WPT reftest] css/css-pseudo/target-text-007.html
+- [0268] [WPT reftest] css/css-pseudo/target-text-007.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1916,7 +1938,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0268] [WPT reftest] css/css-pseudo/target-text-008.html
+- [0269] [WPT reftest] css/css-pseudo/target-text-008.html
   triage: pending
   side: canary, canary-reference, stable, stable-reference
   canary timeout: true
@@ -1932,7 +1954,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0269] [WPT reftest] css/css-pseudo/target-text-009.html
+- [0270] [WPT reftest] css/css-pseudo/target-text-009.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1942,7 +1964,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0270] [WPT reftest] css/css-pseudo/target-text-010.html
+- [0271] [WPT reftest] css/css-pseudo/target-text-010.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1952,7 +1974,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0271] [WPT reftest] css/css-pseudo/target-text-011.html
+- [0272] [WPT reftest] css/css-pseudo/target-text-011.html
   triage: pending
   side: canary, canary-reference, stable, stable-reference
   canary timeout: true
@@ -1968,7 +1990,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0272] [WPT reftest] css/css-pseudo/target-text-dynamic-001.html
+- [0273] [WPT reftest] css/css-pseudo/target-text-dynamic-001.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1978,7 +2000,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0273] [WPT reftest] css/css-pseudo/target-text-dynamic-002.html
+- [0274] [WPT reftest] css/css-pseudo/target-text-dynamic-002.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1988,7 +2010,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0274] [WPT reftest] css/css-pseudo/target-text-dynamic-003.html
+- [0275] [WPT reftest] css/css-pseudo/target-text-dynamic-003.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -1998,7 +2020,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0275] [WPT reftest] css/css-pseudo/target-text-dynamic-004.html
+- [0276] [WPT reftest] css/css-pseudo/target-text-dynamic-004.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -2008,7 +2030,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0276] [WPT reftest] css/css-pseudo/target-text-shadow-horizontal.html
+- [0277] [WPT reftest] css/css-pseudo/target-text-shadow-horizontal.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -2018,7 +2040,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-shadow-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0277] [WPT reftest] css/css-pseudo/target-text-shadow-vertical.html
+- [0278] [WPT reftest] css/css-pseudo/target-text-shadow-vertical.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -2028,7 +2050,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0278] [WPT reftest] css/css-pseudo/target-text-text-decoration-001.html
+- [0279] [WPT reftest] css/css-pseudo/target-text-text-decoration-001.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -2038,7 +2060,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0279] [WPT reftest] css/css-pseudo/target-text-text-decoration-currentcolor.html
+- [0280] [WPT reftest] css/css-pseudo/target-text-text-decoration-currentcolor.html
   triage: pending
   side: canary, stable
   canary timeout: true

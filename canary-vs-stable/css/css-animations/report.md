@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 103
-- Entries with differences: 26 (pending: 26, triaged: 0)
+- Compared entries: 104
+- Entries with differences: 27 (pending: 27, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":26,"pass":11,"unchanged":66}
+- Outcome summary: {"known-fail":27,"pass":11,"unchanged":66}
 
 ## Differences
 
@@ -335,7 +335,20 @@
   stable page 1: diffRatio=0.00023853140981604457, diffPixels=200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-animations/svg-use-transform-keyframes-custom-property-override-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0037] [WPT reftest] css/css-animations/translation-animation-subpixel-offset.html
+- [0036] [WPT reftest] css/css-animations/transform-animation-update-rotated-clip.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-animations/transform-animation-update-rotated-clip-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-animations/transform-animation-update-rotated-clip.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.016883253186779634, diffPixels=14156
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-animations/transform-animation-update-rotated-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-animations/transform-animation-update-rotated-clip.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.016883253186779634, diffPixels=14156
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-animations/transform-animation-update-rotated-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0038] [WPT reftest] css/css-animations/translation-animation-subpixel-offset.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-animations/translation-animation-subpixel-offset-ref.html (==)

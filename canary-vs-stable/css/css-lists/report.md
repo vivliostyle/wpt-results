@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":103,"known-fail":102}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":103,"known-fail":101,"changed-fail":1}
 
 ## Differences
 
@@ -1247,11 +1247,11 @@
 
 - [0172] [WPT reftest] css/css-lists/nested-marker-styling.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-lists/nested-marker-styling-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-styling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00743979467216243, diffPixels=6238
+  canary page 1: diffRatio=0.0075161247233035645, diffPixels=6302
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-styling-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/nested-marker-styling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

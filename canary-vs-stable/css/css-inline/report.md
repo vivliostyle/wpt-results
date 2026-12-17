@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 215
+- Compared entries: 216
 - Entries with differences: 111 (pending: 111, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":111,"pass":104}
+- Outcome summary: {"known-fail":111,"pass":105}
 
 ## Differences
 
@@ -1401,7 +1401,7 @@
   stable page 1: diffRatio=0.12743302038012366, diffPixels=106848
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-inline/text-box-trim/text-box-trim-multicol-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0209] [WPT reftest] css/css-inline/text-box-trim/text-box-trim-start-001.html
+- [0210] [WPT reftest] css/css-inline/text-box-trim/text-box-trim-start-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-inline/text-box-trim/text-box-trim-start-001-ref.html?class=auto (==)
@@ -1414,7 +1414,7 @@
   stable page 1: diffRatio=0.1288117319288604, diffPixels=108004
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-inline/text-box-trim/text-box-trim-start-001-ref.html?class=auto&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0213] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-001-print.html
+- [0214] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-inline/text-box-trim/not-at-page-edges-001-print-ref.html (==)
@@ -1429,7 +1429,7 @@
   stable page 3: diffRatio=0.057, diffPixels=9120
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-inline/text-box-trim/not-at-page-edges-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0214] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-002-print.html
+- [0215] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-inline/text-box-trim/not-at-page-edges-002-print-ref.html (==)
@@ -1442,7 +1442,7 @@
   stable page 3: diffRatio=0.064625, diffPixels=10340
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-inline/text-box-trim/not-at-page-edges-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0215] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-003-print.html
+- [0216] [WPT print-reftest] css/css-inline/text-box-trim/not-at-page-edges-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-inline/text-box-trim/not-at-page-edges-003-print-ref.html (==)

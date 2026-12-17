@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 114
-- Entries with differences: 55 (pending: 55, triaged: 0)
+- Compared entries: 115
+- Entries with differences: 56 (pending: 56, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":59,"known-fail":55}
+- Outcome summary: {"pass":59,"known-fail":56}
 
 ## Differences
 
@@ -608,7 +608,20 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/reference/green-box.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0102] [WPT reftest] css/css-shadow/slotted-file-selector-button.html
+- [0101] [WPT reftest] css/css-shadow/slotted-details-content-before.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square-only.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-shadow/slotted-details-content-before.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.013809775971299901, diffPixels=11579
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/slotted-details-content-before.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.013809775971299901, diffPixels=11579
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0103] [WPT reftest] css/css-shadow/slotted-file-selector-button.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-shadow/slotted-file-selector-button-ref.html (==)
@@ -621,7 +634,7 @@
   stable page 1: diffRatio=0.00019321044195099612, diffPixels=162
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/slotted-file-selector-button-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0103] [WPT reftest] css/css-shadow/slotted-has-001.html
+- [0104] [WPT reftest] css/css-shadow/slotted-has-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -634,7 +647,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0104] [WPT reftest] css/css-shadow/slotted-has-002.html
+- [0105] [WPT reftest] css/css-shadow/slotted-has-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -647,7 +660,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0105] [WPT reftest] css/css-shadow/slotted-has-003.html
+- [0106] [WPT reftest] css/css-shadow/slotted-has-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -660,7 +673,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0106] [WPT reftest] css/css-shadow/slotted-has-004.html
+- [0107] [WPT reftest] css/css-shadow/slotted-has-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -673,7 +686,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0107] [WPT reftest] css/css-shadow/slotted-placeholder.html
+- [0108] [WPT reftest] css/css-shadow/slotted-placeholder.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-shadow/slotted-placeholder-ref.html (==)
@@ -686,7 +699,7 @@
   stable page 1: diffRatio=0.00048779673307381116, diffPixels=409
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/slotted-placeholder-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0110] [WPT reftest] css/css-shadow/slotted-text-with-flex.html
+- [0111] [WPT reftest] css/css-shadow/slotted-text-with-flex.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-shadow/slotted-text-with-flex-ref.html (==)
@@ -699,7 +712,7 @@
   stable page 1: diffRatio=0.004211272040302267, diffPixels=3531
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/slotted-text-with-flex-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0111] [WPT reftest] css/css-shadow/slotted-with-pseudo-element.html
+- [0112] [WPT reftest] css/css-shadow/slotted-with-pseudo-element.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-shadow/slotted-with-pseudo-element-ref.html (==)
@@ -712,7 +725,7 @@
   stable page 1: diffRatio=0.00026834783604305016, diffPixels=225
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-shadow/slotted-with-pseudo-element-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0114] [WPT reftest] css/css-shadow/whitespace-crash-001.html
+- [0115] [WPT reftest] css/css-shadow/whitespace-crash-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-shadow/reference/green-box.html (==)

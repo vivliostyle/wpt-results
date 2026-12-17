@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 6860
-- Entries with differences: 849 (pending: 849, triaged: 0)
+- Compared entries: 6867
+- Entries with differences: 867 (improvement: 2, pending: 865, triaged: 0)
 - Entries with errors: 5 (pending: 5, triaged: 0)
-- Timeout entries: 3
+- Timeout entries: 5
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":5448,"known-fail":849,"error":5,"unchanged":558}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":5440,"known-fail":861,"regression":3,"error":3,"improvement":2,"unchanged":557,"changed":1}
 
 ## Differences
 
@@ -1180,6 +1180,19 @@
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0738] [WPT reftest] css/CSS2/borders/border-right-018.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/borders/border-right-018-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-018.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022442227692542553, diffPixels=18817
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-018-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-018.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022442227692542553, diffPixels=18817
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-018-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0749] [WPT reftest] css/CSS2/borders/border-right-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -1192,6 +1205,32 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-applies-to-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00010018319212273872, diffPixels=84
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-left-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0751] [WPT reftest] css/CSS2/borders/border-right-color-129.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/borders/border-right-color-129-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-color-129.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.02198305472864667, diffPixels=18432
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-color-129-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-color-129.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-color-129-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0753] [WPT reftest] css/CSS2/borders/border-right-color-175.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/borders/border-right-color-175-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-color-175.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00979052171589955, diffPixels=8209
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-right-color-175-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-color-175.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00979052171589955, diffPixels=8209
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-color-175-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0764] [WPT reftest] css/CSS2/borders/border-right-color-applies-to-014.xht
   triage: pending
@@ -1218,6 +1257,19 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-right-width-applies-to-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0871] [WPT reftest] css/CSS2/borders/border-top-color-129.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/borders/border-bottom-color-129-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-top-color-129.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.02198305472864667, diffPixels=18432
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/borders/border-bottom-color-129-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-top-color-129.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/borders/border-bottom-color-129-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0989] [WPT reftest] css/CSS2/box/negative-margin-inline-001.html
   triage: pending
@@ -2402,7 +2454,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-after-float-with-negative-margin-avoids-earlier-float-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1377] [WPT reftest] css/CSS2/floats/float-in-block-in-inline-001.html
+- [1378] [WPT reftest] css/CSS2/floats/float-in-block-in-inline-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-in-block-in-inline-001-ref.html (==)
@@ -2415,7 +2467,7 @@
   stable page 1: diffRatio=0.00003458705442332646, diffPixels=29
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-in-block-in-inline-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1378] [WPT reftest] css/CSS2/floats/float-in-block-inside-inline-paint-order.html
+- [1379] [WPT reftest] css/CSS2/floats/float-in-block-inside-inline-paint-order.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-in-block-inside-inline-paint-order-ref.html (==)
@@ -2428,7 +2480,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-in-block-inside-inline-paint-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1384] [WPT reftest] css/CSS2/floats/float-nowrap-1.html
+- [1385] [WPT reftest] css/CSS2/floats/float-nowrap-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-1-notref.html (!=)
@@ -2441,7 +2493,7 @@
   stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-1-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1385] [WPT reftest] css/CSS2/floats/float-nowrap-2.html
+- [1386] [WPT reftest] css/CSS2/floats/float-nowrap-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-1.html (==)
@@ -2454,7 +2506,7 @@
   stable page 1: diffRatio=0.000010733913441722006, diffPixels=9
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1387] [WPT reftest] css/CSS2/floats/float-nowrap-3.html
+- [1388] [WPT reftest] css/CSS2/floats/float-nowrap-3.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-3-ref.html (==)
@@ -2467,7 +2519,7 @@
   stable page 1: diffRatio=0.0028743034882833373, diffPixels=2410
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1391] [WPT reftest] css/CSS2/floats/float-nowrap-7.html
+- [1392] [WPT reftest] css/CSS2/floats/float-nowrap-7.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-1.html (==)
@@ -2480,7 +2532,7 @@
   stable page 1: diffRatio=0.00004412831081596825, diffPixels=37
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1392] [WPT reftest] css/CSS2/floats/float-nowrap-8.html
+- [1393] [WPT reftest] css/CSS2/floats/float-nowrap-8.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-1.html (==)
@@ -2493,7 +2545,7 @@
   stable page 1: diffRatio=0.000010733913441722006, diffPixels=9
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1393] [WPT reftest] css/CSS2/floats/float-nowrap-9.html
+- [1394] [WPT reftest] css/CSS2/floats/float-nowrap-9.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-nowrap-3-ref.html (==)
@@ -2506,7 +2558,7 @@
   stable page 1: diffRatio=0.0028743034882833373, diffPixels=2410
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-nowrap-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1395] [WPT reftest] css/CSS2/floats/float-paint-relayout.html
+- [1396] [WPT reftest] css/CSS2/floats/float-paint-relayout.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2519,7 +2571,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1396] [WPT reftest] css/CSS2/floats/float-root.html
+- [1397] [WPT reftest] css/CSS2/floats/float-root.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-root-ref.html (==)
@@ -2532,7 +2584,7 @@
   stable page 1: diffRatio=0.000040550339668727576, diffPixels=34
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-root-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1397] [WPT reftest] css/CSS2/floats/float-table-align-left-quirk.html
+- [1398] [WPT reftest] css/CSS2/floats/float-table-align-left-quirk.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/float-table-align-left-quirk-ref.html (==)
@@ -2545,7 +2597,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/float-table-align-left-quirk-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1398] [WPT reftest] css/CSS2/floats/float-under-flatten-under-preserve-3d.html
+- [1399] [WPT reftest] css/CSS2/floats/float-under-flatten-under-preserve-3d.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2558,7 +2610,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1402] [WPT reftest] css/CSS2/floats/floated-table-wider-than-specified.html
+- [1403] [WPT reftest] css/CSS2/floats/floated-table-wider-than-specified.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2571,7 +2623,7 @@
   stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1404] [WPT reftest] css/CSS2/floats/floats-line-wrap-shifted-001.html
+- [1405] [WPT reftest] css/CSS2/floats/floats-line-wrap-shifted-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-line-wrap-shifted-001-ref.html (==)
@@ -2584,7 +2636,7 @@
   stable page 1: diffRatio=0.0011354095107243723, diffPixels=952
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-line-wrap-shifted-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1413] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001a.xht
+- [1414] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-placement-vertical-001-ref.xht (==)
@@ -2597,7 +2649,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-placement-vertical-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1414] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001b.xht
+- [1415] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-placement-vertical-001-ref.xht (==)
@@ -2610,7 +2662,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-placement-vertical-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1415] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001c.xht
+- [1416] [WPT reftest] css/CSS2/floats/floats-placement-vertical-001c.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-placement-vertical-001-ref.xht (==)
@@ -2623,7 +2675,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-placement-vertical-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1421] [WPT reftest] css/CSS2/floats/floats-rule3-outside-left-002.xht
+- [1422] [WPT reftest] css/CSS2/floats/floats-rule3-outside-left-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-rule3-outside-left-002-ref.xht (==)
@@ -2636,7 +2688,7 @@
   stable page 1: diffRatio=0.011330241966262117, diffPixels=9500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-rule3-outside-left-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1423] [WPT reftest] css/CSS2/floats/floats-rule3-outside-right-002.xht
+- [1424] [WPT reftest] css/CSS2/floats/floats-rule3-outside-right-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-rule3-outside-right-002-ref.xht (==)
@@ -2649,7 +2701,7 @@
   stable page 1: diffRatio=0.011330241966262117, diffPixels=9500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-rule3-outside-right-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1424] [WPT reftest] css/CSS2/floats/floats-rule7-outside-left-001.xht
+- [1425] [WPT reftest] css/CSS2/floats/floats-rule7-outside-left-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-rule7-outside-left-001-ref.xht (==)
@@ -2662,7 +2714,7 @@
   stable page 1: diffRatio=0.010137584917181895, diffPixels=8500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-rule7-outside-left-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1425] [WPT reftest] css/CSS2/floats/floats-rule7-outside-right-001.xht
+- [1426] [WPT reftest] css/CSS2/floats/floats-rule7-outside-right-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-rule7-outside-right-001-ref.xht (==)
@@ -2675,7 +2727,7 @@
   stable page 1: diffRatio=0.010137584917181895, diffPixels=8500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-rule7-outside-right-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1440] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-006.xht
+- [1441] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats/floats-wrap-bfc-006-ref.xht (==)
@@ -2688,7 +2740,7 @@
   stable page 1: diffRatio=0.006511907487978017, diffPixels=5460
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats/floats-wrap-bfc-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1450] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-006.tentative.html
+- [1451] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-006.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -2701,7 +2753,7 @@
   stable page 1: diffRatio=0.013417391802152507, diffPixels=11250
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1451] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-007.tentative.html
+- [1452] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-007.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -2714,7 +2766,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1452] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-008.tentative.html
+- [1453] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-008.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -2727,7 +2779,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1453] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-009.tentative.html
+- [1454] [WPT reftest] css/CSS2/floats/floats-wrap-bfc-with-margin-009.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -2740,7 +2792,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1485] [WPT reftest] css/CSS2/floats/remove-block-between-inline-and-float.html
+- [1486] [WPT reftest] css/CSS2/floats/remove-block-between-inline-and-float.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2753,7 +2805,20 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1491] [WPT reftest] css/CSS2/floats-clear/adjoining-float-before-clearance.html
+- [1491] [WPT reftest] css/CSS2/floats-clear/adjacent-floats-001.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/adjacent-floats-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/adjacent-floats-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/adjacent-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/adjacent-floats-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/adjacent-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1492] [WPT reftest] css/CSS2/floats-clear/adjoining-float-before-clearance.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -2766,7 +2831,59 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1503] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-000.xht
+- [1498] [WPT reftest] css/CSS2/floats-clear/clear-001.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/clear-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1499] [WPT reftest] css/CSS2/floats-clear/clear-002.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/clear-002-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1500] [WPT reftest] css/CSS2/floats-clear/clear-003.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/clear-003-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.03842979543546294, diffPixels=32222
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.03842979543546294, diffPixels=32222
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1502] [WPT reftest] css/CSS2/floats-clear/clear-005.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/clear-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1504] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-000-ref.xht (==)
@@ -2779,85 +2896,85 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1504] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-001.xht
+- [1505] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  stable page 1: diffRatio=0.013868216166704831, diffPixels=11628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1505] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-002.xht
+- [1506] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  stable page 1: diffRatio=0.013868216166704831, diffPixels=11628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1506] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-003.xht
+- [1507] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  stable page 1: diffRatio=0.013868216166704831, diffPixels=11628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1507] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-004.xht
+- [1508] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  stable page 1: diffRatio=0.013868216166704831, diffPixels=11628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1508] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-005.xht
+- [1509] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  stable page 1: diffRatio=0.013868216166704831, diffPixels=11628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1509] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-006.xht
+- [1510] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.023855526295702617, diffPixels=20002
+  canary page 1: diffRatio=0.013868216166704831, diffPixels=11628
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1510] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-007.xht
+- [1511] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
@@ -2870,7 +2987,7 @@
   stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1513] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-012.xht
+- [1514] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
@@ -2883,7 +3000,7 @@
   stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1515] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-014.xht
+- [1516] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
@@ -2896,7 +3013,7 @@
   stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1516] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-015.xht
+- [1517] [WPT reftest] css/CSS2/floats-clear/clear-applies-to-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clear-applies-to-001-ref.xht (==)
@@ -2909,7 +3026,7 @@
   stable page 1: diffRatio=0.023855526295702617, diffPixels=20002
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1535] [WPT reftest] css/CSS2/floats-clear/clear-on-child-with-margins.html
+- [1536] [WPT reftest] css/CSS2/floats-clear/clear-on-child-with-margins.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -2922,7 +3039,7 @@
   stable page 1: diffRatio=0.00035779711472406687, diffPixels=300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1536] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-and-child.html
+- [1537] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-and-child.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2935,7 +3052,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1537] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-with-margins-no-clearance.html
+- [1538] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-with-margins-no-clearance.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -2948,7 +3065,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1538] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-with-margins.html
+- [1539] [WPT reftest] css/CSS2/floats-clear/clear-on-parent-with-margins.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2961,7 +3078,7 @@
   stable page 1: diffRatio=0.0438897794061522, diffPixels=36800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1545] [WPT reftest] css/CSS2/floats-clear/float-006.xht
+- [1546] [WPT reftest] css/CSS2/floats-clear/float-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/float-006-ref.xht (==)
@@ -2974,7 +3091,7 @@
   stable page 1: diffRatio=0.04274482863903519, diffPixels=35840
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/float-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1546] [WPT reftest] css/CSS2/floats-clear/float-applies-to-001.xht
+- [1547] [WPT reftest] css/CSS2/floats-clear/float-applies-to-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -2987,7 +3104,7 @@
   stable page 1: diffRatio=0.061712846347607056, diffPixels=51744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1547] [WPT reftest] css/CSS2/floats-clear/float-applies-to-001a.xht
+- [1548] [WPT reftest] css/CSS2/floats-clear/float-applies-to-001a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3000,7 +3117,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1548] [WPT reftest] css/CSS2/floats-clear/float-applies-to-002.xht
+- [1549] [WPT reftest] css/CSS2/floats-clear/float-applies-to-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3013,7 +3130,7 @@
   stable page 1: diffRatio=0.061712846347607056, diffPixels=51744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1549] [WPT reftest] css/CSS2/floats-clear/float-applies-to-003.xht
+- [1550] [WPT reftest] css/CSS2/floats-clear/float-applies-to-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3026,7 +3143,7 @@
   stable page 1: diffRatio=0.061712846347607056, diffPixels=51744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1550] [WPT reftest] css/CSS2/floats-clear/float-applies-to-004.xht
+- [1551] [WPT reftest] css/CSS2/floats-clear/float-applies-to-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3039,7 +3156,7 @@
   stable page 1: diffRatio=0.061712846347607056, diffPixels=51744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1551] [WPT reftest] css/CSS2/floats-clear/float-applies-to-004a.xht
+- [1552] [WPT reftest] css/CSS2/floats-clear/float-applies-to-004a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3052,7 +3169,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1552] [WPT reftest] css/CSS2/floats-clear/float-applies-to-005.xht
+- [1553] [WPT reftest] css/CSS2/floats-clear/float-applies-to-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3065,7 +3182,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1553] [WPT reftest] css/CSS2/floats-clear/float-applies-to-006.xht
+- [1554] [WPT reftest] css/CSS2/floats-clear/float-applies-to-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3078,7 +3195,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1554] [WPT reftest] css/CSS2/floats-clear/float-applies-to-007.xht
+- [1555] [WPT reftest] css/CSS2/floats-clear/float-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3091,7 +3208,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1561] [WPT reftest] css/CSS2/floats-clear/float-applies-to-015.xht
+- [1562] [WPT reftest] css/CSS2/floats-clear/float-applies-to-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/float-applies-to-001-ref.xht (==)
@@ -3104,7 +3221,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1591] [WPT reftest] css/CSS2/floats-clear/floats-001.xht
+- [1592] [WPT reftest] css/CSS2/floats-clear/floats-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-001-ref.xht (==)
@@ -3117,20 +3234,254 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1596] [WPT reftest] css/CSS2/floats-clear/floats-006.xht
+- [1595] [WPT reftest] css/CSS2/floats-clear/floats-004.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-004-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022569841996794137, diffPixels=18924
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022569841996794137, diffPixels=18924
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1596] [WPT reftest] css/CSS2/floats-clear/floats-005.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-005-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.004150446530799176, diffPixels=3480
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-005-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-005.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.004150446530799176, diffPixels=3480
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-005-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1597] [WPT reftest] css/CSS2/floats-clear/floats-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-006-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.03566044576749866, diffPixels=29900
+  canary page 1: diffRatio=0.03619714143958477, diffPixels=30350
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.03566044576749866, diffPixels=29900
+  stable page 1: diffRatio=0.03619714143958477, diffPixels=30350
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1623] [WPT reftest] css/CSS2/floats-clear/floats-114.xht
+- [1598] [WPT reftest] css/CSS2/floats-clear/floats-007.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-007-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-007.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.04491784978245936, diffPixels=37662
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-007.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0611129398519197, diffPixels=51241
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1599] [WPT reftest] css/CSS2/floats-clear/floats-008.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/clear-float-004-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-008.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-float-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-008.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022340851843370736, diffPixels=18732
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-float-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1600] [WPT reftest] css/CSS2/floats-clear/floats-009.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-009-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-009.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.03536228150522861, diffPixels=29650
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-009.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.03536228150522861, diffPixels=29650
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1601] [WPT reftest] css/CSS2/floats-clear/floats-014.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-014-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.05365764063811923, diffPixels=44990
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.05365764063811923, diffPixels=44990
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1602] [WPT reftest] css/CSS2/floats-clear/floats-015.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-014-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.05365764063811923, diffPixels=44990
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.05365764063811923, diffPixels=44990
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1605] [WPT reftest] css/CSS2/floats-clear/floats-023.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-023-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-023.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01048464811846424, diffPixels=8791
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-023-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-023.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01048464811846424, diffPixels=8791
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-023-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1606] [WPT reftest] css/CSS2/floats-clear/floats-024.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-024-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-024.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.020947828410045034, diffPixels=17564
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-024-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-024.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.020947828410045034, diffPixels=17564
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-024-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1607] [WPT reftest] css/CSS2/floats-clear/floats-025.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-025-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-025.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.010550244256163651, diffPixels=8846
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-025-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-025.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.010550244256163651, diffPixels=8846
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-025-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1608] [WPT reftest] css/CSS2/floats-clear/floats-026.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-026-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-026.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.02139746011754828, diffPixels=17941
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-026-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-026.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.02139746011754828, diffPixels=17941
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-026-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1609] [WPT reftest] css/CSS2/floats-clear/floats-027.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-027-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-027.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.021909109991603695, diffPixels=18370
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-027-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-027.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.021909109991603695, diffPixels=18370
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-027-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1611] [WPT reftest] css/CSS2/floats-clear/floats-029.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-029-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-029.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011472168155102665, diffPixels=9619
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-029-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-029.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011472168155102665, diffPixels=9619
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-029-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1612] [WPT reftest] css/CSS2/floats-clear/floats-030.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-030-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-030.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.013122805511029692, diffPixels=11003
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-030-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-030.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.013122805511029692, diffPixels=11003
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-030-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1613] [WPT reftest] css/CSS2/floats-clear/floats-031.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-031-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-031.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.012341615143882146, diffPixels=10348
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-031-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-031.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.012341615143882146, diffPixels=10348
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-031-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1615] [WPT reftest] css/CSS2/floats-clear/floats-038.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-038-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-038.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.007779701931150294, diffPixels=6523
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-038.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.005879799251965499, diffPixels=4930
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1616] [WPT reftest] css/CSS2/floats-clear/floats-039.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-038-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-039.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.005774845431646439, diffPixels=4842
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-039.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.005774845431646439, diffPixels=4842
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1617] [WPT reftest] css/CSS2/floats-clear/floats-040.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/floats-clear/floats-038-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-040.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.005879799251965499, diffPixels=4930
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-040.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.005879799251965499, diffPixels=4930
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1624] [WPT reftest] css/CSS2/floats-clear/floats-114.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-114-ref.xht (==)
@@ -3143,7 +3494,7 @@
   stable page 1: diffRatio=0.000021467826883444013, diffPixels=18
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-114-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1641] [WPT reftest] css/CSS2/floats-clear/floats-139.xht
+- [1642] [WPT reftest] css/CSS2/floats-clear/floats-139.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-139-ref.xht (==)
@@ -3156,7 +3507,7 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-139-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1650] [WPT reftest] css/CSS2/floats-clear/floats-150.xht
+- [1651] [WPT reftest] css/CSS2/floats-clear/floats-150.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-150-ref.xht (==)
@@ -3169,7 +3520,7 @@
   stable page 1: diffRatio=0.0012320147316998702, diffPixels=1033
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-150-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1651] [WPT reftest] css/CSS2/floats-clear/floats-152.xht
+- [1652] [WPT reftest] css/CSS2/floats-clear/floats-152.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-150-ref.xht (==)
@@ -3182,7 +3533,7 @@
   stable page 1: diffRatio=0.0012320147316998702, diffPixels=1033
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-150-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1653] [WPT reftest] css/CSS2/floats-clear/floats-154.xht
+- [1654] [WPT reftest] css/CSS2/floats-clear/floats-154.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/floats-154-ref.xht (==)
@@ -3195,7 +3546,7 @@
   stable page 1: diffRatio=0.00046632890619036717, diffPixels=391
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/floats-154-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1665] [WPT reftest] css/CSS2/floats-clear/margin-collapse-018.xht
+- [1666] [WPT reftest] css/CSS2/floats-clear/margin-collapse-018.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clearance-006-ref.xht (==)
@@ -3208,7 +3559,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clearance-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1668] [WPT reftest] css/CSS2/floats-clear/margin-collapse-027.xht
+- [1669] [WPT reftest] css/CSS2/floats-clear/margin-collapse-027.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/clearance-006-ref.xht (==)
@@ -3221,7 +3572,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clearance-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1669] [WPT reftest] css/CSS2/floats-clear/margin-collapse-031.xht
+- [1670] [WPT reftest] css/CSS2/floats-clear/margin-collapse-031.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/margin-collapse-031-ref.xht (==)
@@ -3234,7 +3585,7 @@
   stable page 1: diffRatio=0.0011187123120372491, diffPixels=938
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-031-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1670] [WPT reftest] css/CSS2/floats-clear/margin-collapse-033.xht
+- [1671] [WPT reftest] css/CSS2/floats-clear/margin-collapse-033.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -3247,7 +3598,7 @@
   stable page 1: diffRatio=0.011807304785894207, diffPixels=9900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1671] [WPT reftest] css/CSS2/floats-clear/margin-collapse-034.xht
+- [1672] [WPT reftest] css/CSS2/floats-clear/margin-collapse-034.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -3260,7 +3611,7 @@
   stable page 1: diffRatio=0.011807304785894207, diffPixels=9900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1672] [WPT reftest] css/CSS2/floats-clear/margin-collapse-035.xht
+- [1673] [WPT reftest] css/CSS2/floats-clear/margin-collapse-035.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -3273,7 +3624,7 @@
   stable page 1: diffRatio=0.011807304785894207, diffPixels=9900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1688] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-012.xht
+- [1689] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/margin-collapse-clear-012-ref.xht (==)
@@ -3286,7 +3637,7 @@
   stable page 1: diffRatio=0.03792649416075109, diffPixels=31800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1689] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-013.xht
+- [1690] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/margin-collapse-clear-012-ref.xht (==)
@@ -3299,7 +3650,7 @@
   stable page 1: diffRatio=0.03792649416075109, diffPixels=31800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1691] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-015.xht
+- [1692] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht (==)
@@ -3312,7 +3663,16 @@
   stable page 1: diffRatio=0.17422334172963896, diffPixels=146080
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1694] [WPT reftest] css/CSS2/floats-clear/negative-clearance-after-adjoining-float.html
+- [1694] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-017.xht
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/CSS2/floats-clear/margin-collapse-clear-017-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0010364189756507138, diffPixels=869
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1695] [WPT reftest] css/CSS2/floats-clear/negative-clearance-after-adjoining-float.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -3325,7 +3685,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1695] [WPT reftest] css/CSS2/floats-clear/negative-clearance-after-bottom-margin.html
+- [1696] [WPT reftest] css/CSS2/floats-clear/negative-clearance-after-bottom-margin.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -3338,7 +3698,7 @@
   stable page 1: diffRatio=0.002922009770246546, diffPixels=2450
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1696] [WPT reftest] css/CSS2/floats-clear/nested-clearance-new-formatting-context.html
+- [1697] [WPT reftest] css/CSS2/floats-clear/nested-clearance-new-formatting-context.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -3351,7 +3711,7 @@
   stable page 1: diffRatio=0.00572475383558507, diffPixels=4800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1698] [WPT reftest] css/CSS2/floats-clear/no-clearance-due-to-large-margin-after-left-right.html
+- [1699] [WPT reftest] css/CSS2/floats-clear/no-clearance-due-to-large-margin-after-left-right.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -3364,7 +3724,7 @@
   stable page 1: diffRatio=0.007752270819021449, diffPixels=6500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1703] [WPT reftest] css/CSS2/floats-clear/table-among-floats-001.html
+- [1704] [WPT reftest] css/CSS2/floats-clear/table-among-floats-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -3377,7 +3737,7 @@
   stable page 1: diffRatio=0.04269712235707198, diffPixels=35800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1719] [WPT reftest] css/CSS2/fonts/font-148.xht
+- [1720] [WPT reftest] css/CSS2/fonts/font-148.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-148-ref.xht (==)
@@ -3390,7 +3750,7 @@
   stable page 1: diffRatio=0.0043329230593084495, diffPixels=3633
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-148-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1724] [WPT reftest] css/CSS2/fonts/font-applies-to-007.xht
+- [1725] [WPT reftest] css/CSS2/fonts/font-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-applies-to-001-ref.xht (==)
@@ -3403,7 +3763,7 @@
   stable page 1: diffRatio=0.0005533928707732234, diffPixels=464
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1752] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-002.xht
+- [1753] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-family-invalid-characters-002-ref.html (==)
@@ -3416,7 +3776,7 @@
   stable page 1: diffRatio=0.6372962941760171, diffPixels=534350
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-family-invalid-characters-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1753] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-003.xht
+- [1754] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-family-invalid-characters-002-ref.html (==)
@@ -3429,7 +3789,7 @@
   stable page 1: diffRatio=0.6372962941760171, diffPixels=534350
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-family-invalid-characters-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1754] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-004.xht
+- [1755] [WPT reftest] css/CSS2/fonts/font-family-invalid-characters-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-family-invalid-characters-002-ref.html (==)
@@ -3442,7 +3802,7 @@
   stable page 1: diffRatio=0.6372962941760171, diffPixels=534350
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-family-invalid-characters-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1758] [WPT reftest] css/CSS2/fonts/font-family-rule-002a.xht
+- [1759] [WPT reftest] css/CSS2/fonts/font-family-rule-002a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-family-rule-002a-ref.xht (==)
@@ -3455,7 +3815,7 @@
   stable page 1: diffRatio=0.00930988092512022, diffPixels=7806
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-family-rule-002a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1759] [WPT reftest] css/CSS2/fonts/font-family-rule-005.xht
+- [1760] [WPT reftest] css/CSS2/fonts/font-family-rule-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-family-rule-005-ref.html (==)
@@ -3468,7 +3828,7 @@
   stable page 1: diffRatio=0.00008467865048469583, diffPixels=71
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-family-rule-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1804] [WPT reftest] css/CSS2/fonts/font-size-121.xht
+- [1805] [WPT reftest] css/CSS2/fonts/font-size-121.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/fonts/font-size-121-ref.xht (==)
@@ -3481,7 +3841,7 @@
   stable page 1: diffRatio=0.001117519654988169, diffPixels=937
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/fonts/font-size-121-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1813] [WPT reftest] css/CSS2/fonts/font-style-applies-to-007.xht
+- [1814] [WPT reftest] css/CSS2/fonts/font-style-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_filler_text_slanted.xht (==)
@@ -3494,7 +3854,7 @@
   stable page 1: diffRatio=0.0002719258071902908, diffPixels=228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_filler_text_slanted.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1826] [WPT reftest] css/CSS2/fonts/font-variant-applies-to-007.xht
+- [1827] [WPT reftest] css/CSS2/fonts/font-variant-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_filler_text_match_smallcaps.xht (==)
@@ -3507,7 +3867,7 @@
   stable page 1: diffRatio=0.00034587054423326465, diffPixels=290
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_filler_text_match_smallcaps.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1839] [WPT reftest] css/CSS2/fonts/font-weight-applies-to-007.xht
+- [1840] [WPT reftest] css/CSS2/fonts/font-weight-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_filler_text_match_bold.xht (==)
@@ -3520,7 +3880,16 @@
   stable page 1: diffRatio=0.0005891725822456301, diffPixels=494
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_filler_text_match_bold.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1867] [WPT reftest] css/CSS2/generated-content/after-content-display-005.xht
+- [1867] [WPT reftest] css/CSS2/generated-content/after-content-display-003.xht
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/CSS2/generated-content/after-content-display-003-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.000010733913441722006, diffPixels=9
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1868] [WPT reftest] css/CSS2/generated-content/after-content-display-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3533,7 +3902,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1869] [WPT reftest] css/CSS2/generated-content/after-content-display-007.xht
+- [1870] [WPT reftest] css/CSS2/generated-content/after-content-display-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3546,7 +3915,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1885] [WPT reftest] css/CSS2/generated-content/before-after-002.xht
+- [1886] [WPT reftest] css/CSS2/generated-content/before-after-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-003-ref.html (==)
@@ -3559,7 +3928,7 @@
   stable page 1: diffRatio=0.0000047706281963208916, diffPixels=4
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1888] [WPT reftest] css/CSS2/generated-content/before-after-dynamic-attr-001.xht
+- [1889] [WPT reftest] css/CSS2/generated-content/before-after-dynamic-attr-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/before-after-dynamic-attr-001-ref.xht (==)
@@ -3572,7 +3941,7 @@
   stable page 1: diffRatio=0.00038284291275475155, diffPixels=321
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-after-dynamic-attr-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1889] [WPT reftest] css/CSS2/generated-content/before-after-dynamic-restyle-001.xht
+- [1890] [WPT reftest] css/CSS2/generated-content/before-after-dynamic-restyle-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/before-after-dynamic-restyle-001-ref.xht (==)
@@ -3585,7 +3954,7 @@
   stable page 1: diffRatio=0.003773566903289825, diffPixels=3164
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-after-dynamic-restyle-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1891] [WPT reftest] css/CSS2/generated-content/before-after-images-001.xht
+- [1892] [WPT reftest] css/CSS2/generated-content/before-after-images-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/before-after-images-001-ref.xht (==)
@@ -3598,7 +3967,7 @@
   stable page 1: diffRatio=0.0018653156247614687, diffPixels=1564
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-after-images-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1893] [WPT reftest] css/CSS2/generated-content/before-after-positioned-002.html
+- [1894] [WPT reftest] css/CSS2/generated-content/before-after-positioned-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/before-after-positioned-002-ref.html (==)
@@ -3611,7 +3980,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-after-positioned-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1897] [WPT reftest] css/CSS2/generated-content/before-after-table-whitespace-001.xht
+- [1898] [WPT reftest] css/CSS2/generated-content/before-after-table-whitespace-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/before-after-table-whitespace-001-ref.xht (==)
@@ -3624,7 +3993,7 @@
   stable page 1: diffRatio=0.00015743073047858942, diffPixels=132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-after-table-whitespace-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1898] [WPT reftest] css/CSS2/generated-content/before-content-display-001.xht
+- [1899] [WPT reftest] css/CSS2/generated-content/before-content-display-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3637,7 +4006,16 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1901] [WPT reftest] css/CSS2/generated-content/before-content-display-005.xht
+- [1901] [WPT reftest] css/CSS2/generated-content/before-content-display-003.xht
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/CSS2/generated-content/before-content-display-003-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/before-content-display-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.000010733913441722006, diffPixels=9
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/before-content-display-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [1902] [WPT reftest] css/CSS2/generated-content/before-content-display-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3650,7 +4028,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1903] [WPT reftest] css/CSS2/generated-content/before-content-display-007.xht
+- [1904] [WPT reftest] css/CSS2/generated-content/before-content-display-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3663,7 +4041,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1914] [WPT reftest] css/CSS2/generated-content/before-content-display-018.xht
+- [1915] [WPT reftest] css/CSS2/generated-content/before-content-display-018.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/after-content-display-001-ref.xht (==)
@@ -3676,7 +4054,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1918] [WPT reftest] css/CSS2/generated-content/bidi-generated-content-001.xht
+- [1919] [WPT reftest] css/CSS2/generated-content/bidi-generated-content-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/bidi-generated-content-001-ref.html (==)
@@ -3689,7 +4067,7 @@
   stable page 1: diffRatio=0.000022660483932524234, diffPixels=19
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/bidi-generated-content-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1963] [WPT reftest] css/CSS2/generated-content/content-048.xht
+- [1964] [WPT reftest] css/CSS2/generated-content/content-048.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-048-ref.html (==)
@@ -3702,7 +4080,7 @@
   stable page 1: diffRatio=0.6381371173956186, diffPixels=535055
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-048-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1968] [WPT reftest] css/CSS2/generated-content/content-056.xht
+- [1969] [WPT reftest] css/CSS2/generated-content/content-056.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-003-ref.html (==)
@@ -3715,7 +4093,7 @@
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1972] [WPT reftest] css/CSS2/generated-content/content-067.xht
+- [1973] [WPT reftest] css/CSS2/generated-content/content-067.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-047-ref.html (==)
@@ -3728,7 +4106,7 @@
   stable page 1: diffRatio=0.005282278070376307, diffPixels=4429
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-047-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1975] [WPT reftest] css/CSS2/generated-content/content-072.xht
+- [1976] [WPT reftest] css/CSS2/generated-content/content-072.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-072-ref.html (==)
@@ -3741,7 +4119,7 @@
   stable page 1: diffRatio=0.003216596061369361, diffPixels=2697
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-072-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1984] [WPT reftest] css/CSS2/generated-content/content-085.xht
+- [1985] [WPT reftest] css/CSS2/generated-content/content-085.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-047-ref.html (==)
@@ -3754,7 +4132,7 @@
   stable page 1: diffRatio=0.003687695595756049, diffPixels=3092
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-047-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1987] [WPT reftest] css/CSS2/generated-content/content-090.xht
+- [1988] [WPT reftest] css/CSS2/generated-content/content-090.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-090-ref.html (==)
@@ -3767,7 +4145,7 @@
   stable page 1: diffRatio=0.003322742538737501, diffPixels=2786
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-090-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1989] [WPT reftest] css/CSS2/generated-content/content-096.xht
+- [1990] [WPT reftest] css/CSS2/generated-content/content-096.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-096-ref.html (==)
@@ -3780,7 +4158,7 @@
   stable page 1: diffRatio=0.00310329364170674, diffPixels=2602
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-096-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2010] [WPT reftest] css/CSS2/generated-content/content-123.xht
+- [2011] [WPT reftest] css/CSS2/generated-content/content-123.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-047-ref.html (==)
@@ -3793,7 +4171,7 @@
   stable page 1: diffRatio=0.003046046103350889, diffPixels=2554
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-047-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2014] [WPT reftest] css/CSS2/generated-content/content-131.xht
+- [2015] [WPT reftest] css/CSS2/generated-content/content-131.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-047-ref.html (==)
@@ -3806,7 +4184,7 @@
   stable page 1: diffRatio=0.003672191054118006, diffPixels=3079
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-047-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2018] [WPT reftest] css/CSS2/generated-content/content-138.xht
+- [2019] [WPT reftest] css/CSS2/generated-content/content-138.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-003-ref.html (==)
@@ -3819,7 +4197,7 @@
   stable page 1: diffRatio=0.0033060453400503777, diffPixels=2772
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2022] [WPT reftest] css/CSS2/generated-content/content-145.xht
+- [2023] [WPT reftest] css/CSS2/generated-content/content-145.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-091-ref.html (==)
@@ -3832,7 +4210,7 @@
   stable page 1: diffRatio=0.00008587130753377605, diffPixels=72
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-091-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2027] [WPT reftest] css/CSS2/generated-content/content-152.xht
+- [2028] [WPT reftest] css/CSS2/generated-content/content-152.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-047-ref.html (==)
@@ -3845,7 +4223,7 @@
   stable page 1: diffRatio=0.0018796275093504312, diffPixels=1576
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-047-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2036] [WPT reftest] css/CSS2/generated-content/content-173.xht
+- [2037] [WPT reftest] css/CSS2/generated-content/content-173.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-173-ref.xht (==)
@@ -3858,7 +4236,7 @@
   stable page 1: diffRatio=0.010131621631936493, diffPixels=8495
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-173-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2038] [WPT reftest] css/CSS2/generated-content/content-175.xht
+- [2039] [WPT reftest] css/CSS2/generated-content/content-175.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-175-ref.xht (==)
@@ -3871,7 +4249,7 @@
   stable page 1: diffRatio=0.0006869704602702084, diffPixels=576
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-175-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2039] [WPT reftest] css/CSS2/generated-content/content-177.xht
+- [2040] [WPT reftest] css/CSS2/generated-content/content-177.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-177-ref.xht (==)
@@ -3884,7 +4262,7 @@
   stable page 1: diffRatio=0.0000047706281963208916, diffPixels=4
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-177-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2044] [WPT reftest] css/CSS2/generated-content/content-counter-000.xht
+- [2045] [WPT reftest] css/CSS2/generated-content/content-counter-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-000-ref.xht (==)
@@ -3897,7 +4275,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2045] [WPT reftest] css/CSS2/generated-content/content-counter-001.xht
+- [2046] [WPT reftest] css/CSS2/generated-content/content-counter-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: about:blank (==)
@@ -3910,7 +4288,7 @@
   stable page 1: diffRatio=0.00022064155407984124, diffPixels=185
   stable reference render: https://vivliostyle.org/viewer/#src=about:blank&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2047] [WPT reftest] css/CSS2/generated-content/content-counter-003.xht
+- [2048] [WPT reftest] css/CSS2/generated-content/content-counter-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-003-ref.xht (==)
@@ -3923,7 +4301,7 @@
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2048] [WPT reftest] css/CSS2/generated-content/content-counter-004.xht
+- [2049] [WPT reftest] css/CSS2/generated-content/content-counter-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-004-ref.xht (==)
@@ -3936,7 +4314,7 @@
   stable page 1: diffRatio=0.00007155942294481338, diffPixels=60
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2049] [WPT reftest] css/CSS2/generated-content/content-counter-005.xht
+- [2050] [WPT reftest] css/CSS2/generated-content/content-counter-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-000-ref.xht (==)
@@ -3949,7 +4327,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2050] [WPT reftest] css/CSS2/generated-content/content-counter-006.xht
+- [2051] [WPT reftest] css/CSS2/generated-content/content-counter-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-006-ref.xht (==)
@@ -3962,7 +4340,7 @@
   stable page 1: diffRatio=0.000052476910159529805, diffPixels=44
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2051] [WPT reftest] css/CSS2/generated-content/content-counter-007.xht
+- [2052] [WPT reftest] css/CSS2/generated-content/content-counter-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-007-ref.xht (==)
@@ -3975,7 +4353,7 @@
   stable page 1: diffRatio=0.000449631707503244, diffPixels=377
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2052] [WPT reftest] css/CSS2/generated-content/content-counter-008.xht
+- [2053] [WPT reftest] css/CSS2/generated-content/content-counter-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-008-ref.xht (==)
@@ -3988,7 +4366,7 @@
   stable page 1: diffRatio=0.0003172467750553393, diffPixels=266
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-008-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2053] [WPT reftest] css/CSS2/generated-content/content-counter-009.xht
+- [2054] [WPT reftest] css/CSS2/generated-content/content-counter-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-009-ref.xht (==)
@@ -4001,7 +4379,7 @@
   stable page 1: diffRatio=0.0004269712235707198, diffPixels=358
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2054] [WPT reftest] css/CSS2/generated-content/content-counter-010.xht
+- [2055] [WPT reftest] css/CSS2/generated-content/content-counter-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-010-ref.xht (==)
@@ -4014,7 +4392,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-010-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2055] [WPT reftest] css/CSS2/generated-content/content-counter-011.xht
+- [2056] [WPT reftest] css/CSS2/generated-content/content-counter-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-011-ref.xht (==)
@@ -4027,7 +4405,7 @@
   stable page 1: diffRatio=0.000039357682619647354, diffPixels=33
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2056] [WPT reftest] css/CSS2/generated-content/content-counter-012.xht
+- [2057] [WPT reftest] css/CSS2/generated-content/content-counter-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-011-ref.xht (==)
@@ -4040,7 +4418,7 @@
   stable page 1: diffRatio=0.000039357682619647354, diffPixels=33
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2057] [WPT reftest] css/CSS2/generated-content/content-counter-013.xht
+- [2058] [WPT reftest] css/CSS2/generated-content/content-counter-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-013-ref.xht (==)
@@ -4053,7 +4431,7 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2058] [WPT reftest] css/CSS2/generated-content/content-counter-014.xht
+- [2059] [WPT reftest] css/CSS2/generated-content/content-counter-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-013-ref.xht (==)
@@ -4066,7 +4444,7 @@
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2059] [WPT reftest] css/CSS2/generated-content/content-counter-015.xht
+- [2060] [WPT reftest] css/CSS2/generated-content/content-counter-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-015-ref.xht (==)
@@ -4079,7 +4457,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-015-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2060] [WPT reftest] css/CSS2/generated-content/content-counter-016.xht
+- [2061] [WPT reftest] css/CSS2/generated-content/content-counter-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-counter-000-ref.xht (==)
@@ -4092,7 +4470,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-counter-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2061] [WPT reftest] css/CSS2/generated-content/content-inherit-002.xht
+- [2062] [WPT reftest] css/CSS2/generated-content/content-inherit-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/content-inherit-002-ref.xht (==)
@@ -4105,7 +4483,7 @@
   stable page 1: diffRatio=0.0002719258071902908, diffPixels=228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/content-inherit-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2072] [WPT reftest] css/CSS2/generated-content/counters-order-000.xht
+- [2073] [WPT reftest] css/CSS2/generated-content/counters-order-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/counters-order-000-ref.html (==)
@@ -4118,7 +4496,7 @@
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/counters-order-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2076] [WPT reftest] css/CSS2/generated-content/quotes-035.xht
+- [2077] [WPT reftest] css/CSS2/generated-content/quotes-035.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/quotes-035-ref.xht (==)
@@ -4131,7 +4509,7 @@
   stable page 1: diffRatio=0.00006082550950309137, diffPixels=51
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/quotes-035-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2077] [WPT reftest] css/CSS2/generated-content/quotes-035a.xht
+- [2078] [WPT reftest] css/CSS2/generated-content/quotes-035a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/quotes-035-ref.xht (==)
@@ -4144,7 +4522,7 @@
   stable page 1: diffRatio=0.00006082550950309137, diffPixels=51
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/quotes-035-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2078] [WPT reftest] css/CSS2/generated-content/quotes-036.xht
+- [2079] [WPT reftest] css/CSS2/generated-content/quotes-036.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/generated-content/quotes-035-ref.xht (==)
@@ -4157,7 +4535,7 @@
   stable page 1: diffRatio=0.0011366021677734525, diffPixels=953
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/quotes-035-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2088] [WPT reftest] css/CSS2/generated-content/quotes-applies-to-014.xht
+- [2089] [WPT reftest] css/CSS2/generated-content/quotes-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_pass_below.html (==)
@@ -4170,7 +4548,7 @@
   stable page 1: diffRatio=0.00016935730096939166, diffPixels=142
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_pass_below.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2198] [WPT reftest] css/CSS2/linebox/line-height-applies-to-014.xht
+- [2199] [WPT reftest] css/CSS2/linebox/line-height-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/linebox/line-height-applies-to-001-ref.xht (==)
@@ -4183,7 +4561,7 @@
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/linebox/line-height-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2273] [WPT reftest] css/CSS2/linebox/vertical-align-baseline-004a.xht
+- [2274] [WPT reftest] css/CSS2/linebox/vertical-align-baseline-004a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/linebox/vertical-align-baseline-004a-ref.xht (==)
@@ -4196,7 +4574,7 @@
   stable page 1: diffRatio=0.029141382337226168, diffPixels=24434
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/linebox/vertical-align-baseline-004a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2274] [WPT reftest] css/CSS2/linebox/vertical-align-baseline-005a.xht
+- [2275] [WPT reftest] css/CSS2/linebox/vertical-align-baseline-005a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/linebox/vertical-align-baseline-004a-ref.xht (==)
@@ -4209,7 +4587,7 @@
   stable page 1: diffRatio=0.029141382337226168, diffPixels=24434
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/linebox/vertical-align-baseline-004a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2309] [WPT reftest] css/CSS2/lists/counter-increment-054.xht
+- [2313] [WPT reftest] css/CSS2/lists/counter-increment-054.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/counter-increment-054-ref.html (==)
@@ -4222,7 +4600,7 @@
   stable page 1: diffRatio=0.00016697198687123122, diffPixels=140
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/counter-increment-054-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2322] [WPT reftest] css/CSS2/lists/counter-increment-applies-to-014.xht
+- [2326] [WPT reftest] css/CSS2/lists/counter-increment-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_number_5.xht (==)
@@ -4235,7 +4613,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_number_5.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2363] [WPT reftest] css/CSS2/lists/counter-reset-applies-to-014.xht
+- [2367] [WPT reftest] css/CSS2/lists/counter-reset-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_number_5.xht (==)
@@ -4248,7 +4626,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_number_5.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2366] [WPT reftest] css/CSS2/lists/counter-reset-increment-002.xht
+- [2370] [WPT reftest] css/CSS2/lists/counter-reset-increment-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/counter-reset-increment-002-ref.xht (==)
@@ -4261,7 +4639,7 @@
   stable page 1: diffRatio=0.00039476948324555376, diffPixels=331
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/counter-reset-increment-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2384] [WPT reftest] css/CSS2/lists/list-style-applies-to-014.xht
+- [2388] [WPT reftest] css/CSS2/lists/list-style-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/single_square_list_marker.xht (==)
@@ -4274,7 +4652,7 @@
   stable page 1: diffRatio=0.00005963285245401114, diffPixels=50
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/single_square_list_marker.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2388] [WPT reftest] css/CSS2/lists/list-style-image-004.xht
+- [2392] [WPT reftest] css/CSS2/lists/list-style-image-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/list-style-image-004-ref.xht (==)
@@ -4287,7 +4665,7 @@
   stable page 1: diffRatio=0.000020275169834363788, diffPixels=17
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/list-style-image-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2390] [WPT reftest] css/CSS2/lists/list-style-image-007.html
+- [2394] [WPT reftest] css/CSS2/lists/list-style-image-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/list-style-image-007-ref.html (==)
@@ -4300,7 +4678,7 @@
   stable page 1: diffRatio=0.000010733913441722006, diffPixels=9
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/list-style-image-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2403] [WPT reftest] css/CSS2/lists/list-style-image-applies-to-014.xht
+- [2407] [WPT reftest] css/CSS2/lists/list-style-image-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/list-style-image-applies-to-ref-1.html (==)
@@ -4313,7 +4691,7 @@
   stable page 1: diffRatio=0.0005009159606136936, diffPixels=420
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/list-style-image-applies-to-ref-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2422] [WPT reftest] css/CSS2/lists/list-style-position-applies-to-014.xht
+- [2426] [WPT reftest] css/CSS2/lists/list-style-position-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/lists/list-style-position-applies-to-ref-1.html (==)
@@ -4326,7 +4704,7 @@
   stable page 1: diffRatio=0.0006965117166628502, diffPixels=584
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/lists/list-style-position-applies-to-ref-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2436] [WPT reftest] css/CSS2/lists/list-style-type-applies-to-014.xht
+- [2440] [WPT reftest] css/CSS2/lists/list-style-type-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/single_square_list_marker.xht (==)
@@ -4339,7 +4717,7 @@
   stable page 1: diffRatio=0.00005963285245401114, diffPixels=50
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/single_square_list_marker.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2462] [WPT reftest] css/CSS2/margin-padding-clear/margin-auto-on-block-box.html
+- [2466] [WPT reftest] css/CSS2/margin-padding-clear/margin-auto-on-block-box.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-auto-on-block-box-ref.html (==)
@@ -4352,7 +4730,7 @@
   stable page 1: diffRatio=0.021551312876879627, diffPixels=18070
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-auto-on-block-box-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2527] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-012.xht
+- [2531] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht (==)
@@ -4365,7 +4743,7 @@
   stable page 1: diffRatio=0.025105430883138692, diffPixels=21050
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2528] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-013.xht
+- [2532] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht (==)
@@ -4378,7 +4756,7 @@
   stable page 1: diffRatio=0.025105430883138692, diffPixels=21050
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2529] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-014.xht
+- [2533] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht (==)
@@ -4391,7 +4769,7 @@
   stable page 1: diffRatio=0.025105430883138692, diffPixels=21050
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2530] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-015.xht
+- [2534] [WPT reftest] css/CSS2/margin-padding-clear/margin-bottom-applies-to-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht (==)
@@ -4404,7 +4782,7 @@
   stable page 1: diffRatio=0.025105430883138692, diffPixels=21050
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-bottom-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2548] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-020.xht
+- [2552] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-020.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-collapse-020-ref.xht (==)
@@ -4417,7 +4795,7 @@
   stable page 1: diffRatio=0.005746221662468514, diffPixels=4818
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-020-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2555] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-038.xht
+- [2559] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-038.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-collapse-038-ref.xht (==)
@@ -4430,7 +4808,7 @@
   stable page 1: diffRatio=0.0738254713380658, diffPixels=61900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-038-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2556] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-039.xht
+- [2560] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-039.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -4443,7 +4821,7 @@
   stable page 1: diffRatio=0.015003625677429204, diffPixels=12580
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2557] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-040.xht
+- [2561] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-040.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -4456,7 +4834,7 @@
   stable page 1: diffRatio=0.015003625677429204, diffPixels=12580
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2558] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-041.xht
+- [2562] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-041.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -4469,7 +4847,7 @@
   stable page 1: diffRatio=0.015003625677429204, diffPixels=12580
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2561] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-103.xht
+- [2565] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-103.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-collapse-103-ref.xht (==)
@@ -4482,7 +4860,7 @@
   stable page 1: diffRatio=0.014955919395465995, diffPixels=12540
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-103-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [2582] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-min-height-001.xht
+- [2586] [WPT reftest] css/CSS2/margin-padding-clear/margin-collapse-min-height-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/margin-padding-clear/margin-collapse-min-height-001-ref.xht (==)
@@ -4495,7 +4873,7 @@
   stable page 1: diffRatio=0.0028862300587741392, diffPixels=2420
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-min-height-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3124] [WPT reftest] css/CSS2/media/media-dependency-001.xht
+- [3128] [WPT reftest] css/CSS2/media/media-dependency-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4508,7 +4886,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3125] [WPT reftest] css/CSS2/media/media-dependency-002.xht
+- [3129] [WPT reftest] css/CSS2/media/media-dependency-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4521,7 +4899,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3126] [WPT reftest] css/CSS2/media/media-dependency-003.xht
+- [3130] [WPT reftest] css/CSS2/media/media-dependency-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4534,7 +4912,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3127] [WPT reftest] css/CSS2/media/media-dependency-004.xht
+- [3131] [WPT reftest] css/CSS2/media/media-dependency-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4547,7 +4925,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3128] [WPT reftest] css/CSS2/media/media-dependency-005.xht
+- [3132] [WPT reftest] css/CSS2/media/media-dependency-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4560,7 +4938,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3129] [WPT reftest] css/CSS2/media/media-dependency-006.xht
+- [3133] [WPT reftest] css/CSS2/media/media-dependency-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -4573,7 +4951,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3130] [WPT reftest] css/CSS2/media/media-dependency-007.xht
+- [3134] [WPT reftest] css/CSS2/media/media-dependency-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/no-red-filler-text-ref.xht (==)
@@ -4586,7 +4964,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/no-red-filler-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3131] [WPT reftest] css/CSS2/media/media-dependency-008.xht
+- [3135] [WPT reftest] css/CSS2/media/media-dependency-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/no-red-filler-text-ref.xht (==)
@@ -4599,7 +4977,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/no-red-filler-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3161] [WPT reftest] css/CSS2/normal-flow/block-in-inline-append-001.xht
+- [3165] [WPT reftest] css/CSS2/normal-flow/block-in-inline-append-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-append-001-ref.xht (==)
@@ -4612,7 +4990,7 @@
   stable page 1: diffRatio=0.00002862376917792535, diffPixels=24
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-append-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3164] [WPT reftest] css/CSS2/normal-flow/block-in-inline-append-002.xht
+- [3168] [WPT reftest] css/CSS2/normal-flow/block-in-inline-append-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-append-002-nosplit-ref.xht (==)
@@ -4625,7 +5003,7 @@
   stable page 1: diffRatio=0.0013226566674299672, diffPixels=1109
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-append-002-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3173] [WPT reftest] css/CSS2/normal-flow/block-in-inline-float-in-layer-001.html
+- [3177] [WPT reftest] css/CSS2/normal-flow/block-in-inline-float-in-layer-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-float-in-layer-001-ref.html (==)
@@ -4638,7 +5016,7 @@
   stable page 1: diffRatio=0.0006929337455156095, diffPixels=581
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-float-in-layer-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3176] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001a.xht
+- [3180] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-nosplit-ref.xht (==)
@@ -4651,7 +5029,7 @@
   stable page 1: diffRatio=0.0006106404091290741, diffPixels=512
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3177] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001b.xht
+- [3181] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4664,7 +5042,7 @@
   stable page 1: diffRatio=0.0004591729638958858, diffPixels=385
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3178] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001c.xht
+- [3182] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001c.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4677,7 +5055,7 @@
   stable page 1: diffRatio=0.0003721089993130295, diffPixels=312
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3179] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001d.xht
+- [3183] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001d.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4690,7 +5068,7 @@
   stable page 1: diffRatio=0.002968523395160675, diffPixels=2489
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3180] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001e.xht
+- [3184] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001e.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4703,7 +5081,7 @@
   stable page 1: diffRatio=0.0028802667735287383, diffPixels=2415
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3181] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001f.xht
+- [3185] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001f.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4716,7 +5094,7 @@
   stable page 1: diffRatio=0.0026524692771544155, diffPixels=2224
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3182] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001g.xht
+- [3186] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001g.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4729,7 +5107,7 @@
   stable page 1: diffRatio=0.002402011296847569, diffPixels=2014
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3183] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001h.xht
+- [3187] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001h.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4742,7 +5120,7 @@
   stable page 1: diffRatio=0.002209993511945653, diffPixels=1853
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3184] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001i.xht
+- [3188] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001i.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4755,7 +5133,7 @@
   stable page 1: diffRatio=0.0007466033127242195, diffPixels=626
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3185] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001j.xht
+- [3189] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001j.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4768,7 +5146,7 @@
   stable page 1: diffRatio=0.000626144950767117, diffPixels=525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3186] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001k.xht
+- [3190] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001k.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4781,7 +5159,7 @@
   stable page 1: diffRatio=0.0005486222425769025, diffPixels=460
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3187] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001l.xht
+- [3191] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-001l.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht (==)
@@ -4794,7 +5172,7 @@
   stable page 1: diffRatio=0.0005486222425769025, diffPixels=460
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3190] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002a.xht
+- [3194] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-nosplit-ref.xht (==)
@@ -4807,7 +5185,7 @@
   stable page 1: diffRatio=0.0006106404091290741, diffPixels=512
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3191] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002b.xht
+- [3195] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4820,7 +5198,7 @@
   stable page 1: diffRatio=0.0004591729638958858, diffPixels=385
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3192] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002c.xht
+- [3196] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002c.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4833,7 +5211,7 @@
   stable page 1: diffRatio=0.0003721089993130295, diffPixels=312
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3193] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002d.xht
+- [3197] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002d.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4846,7 +5224,7 @@
   stable page 1: diffRatio=0.0009648595527059003, diffPixels=809
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3194] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002e.xht
+- [3198] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002e.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4859,7 +5237,7 @@
   stable page 1: diffRatio=0.0008766029310739638, diffPixels=735
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3195] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002f.xht
+- [3199] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002f.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4872,7 +5250,7 @@
   stable page 1: diffRatio=0.0006488054346996412, diffPixels=544
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3196] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002g.xht
+- [3200] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002g.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4885,7 +5263,7 @@
   stable page 1: diffRatio=0.00039834745439279445, diffPixels=334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3197] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002h.xht
+- [3201] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002h.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4898,7 +5276,7 @@
   stable page 1: diffRatio=0.0002027516983436379, diffPixels=170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3198] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002i.xht
+- [3202] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-002i.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht (==)
@@ -4911,7 +5289,7 @@
   stable page 1: diffRatio=0.0002027516983436379, diffPixels=170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3201] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-003.xht
+- [3205] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-003-nosplit-ref.xht (==)
@@ -4924,7 +5302,7 @@
   stable page 1: diffRatio=0.0003888061980001527, diffPixels=326
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-003-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3204] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-004.xht
+- [3208] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-004-nosplit-ref.xht (==)
@@ -4937,7 +5315,7 @@
   stable page 1: diffRatio=0.0005128425311044959, diffPixels=430
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-004-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3207] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-006.xht
+- [3211] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-006-nosplit-ref.xht (==)
@@ -4950,7 +5328,7 @@
   stable page 1: diffRatio=0.00032678803144798105, diffPixels=274
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-006-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3210] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-007.xht
+- [3214] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-007-nosplit-ref.xht (==)
@@ -4963,7 +5341,7 @@
   stable page 1: diffRatio=0.0008169700786199526, diffPixels=685
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-007-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3213] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008a.xht
+- [3217] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-008-nosplit-ref.xht (==)
@@ -4976,7 +5354,7 @@
   stable page 1: diffRatio=0.0011998129913747043, diffPixels=1006
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-008-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3214] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008b.xht
+- [3218] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-008-ref.xht (==)
@@ -4989,7 +5367,7 @@
   stable page 1: diffRatio=0.0007907316235401877, diffPixels=663
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-008-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3215] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008c.xht
+- [3219] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-008c.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-008-ref.xht (==)
@@ -5002,7 +5380,7 @@
   stable page 1: diffRatio=0.00028862300587741396, diffPixels=242
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-008-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3218] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-009.xht
+- [3222] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-009-nosplit-ref.xht (==)
@@ -5015,7 +5393,7 @@
   stable page 1: diffRatio=0.0005211911304480574, diffPixels=437
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-009-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3221] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-010.xht
+- [3225] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-010-nosplit-ref.xht (==)
@@ -5028,7 +5406,7 @@
   stable page 1: diffRatio=0.0006404568353560797, diffPixels=537
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-010-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3224] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-011.xht
+- [3228] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-011-nosplit-ref.xht (==)
@@ -5041,7 +5419,7 @@
   stable page 1: diffRatio=0.0003899988550492329, diffPixels=327
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-011-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3230] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-013.xht
+- [3234] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-013-nosplit-ref.xht (==)
@@ -5054,7 +5432,7 @@
   stable page 1: diffRatio=0.0004484390504541638, diffPixels=376
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-013-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3233] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-014.xht
+- [3237] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-014-nosplit-ref.xht (==)
@@ -5067,7 +5445,7 @@
   stable page 1: diffRatio=0.0002862376917792535, diffPixels=240
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-014-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3239] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-016a.xht
+- [3243] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-016a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-016-nosplit-ref.xht (==)
@@ -5080,7 +5458,7 @@
   stable page 1: diffRatio=0.0002182562399816808, diffPixels=183
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-016-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3240] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-016b.xht
+- [3244] [WPT reftest] css/CSS2/normal-flow/block-in-inline-insert-016b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-insert-016-ref.xht (==)
@@ -5093,7 +5471,7 @@
   stable page 1: diffRatio=0.0002182562399816808, diffPixels=183
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-insert-016-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3252] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-000.xht
+- [3256] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-000-ref.xht (==)
@@ -5106,7 +5484,7 @@
   stable page 1: diffRatio=0.0003279806884970613, diffPixels=275
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3255] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-001.xht
+- [3259] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-001-nosplit-ref.xht (==)
@@ -5119,7 +5497,7 @@
   stable page 1: diffRatio=0.0002826597206320128, diffPixels=237
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-001-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3256] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-002.xht
+- [3260] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-002-ref.xht (==)
@@ -5132,7 +5510,7 @@
   stable page 1: diffRatio=0.0008634837035340813, diffPixels=724
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3259] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-003.xht
+- [3263] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-003-nosplit-ref.xht (==)
@@ -5145,7 +5523,7 @@
   stable page 1: diffRatio=0.00048779673307381116, diffPixels=409
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-003-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3262] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-004.xht
+- [3266] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-004-nosplit-ref.xht (==)
@@ -5158,7 +5536,7 @@
   stable page 1: diffRatio=0.0011711892221967788, diffPixels=982
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-004-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3265] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-005.xht
+- [3269] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-005-nosplit-ref.xht (==)
@@ -5171,7 +5549,7 @@
   stable page 1: diffRatio=0.0008253186779635142, diffPixels=692
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-005-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3268] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-006.xht
+- [3272] [WPT reftest] css/CSS2/normal-flow/block-in-inline-remove-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/block-in-inline-remove-006-nosplit-ref.xht (==)
@@ -5184,7 +5562,7 @@
   stable page 1: diffRatio=0.001128253568429891, diffPixels=946
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-in-inline-remove-006-nosplit-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3302] [WPT reftest] css/CSS2/normal-flow/blocks-025.xht
+- [3306] [WPT reftest] css/CSS2/normal-flow/blocks-025.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/blocks-025-ref.xht (==)
@@ -5197,7 +5575,7 @@
   stable page 1: diffRatio=0.0184170101518968, diffPixels=15442
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/blocks-025-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3310] [WPT reftest] css/CSS2/normal-flow/float-percentage-resolution-quirks-mode.html
+- [3314] [WPT reftest] css/CSS2/normal-flow/float-percentage-resolution-quirks-mode.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -5210,46 +5588,215 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3387] [WPT reftest] css/CSS2/normal-flow/height-applies-to-013.xht
+- [3379] [WPT reftest] css/CSS2/normal-flow/height-104.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-003-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-104.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0017520132050988474, diffPixels=1469
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-104.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0017520132050988474, diffPixels=1469
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3383] [WPT reftest] css/CSS2/normal-flow/height-114.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-114-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-114.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.023052868101671627, diffPixels=19329
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-114-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-114.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.023052868101671627, diffPixels=19329
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-114-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3384] [WPT reftest] css/CSS2/normal-flow/height-applies-to-004.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3387] [WPT reftest] css/CSS2/normal-flow/height-applies-to-007.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-007.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-007.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3389] [WPT reftest] css/CSS2/normal-flow/height-applies-to-009.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-009.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-009.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3390] [WPT reftest] css/CSS2/normal-flow/height-applies-to-012.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-012.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-012.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3391] [WPT reftest] css/CSS2/normal-flow/height-applies-to-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.005495763682161667, diffPixels=4608
+  canary page 1: diffRatio=0.006504751545683535, diffPixels=5454
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.005495763682161667, diffPixels=4608
+  stable page 1: diffRatio=0.006504751545683535, diffPixels=5454
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3388] [WPT reftest] css/CSS2/normal-flow/height-applies-to-014.xht
+- [3392] [WPT reftest] css/CSS2/normal-flow/height-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.005495763682161667, diffPixels=4608
+  canary page 1: diffRatio=0.006504751545683535, diffPixels=5454
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.005495763682161667, diffPixels=4608
+  stable page 1: diffRatio=0.006504751545683535, diffPixels=5454
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3394] [WPT reftest] css/CSS2/normal-flow/height-percentage-003.xht
+- [3393] [WPT reftest] css/CSS2/normal-flow/height-applies-to-015.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-applies-to-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3396] [WPT reftest] css/CSS2/normal-flow/height-percentage-001.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-percentage-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3398] [WPT reftest] css/CSS2/normal-flow/height-percentage-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/height-percentage-003-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0045440233569956495, diffPixels=3810
+  canary page 1: diffRatio=0.002294672162430349, diffPixels=1924
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0045440233569956495, diffPixels=3810
+  stable page 1: diffRatio=0.002294672162430349, diffPixels=1924
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3420] [WPT reftest] css/CSS2/normal-flow/inline-block-valign-001.xht
+- [3399] [WPT reftest] css/CSS2/normal-flow/height-percentage-004.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-percentage-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3404] [WPT reftest] css/CSS2/normal-flow/inline-block-non-replaced-height-001.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-percentage-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-height-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-height-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3405] [WPT reftest] css/CSS2/normal-flow/inline-block-non-replaced-height-002.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/height-percentage-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.022456539577131517, diffPixels=18829
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/height-percentage-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3406] [WPT reftest] css/CSS2/normal-flow/inline-block-non-replaced-width-001.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/inline-block-non-replaced-width-001-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.012098313105869781, diffPixels=10144
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.012098313105869781, diffPixels=10144
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3407] [WPT reftest] css/CSS2/normal-flow/inline-block-non-replaced-width-002.xht
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/normal-flow/inline-block-non-replaced-width-002-ref.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011405379360354172, diffPixels=9563
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011405379360354172, diffPixels=9563
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-non-replaced-width-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [3424] [WPT reftest] css/CSS2/normal-flow/inline-block-valign-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/inline-block-valign-001-ref.xht (==)
@@ -5262,267 +5809,7 @@
   stable page 1: diffRatio=0.00021587092588352033, diffPixels=181
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-valign-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3433] [WPT reftest] css/CSS2/normal-flow/inline-non-replaced-height-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04812132661628883, diffPixels=40348
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04812132661628883, diffPixels=40348
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3434] [WPT reftest] css/CSS2/normal-flow/inline-non-replaced-height-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04812132661628883, diffPixels=40348
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04812132661628883, diffPixels=40348
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3435] [WPT reftest] css/CSS2/normal-flow/inline-non-replaced-width-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011405379360354172, diffPixels=9563
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011405379360354172, diffPixels=9563
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3436] [WPT reftest] css/CSS2/normal-flow/inline-non-replaced-width-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011405379360354172, diffPixels=9563
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011405379360354172, diffPixels=9563
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-non-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3437] [WPT reftest] css/CSS2/normal-flow/inline-replaced-height-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/block-replaced-height-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0016220135867491031, diffPixels=1360
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0016220135867491031, diffPixels=1360
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3438] [WPT reftest] css/CSS2/normal-flow/inline-replaced-height-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/block-replaced-height-002-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.003001917792534921, diffPixels=2517
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.003001917792534921, diffPixels=2517
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3439] [WPT reftest] css/CSS2/normal-flow/inline-replaced-height-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-block-replaced-height-003-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.012221156781925044, diffPixels=10247
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-replaced-height-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.012221156781925044, diffPixels=10247
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-replaced-height-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3442] [WPT reftest] css/CSS2/normal-flow/inline-replaced-height-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/block-replaced-height-006-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0446077589496985, diffPixels=37402
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0446077589496985, diffPixels=37402
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/block-replaced-height-006-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3446] [WPT reftest] css/CSS2/normal-flow/inline-replaced-height-011.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-011.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.012074459964888177, diffPixels=10124
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-height-011.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.012074459964888177, diffPixels=10124
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3447] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.010829326005648423, diffPixels=9080
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.010829326005648423, diffPixels=9080
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3448] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-002-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.02270103427219296, diffPixels=19034
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02270103427219296, diffPixels=19034
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3449] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-003-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04655417525379742, diffPixels=39034
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04655417525379742, diffPixels=39034
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3450] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.010812628806961301, diffPixels=9066
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-006.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.010812628806961301, diffPixels=9066
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3453] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-011.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-011-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-011.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.07048364628654301, diffPixels=59098
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-011.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.07048364628654301, diffPixels=59098
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3454] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-012.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-012-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.07324941798336004, diffPixels=61417
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.07324941798336004, diffPixels=61417
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3455] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-013.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-012-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.07324941798336004, diffPixels=61417
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.07324941798336004, diffPixels=61417
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3456] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-014.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-014-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.03470393481413633, diffPixels=29098
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.03470393481413633, diffPixels=29098
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3457] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-015.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inline-replaced-width-014-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.02092158995496527, diffPixels=17542
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-015.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.02092158995496527, diffPixels=17542
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-014-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3458] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-016.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0005641267842149454, diffPixels=473
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0005641267842149454, diffPixels=473
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3459] [WPT reftest] css/CSS2/normal-flow/inline-replaced-width-017.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.012074459964888177, diffPixels=10124
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-replaced-width-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.012074459964888177, diffPixels=10124
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3465] [WPT reftest] css/CSS2/normal-flow/inline-table-valign-001.xht
+- [3469] [WPT reftest] css/CSS2/normal-flow/inline-table-valign-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/inline-table-valign-001-ref.xht (==)
@@ -5535,59 +5822,20 @@
   stable page 1: diffRatio=0.0004424757652087627, diffPixels=371
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inline-table-valign-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3476] [WPT reftest] css/CSS2/normal-flow/inlines-013.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inlines-013-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009141716281199908, diffPixels=7665
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-013.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009141716281199908, diffPixels=7665
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3477] [WPT reftest] css/CSS2/normal-flow/inlines-016.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inlines-016-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.016761602167773452, diffPixels=14054
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-016-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.024165617128463476, diffPixels=20262
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-016-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3478] [WPT reftest] css/CSS2/normal-flow/inlines-017.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/normal-flow/inlines-017-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.03404558812304404, diffPixels=28546
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.03404558812304404, diffPixels=28546
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3479] [WPT reftest] css/CSS2/normal-flow/inlines-020.xht
+- [3483] [WPT reftest] css/CSS2/normal-flow/inlines-020.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/inlines-020-ref.xht (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-020.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0013655923211968552, diffPixels=1145
+  canary page 1: diffRatio=0.00004770628196320891, diffPixels=40
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/inlines-020-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-020.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0013655923211968552, diffPixels=1145
+  stable page 1: diffRatio=0.00004770628196320891, diffPixels=40
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/inlines-020-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3489] [WPT reftest] css/CSS2/normal-flow/margin-collapse-through-percentage-padding.html
+- [3493] [WPT reftest] css/CSS2/normal-flow/margin-collapse-through-percentage-padding.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -5600,7 +5848,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3647] [WPT reftest] css/CSS2/normal-flow/max-width-106.xht
+- [3653] [WPT reftest] css/CSS2/normal-flow/max-width-106.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/max-width-105-ref.xht (==)
@@ -5613,7 +5861,7 @@
   stable page 1: diffRatio=0.007514932066254485, diffPixels=6301
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/max-width-105-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3654] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-005.xht
+- [3660] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5626,7 +5874,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3655] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-006.xht
+- [3661] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5639,7 +5887,7 @@
   stable page 1: diffRatio=0.02198305472864667, diffPixels=18432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3661] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-014.xht
+- [3667] [WPT reftest] css/CSS2/normal-flow/max-width-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5652,7 +5900,7 @@
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3743] [WPT reftest] css/CSS2/normal-flow/min-height-applies-to-013.xht
+- [3749] [WPT reftest] css/CSS2/normal-flow/min-height-applies-to-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5665,7 +5913,7 @@
   stable page 1: diffRatio=0.005495763682161667, diffPixels=4608
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3744] [WPT reftest] css/CSS2/normal-flow/min-height-applies-to-014.xht
+- [3750] [WPT reftest] css/CSS2/normal-flow/min-height-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5678,7 +5926,7 @@
   stable page 1: diffRatio=0.008701625830089306, diffPixels=7296
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3748] [WPT reftest] css/CSS2/normal-flow/min-height-percentage-003.xht
+- [3754] [WPT reftest] css/CSS2/normal-flow/min-height-percentage-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/min-height-percentage-003-ref.xht (==)
@@ -5691,7 +5939,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/min-height-percentage-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3828] [WPT reftest] css/CSS2/normal-flow/min-width-applies-to-014.xht
+- [3835] [WPT reftest] css/CSS2/normal-flow/min-width-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_square_96px_black.html (==)
@@ -5704,7 +5952,7 @@
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_square_96px_black.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3837] [WPT reftest] css/CSS2/normal-flow/replaced-intrinsic-001.xht
+- [3844] [WPT reftest] css/CSS2/normal-flow/replaced-intrinsic-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/replaced-intrinsic-001-ref.xht (==)
@@ -5717,7 +5965,7 @@
   stable page 1: diffRatio=0.026834783604305013, diffPixels=22500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/replaced-intrinsic-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3838] [WPT reftest] css/CSS2/normal-flow/replaced-intrinsic-002.xht
+- [3845] [WPT reftest] css/CSS2/normal-flow/replaced-intrinsic-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/replaced-intrinsic-002-ref.xht (==)
@@ -5730,7 +5978,7 @@
   stable page 1: diffRatio=0.03407659720632013, diffPixels=28572
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/replaced-intrinsic-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3845] [WPT reftest] css/CSS2/normal-flow/video-controls-paint-order.html
+- [3852] [WPT reftest] css/CSS2/normal-flow/video-controls-paint-order.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/normal-flow/video-paint-order-ref.html (==)
@@ -5743,7 +5991,7 @@
   stable page 1: diffRatio=0.009480430883138692, diffPixels=7949
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/video-paint-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3926] [WPT reftest] css/CSS2/normal-flow/width-applies-to-014.xht
+- [3933] [WPT reftest] css/CSS2/normal-flow/width-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
@@ -5756,7 +6004,7 @@
   stable page 1: diffRatio=0.003205862147927639, diffPixels=2688
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3975] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-017.xht
+- [3982] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-017.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht (==)
@@ -5769,7 +6017,7 @@
   stable page 1: diffRatio=0.008360525914052362, diffPixels=7010
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3976] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-018.xht
+- [3983] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-018.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht (==)
@@ -5782,7 +6030,7 @@
   stable page 1: diffRatio=0.008360525914052362, diffPixels=7010
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3977] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-019.xht
+- [3984] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-019.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht (==)
@@ -5795,7 +6043,7 @@
   stable page 1: diffRatio=0.008360525914052362, diffPixels=7010
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3978] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-020.xht
+- [3985] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-020.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht (==)
@@ -5808,7 +6056,7 @@
   stable page 1: diffRatio=0.008360525914052362, diffPixels=7010
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-017-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3979] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-021.xht
+- [3986] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-021.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht (==)
@@ -5821,7 +6069,7 @@
   stable page 1: diffRatio=0.008636029692389894, diffPixels=7241
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3980] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-022.xht
+- [3987] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-022.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht (==)
@@ -5834,7 +6082,7 @@
   stable page 1: diffRatio=0.008636029692389894, diffPixels=7241
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3981] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-023.xht
+- [3988] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-023.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht (==)
@@ -5847,7 +6095,7 @@
   stable page 1: diffRatio=0.008636029692389894, diffPixels=7241
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [3982] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-024.xht
+- [3989] [WPT reftest] css/CSS2/positioning/absolute-non-replaced-width-024.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht (==)
@@ -5860,7 +6108,7 @@
   stable page 1: diffRatio=0.008636029692389894, diffPixels=7241
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/absolute-non-replaced-width-021-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4074] [WPT reftest] css/CSS2/positioning/abspos-013.xht
+- [4081] [WPT reftest] css/CSS2/positioning/abspos-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-013-ref.xht (==)
@@ -5873,7 +6121,7 @@
   stable page 1: diffRatio=0.024263415006488053, diffPixels=20344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4076] [WPT reftest] css/CSS2/positioning/abspos-015.xht
+- [4083] [WPT reftest] css/CSS2/positioning/abspos-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-013-ref.xht (==)
@@ -5886,7 +6134,7 @@
   stable page 1: diffRatio=0.024263415006488053, diffPixels=20344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4078] [WPT reftest] css/CSS2/positioning/abspos-017.xht
+- [4085] [WPT reftest] css/CSS2/positioning/abspos-017.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-013-ref.xht (==)
@@ -5899,7 +6147,7 @@
   stable page 1: diffRatio=0.024263415006488053, diffPixels=20344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4080] [WPT reftest] css/CSS2/positioning/abspos-019.xht
+- [4087] [WPT reftest] css/CSS2/positioning/abspos-019.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-013-ref.xht (==)
@@ -5912,7 +6160,7 @@
   stable page 1: diffRatio=0.024263415006488053, diffPixels=20344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4083] [WPT reftest] css/CSS2/positioning/abspos-024.xht
+- [4090] [WPT reftest] css/CSS2/positioning/abspos-024.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-024-ref.xht (==)
@@ -5925,7 +6173,7 @@
   stable page 1: diffRatio=0.000020275169834363788, diffPixels=17
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-024-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4087] [WPT reftest] css/CSS2/positioning/abspos-028.xht
+- [4094] [WPT reftest] css/CSS2/positioning/abspos-028.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-028-ref.xht (==)
@@ -5938,7 +6186,7 @@
   stable page 1: diffRatio=0.0036638424547744447, diffPixels=3072
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-028-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4090] [WPT reftest] css/CSS2/positioning/abspos-containing-block-001.xht
+- [4097] [WPT reftest] css/CSS2/positioning/abspos-containing-block-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -5951,7 +6199,7 @@
   stable page 1: diffRatio=0.0010996297992519656, diffPixels=922
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4091] [WPT reftest] css/CSS2/positioning/abspos-containing-block-002.xht
+- [4098] [WPT reftest] css/CSS2/positioning/abspos-containing-block-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -5964,7 +6212,7 @@
   stable page 1: diffRatio=0.001006602549423708, diffPixels=844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4092] [WPT reftest] css/CSS2/positioning/abspos-containing-block-003.xht
+- [4099] [WPT reftest] css/CSS2/positioning/abspos-containing-block-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -5977,7 +6225,7 @@
   stable page 1: diffRatio=0.0010996297992519656, diffPixels=922
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4093] [WPT reftest] css/CSS2/positioning/abspos-containing-block-004.xht
+- [4100] [WPT reftest] css/CSS2/positioning/abspos-containing-block-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -5990,7 +6238,7 @@
   stable page 1: diffRatio=0.001006602549423708, diffPixels=844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4094] [WPT reftest] css/CSS2/positioning/abspos-containing-block-005.xht
+- [4101] [WPT reftest] css/CSS2/positioning/abspos-containing-block-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -6003,7 +6251,7 @@
   stable page 1: diffRatio=0.07580647469658805, diffPixels=63561
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4095] [WPT reftest] css/CSS2/positioning/abspos-containing-block-006.xht
+- [4102] [WPT reftest] css/CSS2/positioning/abspos-containing-block-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -6016,7 +6264,7 @@
   stable page 1: diffRatio=0.07580647469658805, diffPixels=63561
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4096] [WPT reftest] css/CSS2/positioning/abspos-containing-block-007.xht
+- [4103] [WPT reftest] css/CSS2/positioning/abspos-containing-block-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -6029,7 +6277,7 @@
   stable page 1: diffRatio=0.001006602549423708, diffPixels=844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4097] [WPT reftest] css/CSS2/positioning/abspos-containing-block-008.xht
+- [4104] [WPT reftest] css/CSS2/positioning/abspos-containing-block-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -6042,7 +6290,7 @@
   stable page 1: diffRatio=0.001006602549423708, diffPixels=844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4098] [WPT reftest] css/CSS2/positioning/abspos-containing-block-009.xht
+- [4105] [WPT reftest] css/CSS2/positioning/abspos-containing-block-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-001-ref.xht (==)
@@ -6055,7 +6303,7 @@
   stable page 1: diffRatio=0.001006602549423708, diffPixels=844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4099] [WPT reftest] css/CSS2/positioning/abspos-containing-block-010.xht
+- [4106] [WPT reftest] css/CSS2/positioning/abspos-containing-block-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-containing-block-010-ref.xht (==)
@@ -6068,7 +6316,7 @@
   stable page 1: diffRatio=0.0017639397755896495, diffPixels=1479
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-containing-block-010-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4100] [WPT reftest] css/CSS2/positioning/abspos-float-with-inline-container.html
+- [4107] [WPT reftest] css/CSS2/positioning/abspos-float-with-inline-container.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-float-with-inline-container-ref.html (==)
@@ -6081,7 +6329,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-float-with-inline-container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4101] [WPT reftest] css/CSS2/positioning/abspos-inline-007.xht
+- [4108] [WPT reftest] css/CSS2/positioning/abspos-inline-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-inline-007-ref.xht (==)
@@ -6094,7 +6342,7 @@
   stable page 1: diffRatio=0.012245009922906648, diffPixels=10267
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-inline-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4103] [WPT reftest] css/CSS2/positioning/abspos-negative-margin-001.html
+- [4110] [WPT reftest] css/CSS2/positioning/abspos-negative-margin-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/abspos-negative-margin-001-ref.html (==)
@@ -6107,7 +6355,7 @@
   stable page 1: diffRatio=0.00021944889703076102, diffPixels=184
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/abspos-negative-margin-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4267] [WPT reftest] css/CSS2/positioning/position-absolute-007.xht
+- [4274] [WPT reftest] css/CSS2/positioning/position-absolute-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/position-absolute-007-ref.xht (==)
@@ -6120,7 +6368,7 @@
   stable page 1: diffRatio=0.004699068773376078, diffPixels=3940
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/position-absolute-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4282] [WPT reftest] css/CSS2/positioning/position-fixed-007.xht
+- [4289] [WPT reftest] css/CSS2/positioning/position-fixed-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/position-fixed-007-ref.xht (==)
@@ -6133,7 +6381,7 @@
   stable page 1: diffRatio=0.02412387413174567, diffPixels=20227
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/position-fixed-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4302] [WPT reftest] css/CSS2/positioning/position-relative-031.xht
+- [4309] [WPT reftest] css/CSS2/positioning/position-relative-031.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/position-relative-031-ref.xht (==)
@@ -6146,7 +6394,7 @@
   stable page 1: diffRatio=0.000026238455079764903, diffPixels=22
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/position-relative-031-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4305] [WPT reftest] css/CSS2/positioning/position-relative-035.xht
+- [4312] [WPT reftest] css/CSS2/positioning/position-relative-035.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/positioning/position-relative-035-ref.xht (==)
@@ -6159,7 +6407,7 @@
   stable page 1: diffRatio=0.0017555911762460882, diffPixels=1472
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/positioning/position-relative-035-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4486] [WPT reftest] css/CSS2/selectors/attribute-value-selector-007.html
+- [4493] [WPT reftest] css/CSS2/selectors/attribute-value-selector-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/attribute-value-selector-007-ref.html (==)
@@ -6172,7 +6420,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/attribute-value-selector-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4489] [WPT reftest] css/CSS2/selectors/attribute-value-selector-010.html
+- [4496] [WPT reftest] css/CSS2/selectors/attribute-value-selector-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/attribute-value-selector-010-ref.html (==)
@@ -6185,7 +6433,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/attribute-value-selector-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4526] [WPT reftest] css/CSS2/selectors/dynamic-sibling-combinator-001.xht
+- [4533] [WPT reftest] css/CSS2/selectors/dynamic-sibling-combinator-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/dynamic-sibling-combinator-001-ref.xht (==)
@@ -6198,7 +6446,7 @@
   stable page 1: diffRatio=0.0034706320128234484, diffPixels=2910
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/dynamic-sibling-combinator-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4531] [WPT reftest] css/CSS2/selectors/first-letter-abspos.html
+- [4538] [WPT reftest] css/CSS2/selectors/first-letter-abspos.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-abspos-ref.html (==)
@@ -6211,7 +6459,7 @@
   stable page 1: diffRatio=0.000022660483932524234, diffPixels=19
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-abspos-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4532] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-001.xht
+- [4539] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-dynamic-001-ref.xht (==)
@@ -6224,7 +6472,7 @@
   stable page 1: diffRatio=0.00045082436455232426, diffPixels=378
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-dynamic-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4533] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-002.xht
+- [4540] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-dynamic-002-ref.xht (==)
@@ -6237,7 +6485,7 @@
   stable page 1: diffRatio=0.00013238493244790474, diffPixels=111
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-dynamic-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4534] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-003a.xht
+- [4541] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-003a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-dynamic-003-ref.xht (==)
@@ -6250,7 +6498,7 @@
   stable page 1: diffRatio=0.0005593561560186246, diffPixels=469
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-dynamic-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4535] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-003b.xht
+- [4542] [WPT reftest] css/CSS2/selectors/first-letter-dynamic-003b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-dynamic-003-ref.xht (==)
@@ -6263,7 +6511,7 @@
   stable page 1: diffRatio=0.00008229333638653537, diffPixels=69
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-dynamic-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4538] [WPT reftest] css/CSS2/selectors/first-letter-nested-002.xht
+- [4545] [WPT reftest] css/CSS2/selectors/first-letter-nested-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-nested-001-ref.xht (==)
@@ -6276,7 +6524,7 @@
   stable page 1: diffRatio=0.003196320891534997, diffPixels=2680
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-nested-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4539] [WPT reftest] css/CSS2/selectors/first-letter-nested-003.xht
+- [4546] [WPT reftest] css/CSS2/selectors/first-letter-nested-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-nested-001-ref.xht (==)
@@ -6289,7 +6537,7 @@
   stable page 1: diffRatio=0.0017794443172276925, diffPixels=1492
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-nested-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4540] [WPT reftest] css/CSS2/selectors/first-letter-nested-004.xht
+- [4547] [WPT reftest] css/CSS2/selectors/first-letter-nested-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-nested-001-ref.xht (==)
@@ -6302,7 +6550,7 @@
   stable page 1: diffRatio=0.0017794443172276925, diffPixels=1492
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-nested-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4541] [WPT reftest] css/CSS2/selectors/first-letter-nested-005.xht
+- [4548] [WPT reftest] css/CSS2/selectors/first-letter-nested-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-nested-001-ref.xht (==)
@@ -6315,7 +6563,7 @@
   stable page 1: diffRatio=0.0017794443172276925, diffPixels=1492
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-nested-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4542] [WPT reftest] css/CSS2/selectors/first-letter-nested-006.xht
+- [4549] [WPT reftest] css/CSS2/selectors/first-letter-nested-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-nested-001-ref.xht (==)
@@ -6328,7 +6576,7 @@
   stable page 1: diffRatio=0.0002874303488283337, diffPixels=241
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-nested-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4884] [WPT reftest] css/CSS2/selectors/first-letter-quote-002.xht
+- [4891] [WPT reftest] css/CSS2/selectors/first-letter-quote-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-quote-001-ref.xht (==)
@@ -6341,7 +6589,7 @@
   stable page 1: diffRatio=0.000022660483932524234, diffPixels=19
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-quote-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4885] [WPT reftest] css/CSS2/selectors/first-letter-quote-003.xht
+- [4892] [WPT reftest] css/CSS2/selectors/first-letter-quote-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-quote-001-ref.xht (==)
@@ -6354,7 +6602,7 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-quote-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4886] [WPT reftest] css/CSS2/selectors/first-letter-quote-004.xht
+- [4893] [WPT reftest] css/CSS2/selectors/first-letter-quote-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-quote-001-ref.xht (==)
@@ -6367,7 +6615,7 @@
   stable page 1: diffRatio=0.000197981070147317, diffPixels=166
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-quote-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4887] [WPT reftest] css/CSS2/selectors/first-letter-quote-005.xht
+- [4894] [WPT reftest] css/CSS2/selectors/first-letter-quote-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-quote-001-ref.xht (==)
@@ -6380,7 +6628,7 @@
   stable page 1: diffRatio=0.000022660483932524234, diffPixels=19
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-quote-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4888] [WPT reftest] css/CSS2/selectors/first-letter-quote-006.xht
+- [4895] [WPT reftest] css/CSS2/selectors/first-letter-quote-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-quote-001-ref.xht (==)
@@ -6393,7 +6641,7 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-quote-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4889] [WPT reftest] css/CSS2/selectors/first-letter-selector-000.xht
+- [4896] [WPT reftest] css/CSS2/selectors/first-letter-selector-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-000-ref.html (==)
@@ -6406,7 +6654,7 @@
   stable page 1: diffRatio=0.0000942199068773376, diffPixels=79
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-000-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4891] [WPT reftest] css/CSS2/selectors/first-letter-selector-002.xht
+- [4898] [WPT reftest] css/CSS2/selectors/first-letter-selector-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-002-ref.html (==)
@@ -6419,7 +6667,7 @@
   stable page 1: diffRatio=0.00002981642622700557, diffPixels=25
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4893] [WPT reftest] css/CSS2/selectors/first-letter-selector-004.xht
+- [4900] [WPT reftest] css/CSS2/selectors/first-letter-selector-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-001-ref.html (==)
@@ -6432,7 +6680,7 @@
   stable page 1: diffRatio=0.000017889855736203345, diffPixels=15
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4894] [WPT reftest] css/CSS2/selectors/first-letter-selector-005.xht
+- [4901] [WPT reftest] css/CSS2/selectors/first-letter-selector-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-005-ref.html (==)
@@ -6445,7 +6693,7 @@
   stable page 1: diffRatio=0.00012761430425158385, diffPixels=107
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4895] [WPT reftest] css/CSS2/selectors/first-letter-selector-007.xht
+- [4902] [WPT reftest] css/CSS2/selectors/first-letter-selector-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-007-ref.html (==)
@@ -6458,7 +6706,7 @@
   stable page 1: diffRatio=0.00012284367605526296, diffPixels=103
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4898] [WPT reftest] css/CSS2/selectors/first-letter-selector-028.xht
+- [4905] [WPT reftest] css/CSS2/selectors/first-letter-selector-028.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-letter-selector-028-ref.xht (==)
@@ -6471,7 +6719,7 @@
   stable page 1: diffRatio=0.0008217407068162735, diffPixels=689
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-letter-selector-028-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4901] [WPT reftest] css/CSS2/selectors/first-line-floats-002.xht
+- [4908] [WPT reftest] css/CSS2/selectors/first-line-floats-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-floats-001-ref.xht (==)
@@ -6484,7 +6732,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4903] [WPT reftest] css/CSS2/selectors/first-line-floats-004.xht
+- [4910] [WPT reftest] css/CSS2/selectors/first-line-floats-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-floats-001-ref.xht (==)
@@ -6497,7 +6745,7 @@
   stable page 1: diffRatio=0.0003566044576749866, diffPixels=299
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4905] [WPT reftest] css/CSS2/selectors/first-line-inherit-002.xht
+- [4912] [WPT reftest] css/CSS2/selectors/first-line-inherit-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-inherit-002-ref.xht (==)
@@ -6510,7 +6758,7 @@
   stable page 1: diffRatio=0.0008408232196015571, diffPixels=705
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-inherit-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4906] [WPT reftest] css/CSS2/selectors/first-line-inherit-003.xht
+- [4913] [WPT reftest] css/CSS2/selectors/first-line-inherit-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-inherit-003-ref.xht (==)
@@ -6523,7 +6771,7 @@
   stable page 1: diffRatio=0.0008408232196015571, diffPixels=705
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-inherit-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4907] [WPT reftest] css/CSS2/selectors/first-line-pseudo-007.xht
+- [4914] [WPT reftest] css/CSS2/selectors/first-line-pseudo-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/cascade/cascade-012-ref.xht (==)
@@ -6536,7 +6784,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/cascade/cascade-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4908] [WPT reftest] css/CSS2/selectors/first-line-pseudo-008.xht
+- [4915] [WPT reftest] css/CSS2/selectors/first-line-pseudo-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/cascade/cascade-012-ref.xht (==)
@@ -6549,7 +6797,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/cascade/cascade-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4910] [WPT reftest] css/CSS2/selectors/first-line-pseudo-013.xht
+- [4917] [WPT reftest] css/CSS2/selectors/first-line-pseudo-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-pseudo-013-ref.xht (==)
@@ -6562,7 +6810,7 @@
   stable page 1: diffRatio=0.010846023204335547, diffPixels=9094
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-pseudo-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4913] [WPT reftest] css/CSS2/selectors/first-line-pseudo-016.xht
+- [4920] [WPT reftest] css/CSS2/selectors/first-line-pseudo-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/first-line-pseudo-015-ref.xht (==)
@@ -6575,7 +6823,7 @@
   stable page 1: diffRatio=0.014028032211281582, diffPixels=11762
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/first-line-pseudo-015-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4918] [WPT reftest] css/CSS2/selectors/first-line-selector-004.xht
+- [4925] [WPT reftest] css/CSS2/selectors/first-line-selector-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -6588,7 +6836,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4926] [WPT reftest] css/CSS2/selectors/id-selector-005.xht
+- [4933] [WPT reftest] css/CSS2/selectors/id-selector-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/no-red-filler-text-ref.xht (==)
@@ -6601,7 +6849,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/no-red-filler-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4934] [WPT reftest] css/CSS2/selectors/lang-selector-005.xht
+- [4941] [WPT reftest] css/CSS2/selectors/lang-selector-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -6614,7 +6862,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4935] [WPT reftest] css/CSS2/selectors/lang-selector-006.xht
+- [4942] [WPT reftest] css/CSS2/selectors/lang-selector-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -6627,7 +6875,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4939] [WPT reftest] css/CSS2/selectors/pseudo-007.xht
+- [4946] [WPT reftest] css/CSS2/selectors/pseudo-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/selectors/universal-selector-002-ref.xht (==)
@@ -6640,7 +6888,7 @@
   stable page 1: diffRatio=0.03268595908709259, diffPixels=27406
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/selectors/universal-selector-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4961] [WPT reftest] css/CSS2/stacking-context/root-element-creates-stacking-context.html
+- [4968] [WPT reftest] css/CSS2/stacking-context/root-element-creates-stacking-context.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/stacking-context/root-element-creates-stacking-context-ref.html (==)
@@ -6653,7 +6901,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/stacking-context/root-element-creates-stacking-context-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4964] [WPT reftest] css/CSS2/syntax/at-charset-002.xht
+- [4971] [WPT reftest] css/CSS2/syntax/at-charset-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6666,7 +6914,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4965] [WPT reftest] css/CSS2/syntax/at-charset-003.xht
+- [4972] [WPT reftest] css/CSS2/syntax/at-charset-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6679,7 +6927,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4966] [WPT reftest] css/CSS2/syntax/at-charset-004.xht
+- [4973] [WPT reftest] css/CSS2/syntax/at-charset-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6692,7 +6940,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4967] [WPT reftest] css/CSS2/syntax/at-charset-005.xht
+- [4974] [WPT reftest] css/CSS2/syntax/at-charset-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6705,7 +6953,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4968] [WPT reftest] css/CSS2/syntax/at-charset-006.xht
+- [4975] [WPT reftest] css/CSS2/syntax/at-charset-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6718,7 +6966,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4969] [WPT reftest] css/CSS2/syntax/at-charset-007.xht
+- [4976] [WPT reftest] css/CSS2/syntax/at-charset-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6731,7 +6979,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4970] [WPT reftest] css/CSS2/syntax/at-charset-008.xht
+- [4977] [WPT reftest] css/CSS2/syntax/at-charset-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6744,7 +6992,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4971] [WPT reftest] css/CSS2/syntax/at-charset-009.xht
+- [4978] [WPT reftest] css/CSS2/syntax/at-charset-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6757,7 +7005,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4972] [WPT reftest] css/CSS2/syntax/at-charset-010.xht
+- [4979] [WPT reftest] css/CSS2/syntax/at-charset-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6770,7 +7018,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4973] [WPT reftest] css/CSS2/syntax/at-charset-011.xht
+- [4980] [WPT reftest] css/CSS2/syntax/at-charset-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6783,7 +7031,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4974] [WPT reftest] css/CSS2/syntax/at-charset-012.xht
+- [4981] [WPT reftest] css/CSS2/syntax/at-charset-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6796,7 +7044,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4976] [WPT reftest] css/CSS2/syntax/at-charset-015.xht
+- [4983] [WPT reftest] css/CSS2/syntax/at-charset-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6809,7 +7057,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4977] [WPT reftest] css/CSS2/syntax/at-charset-016.xht
+- [4984] [WPT reftest] css/CSS2/syntax/at-charset-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6822,7 +7070,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4979] [WPT reftest] css/CSS2/syntax/at-charset-020.xht
+- [4986] [WPT reftest] css/CSS2/syntax/at-charset-020.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6835,7 +7083,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4980] [WPT reftest] css/CSS2/syntax/at-charset-021.xht
+- [4987] [WPT reftest] css/CSS2/syntax/at-charset-021.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6848,7 +7096,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4981] [WPT reftest] css/CSS2/syntax/at-charset-024.xht
+- [4988] [WPT reftest] css/CSS2/syntax/at-charset-024.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6861,7 +7109,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4982] [WPT reftest] css/CSS2/syntax/at-charset-025.xht
+- [4989] [WPT reftest] css/CSS2/syntax/at-charset-025.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6874,7 +7122,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4983] [WPT reftest] css/CSS2/syntax/at-charset-026.xht
+- [4990] [WPT reftest] css/CSS2/syntax/at-charset-026.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6887,7 +7135,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4984] [WPT reftest] css/CSS2/syntax/at-charset-027.xht
+- [4991] [WPT reftest] css/CSS2/syntax/at-charset-027.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6900,7 +7148,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [4998] [WPT reftest] css/CSS2/syntax/at-charset-043.xht
+- [5005] [WPT reftest] css/CSS2/syntax/at-charset-043.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6913,7 +7161,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5000] [WPT reftest] css/CSS2/syntax/at-charset-045.xht
+- [5007] [WPT reftest] css/CSS2/syntax/at-charset-045.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6926,7 +7174,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5008] [WPT reftest] css/CSS2/syntax/at-charset-053.xht
+- [5015] [WPT reftest] css/CSS2/syntax/at-charset-053.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -6939,7 +7187,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5015] [WPT reftest] css/CSS2/syntax/at-charset-060.xht
+- [5022] [WPT reftest] css/CSS2/syntax/at-charset-060.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-001-ref.xht (==)
@@ -6952,7 +7200,7 @@
   stable page 1: diffRatio=0.0003124761468590184, diffPixels=262
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5017] [WPT reftest] css/CSS2/syntax/at-charset-071.xht
+- [5024] [WPT reftest] css/CSS2/syntax/at-charset-071.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -6965,7 +7213,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5018] [WPT reftest] css/CSS2/syntax/at-charset-072.xht
+- [5025] [WPT reftest] css/CSS2/syntax/at-charset-072.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -6978,7 +7226,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5019] [WPT reftest] css/CSS2/syntax/at-charset-073.xht
+- [5026] [WPT reftest] css/CSS2/syntax/at-charset-073.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -6991,7 +7239,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5020] [WPT reftest] css/CSS2/syntax/at-charset-074.xht
+- [5027] [WPT reftest] css/CSS2/syntax/at-charset-074.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7004,7 +7252,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5021] [WPT reftest] css/CSS2/syntax/at-charset-075.xht
+- [5028] [WPT reftest] css/CSS2/syntax/at-charset-075.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7017,7 +7265,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5022] [WPT reftest] css/CSS2/syntax/at-charset-076.xht
+- [5029] [WPT reftest] css/CSS2/syntax/at-charset-076.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7030,7 +7278,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5023] [WPT reftest] css/CSS2/syntax/at-charset-077.xht
+- [5030] [WPT reftest] css/CSS2/syntax/at-charset-077.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7043,7 +7291,7 @@
   stable page 1: diffRatio=0.012594458438287154, diffPixels=10560
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5028] [WPT reftest] css/CSS2/syntax/at-charset-utf16-be-002.xht
+- [5035] [WPT reftest] css/CSS2/syntax/at-charset-utf16-be-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-ref.xht (==)
@@ -7056,7 +7304,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5029] [WPT reftest] css/CSS2/syntax/at-charset-utf16-be-003.xht
+- [5036] [WPT reftest] css/CSS2/syntax/at-charset-utf16-be-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-ref.xht (==)
@@ -7069,7 +7317,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5031] [WPT reftest] css/CSS2/syntax/at-charset-utf16-le-002.xht
+- [5038] [WPT reftest] css/CSS2/syntax/at-charset-utf16-le-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-ref.xht (==)
@@ -7082,7 +7330,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5032] [WPT reftest] css/CSS2/syntax/at-charset-utf16-le-003.xht
+- [5039] [WPT reftest] css/CSS2/syntax/at-charset-utf16-le-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-ref.xht (==)
@@ -7095,7 +7343,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5041] [WPT reftest] css/CSS2/syntax/at-rule-006.xht
+- [5048] [WPT reftest] css/CSS2/syntax/at-rule-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7108,7 +7356,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5042] [WPT reftest] css/CSS2/syntax/at-rule-007.xht
+- [5049] [WPT reftest] css/CSS2/syntax/at-rule-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/no-red-filler-text-ref.xht (==)
@@ -7121,7 +7369,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/no-red-filler-text-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5046] [WPT reftest] css/CSS2/syntax/at-rule-011.xht
+- [5053] [WPT reftest] css/CSS2/syntax/at-rule-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7134,7 +7382,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5047] [WPT reftest] css/CSS2/syntax/at-rule-012.xht
+- [5054] [WPT reftest] css/CSS2/syntax/at-rule-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7147,7 +7395,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5055] [WPT reftest] css/CSS2/syntax/blocks-001.xht
+- [5062] [WPT reftest] css/CSS2/syntax/blocks-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/blocks-001-ref.xht (==)
@@ -7160,7 +7408,7 @@
   stable page 1: diffRatio=0.0001562380734295092, diffPixels=131
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/blocks-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5061] [WPT reftest] css/CSS2/syntax/blocks-and-strings-001.xht
+- [5068] [WPT reftest] css/CSS2/syntax/blocks-and-strings-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7173,7 +7421,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5063] [WPT reftest] css/CSS2/syntax/case-sensitive-001.xht
+- [5070] [WPT reftest] css/CSS2/syntax/case-sensitive-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7186,7 +7434,7 @@
   stable page 1: diffRatio=0.012104276391115183, diffPixels=10149
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5064] [WPT reftest] css/CSS2/syntax/case-sensitive-003.xht
+- [5071] [WPT reftest] css/CSS2/syntax/case-sensitive-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/case-sensitive-003-ref.xht (==)
@@ -7199,7 +7447,7 @@
   stable page 1: diffRatio=0.0009732081520494619, diffPixels=816
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/case-sensitive-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5065] [WPT reftest] css/CSS2/syntax/case-sensitive-004.xht
+- [5072] [WPT reftest] css/CSS2/syntax/case-sensitive-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/case-sensitive-003-ref.xht (==)
@@ -7212,7 +7460,7 @@
   stable page 1: diffRatio=0.0009660522097549805, diffPixels=810
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/case-sensitive-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5069] [WPT reftest] css/CSS2/syntax/character-encoding-031.xht
+- [5076] [WPT reftest] css/CSS2/syntax/character-encoding-031.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7225,7 +7473,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5070] [WPT reftest] css/CSS2/syntax/character-encoding-032.xht
+- [5077] [WPT reftest] css/CSS2/syntax/character-encoding-032.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7238,7 +7486,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5071] [WPT reftest] css/CSS2/syntax/character-encoding-033.xht
+- [5078] [WPT reftest] css/CSS2/syntax/character-encoding-033.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7251,7 +7499,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5072] [WPT reftest] css/CSS2/syntax/character-encoding-034.xht
+- [5079] [WPT reftest] css/CSS2/syntax/character-encoding-034.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7264,7 +7512,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5073] [WPT reftest] css/CSS2/syntax/character-encoding-035.xht
+- [5080] [WPT reftest] css/CSS2/syntax/character-encoding-035.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7277,7 +7525,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5074] [WPT reftest] css/CSS2/syntax/character-encoding-036.xht
+- [5081] [WPT reftest] css/CSS2/syntax/character-encoding-036.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7290,7 +7538,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5075] [WPT reftest] css/CSS2/syntax/character-encoding-037.xht
+- [5082] [WPT reftest] css/CSS2/syntax/character-encoding-037.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/character-encoding-041-ref.xht (==)
@@ -7303,7 +7551,7 @@
   stable page 1: diffRatio=0.012933173040225936, diffPixels=10844
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/character-encoding-041-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5078] [WPT reftest] css/CSS2/syntax/charset-attr-001.xht
+- [5085] [WPT reftest] css/CSS2/syntax/charset-attr-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/at-charset-ref.xht (==)
@@ -7316,7 +7564,7 @@
   stable page 1: diffRatio=0.00034706320128234484, diffPixels=291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/at-charset-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5094] [WPT reftest] css/CSS2/syntax/content-type-000.xht
+- [5101] [WPT reftest] css/CSS2/syntax/content-type-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/content-type-000-ref.xht (==)
@@ -7329,7 +7577,7 @@
   stable page 1: diffRatio=0.026231299137470424, diffPixels=21994
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/content-type-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5095] [WPT reftest] css/CSS2/syntax/content-type-001.xht
+- [5102] [WPT reftest] css/CSS2/syntax/content-type-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/content-type-000-ref.xht (==)
@@ -7342,7 +7590,7 @@
   stable page 1: diffRatio=0.026231299137470424, diffPixels=21994
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/content-type-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5096] [WPT reftest] css/CSS2/syntax/core-syntax-001.xht
+- [5103] [WPT reftest] css/CSS2/syntax/core-syntax-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/core-syntax-001-ref.xht (==)
@@ -7355,7 +7603,7 @@
   stable page 1: diffRatio=0.00034109991603694376, diffPixels=286
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/core-syntax-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5118] [WPT reftest] css/CSS2/syntax/declarations-009.xht
+- [5125] [WPT reftest] css/CSS2/syntax/declarations-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/declarations-009-ref.xht (==)
@@ -7368,7 +7616,7 @@
   stable page 1: diffRatio=0.0023447637584917184, diffPixels=1966
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/declarations-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5121] [WPT reftest] css/CSS2/syntax/eof-003.xht
+- [5128] [WPT reftest] css/CSS2/syntax/eof-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7381,7 +7629,7 @@
   stable page 1: diffRatio=0.00015743073047858942, diffPixels=132
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5122] [WPT reftest] css/CSS2/syntax/eof-004.xht
+- [5129] [WPT reftest] css/CSS2/syntax/eof-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7394,7 +7642,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5123] [WPT reftest] css/CSS2/syntax/eof-005.xht
+- [5130] [WPT reftest] css/CSS2/syntax/eof-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7407,7 +7655,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5127] [WPT reftest] css/CSS2/syntax/escaped-ident-002.xht
+- [5134] [WPT reftest] css/CSS2/syntax/escaped-ident-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7420,7 +7668,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5137] [WPT reftest] css/CSS2/syntax/escaped-ident-spaces-007.xht
+- [5144] [WPT reftest] css/CSS2/syntax/escaped-ident-spaces-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7433,7 +7681,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5138] [WPT reftest] css/CSS2/syntax/escaped-newline-001.xht
+- [5145] [WPT reftest] css/CSS2/syntax/escaped-newline-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/escaped-newline-001-ref.xht (==)
@@ -7446,7 +7694,7 @@
   stable page 1: diffRatio=0.0003482558583314251, diffPixels=292
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/escaped-newline-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5139] [WPT reftest] css/CSS2/syntax/escaped-url-001.xht
+- [5146] [WPT reftest] css/CSS2/syntax/escaped-url-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/escaped-url-001-ref.xht (==)
@@ -7459,7 +7707,7 @@
   stable page 1: diffRatio=0.0015266010228226852, diffPixels=1280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/escaped-url-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5140] [WPT reftest] css/CSS2/syntax/escapes-000.xht
+- [5147] [WPT reftest] css/CSS2/syntax/escapes-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/escapes-000-ref.xht (==)
@@ -7472,7 +7720,7 @@
   stable page 1: diffRatio=0.0007585298832150217, diffPixels=636
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/escapes-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5154] [WPT reftest] css/CSS2/syntax/escapes-014.xht
+- [5161] [WPT reftest] css/CSS2/syntax/escapes-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7485,7 +7733,7 @@
   stable page 1: diffRatio=0.01258014655369819, diffPixels=10548
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5155] [WPT reftest] css/CSS2/syntax/escapes-015.xht
+- [5162] [WPT reftest] css/CSS2/syntax/escapes-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-if-there-is-no-red.xht (==)
@@ -7498,7 +7746,7 @@
   stable page 1: diffRatio=0.0019285264483627205, diffPixels=1617
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-if-there-is-no-red.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5156] [WPT reftest] css/CSS2/syntax/escapes-016.xht
+- [5163] [WPT reftest] css/CSS2/syntax/escapes-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-if-there-is-no-red.xht (==)
@@ -7511,7 +7759,7 @@
   stable page 1: diffRatio=0.003976318601633463, diffPixels=3334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-if-there-is-no-red.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5160] [WPT reftest] css/CSS2/syntax/ident-003.xht
+- [5167] [WPT reftest] css/CSS2/syntax/ident-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/ident-003-ref.xht (==)
@@ -7524,7 +7772,7 @@
   stable page 1: diffRatio=0.0006965117166628502, diffPixels=584
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/ident-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5165] [WPT reftest] css/CSS2/syntax/ident-008.xht
+- [5172] [WPT reftest] css/CSS2/syntax/ident-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/ident-000-ref.xht (==)
@@ -7537,7 +7785,7 @@
   stable page 1: diffRatio=0.0003482558583314251, diffPixels=292
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/ident-000-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5184] [WPT reftest] css/CSS2/syntax/import-000.xht
+- [5191] [WPT reftest] css/CSS2/syntax/import-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-this-text-should-be-green.xht (==)
@@ -7550,7 +7798,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-this-text-should-be-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5185] [WPT reftest] css/CSS2/syntax/import-001.xht
+- [5192] [WPT reftest] css/CSS2/syntax/import-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-this-text-should-be-green.xht (==)
@@ -7563,7 +7811,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-this-text-should-be-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5187] [WPT reftest] css/CSS2/syntax/invalid-decl-at-rule-001.xht
+- [5194] [WPT reftest] css/CSS2/syntax/invalid-decl-at-rule-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7576,7 +7824,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5188] [WPT reftest] css/CSS2/syntax/invalid-decl-at-rule-002.xht
+- [5195] [WPT reftest] css/CSS2/syntax/invalid-decl-at-rule-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7589,7 +7837,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5198] [WPT reftest] css/CSS2/syntax/malformed-decl-008.xht
+- [5205] [WPT reftest] css/CSS2/syntax/malformed-decl-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7602,7 +7850,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5200] [WPT reftest] css/CSS2/syntax/matching-brackets-001.xht
+- [5207] [WPT reftest] css/CSS2/syntax/matching-brackets-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/matching-brackets-001-ref.xht (==)
@@ -7615,7 +7863,7 @@
   stable page 1: diffRatio=0.00048302610487749027, diffPixels=405
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/matching-brackets-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5210] [WPT reftest] css/CSS2/syntax/sgml-comments-000.xht
+- [5217] [WPT reftest] css/CSS2/syntax/sgml-comments-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-this-text-should-be-green.xht (==)
@@ -7628,7 +7876,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-this-text-should-be-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5211] [WPT reftest] css/CSS2/syntax/sgml-comments-001.xht
+- [5218] [WPT reftest] css/CSS2/syntax/sgml-comments-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/filler-text-below-green.xht (==)
@@ -7641,7 +7889,7 @@
   stable page 1: diffRatio=0.00014073353179146631, diffPixels=118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/filler-text-below-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5212] [WPT reftest] css/CSS2/syntax/sgml-comments-002.xht
+- [5219] [WPT reftest] css/CSS2/syntax/sgml-comments-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/sgml-comments-002-ref.xht (==)
@@ -7654,7 +7902,7 @@
   stable page 1: diffRatio=0.001144950767117014, diffPixels=960
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/sgml-comments-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5215] [WPT reftest] css/CSS2/syntax/square-brackets-001.xht
+- [5222] [WPT reftest] css/CSS2/syntax/square-brackets-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-this-text-should-be-green.xht (==)
@@ -7667,7 +7915,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-this-text-should-be-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5216] [WPT reftest] css/CSS2/syntax/strings-000.xht
+- [5223] [WPT reftest] css/CSS2/syntax/strings-000.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-this-text-should-be-green.xht (==)
@@ -7680,7 +7928,7 @@
   stable page 1: diffRatio=0.0004257785665216396, diffPixels=357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-this-text-should-be-green.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5230] [WPT reftest] css/CSS2/syntax/uri-013.xht
+- [5237] [WPT reftest] css/CSS2/syntax/uri-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/syntax/uri-013-ref.xht (==)
@@ -7693,7 +7941,7 @@
   stable page 1: diffRatio=0.03680301122051752, diffPixels=30858
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/syntax/uri-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5232] [WPT reftest] css/CSS2/syntax/uri-015.xht
+- [5239] [WPT reftest] css/CSS2/syntax/uri-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-green-background.xht (==)
@@ -7706,7 +7954,7 @@
   stable page 1: diffRatio=0.012104276391115183, diffPixels=10149
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-green-background.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5242] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-001.xht
+- [5249] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-cell-001-ref.xht (==)
@@ -7719,7 +7967,7 @@
   stable page 1: diffRatio=0.0015504541638042897, diffPixels=1300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-cell-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5243] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-002.xht
+- [5250] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-cell-002-ref.xht (==)
@@ -7732,7 +7980,7 @@
   stable page 1: diffRatio=0.0017579764903442486, diffPixels=1474
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-cell-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5244] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-003.xht
+- [5251] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-cell-003-ref.xht (==)
@@ -7745,7 +7993,7 @@
   stable page 1: diffRatio=0.008763643996641477, diffPixels=7348
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-cell-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5245] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-004.xht
+- [5252] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-cell-004-ref.xht (==)
@@ -7758,7 +8006,7 @@
   stable page 1: diffRatio=0.0032678803144798106, diffPixels=2740
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-cell-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5246] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-005.xht
+- [5253] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-cell-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-cell-005-ref.xht (==)
@@ -7771,7 +8019,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-cell-005-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5247] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-001.xht
+- [5254] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-001-ref.xht (==)
@@ -7784,7 +8032,7 @@
   stable page 1: diffRatio=0.003332283795130143, diffPixels=2794
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5248] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-002.xht
+- [5255] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-002-ref.xht (==)
@@ -7797,7 +8045,7 @@
   stable page 1: diffRatio=0.009424376001831922, diffPixels=7902
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5249] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-003.xht
+- [5256] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-colgroup-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-003-ref.xht (==)
@@ -7810,7 +8058,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5250] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-001.xht
+- [5257] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-001-ref.xht (==)
@@ -7823,7 +8071,7 @@
   stable page 1: diffRatio=0.003332283795130143, diffPixels=2794
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5251] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-002.xht
+- [5258] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-002-ref.xht (==)
@@ -7836,7 +8084,7 @@
   stable page 1: diffRatio=0.009424376001831922, diffPixels=7902
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5252] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-003.xht
+- [5259] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-column-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-colgroup-003-ref.xht (==)
@@ -7849,7 +8097,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-colgroup-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5253] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-001.xht
+- [5260] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-001-ref.xht (==)
@@ -7862,7 +8110,7 @@
   stable page 1: diffRatio=0.0074624551560949545, diffPixels=6257
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5254] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-002.xht
+- [5261] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-002-ref.xht (==)
@@ -7875,7 +8123,7 @@
   stable page 1: diffRatio=0.009616393786733837, diffPixels=8063
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5255] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-003.xht
+- [5262] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-row-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-003-ref.xht (==)
@@ -7888,7 +8136,7 @@
   stable page 1: diffRatio=0.007375391191512098, diffPixels=6184
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5256] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-001.xht
+- [5263] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-001-ref.xht (==)
@@ -7901,7 +8149,7 @@
   stable page 1: diffRatio=0.003857052896725441, diffPixels=3234
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5257] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-002.xht
+- [5264] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-002-ref.xht (==)
@@ -7914,7 +8162,7 @@
   stable page 1: diffRatio=0.009389788947408596, diffPixels=7873
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5258] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-003.xht
+- [5265] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-rowgroup-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-rowgroup-003-ref.xht (==)
@@ -7927,7 +8175,7 @@
   stable page 1: diffRatio=0.0034587054423326465, diffPixels=2900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-rowgroup-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5259] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-001.xht
+- [5266] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-table-001-ref.xht (==)
@@ -7940,7 +8188,7 @@
   stable page 1: diffRatio=0.010347492557820014, diffPixels=8676
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-table-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5260] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-002.xht
+- [5267] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-table-002-ref.xht (==)
@@ -7953,7 +8201,7 @@
   stable page 1: diffRatio=0.007785665216395695, diffPixels=6528
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-table-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5261] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-003.xht
+- [5268] [WPT reftest] css/CSS2/tables/border-collapse-dynamic-table-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-dynamic-table-003-ref.xht (==)
@@ -7966,7 +8214,7 @@
   stable page 1: diffRatio=0.00465136249141287, diffPixels=3900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-dynamic-table-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5263] [WPT reftest] css/CSS2/tables/border-collapse-offset-001.xht
+- [5270] [WPT reftest] css/CSS2/tables/border-collapse-offset-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-offset-001-ref.xht (==)
@@ -7979,7 +8227,7 @@
   stable page 1: diffRatio=0.0027466891840317535, diffPixels=2303
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-offset-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5264] [WPT reftest] css/CSS2/tables/border-collapse-offset-002.xht
+- [5271] [WPT reftest] css/CSS2/tables/border-collapse-offset-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-collapse-offset-002-ref.xht (==)
@@ -7992,7 +8240,7 @@
   stable page 1: diffRatio=0.0020954984352339516, diffPixels=1757
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-collapse-offset-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5271] [WPT reftest] css/CSS2/tables/border-conflict-element-001e.xht
+- [5278] [WPT reftest] css/CSS2/tables/border-conflict-element-001e.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/border-conflict-element-001e-ref.xht (==)
@@ -8005,7 +8253,7 @@
   stable page 1: diffRatio=0.040073276849095486, diffPixels=33600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/border-conflict-element-001e-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5281] [WPT reftest] css/CSS2/tables/caption-side-applies-to-007.xht
+- [5288] [WPT reftest] css/CSS2/tables/caption-side-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/caption-side-applies-to-006-ref.html (==)
@@ -8018,7 +8266,7 @@
   stable page 1: diffRatio=0.006266220135867491, diffPixels=5254
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/caption-side-applies-to-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5299] [WPT reftest] css/CSS2/tables/collapsing-border-model-010b.xht
+- [5306] [WPT reftest] css/CSS2/tables/collapsing-border-model-010b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -8031,7 +8279,7 @@
   stable page 1: diffRatio=0.0019082512785283565, diffPixels=1600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5304] [WPT reftest] css/CSS2/tables/column-visibility-004.xht
+- [5311] [WPT reftest] css/CSS2/tables/column-visibility-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/column-visibility-004-ref.xht (==)
@@ -8044,7 +8292,7 @@
   stable page 1: diffRatio=0.023495343866880392, diffPixels=19700
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/column-visibility-004-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5311] [WPT reftest] css/CSS2/tables/empty-cells-applies-to-014.xht
+- [5318] [WPT reftest] css/CSS2/tables/empty-cells-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/no-red-on-blank-page-ref.xht (==)
@@ -8057,7 +8305,7 @@
   stable page 1: diffRatio=0.0017973341729638959, diffPixels=1507
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/no-red-on-blank-page-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5399] [WPT reftest] css/CSS2/tables/separated-border-model-004a.xht
+- [5406] [WPT reftest] css/CSS2/tables/separated-border-model-004a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -8070,7 +8318,7 @@
   stable page 1: diffRatio=0.0005963285245401115, diffPixels=500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5400] [WPT reftest] css/CSS2/tables/separated-border-model-004b.xht
+- [5407] [WPT reftest] css/CSS2/tables/separated-border-model-004b.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -8083,7 +8331,7 @@
   stable page 1: diffRatio=0.0005963285245401115, diffPixels=500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5401] [WPT reftest] css/CSS2/tables/separated-border-model-004c.xht
+- [5408] [WPT reftest] css/CSS2/tables/separated-border-model-004c.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -8096,7 +8344,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5402] [WPT reftest] css/CSS2/tables/separated-border-model-004d.xht
+- [5409] [WPT reftest] css/CSS2/tables/separated-border-model-004d.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/separated-border-model-004d-ref.xht (==)
@@ -8109,7 +8357,7 @@
   stable page 1: diffRatio=0.0019082512785283565, diffPixels=1600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/separated-border-model-004d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5407] [WPT reftest] css/CSS2/tables/table-anonymous-border-spacing.xht
+- [5414] [WPT reftest] css/CSS2/tables/table-anonymous-border-spacing.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/table-anonymous-border-spacing-ref.xht (==)
@@ -8122,7 +8370,7 @@
   stable page 1: diffRatio=0.0014908213113502787, diffPixels=1250
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/table-anonymous-border-spacing-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5408] [WPT reftest] css/CSS2/tables/table-anonymous-objects-009.xht
+- [5415] [WPT reftest] css/CSS2/tables/table-anonymous-objects-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -8135,7 +8383,7 @@
   stable page 1: diffRatio=0.00005605488130677048, diffPixels=47
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5409] [WPT reftest] css/CSS2/tables/table-anonymous-objects-010.xht
+- [5416] [WPT reftest] css/CSS2/tables/table-anonymous-objects-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -8148,7 +8396,7 @@
   stable page 1: diffRatio=0.00027788909243569194, diffPixels=233
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5412] [WPT reftest] css/CSS2/tables/table-anonymous-objects-015.xht
+- [5419] [WPT reftest] css/CSS2/tables/table-anonymous-objects-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -8161,7 +8409,7 @@
   stable page 1: diffRatio=0.0001622013586749103, diffPixels=136
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5413] [WPT reftest] css/CSS2/tables/table-anonymous-objects-016.xht
+- [5420] [WPT reftest] css/CSS2/tables/table-anonymous-objects-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -8174,7 +8422,7 @@
   stable page 1: diffRatio=0.0003244027173498206, diffPixels=272
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5418] [WPT reftest] css/CSS2/tables/table-anonymous-objects-059.xht
+- [5425] [WPT reftest] css/CSS2/tables/table-anonymous-objects-059.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8187,7 +8435,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5419] [WPT reftest] css/CSS2/tables/table-anonymous-objects-060.xht
+- [5426] [WPT reftest] css/CSS2/tables/table-anonymous-objects-060.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8200,7 +8448,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5420] [WPT reftest] css/CSS2/tables/table-anonymous-objects-061.xht
+- [5427] [WPT reftest] css/CSS2/tables/table-anonymous-objects-061.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8213,7 +8461,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5421] [WPT reftest] css/CSS2/tables/table-anonymous-objects-062.xht
+- [5428] [WPT reftest] css/CSS2/tables/table-anonymous-objects-062.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8226,7 +8474,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5422] [WPT reftest] css/CSS2/tables/table-anonymous-objects-063.xht
+- [5429] [WPT reftest] css/CSS2/tables/table-anonymous-objects-063.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8239,7 +8487,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5423] [WPT reftest] css/CSS2/tables/table-anonymous-objects-064.xht
+- [5430] [WPT reftest] css/CSS2/tables/table-anonymous-objects-064.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8252,7 +8500,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5424] [WPT reftest] css/CSS2/tables/table-anonymous-objects-065.xht
+- [5431] [WPT reftest] css/CSS2/tables/table-anonymous-objects-065.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8265,7 +8513,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5425] [WPT reftest] css/CSS2/tables/table-anonymous-objects-066.xht
+- [5432] [WPT reftest] css/CSS2/tables/table-anonymous-objects-066.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8278,7 +8526,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5426] [WPT reftest] css/CSS2/tables/table-anonymous-objects-067.xht
+- [5433] [WPT reftest] css/CSS2/tables/table-anonymous-objects-067.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8291,7 +8539,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5427] [WPT reftest] css/CSS2/tables/table-anonymous-objects-068.xht
+- [5434] [WPT reftest] css/CSS2/tables/table-anonymous-objects-068.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8304,7 +8552,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5428] [WPT reftest] css/CSS2/tables/table-anonymous-objects-069.xht
+- [5435] [WPT reftest] css/CSS2/tables/table-anonymous-objects-069.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8317,7 +8565,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5429] [WPT reftest] css/CSS2/tables/table-anonymous-objects-070.xht
+- [5436] [WPT reftest] css/CSS2/tables/table-anonymous-objects-070.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8330,7 +8578,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5430] [WPT reftest] css/CSS2/tables/table-anonymous-objects-071.xht
+- [5437] [WPT reftest] css/CSS2/tables/table-anonymous-objects-071.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8343,7 +8591,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5431] [WPT reftest] css/CSS2/tables/table-anonymous-objects-072.xht
+- [5438] [WPT reftest] css/CSS2/tables/table-anonymous-objects-072.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8356,7 +8604,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5432] [WPT reftest] css/CSS2/tables/table-anonymous-objects-073.xht
+- [5439] [WPT reftest] css/CSS2/tables/table-anonymous-objects-073.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8369,7 +8617,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5433] [WPT reftest] css/CSS2/tables/table-anonymous-objects-074.xht
+- [5440] [WPT reftest] css/CSS2/tables/table-anonymous-objects-074.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8382,7 +8630,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5434] [WPT reftest] css/CSS2/tables/table-anonymous-objects-075.xht
+- [5441] [WPT reftest] css/CSS2/tables/table-anonymous-objects-075.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8395,7 +8643,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5435] [WPT reftest] css/CSS2/tables/table-anonymous-objects-076.xht
+- [5442] [WPT reftest] css/CSS2/tables/table-anonymous-objects-076.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8408,7 +8656,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5436] [WPT reftest] css/CSS2/tables/table-anonymous-objects-077.xht
+- [5443] [WPT reftest] css/CSS2/tables/table-anonymous-objects-077.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8421,7 +8669,7 @@
   stable page 1: diffRatio=0.010630152278452027, diffPixels=8913
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5437] [WPT reftest] css/CSS2/tables/table-anonymous-objects-078.xht
+- [5444] [WPT reftest] css/CSS2/tables/table-anonymous-objects-078.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8434,7 +8682,7 @@
   stable page 1: diffRatio=0.0047563163117319285, diffPixels=3988
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5438] [WPT reftest] css/CSS2/tables/table-anonymous-objects-079.xht
+- [5445] [WPT reftest] css/CSS2/tables/table-anonymous-objects-079.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8447,7 +8695,7 @@
   stable page 1: diffRatio=0.017886277765056104, diffPixels=14997
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5439] [WPT reftest] css/CSS2/tables/table-anonymous-objects-080.xht
+- [5446] [WPT reftest] css/CSS2/tables/table-anonymous-objects-080.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8460,7 +8708,7 @@
   stable page 1: diffRatio=0.0191588428364247, diffPixels=16064
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5440] [WPT reftest] css/CSS2/tables/table-anonymous-objects-081.xht
+- [5447] [WPT reftest] css/CSS2/tables/table-anonymous-objects-081.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8473,7 +8721,7 @@
   stable page 1: diffRatio=0.019167191435768262, diffPixels=16071
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5441] [WPT reftest] css/CSS2/tables/table-anonymous-objects-082.xht
+- [5448] [WPT reftest] css/CSS2/tables/table-anonymous-objects-082.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8486,7 +8734,7 @@
   stable page 1: diffRatio=0.01792444279062667, diffPixels=15029
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5442] [WPT reftest] css/CSS2/tables/table-anonymous-objects-083.xht
+- [5449] [WPT reftest] css/CSS2/tables/table-anonymous-objects-083.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8499,7 +8747,7 @@
   stable page 1: diffRatio=0.019167191435768262, diffPixels=16071
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5443] [WPT reftest] css/CSS2/tables/table-anonymous-objects-084.xht
+- [5450] [WPT reftest] css/CSS2/tables/table-anonymous-objects-084.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8512,7 +8760,7 @@
   stable page 1: diffRatio=0.01792444279062667, diffPixels=15029
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5444] [WPT reftest] css/CSS2/tables/table-anonymous-objects-085.xht
+- [5451] [WPT reftest] css/CSS2/tables/table-anonymous-objects-085.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8525,7 +8773,7 @@
   stable page 1: diffRatio=0.018799853064651553, diffPixels=15763
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5445] [WPT reftest] css/CSS2/tables/table-anonymous-objects-086.xht
+- [5452] [WPT reftest] css/CSS2/tables/table-anonymous-objects-086.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -8538,7 +8786,7 @@
   stable page 1: diffRatio=0.017044261888405465, diffPixels=14291
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5446] [WPT reftest] css/CSS2/tables/table-anonymous-objects-087.xht
+- [5453] [WPT reftest] css/CSS2/tables/table-anonymous-objects-087.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8551,7 +8799,7 @@
   stable page 1: diffRatio=0.010631344935501106, diffPixels=8914
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5447] [WPT reftest] css/CSS2/tables/table-anonymous-objects-088.xht
+- [5454] [WPT reftest] css/CSS2/tables/table-anonymous-objects-088.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8564,7 +8812,7 @@
   stable page 1: diffRatio=0.004765857568124571, diffPixels=3996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5448] [WPT reftest] css/CSS2/tables/table-anonymous-objects-089.xht
+- [5455] [WPT reftest] css/CSS2/tables/table-anonymous-objects-089.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8577,7 +8825,7 @@
   stable page 1: diffRatio=0.010631344935501106, diffPixels=8914
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5449] [WPT reftest] css/CSS2/tables/table-anonymous-objects-090.xht
+- [5456] [WPT reftest] css/CSS2/tables/table-anonymous-objects-090.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8590,7 +8838,7 @@
   stable page 1: diffRatio=0.004765857568124571, diffPixels=3996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5450] [WPT reftest] css/CSS2/tables/table-anonymous-objects-091.xht
+- [5457] [WPT reftest] css/CSS2/tables/table-anonymous-objects-091.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8603,7 +8851,7 @@
   stable page 1: diffRatio=0.010631344935501106, diffPixels=8914
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5451] [WPT reftest] css/CSS2/tables/table-anonymous-objects-092.xht
+- [5458] [WPT reftest] css/CSS2/tables/table-anonymous-objects-092.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8616,7 +8864,7 @@
   stable page 1: diffRatio=0.004765857568124571, diffPixels=3996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5452] [WPT reftest] css/CSS2/tables/table-anonymous-objects-093.xht
+- [5459] [WPT reftest] css/CSS2/tables/table-anonymous-objects-093.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8629,7 +8877,7 @@
   stable page 1: diffRatio=0.01060033585222502, diffPixels=8888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5453] [WPT reftest] css/CSS2/tables/table-anonymous-objects-094.xht
+- [5460] [WPT reftest] css/CSS2/tables/table-anonymous-objects-094.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8642,7 +8890,7 @@
   stable page 1: diffRatio=0.015692981451797573, diffPixels=13158
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5454] [WPT reftest] css/CSS2/tables/table-anonymous-objects-095.xht
+- [5461] [WPT reftest] css/CSS2/tables/table-anonymous-objects-095.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8655,7 +8903,7 @@
   stable page 1: diffRatio=0.01060033585222502, diffPixels=8888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5455] [WPT reftest] css/CSS2/tables/table-anonymous-objects-096.xht
+- [5462] [WPT reftest] css/CSS2/tables/table-anonymous-objects-096.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8668,7 +8916,7 @@
   stable page 1: diffRatio=0.015692981451797573, diffPixels=13158
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5456] [WPT reftest] css/CSS2/tables/table-anonymous-objects-097.xht
+- [5463] [WPT reftest] css/CSS2/tables/table-anonymous-objects-097.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8681,7 +8929,7 @@
   stable page 1: diffRatio=0.01060033585222502, diffPixels=8888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5457] [WPT reftest] css/CSS2/tables/table-anonymous-objects-098.xht
+- [5464] [WPT reftest] css/CSS2/tables/table-anonymous-objects-098.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht (==)
@@ -8694,7 +8942,7 @@
   stable page 1: diffRatio=0.015692981451797573, diffPixels=13158
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_colored_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5458] [WPT reftest] css/CSS2/tables/table-anonymous-objects-099.xht
+- [5465] [WPT reftest] css/CSS2/tables/table-anonymous-objects-099.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8707,7 +8955,7 @@
   stable page 1: diffRatio=0.015696559422944813, diffPixels=13161
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5459] [WPT reftest] css/CSS2/tables/table-anonymous-objects-100.xht
+- [5466] [WPT reftest] css/CSS2/tables/table-anonymous-objects-100.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8720,7 +8968,7 @@
   stable page 1: diffRatio=0.014440691550263339, diffPixels=12108
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5460] [WPT reftest] css/CSS2/tables/table-anonymous-objects-101.xht
+- [5467] [WPT reftest] css/CSS2/tables/table-anonymous-objects-101.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8733,7 +8981,7 @@
   stable page 1: diffRatio=0.015696559422944813, diffPixels=13161
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5461] [WPT reftest] css/CSS2/tables/table-anonymous-objects-102.xht
+- [5468] [WPT reftest] css/CSS2/tables/table-anonymous-objects-102.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8746,7 +8994,7 @@
   stable page 1: diffRatio=0.014440691550263339, diffPixels=12108
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5462] [WPT reftest] css/CSS2/tables/table-anonymous-objects-103.xht
+- [5469] [WPT reftest] css/CSS2/tables/table-anonymous-objects-103.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8759,7 +9007,7 @@
   stable page 1: diffRatio=0.01744737997099458, diffPixels=14629
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5463] [WPT reftest] css/CSS2/tables/table-anonymous-objects-104.xht
+- [5470] [WPT reftest] css/CSS2/tables/table-anonymous-objects-104.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8772,7 +9020,7 @@
   stable page 1: diffRatio=0.0174461873139455, diffPixels=14628
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5464] [WPT reftest] css/CSS2/tables/table-anonymous-objects-105.xht
+- [5471] [WPT reftest] css/CSS2/tables/table-anonymous-objects-105.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8785,7 +9033,7 @@
   stable page 1: diffRatio=0.015696559422944813, diffPixels=13161
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5465] [WPT reftest] css/CSS2/tables/table-anonymous-objects-106.xht
+- [5472] [WPT reftest] css/CSS2/tables/table-anonymous-objects-106.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8798,7 +9046,7 @@
   stable page 1: diffRatio=0.014440691550263339, diffPixels=12108
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5466] [WPT reftest] css/CSS2/tables/table-anonymous-objects-107.xht
+- [5473] [WPT reftest] css/CSS2/tables/table-anonymous-objects-107.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8811,7 +9059,7 @@
   stable page 1: diffRatio=0.015696559422944813, diffPixels=13161
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5467] [WPT reftest] css/CSS2/tables/table-anonymous-objects-108.xht
+- [5474] [WPT reftest] css/CSS2/tables/table-anonymous-objects-108.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8824,7 +9072,7 @@
   stable page 1: diffRatio=0.014440691550263339, diffPixels=12108
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5468] [WPT reftest] css/CSS2/tables/table-anonymous-objects-109.xht
+- [5475] [WPT reftest] css/CSS2/tables/table-anonymous-objects-109.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8837,7 +9085,7 @@
   stable page 1: diffRatio=0.01524454240134341, diffPixels=12782
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5469] [WPT reftest] css/CSS2/tables/table-anonymous-objects-110.xht
+- [5476] [WPT reftest] css/CSS2/tables/table-anonymous-objects-110.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8850,7 +9098,7 @@
   stable page 1: diffRatio=0.014247481108312343, diffPixels=11946
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5470] [WPT reftest] css/CSS2/tables/table-anonymous-objects-111.xht
+- [5477] [WPT reftest] css/CSS2/tables/table-anonymous-objects-111.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8863,7 +9111,7 @@
   stable page 1: diffRatio=0.01524454240134341, diffPixels=12782
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5471] [WPT reftest] css/CSS2/tables/table-anonymous-objects-112.xht
+- [5478] [WPT reftest] css/CSS2/tables/table-anonymous-objects-112.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8876,7 +9124,7 @@
   stable page 1: diffRatio=0.014247481108312343, diffPixels=11946
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5472] [WPT reftest] css/CSS2/tables/table-anonymous-objects-113.xht
+- [5479] [WPT reftest] css/CSS2/tables/table-anonymous-objects-113.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8889,7 +9137,7 @@
   stable page 1: diffRatio=0.01717426150675521, diffPixels=14400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5473] [WPT reftest] css/CSS2/tables/table-anonymous-objects-114.xht
+- [5480] [WPT reftest] css/CSS2/tables/table-anonymous-objects-114.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8902,7 +9150,7 @@
   stable page 1: diffRatio=0.017863617281123578, diffPixels=14978
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5474] [WPT reftest] css/CSS2/tables/table-anonymous-objects-115.xht
+- [5481] [WPT reftest] css/CSS2/tables/table-anonymous-objects-115.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8920,7 +9168,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0001622013586749103, diffPixels=136
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5475] [WPT reftest] css/CSS2/tables/table-anonymous-objects-116.xht
+- [5482] [WPT reftest] css/CSS2/tables/table-anonymous-objects-116.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8938,7 +9186,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0003244027173498206, diffPixels=272
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5476] [WPT reftest] css/CSS2/tables/table-anonymous-objects-117.xht
+- [5483] [WPT reftest] css/CSS2/tables/table-anonymous-objects-117.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8956,7 +9204,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0001777059003129532, diffPixels=149
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5477] [WPT reftest] css/CSS2/tables/table-anonymous-objects-118.xht
+- [5484] [WPT reftest] css/CSS2/tables/table-anonymous-objects-118.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8974,7 +9222,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.00036614571406762844, diffPixels=307
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5478] [WPT reftest] css/CSS2/tables/table-anonymous-objects-119.xht
+- [5485] [WPT reftest] css/CSS2/tables/table-anonymous-objects-119.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -8992,7 +9240,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0001777059003129532, diffPixels=149
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5479] [WPT reftest] css/CSS2/tables/table-anonymous-objects-120.xht
+- [5486] [WPT reftest] css/CSS2/tables/table-anonymous-objects-120.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9010,7 +9258,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.00036614571406762844, diffPixels=307
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5480] [WPT reftest] css/CSS2/tables/table-anonymous-objects-121.xht
+- [5487] [WPT reftest] css/CSS2/tables/table-anonymous-objects-121.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9028,7 +9276,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0001622013586749103, diffPixels=136
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5481] [WPT reftest] css/CSS2/tables/table-anonymous-objects-122.xht
+- [5488] [WPT reftest] css/CSS2/tables/table-anonymous-objects-122.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9046,7 +9294,7 @@
   stable page 1 (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): diffRatio=0.0003244027173498206, diffPixels=272
   stable reference render (css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5482] [WPT reftest] css/CSS2/tables/table-anonymous-objects-123.xht
+- [5489] [WPT reftest] css/CSS2/tables/table-anonymous-objects-123.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9059,7 +9307,7 @@
   stable page 1: diffRatio=0.01600784291275475, diffPixels=13422
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5483] [WPT reftest] css/CSS2/tables/table-anonymous-objects-124.xht
+- [5490] [WPT reftest] css/CSS2/tables/table-anonymous-objects-124.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9072,7 +9320,7 @@
   stable page 1: diffRatio=0.014893901228913823, diffPixels=12488
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5484] [WPT reftest] css/CSS2/tables/table-anonymous-objects-125.xht
+- [5491] [WPT reftest] css/CSS2/tables/table-anonymous-objects-125.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9085,7 +9333,7 @@
   stable page 1: diffRatio=0.013098952370048088, diffPixels=10983
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5485] [WPT reftest] css/CSS2/tables/table-anonymous-objects-126.xht
+- [5492] [WPT reftest] css/CSS2/tables/table-anonymous-objects-126.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9098,7 +9346,7 @@
   stable page 1: diffRatio=0.009193000534310358, diffPixels=7708
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5486] [WPT reftest] css/CSS2/tables/table-anonymous-objects-127.xht
+- [5493] [WPT reftest] css/CSS2/tables/table-anonymous-objects-127.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9111,7 +9359,7 @@
   stable page 1: diffRatio=0.013301704068391726, diffPixels=11153
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5487] [WPT reftest] css/CSS2/tables/table-anonymous-objects-128.xht
+- [5494] [WPT reftest] css/CSS2/tables/table-anonymous-objects-128.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9124,7 +9372,7 @@
   stable page 1: diffRatio=0.009411256774292038, diffPixels=7891
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5488] [WPT reftest] css/CSS2/tables/table-anonymous-objects-129.xht
+- [5495] [WPT reftest] css/CSS2/tables/table-anonymous-objects-129.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9137,7 +9385,7 @@
   stable page 1: diffRatio=0.013301704068391726, diffPixels=11153
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5489] [WPT reftest] css/CSS2/tables/table-anonymous-objects-130.xht
+- [5496] [WPT reftest] css/CSS2/tables/table-anonymous-objects-130.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9150,7 +9398,7 @@
   stable page 1: diffRatio=0.009411256774292038, diffPixels=7891
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5490] [WPT reftest] css/CSS2/tables/table-anonymous-objects-131.xht
+- [5497] [WPT reftest] css/CSS2/tables/table-anonymous-objects-131.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9163,7 +9411,7 @@
   stable page 1: diffRatio=0.016859400045798032, diffPixels=14136
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5491] [WPT reftest] css/CSS2/tables/table-anonymous-objects-132.xht
+- [5498] [WPT reftest] css/CSS2/tables/table-anonymous-objects-132.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9176,7 +9424,7 @@
   stable page 1: diffRatio=0.016518300129761087, diffPixels=13850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5492] [WPT reftest] css/CSS2/tables/table-anonymous-objects-133.xht
+- [5499] [WPT reftest] css/CSS2/tables/table-anonymous-objects-133.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9189,7 +9437,7 @@
   stable page 1: diffRatio=0.010552629570261813, diffPixels=8848
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5493] [WPT reftest] css/CSS2/tables/table-anonymous-objects-134.xht
+- [5500] [WPT reftest] css/CSS2/tables/table-anonymous-objects-134.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9202,7 +9450,7 @@
   stable page 1: diffRatio=0.0056066807877261276, diffPixels=4701
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5494] [WPT reftest] css/CSS2/tables/table-anonymous-objects-135.xht
+- [5501] [WPT reftest] css/CSS2/tables/table-anonymous-objects-135.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9215,7 +9463,7 @@
   stable page 1: diffRatio=0.014722158613846272, diffPixels=12344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5495] [WPT reftest] css/CSS2/tables/table-anonymous-objects-136.xht
+- [5502] [WPT reftest] css/CSS2/tables/table-anonymous-objects-136.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9228,7 +9476,7 @@
   stable page 1: diffRatio=0.01359748301656362, diffPixels=11401
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5496] [WPT reftest] css/CSS2/tables/table-anonymous-objects-137.xht
+- [5503] [WPT reftest] css/CSS2/tables/table-anonymous-objects-137.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9241,7 +9489,7 @@
   stable page 1: diffRatio=0.014722158613846272, diffPixels=12344
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5497] [WPT reftest] css/CSS2/tables/table-anonymous-objects-138.xht
+- [5504] [WPT reftest] css/CSS2/tables/table-anonymous-objects-138.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9254,7 +9502,7 @@
   stable page 1: diffRatio=0.01359748301656362, diffPixels=11401
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5498] [WPT reftest] css/CSS2/tables/table-anonymous-objects-139.xht
+- [5505] [WPT reftest] css/CSS2/tables/table-anonymous-objects-139.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9267,7 +9515,7 @@
   stable page 1: diffRatio=0.015087111670864819, diffPixels=12650
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5499] [WPT reftest] css/CSS2/tables/table-anonymous-objects-140.xht
+- [5506] [WPT reftest] css/CSS2/tables/table-anonymous-objects-140.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9280,7 +9528,7 @@
   stable page 1: diffRatio=0.014062619265704908, diffPixels=11791
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5500] [WPT reftest] css/CSS2/tables/table-anonymous-objects-141.xht
+- [5507] [WPT reftest] css/CSS2/tables/table-anonymous-objects-141.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9293,7 +9541,7 @@
   stable page 1: diffRatio=0.014692342187619266, diffPixels=12319
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5501] [WPT reftest] css/CSS2/tables/table-anonymous-objects-142.xht
+- [5508] [WPT reftest] css/CSS2/tables/table-anonymous-objects-142.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9306,7 +9554,7 @@
   stable page 1: diffRatio=0.013559317990993055, diffPixels=11369
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5502] [WPT reftest] css/CSS2/tables/table-anonymous-objects-143.xht
+- [5509] [WPT reftest] css/CSS2/tables/table-anonymous-objects-143.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9319,7 +9567,7 @@
   stable page 1: diffRatio=0.014692342187619266, diffPixels=12319
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5503] [WPT reftest] css/CSS2/tables/table-anonymous-objects-144.xht
+- [5510] [WPT reftest] css/CSS2/tables/table-anonymous-objects-144.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9332,7 +9580,7 @@
   stable page 1: diffRatio=0.013559317990993055, diffPixels=11369
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5504] [WPT reftest] css/CSS2/tables/table-anonymous-objects-145.xht
+- [5511] [WPT reftest] css/CSS2/tables/table-anonymous-objects-145.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9345,7 +9593,7 @@
   stable page 1: diffRatio=0.015531972750171742, diffPixels=13023
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5505] [WPT reftest] css/CSS2/tables/table-anonymous-objects-146.xht
+- [5512] [WPT reftest] css/CSS2/tables/table-anonymous-objects-146.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9358,7 +9606,7 @@
   stable page 1: diffRatio=0.01508949698496298, diffPixels=12652
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5506] [WPT reftest] css/CSS2/tables/table-anonymous-objects-147.xht
+- [5513] [WPT reftest] css/CSS2/tables/table-anonymous-objects-147.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9371,7 +9619,7 @@
   stable page 1: diffRatio=0.015531972750171742, diffPixels=13023
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5507] [WPT reftest] css/CSS2/tables/table-anonymous-objects-148.xht
+- [5514] [WPT reftest] css/CSS2/tables/table-anonymous-objects-148.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9384,7 +9632,7 @@
   stable page 1: diffRatio=0.01508949698496298, diffPixels=12652
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5508] [WPT reftest] css/CSS2/tables/table-anonymous-objects-149.xht
+- [5515] [WPT reftest] css/CSS2/tables/table-anonymous-objects-149.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9397,7 +9645,7 @@
   stable page 1: diffRatio=0.015982797114724067, diffPixels=13401
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5509] [WPT reftest] css/CSS2/tables/table-anonymous-objects-150.xht
+- [5516] [WPT reftest] css/CSS2/tables/table-anonymous-objects-150.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9410,7 +9658,7 @@
   stable page 1: diffRatio=0.016038851996030837, diffPixels=13448
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5510] [WPT reftest] css/CSS2/tables/table-anonymous-objects-151.xht
+- [5517] [WPT reftest] css/CSS2/tables/table-anonymous-objects-151.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9423,7 +9671,7 @@
   stable page 1: diffRatio=0.015065643843981376, diffPixels=12632
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5511] [WPT reftest] css/CSS2/tables/table-anonymous-objects-152.xht
+- [5518] [WPT reftest] css/CSS2/tables/table-anonymous-objects-152.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9436,7 +9684,7 @@
   stable page 1: diffRatio=0.014100784291275476, diffPixels=11823
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5512] [WPT reftest] css/CSS2/tables/table-anonymous-objects-153.xht
+- [5519] [WPT reftest] css/CSS2/tables/table-anonymous-objects-153.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9449,7 +9697,7 @@
   stable page 1: diffRatio=0.015065643843981376, diffPixels=12632
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5513] [WPT reftest] css/CSS2/tables/table-anonymous-objects-154.xht
+- [5520] [WPT reftest] css/CSS2/tables/table-anonymous-objects-154.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9462,7 +9710,7 @@
   stable page 1: diffRatio=0.014100784291275476, diffPixels=11823
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5514] [WPT reftest] css/CSS2/tables/table-anonymous-objects-155.xht
+- [5521] [WPT reftest] css/CSS2/tables/table-anonymous-objects-155.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -9475,7 +9723,7 @@
   stable page 1: diffRatio=0.01476390161056408, diffPixels=12379
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5515] [WPT reftest] css/CSS2/tables/table-anonymous-objects-156.xht
+- [5522] [WPT reftest] css/CSS2/tables/table-anonymous-objects-156.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht (==)
@@ -9488,7 +9736,7 @@
   stable page 1: diffRatio=0.01546756926952141, diffPixels=12969
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_multi_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5516] [WPT reftest] css/CSS2/tables/table-anonymous-objects-157.xht
+- [5523] [WPT reftest] css/CSS2/tables/table-anonymous-objects-157.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9501,7 +9749,7 @@
   stable page 1: diffRatio=0.013098952370048088, diffPixels=10983
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5517] [WPT reftest] css/CSS2/tables/table-anonymous-objects-158.xht
+- [5524] [WPT reftest] css/CSS2/tables/table-anonymous-objects-158.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9514,7 +9762,7 @@
   stable page 1: diffRatio=0.009193000534310358, diffPixels=7708
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5518] [WPT reftest] css/CSS2/tables/table-anonymous-objects-159.xht
+- [5525] [WPT reftest] css/CSS2/tables/table-anonymous-objects-159.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9527,7 +9775,7 @@
   stable page 1: diffRatio=0.016018576826196472, diffPixels=13431
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5519] [WPT reftest] css/CSS2/tables/table-anonymous-objects-160.xht
+- [5526] [WPT reftest] css/CSS2/tables/table-anonymous-objects-160.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9540,7 +9788,7 @@
   stable page 1: diffRatio=0.01492968094038623, diffPixels=12518
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5520] [WPT reftest] css/CSS2/tables/table-anonymous-objects-161.xht
+- [5527] [WPT reftest] css/CSS2/tables/table-anonymous-objects-161.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9553,7 +9801,7 @@
   stable page 1: diffRatio=0.010552629570261813, diffPixels=8848
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5521] [WPT reftest] css/CSS2/tables/table-anonymous-objects-162.xht
+- [5528] [WPT reftest] css/CSS2/tables/table-anonymous-objects-162.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9566,7 +9814,7 @@
   stable page 1: diffRatio=0.0056066807877261276, diffPixels=4701
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5522] [WPT reftest] css/CSS2/tables/table-anonymous-objects-163.xht
+- [5529] [WPT reftest] css/CSS2/tables/table-anonymous-objects-163.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9579,7 +9827,7 @@
   stable page 1: diffRatio=0.010528776429280207, diffPixels=8828
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5523] [WPT reftest] css/CSS2/tables/table-anonymous-objects-164.xht
+- [5530] [WPT reftest] css/CSS2/tables/table-anonymous-objects-164.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9592,7 +9840,7 @@
   stable page 1: diffRatio=0.005551818563468438, diffPixels=4655
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5524] [WPT reftest] css/CSS2/tables/table-anonymous-objects-165.xht
+- [5531] [WPT reftest] css/CSS2/tables/table-anonymous-objects-165.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9605,7 +9853,7 @@
   stable page 1: diffRatio=0.010529969086329288, diffPixels=8829
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5525] [WPT reftest] css/CSS2/tables/table-anonymous-objects-166.xht
+- [5532] [WPT reftest] css/CSS2/tables/table-anonymous-objects-166.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht (==)
@@ -9618,7 +9866,7 @@
   stable page 1: diffRatio=0.005531543393634074, diffPixels=4638
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_3x3_monospace_table-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5526] [WPT reftest] css/CSS2/tables/table-anonymous-objects-167.xht
+- [5533] [WPT reftest] css/CSS2/tables/table-anonymous-objects-167.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9631,7 +9879,7 @@
   stable page 1: diffRatio=0.0000679814517975727, diffPixels=57
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5527] [WPT reftest] css/CSS2/tables/table-anonymous-objects-168.xht
+- [5534] [WPT reftest] css/CSS2/tables/table-anonymous-objects-168.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9644,7 +9892,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5528] [WPT reftest] css/CSS2/tables/table-anonymous-objects-169.xht
+- [5535] [WPT reftest] css/CSS2/tables/table-anonymous-objects-169.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9657,7 +9905,7 @@
   stable page 1: diffRatio=0.0002719258071902908, diffPixels=228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5529] [WPT reftest] css/CSS2/tables/table-anonymous-objects-170.xht
+- [5536] [WPT reftest] css/CSS2/tables/table-anonymous-objects-170.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9670,7 +9918,7 @@
   stable page 1: diffRatio=0.0004782554766811694, diffPixels=401
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5530] [WPT reftest] css/CSS2/tables/table-anonymous-objects-171.xht
+- [5537] [WPT reftest] css/CSS2/tables/table-anonymous-objects-171.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9683,7 +9931,7 @@
   stable page 1: diffRatio=0.0001514674452331883, diffPixels=127
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5531] [WPT reftest] css/CSS2/tables/table-anonymous-objects-172.xht
+- [5538] [WPT reftest] css/CSS2/tables/table-anonymous-objects-172.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9696,7 +9944,7 @@
   stable page 1: diffRatio=0.00023614609571788412, diffPixels=198
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5532] [WPT reftest] css/CSS2/tables/table-anonymous-objects-173.xht
+- [5539] [WPT reftest] css/CSS2/tables/table-anonymous-objects-173.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9709,7 +9957,7 @@
   stable page 1: diffRatio=0.0003112834898099382, diffPixels=261
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5533] [WPT reftest] css/CSS2/tables/table-anonymous-objects-174.xht
+- [5540] [WPT reftest] css/CSS2/tables/table-anonymous-objects-174.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9722,7 +9970,7 @@
   stable page 1: diffRatio=0.0005080719029081749, diffPixels=426
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5534] [WPT reftest] css/CSS2/tables/table-anonymous-objects-175.xht
+- [5541] [WPT reftest] css/CSS2/tables/table-anonymous-objects-175.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9735,7 +9983,7 @@
   stable page 1: diffRatio=0.0003112834898099382, diffPixels=261
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5535] [WPT reftest] css/CSS2/tables/table-anonymous-objects-176.xht
+- [5542] [WPT reftest] css/CSS2/tables/table-anonymous-objects-176.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9748,7 +9996,7 @@
   stable page 1: diffRatio=0.0005080719029081749, diffPixels=426
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5540] [WPT reftest] css/CSS2/tables/table-anonymous-objects-181.xht
+- [5547] [WPT reftest] css/CSS2/tables/table-anonymous-objects-181.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9761,7 +10009,7 @@
   stable page 1: diffRatio=0.0000679814517975727, diffPixels=57
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5541] [WPT reftest] css/CSS2/tables/table-anonymous-objects-182.xht
+- [5548] [WPT reftest] css/CSS2/tables/table-anonymous-objects-182.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9774,7 +10022,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5542] [WPT reftest] css/CSS2/tables/table-anonymous-objects-183.xht
+- [5549] [WPT reftest] css/CSS2/tables/table-anonymous-objects-183.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9787,7 +10035,7 @@
   stable page 1: diffRatio=0.0000679814517975727, diffPixels=57
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5543] [WPT reftest] css/CSS2/tables/table-anonymous-objects-184.xht
+- [5550] [WPT reftest] css/CSS2/tables/table-anonymous-objects-184.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9800,7 +10048,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5544] [WPT reftest] css/CSS2/tables/table-anonymous-objects-185.xht
+- [5551] [WPT reftest] css/CSS2/tables/table-anonymous-objects-185.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9813,7 +10061,7 @@
   stable page 1: diffRatio=0.0000679814517975727, diffPixels=57
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5545] [WPT reftest] css/CSS2/tables/table-anonymous-objects-186.xht
+- [5552] [WPT reftest] css/CSS2/tables/table-anonymous-objects-186.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9826,7 +10074,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5546] [WPT reftest] css/CSS2/tables/table-anonymous-objects-187.xht
+- [5553] [WPT reftest] css/CSS2/tables/table-anonymous-objects-187.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9839,7 +10087,7 @@
   stable page 1: diffRatio=0.0000679814517975727, diffPixels=57
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5547] [WPT reftest] css/CSS2/tables/table-anonymous-objects-188.xht
+- [5554] [WPT reftest] css/CSS2/tables/table-anonymous-objects-188.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9852,7 +10100,7 @@
   stable page 1: diffRatio=0.00014669681703686742, diffPixels=123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5558] [WPT reftest] css/CSS2/tables/table-anonymous-objects-199.xht
+- [5565] [WPT reftest] css/CSS2/tables/table-anonymous-objects-199.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9865,7 +10113,7 @@
   stable page 1: diffRatio=0.00020155904129455767, diffPixels=169
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5559] [WPT reftest] css/CSS2/tables/table-anonymous-objects-200.xht
+- [5566] [WPT reftest] css/CSS2/tables/table-anonymous-objects-200.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9878,7 +10126,7 @@
   stable page 1: diffRatio=0.000406696053736356, diffPixels=341
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5560] [WPT reftest] css/CSS2/tables/table-anonymous-objects-201.xht
+- [5567] [WPT reftest] css/CSS2/tables/table-anonymous-objects-201.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9891,7 +10139,7 @@
   stable page 1: diffRatio=0.0001777059003129532, diffPixels=149
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5561] [WPT reftest] css/CSS2/tables/table-anonymous-objects-202.xht
+- [5568] [WPT reftest] css/CSS2/tables/table-anonymous-objects-202.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9904,7 +10152,7 @@
   stable page 1: diffRatio=0.00036614571406762844, diffPixels=307
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5562] [WPT reftest] css/CSS2/tables/table-anonymous-objects-203.xht
+- [5569] [WPT reftest] css/CSS2/tables/table-anonymous-objects-203.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9917,7 +10165,7 @@
   stable page 1: diffRatio=0.00004651362491412869, diffPixels=39
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5563] [WPT reftest] css/CSS2/tables/table-anonymous-objects-204.xht
+- [5570] [WPT reftest] css/CSS2/tables/table-anonymous-objects-204.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht (==)
@@ -9930,7 +10178,7 @@
   stable page 1: diffRatio=0.00025403595145408745, diffPixels=213
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/no_red_antialiasing_a_bc_d-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5566] [WPT reftest] css/CSS2/tables/table-anonymous-objects-211.xht
+- [5573] [WPT reftest] css/CSS2/tables/table-anonymous-objects-211.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/table-anonymous-objects-211-ref.xht (==)
@@ -9943,7 +10191,7 @@
   stable page 1: diffRatio=0.0017532058621479276, diffPixels=1470
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/table-anonymous-objects-211-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5570] [WPT reftest] css/CSS2/tables/table-anonymous-text-indent.xht
+- [5577] [WPT reftest] css/CSS2/tables/table-anonymous-text-indent.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/tables/reference/table-anonymous-text-indent-ref.xht (==)
@@ -9956,7 +10204,7 @@
   stable page 1: diffRatio=0.0016184356156018626, diffPixels=1357
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/tables/reference/table-anonymous-text-indent-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5603] [WPT reftest] css/CSS2/tables/table-vertical-align-baseline-008.xht
+- [5610] [WPT reftest] css/CSS2/tables/table-vertical-align-baseline-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -9969,7 +10217,7 @@
   stable page 1: diffRatio=0.017889855736203344, diffPixels=15000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5613] [WPT reftest] css/CSS2/text/bidi-span-001.html
+- [5620] [WPT reftest] css/CSS2/text/bidi-span-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/bidi-span-001-ref.html (==)
@@ -9982,7 +10230,7 @@
   stable page 1: diffRatio=0.000011926570490802228, diffPixels=10
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/bidi-span-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5650] [WPT reftest] css/CSS2/text/letter-spacing-080.xht
+- [5657] [WPT reftest] css/CSS2/text/letter-spacing-080.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/letter-spacing-007-ref.xht (==)
@@ -9995,7 +10243,7 @@
   stable page 1: diffRatio=0.0019082512785283565, diffPixels=1600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/letter-spacing-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5661] [WPT reftest] css/CSS2/text/letter-spacing-102.xht
+- [5668] [WPT reftest] css/CSS2/text/letter-spacing-102.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/letter-spacing-102-ref.xht (==)
@@ -10008,7 +10256,7 @@
   stable page 1: diffRatio=0.008432085336997176, diffPixels=7070
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/letter-spacing-102-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5678] [WPT reftest] css/CSS2/text/text-align-bidi-011.xht
+- [5685] [WPT reftest] css/CSS2/text/text-align-bidi-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-align-bidi-011-ref.xht (==)
@@ -10021,7 +10269,7 @@
   stable page 1: diffRatio=0.0016530226700251888, diffPixels=1386
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-align-bidi-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5681] [WPT reftest] css/CSS2/text/text-align-white-space-002.xht
+- [5688] [WPT reftest] css/CSS2/text/text-align-white-space-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-align-white-space-002-ref.xht (==)
@@ -10034,7 +10282,7 @@
   stable page 1: diffRatio=0.0000011926570490802229, diffPixels=1
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-align-white-space-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5690] [WPT reftest] css/CSS2/text/text-decoration-applies-to-007.xht
+- [5697] [WPT reftest] css/CSS2/text/text-decoration-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_filler_text_underlined.html (==)
@@ -10047,7 +10295,7 @@
   stable page 1: diffRatio=0.0005152278452026563, diffPixels=432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_filler_text_underlined.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5698] [WPT reftest] css/CSS2/text/text-decoration-va-length-001.xht
+- [5705] [WPT reftest] css/CSS2/text/text-decoration-va-length-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-decoration-va-length-001-ref.xht (==)
@@ -10060,7 +10308,7 @@
   stable page 1: diffRatio=0.001198620334325624, diffPixels=1005
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-decoration-va-length-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5699] [WPT reftest] css/CSS2/text/text-decoration-va-length-002.xht
+- [5706] [WPT reftest] css/CSS2/text/text-decoration-va-length-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-decoration-va-length-002-ref.xht (==)
@@ -10073,7 +10321,7 @@
   stable page 1: diffRatio=0.0000035779711472406687, diffPixels=3
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-decoration-va-length-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5803] [WPT reftest] css/CSS2/text/text-transform-applies-to-007.xht
+- [5810] [WPT reftest] css/CSS2/text/text-transform-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_letter_uppercase.html (==)
@@ -10086,7 +10334,7 @@
   stable page 1: diffRatio=0.00031486146095717883, diffPixels=264
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_letter_uppercase.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5818] [WPT reftest] css/CSS2/text/text-transform-bicameral-007.xht
+- [5825] [WPT reftest] css/CSS2/text/text-transform-bicameral-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-bicameral-007-ref.xht (==)
@@ -10099,7 +10347,7 @@
   stable page 1: diffRatio=0.003310815968246699, diffPixels=2776
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-bicameral-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5822] [WPT reftest] css/CSS2/text/text-transform-bicameral-011.xht
+- [5829] [WPT reftest] css/CSS2/text/text-transform-bicameral-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-bicameral-011-ref.xht (==)
@@ -10112,7 +10360,7 @@
   stable page 1: diffRatio=0.0000047706281963208916, diffPixels=4
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-bicameral-011-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5823] [WPT reftest] css/CSS2/text/text-transform-bicameral-012.xht
+- [5830] [WPT reftest] css/CSS2/text/text-transform-bicameral-012.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-bicameral-012-ref.xht (==)
@@ -10125,7 +10373,7 @@
   stable page 1: diffRatio=0.000026238455079764903, diffPixels=22
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-bicameral-012-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5824] [WPT reftest] css/CSS2/text/text-transform-bicameral-013.xht
+- [5831] [WPT reftest] css/CSS2/text/text-transform-bicameral-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-bicameral-013-ref.xht (==)
@@ -10138,7 +10386,7 @@
   stable page 1: diffRatio=0.000010733913441722006, diffPixels=9
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-bicameral-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5833] [WPT reftest] css/CSS2/text/text-transform-bicameral-022.xht
+- [5840] [WPT reftest] css/CSS2/text/text-transform-bicameral-022.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-bicameral-022-ref.xht (==)
@@ -10151,7 +10399,7 @@
   stable page 1: diffRatio=0.000007155942294481337, diffPixels=6
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-bicameral-022-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5835] [WPT reftest] css/CSS2/text/text-transform-cap-002.xht
+- [5842] [WPT reftest] css/CSS2/text/text-transform-cap-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/text-transform-cap-001-ref.xht (==)
@@ -10164,7 +10412,7 @@
   stable page 1: diffRatio=0.000005963285245401114, diffPixels=5
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/text-transform-cap-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5854] [WPT reftest] css/CSS2/text/white-space-applies-to-007.xht
+- [5861] [WPT reftest] css/CSS2/text/white-space-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/white-space-002-ref.xht (==)
@@ -10177,7 +10425,7 @@
   stable page 1: diffRatio=0.001984581329669491, diffPixels=1664
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5863] [WPT reftest] css/CSS2/text/white-space-bidirectionality-001.xht
+- [5870] [WPT reftest] css/CSS2/text/white-space-bidirectionality-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/white-space-bidirectionality-001-ref.xht (==)
@@ -10190,7 +10438,7 @@
   stable page 1: diffRatio=0.00006678879474849248, diffPixels=56
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-bidirectionality-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5869] [WPT reftest] css/CSS2/text/white-space-collapsing-bidi-001.xht
+- [5876] [WPT reftest] css/CSS2/text/white-space-collapsing-bidi-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/white-space-collapsing-bidi-001-ref.xht (==)
@@ -10203,7 +10451,7 @@
   stable page 1: diffRatio=0.010731528127623846, diffPixels=8998
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-collapsing-bidi-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5873] [WPT reftest] css/CSS2/text/white-space-generated-content-before-001.xht
+- [5880] [WPT reftest] css/CSS2/text/white-space-generated-content-before-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/white-space-generated-content-before-001-ref.xht (==)
@@ -10216,7 +10464,7 @@
   stable page 1: diffRatio=0.000009541256392641783, diffPixels=8
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-generated-content-before-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5874] [WPT reftest] css/CSS2/text/white-space-mixed-001.xht
+- [5881] [WPT reftest] css/CSS2/text/white-space-mixed-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/white-space-mixed-001-ref.xht (==)
@@ -10229,7 +10477,19 @@
   stable page 1: diffRatio=0.11755662735669033, diffPixels=98567
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-mixed-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5997] [WPT reftest] css/CSS2/text/word-spacing-applies-to-001.xht
+- [5898] [WPT reftest] css/CSS2/text/white-space-pre-001.xht
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/text/white-space-pre-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-pre-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [5899] [WPT reftest] css/CSS2/text/white-space-pre-002.xht
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/text/white-space-pre-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-pre-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [6004] [WPT reftest] css/CSS2/text/word-spacing-applies-to-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10242,7 +10502,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5998] [WPT reftest] css/CSS2/text/word-spacing-applies-to-002.xht
+- [6005] [WPT reftest] css/CSS2/text/word-spacing-applies-to-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10255,7 +10515,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [5999] [WPT reftest] css/CSS2/text/word-spacing-applies-to-003.xht
+- [6006] [WPT reftest] css/CSS2/text/word-spacing-applies-to-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-003-ref.xht (==)
@@ -10268,7 +10528,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6000] [WPT reftest] css/CSS2/text/word-spacing-applies-to-005.xht
+- [6007] [WPT reftest] css/CSS2/text/word-spacing-applies-to-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10281,7 +10541,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6001] [WPT reftest] css/CSS2/text/word-spacing-applies-to-006.xht
+- [6008] [WPT reftest] css/CSS2/text/word-spacing-applies-to-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10294,7 +10554,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6002] [WPT reftest] css/CSS2/text/word-spacing-applies-to-007.xht
+- [6009] [WPT reftest] css/CSS2/text/word-spacing-applies-to-007.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-007-ref.xht (==)
@@ -10307,7 +10567,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-007-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6003] [WPT reftest] css/CSS2/text/word-spacing-applies-to-008.xht
+- [6010] [WPT reftest] css/CSS2/text/word-spacing-applies-to-008.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10320,7 +10580,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6004] [WPT reftest] css/CSS2/text/word-spacing-applies-to-009.xht
+- [6011] [WPT reftest] css/CSS2/text/word-spacing-applies-to-009.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10333,7 +10593,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6005] [WPT reftest] css/CSS2/text/word-spacing-applies-to-010.xht
+- [6012] [WPT reftest] css/CSS2/text/word-spacing-applies-to-010.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10346,7 +10606,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6006] [WPT reftest] css/CSS2/text/word-spacing-applies-to-011.xht
+- [6013] [WPT reftest] css/CSS2/text/word-spacing-applies-to-011.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10359,7 +10619,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6009] [WPT reftest] css/CSS2/text/word-spacing-applies-to-014.xht
+- [6016] [WPT reftest] css/CSS2/text/word-spacing-applies-to-014.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10372,7 +10632,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6010] [WPT reftest] css/CSS2/text/word-spacing-applies-to-015.xht
+- [6017] [WPT reftest] css/CSS2/text/word-spacing-applies-to-015.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-applies-to-001-ref.xht (==)
@@ -10385,7 +10645,7 @@
   stable page 1: diffRatio=0.00008348599343561561, diffPixels=70
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6014] [WPT reftest] css/CSS2/text/word-spacing-justify-001.xht
+- [6021] [WPT reftest] css/CSS2/text/word-spacing-justify-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/text/word-spacing-justify-001-ref.xht (==)
@@ -10398,7 +10658,7 @@
   stable page 1: diffRatio=0.00006201816655217159, diffPixels=52
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/word-spacing-justify-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6083] [WPT reftest] css/CSS2/values/numbers-units-013.xht
+- [6090] [WPT reftest] css/CSS2/values/numbers-units-013.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/values/numbers-units-013-ref.xht (==)
@@ -10411,7 +10671,7 @@
   stable page 1: diffRatio=0.00023853140981604457, diffPixels=200
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/values/numbers-units-013-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6091] [WPT reftest] css/CSS2/values/units-002.xht
+- [6098] [WPT reftest] css/CSS2/values/units-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/values/units-002-ref.xht (==)
@@ -10424,7 +10684,7 @@
   stable page 1: diffRatio=0.029518261964735518, diffPixels=24750
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/values/units-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6106] [WPT reftest] css/CSS2/visudet/height-percentage-003a.xht
+- [6113] [WPT reftest] css/CSS2/visudet/height-percentage-003a.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/height-percentage-003a-ref.xht (==)
@@ -10437,7 +10697,7 @@
   stable page 1: diffRatio=0.0007585298832150217, diffPixels=636
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/height-percentage-003a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6110] [WPT reftest] css/CSS2/visudet/inline-block-baseline-003.xht
+- [6117] [WPT reftest] css/CSS2/visudet/inline-block-baseline-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/inline-block-baseline-001-ref.xht (==)
@@ -10450,7 +10710,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/inline-block-baseline-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6111] [WPT reftest] css/CSS2/visudet/inline-block-baseline-004.xht
+- [6118] [WPT reftest] css/CSS2/visudet/inline-block-baseline-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/inline-block-baseline-001-ref.xht (==)
@@ -10463,7 +10723,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/inline-block-baseline-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6112] [WPT reftest] css/CSS2/visudet/inline-block-baseline-005.xht
+- [6119] [WPT reftest] css/CSS2/visudet/inline-block-baseline-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/inline-block-baseline-001-ref.xht (==)
@@ -10476,7 +10736,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/inline-block-baseline-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6113] [WPT reftest] css/CSS2/visudet/inline-block-baseline-006.xht
+- [6120] [WPT reftest] css/CSS2/visudet/inline-block-baseline-006.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/inline-block-baseline-001-ref.xht (==)
@@ -10489,7 +10749,7 @@
   stable page 1: diffRatio=0.0002146782688344401, diffPixels=180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/inline-block-baseline-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6127] [WPT reftest] css/CSS2/visudet/replaced-elements-all-auto.html
+- [6134] [WPT reftest] css/CSS2/visudet/replaced-elements-all-auto.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-all-auto-ref.html (==)
@@ -10502,7 +10762,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-all-auto-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6128] [WPT reftest] css/CSS2/visudet/replaced-elements-height-20.html
+- [6135] [WPT reftest] css/CSS2/visudet/replaced-elements-height-20.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-height-20-ref.html (==)
@@ -10515,7 +10775,7 @@
   stable page 1: diffRatio=0.04888104915655293, diffPixels=40985
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-height-20-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6129] [WPT reftest] css/CSS2/visudet/replaced-elements-max-height-20.html
+- [6136] [WPT reftest] css/CSS2/visudet/replaced-elements-max-height-20.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-height-20-ref.html (==)
@@ -10528,7 +10788,7 @@
   stable page 1: diffRatio=0.04888104915655293, diffPixels=40985
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-height-20-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6130] [WPT reftest] css/CSS2/visudet/replaced-elements-max-width-40.html
+- [6137] [WPT reftest] css/CSS2/visudet/replaced-elements-max-width-40.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-width-40-ref.html (==)
@@ -10541,7 +10801,7 @@
   stable page 1: diffRatio=0.04362023891306007, diffPixels=36574
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-width-40-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6131] [WPT reftest] css/CSS2/visudet/replaced-elements-min-height-20.html
+- [6138] [WPT reftest] css/CSS2/visudet/replaced-elements-min-height-20.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-all-auto-ref.html (==)
@@ -10554,7 +10814,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-all-auto-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6132] [WPT reftest] css/CSS2/visudet/replaced-elements-min-height-40.html
+- [6139] [WPT reftest] css/CSS2/visudet/replaced-elements-min-height-40.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-min-height-40-ref.html (==)
@@ -10567,7 +10827,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-min-height-40-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6133] [WPT reftest] css/CSS2/visudet/replaced-elements-min-width-40.html
+- [6140] [WPT reftest] css/CSS2/visudet/replaced-elements-min-width-40.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-all-auto-ref.html (==)
@@ -10580,7 +10840,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-all-auto-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6134] [WPT reftest] css/CSS2/visudet/replaced-elements-min-width-80.html
+- [6141] [WPT reftest] css/CSS2/visudet/replaced-elements-min-width-80.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-min-width-80-ref.html (==)
@@ -10593,7 +10853,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-min-width-80-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6135] [WPT reftest] css/CSS2/visudet/replaced-elements-width-40.html
+- [6142] [WPT reftest] css/CSS2/visudet/replaced-elements-width-40.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visudet/replaced-elements-width-40-ref.html (==)
@@ -10606,7 +10866,7 @@
   stable page 1: diffRatio=0.04362023891306007, diffPixels=36574
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visudet/replaced-elements-width-40-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6136] [WPT reftest] css/CSS2/visufx/clip-001.xht
+- [6143] [WPT reftest] css/CSS2/visufx/clip-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -10619,20 +10879,7 @@
   stable page 1: diffRatio=0.011925377833753149, diffPixels=9999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6181] [WPT reftest] css/CSS2/visufx/overflow-applies-to-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/visufx/overflow-applies-to-001-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visufx/overflow-applies-to-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006448696664376765, diffPixels=5407
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visufx/overflow-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visufx/overflow-applies-to-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.006448696664376765, diffPixels=5407
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visufx/overflow-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6182] [WPT reftest] css/CSS2/visufx/overflow-propagation-001a.html
+- [6189] [WPT reftest] css/CSS2/visufx/overflow-propagation-001a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visufx/support/overflow-propagation-001-ref.html (==)
@@ -10645,59 +10892,7 @@
   stable page 1: diffRatio=0.0003697236852148691, diffPixels=310
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visufx/support/overflow-propagation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6189] [WPT reftest] css/CSS2/visuren/anonymous-boxes-001a.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/visuren/anonymous-boxes-001a-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001a.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011914643920311427, diffPixels=9990
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001a.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011914643920311427, diffPixels=9990
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001a-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6191] [WPT reftest] css/CSS2/visuren/box-offsets-rel-pos-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.01873544958400122, diffPixels=15709
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.01873544958400122, diffPixels=15709
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6192] [WPT reftest] css/CSS2/visuren/clear-applies-to-016.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/floats-clear/clear-applies-to-009-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/clear-applies-to-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/clear-applies-to-016.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6193] [WPT reftest] css/CSS2/visuren/clear-applies-to-017.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/floats-clear/clear-applies-to-009-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visuren/clear-applies-to-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/clear-applies-to-017.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/floats-clear/clear-applies-to-009-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6203] [WPT reftest] css/CSS2/visuren/inline-formatting-context-001.xht
+- [6210] [WPT reftest] css/CSS2/visuren/inline-formatting-context-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/inline-formatting-context-001-ref.xht (==)
@@ -10710,7 +10905,7 @@
   stable page 1: diffRatio=0.00017293527211663232, diffPixels=145
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/inline-formatting-context-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6209] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-1.html
+- [6216] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-1-ref.html (==)
@@ -10723,7 +10918,7 @@
   stable page 1: diffRatio=0.0002826597206320128, diffPixels=237
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6210] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-2.html
+- [6217] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-2-ref.html (==)
@@ -10736,7 +10931,7 @@
   stable page 1: diffRatio=0.0008634837035340813, diffPixels=724
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6212] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-3.html
+- [6219] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-3.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-3-ref.html (==)
@@ -10749,7 +10944,7 @@
   stable page 1: diffRatio=0.00048779673307381116, diffPixels=409
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6214] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-4.html
+- [6221] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-4.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-4-ref.html (==)
@@ -10762,7 +10957,7 @@
   stable page 1: diffRatio=0.0011711892221967788, diffPixels=982
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6216] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-5.html
+- [6223] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-5.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-5-ref.html (==)
@@ -10775,7 +10970,7 @@
   stable page 1: diffRatio=0.0008253186779635142, diffPixels=692
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-5-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6218] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-6.html
+- [6225] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-6.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-from-split-inline-6-ref.html (==)
@@ -10788,7 +10983,7 @@
   stable page 1: diffRatio=0.001128253568429891, diffPixels=946
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-6-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6219] [WPT reftest] css/CSS2/visuren/remove-split-inline-1.html
+- [6226] [WPT reftest] css/CSS2/visuren/remove-split-inline-1.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/visuren/remove-split-inline-1-ref.html (==)
@@ -10801,7 +10996,7 @@
   stable page 1: diffRatio=0.0003279806884970613, diffPixels=275
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visuren/remove-split-inline-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6228] [WPT reftest] css/CSS2/zindex/stack-floats-001.xht
+- [6235] [WPT reftest] css/CSS2/zindex/stack-floats-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/zindex/stack-floats-001-ref.xht (==)
@@ -10814,7 +11009,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/zindex/stack-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6229] [WPT reftest] css/CSS2/zindex/stack-floats-002.xht
+- [6236] [WPT reftest] css/CSS2/zindex/stack-floats-002.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/zindex/stack-floats-001-ref.xht (==)
@@ -10827,7 +11022,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/zindex/stack-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6230] [WPT reftest] css/CSS2/zindex/stack-floats-003.xht
+- [6237] [WPT reftest] css/CSS2/zindex/stack-floats-003.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/zindex/stack-floats-001-ref.xht (==)
@@ -10840,7 +11035,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/zindex/stack-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6231] [WPT reftest] css/CSS2/zindex/stack-floats-004.xht
+- [6238] [WPT reftest] css/CSS2/zindex/stack-floats-004.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/zindex/stack-floats-001-ref.xht (==)
@@ -10853,7 +11048,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/zindex/stack-floats-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6247] [WPT reftest] css/CSS2/zindex/z-index-016.xht
+- [6254] [WPT reftest] css/CSS2/zindex/z-index-016.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -10866,7 +11061,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6251] [WPT reftest] css/CSS2/zindex/z-index-020.html
+- [6258] [WPT reftest] css/CSS2/zindex/z-index-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -10879,7 +11074,7 @@
   stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6258] [WPT reftest] css/CSS2/zindex/z-index-dynamic-001.xht
+- [6265] [WPT reftest] css/CSS2/zindex/z-index-dynamic-001.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
@@ -10892,7 +11087,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6259] [WPT reftest] css/CSS2/zorder/z-index-020.xht
+- [6266] [WPT reftest] css/CSS2/zorder/z-index-020.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/zorder/z-index-020-ref.xht (==)
@@ -10910,7 +11105,7 @@
   stable page 1 (css/CSS2/zorder/z-index-020-ref2.xht): diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render (css/CSS2/zorder/z-index-020-ref2.xht): https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/zorder/z-index-020-ref2.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6262] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-11-print.html
+- [6269] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-11-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/block-page-break-inside-avoid-print-ref.html (==)
@@ -10923,7 +11118,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/block-page-break-inside-avoid-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6264] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-13-print.html
+- [6271] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-13-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/block-page-break-inside-avoid-8-print-ref.html (==)
@@ -10936,7 +11131,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/block-page-break-inside-avoid-8-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6273] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-8-print.html
+- [6280] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-8-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/block-page-break-inside-avoid-8-print-ref.html (==)
@@ -10949,7 +11144,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/block-page-break-inside-avoid-8-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6274] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-9-print.html
+- [6281] [WPT print-reftest] css/CSS2/pagination/block-page-break-inside-avoid-9-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/block-page-break-inside-avoid-print-ref.html (==)
@@ -10964,7 +11159,7 @@
   stable page 2: diffRatio=0.06648582175925925, diffPixels=9191
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/block-page-break-inside-avoid-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6275] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-1-print.html
+- [6282] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-1-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html (==)
@@ -10977,7 +11172,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6276] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-2-print.html
+- [6283] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-2-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/float-page-break-inside-avoid-2-print-ref.html (==)
@@ -10992,7 +11187,7 @@
   stable page 2: diffRatio=0.09969618055555556, diffPixels=13782
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/float-page-break-inside-avoid-2-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6281] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-7-print.html
+- [6288] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-7-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/float-page-break-inside-avoid-7-print-ref.html (==)
@@ -11007,7 +11202,7 @@
   stable page 2: diffRatio=0.0001663773148148148, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/float-page-break-inside-avoid-7-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6282] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-8-print.html
+- [6289] [WPT print-reftest] css/CSS2/pagination/float-page-break-inside-avoid-8-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/float-page-break-inside-avoid-8-print-ref.html (==)
@@ -11022,7 +11217,7 @@
   stable page 2: diffRatio=0.001222511574074074, diffPixels=169
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/float-page-break-inside-avoid-8-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6284] [WPT print-reftest] css/CSS2/pagination/inline-page-break-inside-avoid-1-print.html
+- [6291] [WPT print-reftest] css/CSS2/pagination/inline-page-break-inside-avoid-1-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/inline-page-break-inside-avoid-1-print-ref.html (==)
@@ -11037,7 +11232,7 @@
   stable page 2: diffRatio=0.06648582175925925, diffPixels=9191
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/inline-page-break-inside-avoid-1-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6286] [WPT print-reftest] css/CSS2/pagination/row-page-break-inside-avoid-2-print.html
+- [6293] [WPT print-reftest] css/CSS2/pagination/row-page-break-inside-avoid-2-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/rowgroup-page-break-inside-avoid-5-print-ref.html (==)
@@ -11050,7 +11245,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/rowgroup-page-break-inside-avoid-5-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6287] [WPT print-reftest] css/CSS2/pagination/rowgroup-page-break-inside-avoid-1-print.html
+- [6294] [WPT print-reftest] css/CSS2/pagination/rowgroup-page-break-inside-avoid-1-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html (==)
@@ -11063,7 +11258,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6289] [WPT print-reftest] css/CSS2/pagination/rowgroup-page-break-inside-avoid-3-print.html
+- [6296] [WPT print-reftest] css/CSS2/pagination/rowgroup-page-break-inside-avoid-3-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html (==)
@@ -11076,7 +11271,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6296] [WPT print-reftest] css/CSS2/pagination/table-page-break-inside-avoid-2-print.html
+- [6303] [WPT print-reftest] css/CSS2/pagination/table-page-break-inside-avoid-2-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/table-page-break-inside-avoid-2-print-ref.html (==)
@@ -11089,7 +11284,7 @@
   stable selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-2-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6302] [WPT print-reftest] css/CSS2/pagination/table-page-break-inside-avoid-8-print.html
+- [6309] [WPT print-reftest] css/CSS2/pagination/table-page-break-inside-avoid-8-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/pagination/table-page-break-inside-avoid-8-print-ref.html (==)
@@ -11102,29 +11297,16 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-8-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [6704] [WPT manual] css/CSS2/pagination/page-break-margins-004.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.03623769177925349, diffPixels=30384
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/pagination/page-break-margins-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/page-break-margins-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 ## Errors
 
-- [0187] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-003.xht
-  triage: pending
-  side: canary, stable
-  canary timeout: false
-  canary error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-image-applies-to-003.xht (429)
-  stable timeout: false
-  stable error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-image-applies-to-003.xht (429)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0188] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-004.xht
-  triage: pending
-  side: canary, stable
-  canary timeout: false
-  canary error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-image-applies-to-004.xht (429)
-  stable timeout: false
-  stable error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-image-applies-to-004.xht (429)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [3307] [WPT reftest] css/CSS2/normal-flow/cross-domain-iframe-paint-order.sub.html
+- [3311] [WPT reftest] css/CSS2/normal-flow/cross-domain-iframe-paint-order.sub.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -11134,7 +11316,25 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/normal-flow/cross-domain-iframe-paint-order.sub.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/normal-flow/cross-domain-iframe-paint-order.sub.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6183] [WPT reftest] css/CSS2/visufx/overflow-propagation-001b.html
+- [5898] [WPT reftest] css/CSS2/text/white-space-pre-001.xht
+  triage: pending
+  side: stable-reference
+  reference: css/CSS2/text/white-space-pre-001-ref.xht
+  timeout: true
+  error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/text/white-space-pre-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-pre-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [5899] [WPT reftest] css/CSS2/text/white-space-pre-002.xht
+  triage: pending
+  side: stable-reference
+  reference: css/CSS2/text/white-space-pre-002-ref.xht
+  timeout: true
+  error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/text/white-space-pre-002.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/text/white-space-pre-002-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [6190] [WPT reftest] css/CSS2/visufx/overflow-propagation-001b.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -11144,7 +11344,7 @@
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/visufx/overflow-propagation-001b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/visufx/overflow-propagation-001b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [6184] [WPT reftest] css/CSS2/visufx/overflow-propagation-001c.html
+- [6191] [WPT reftest] css/CSS2/visufx/overflow-propagation-001c.html
   triage: pending
   side: canary, stable
   canary timeout: true
