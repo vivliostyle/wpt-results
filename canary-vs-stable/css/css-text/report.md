@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1603
-- Entries with differences: 427 (improvement: 25, pending: 402, triaged: 0)
+- Entries with differences: 426 (improvement: 24, pending: 402, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 27
-- Outcome summary: {"pass":1174,"known-fail":399,"improvement":25,"changed-fail":3,"unchanged":2}
+- Outcome summary: {"pass":1175,"known-fail":399,"improvement":24,"changed-fail":3,"unchanged":2}
 
 ## Differences
 
@@ -2617,15 +2617,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-tailoring-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0012212808182581482, diffPixels=1024
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0921] [WPT reftest] css/css-text/text-transform/text-transform-uppercase-dynamic.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-uppercase-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.000015504541638042898, diffPixels=13
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0936] [WPT reftest] css/css-text/text-transform/text-transform-upperlower-016.html
   triage: pending

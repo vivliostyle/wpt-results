@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1865
-- Entries with differences: 959 (pending: 959, triaged: 0)
-- Entries with errors: 7 (pending: 7, triaged: 0)
-- Timeout entries: 3
+- Entries with differences: 960 (pending: 960, triaged: 0)
+- Entries with errors: 4 (pending: 4, triaged: 0)
+- Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":901,"known-fail":959,"error":5}
+- Outcome summary: {"pass":901,"known-fail":960,"error":4}
 
 ## Differences
 
@@ -2579,14 +2579,41 @@
 - [0730] [WPT reftest] css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  reference: css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.026190748797801696, diffPixels=21960
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.026190748797801696, diffPixels=21960
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0731] [WPT reftest] css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.037383835203419584, diffPixels=31345
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.037383835203419584, diffPixels=31345
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0732] [WPT reftest] css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  reference: css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.021224524845431646, diffPixels=17796
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.021224524845431646, diffPixels=17796
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0733] [WPT reftest] css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-002.tentative.html
   triage: pending
@@ -12520,40 +12547,6 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 ## Errors
-
-- [0730] [WPT reftest] css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0731] [WPT reftest] css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-dense-packing-justify-self-multi-span-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0732] [WPT reftest] css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html
-  triage: pending
-  side: canary-reference, stable-reference
-  canary-reference reference: css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html
-  canary-reference timeout: true
-  canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  stable-reference reference: css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html
-  stable-reference timeout: true
-  stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/grid-lanes/alignment/row-fill-reverse-align-content-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [1548] [WPT reftest] css/css-grid/grid-lanes/track-sizing/auto-repeat/intrinsic-auto-repeat/row-auto-repeat-fit-content-003.tentative.html
   triage: pending

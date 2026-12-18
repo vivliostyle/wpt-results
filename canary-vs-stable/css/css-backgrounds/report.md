@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 587
-- Entries with differences: 207 (pending: 207, triaged: 0)
+- Entries with differences: 194 (pending: 194, triaged: 0)
 - Entries with errors: 3 (pending: 3, triaged: 0)
 - Timeout entries: 3
 - Page count changed: 0
-- Screenshot mismatches: 2
-- Outcome summary: {"known-fail":205,"pass":375,"error":3,"changed-fail":2,"unchanged":2}
+- Screenshot mismatches: 1
+- Outcome summary: {"known-fail":193,"pass":388,"error":3,"changed-fail":1,"unchanged":2}
 
 ## Differences
 
@@ -1481,7 +1481,7 @@
 
 - [0314] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height-viewbox.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1489,21 +1489,8 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  stable page 1: diffRatio=0.009693916494924052, diffPixels=8128
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0315] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--omitted-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0316] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height-viewbox.html
   triage: pending
@@ -1511,25 +1498,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  canary page 1: diffRatio=0.009693916494924052, diffPixels=8128
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  stable page 1: diffRatio=0.009693916494924052, diffPixels=8128
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0317] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0318] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height-viewbox.html
   triage: pending
@@ -1537,25 +1511,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  canary page 1: diffRatio=0.009693916494924052, diffPixels=8128
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  stable page 1: diffRatio=0.009693916494924052, diffPixels=8128
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0319] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0320] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height-viewbox.html
   triage: pending
@@ -1563,51 +1524,25 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  canary page 1: diffRatio=0.009693916494924052, diffPixels=8128
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00007633005114113426, diffPixels=64
+  stable page 1: diffRatio=0.009693916494924052, diffPixels=8128
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime2x16-aqua2x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0321] [WPT reftest] css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height.html
+- [0322] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--height.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html (==)
+  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-empty.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-empty.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--auto-32px--percent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009770246546065186, diffPixels=8192
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x16-aqua256x16.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0323] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height-viewbox.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.17586443782917335, diffPixels=147456
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.17586443782917335, diffPixels=147456
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0324] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.17586443782917335, diffPixels=147456
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.17586443782917335, diffPixels=147456
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime192x384-aqua192x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-empty.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0325] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height-viewbox.html
   triage: pending
@@ -1615,25 +1550,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0326] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0327] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height-viewbox.html
   triage: pending
@@ -1641,25 +1563,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0328] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--nonpercent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0329] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height-viewbox.html
   triage: pending
@@ -1667,25 +1576,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0330] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0331] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height-viewbox.html
   triage: pending
@@ -1693,25 +1589,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0332] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0333] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height-viewbox.html
   triage: pending
@@ -1719,25 +1602,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0334] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--omitted-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0335] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height-viewbox.html
   triage: pending
@@ -1745,25 +1615,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0336] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-nonpercent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0337] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height-viewbox.html
   triage: pending
@@ -1771,25 +1628,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0338] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-omitted-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0339] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height-viewbox.html
   triage: pending
@@ -1797,25 +1641,12 @@
   reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  canary page 1: diffRatio=0.19051980764827112, diffPixels=159744
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height-viewbox.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04396610945729334, diffPixels=36864
+  stable page 1: diffRatio=0.19051980764827112, diffPixels=159744
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime48x384-aqua48x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0340] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/tall--contain--percent-width-percent-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.23448591710556446, diffPixels=196608
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/vector/reference/ref-tall-lime256x384-aqua256x384.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0341] [WPT reftest] css/css-backgrounds/background-size/vector/tall--contain--width.html
   triage: pending
@@ -2707,7 +2538,25 @@
   triage: pending
   side: canary, stable
   canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): navigating to page 1
+  canary error: TimeoutError: locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('#vivliostyle-page-number')
+    - locator resolved to <input type="text" autocomplete="off" inputmode="numeric" aria-keyshortcuts="G" title="Go to Page… (G)" aria-label="Page number" id="vivliostyle-page-number" data-bind="value: navigation.pageNumber, attr: {'aria-disabled': navigation.isPageNumberDisabled, title: t('TIP_Go_to_Page')}, event: {'focus': navigation.onfocusPageNumber,'wheel': navigation.onwheelPageSlider}"/>
+    - fill("1")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+      - waiting 100ms
+    20 × waiting for element to be visible, enabled and editable
+       - element is not visible
+     - retrying fill action
+       - waiting 500ms
+
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): navigating to page 1
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-color-body-propagation-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

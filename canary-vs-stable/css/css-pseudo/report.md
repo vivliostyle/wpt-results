@@ -1835,8 +1835,8 @@
 - [0125] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html
   triage: pending
   side: canary, canary-reference, stable, stable-reference
-  canary timeout: false
-  canary error: Error: page.addStyleTag: Execution context was destroyed, most likely because of a navigation
+  canary timeout: true
+  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   canary-reference reference: css/css-pseudo/highlight-cascade/highlight-paired-cascade-004-notref.html
   canary-reference timeout: true
   canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
