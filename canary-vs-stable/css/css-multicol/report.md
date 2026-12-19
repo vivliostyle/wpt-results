@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":383,"known-fail":90,"changed-fail":1,"unchanged":1}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":383,"known-fail":91,"unchanged":1}
 
 ## Differences
 
@@ -571,11 +571,11 @@
 
 - [0211] [WPT reftest] css/css-multicol/multicol-list-item-002.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-multicol/multicol-list-item-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-multicol/multicol-list-item-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.02215837531486146, diffPixels=18579
+  canary page 1: diffRatio=0.01594701740325166, diffPixels=13371
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-multicol/multicol-list-item-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-multicol/multicol-list-item-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 525
-- Entries with differences: 230 (improvement: 1, pending: 229, triaged: 0)
+- Compared entries: 539
+- Entries with differences: 234 (improvement: 1, pending: 233, triaged: 0)
 - Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 1
 - Page count changed: 0
 - Screenshot mismatches: 5
-- Outcome summary: {"known-fail":225,"pass":294,"regression":2,"changed-fail":2,"improvement":1,"error":1}
+- Outcome summary: {"known-fail":229,"pass":304,"regression":3,"changed-fail":1,"improvement":1,"error":1}
 
 ## Differences
 
@@ -1256,7 +1256,7 @@
 
 - [0267] [WPT reftest] css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/clip-path/reference/green-circle-100x100.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1264,7 +1264,7 @@
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/clip-path/reference/green-circle-100x100.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009122633768414625, diffPixels=7649
+  stable page 1: diffRatio=0.0023686168994733227, diffPixels=1986
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/clip-path/reference/green-circle-100x100.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0269] [WPT reftest] css/css-masking/clip-path/clip-path-url-reference-svg-foreignobject-zoomed.html
@@ -2520,7 +2520,59 @@
   canary page 1: diffRatio=0.008587130753377605, diffPixels=7200
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/backdrop-filter-mask-image-multi-layer-hidden-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0408] [WPT reftest] css/css-masking/mask-image/mask-composite-1c.html
+- [0412] [WPT reftest] css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.002862376917792535, diffPixels=2400
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.002862376917792535, diffPixels=2400
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-in-flow-overflow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0414] [WPT reftest] css/css-masking/mask-image/mask-clip-no-clip-multiple-layers.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-masking/mask-image/mask-clip-no-clip-multiple-layers-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-multiple-layers.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0008587130753377604, diffPixels=720
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-multiple-layers-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-multiple-layers.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-multiple-layers-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0415] [WPT reftest] css/css-masking/mask-image/mask-clip-no-clip-no-repeat.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-masking/mask-image/mask-clip-no-clip-no-repeat-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-no-repeat.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0008587130753377604, diffPixels=720
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-no-repeat-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-no-repeat.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-no-repeat-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0418] [WPT reftest] css/css-masking/mask-image/mask-clip-no-clip-repeat.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-masking/mask-image/mask-clip-no-clip-repeat-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-repeat.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0004293565376688802, diffPixels=360
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-repeat-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-repeat.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.0004293565376688802, diffPixels=360
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-clip-no-clip-repeat-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0422] [WPT reftest] css/css-masking/mask-image/mask-composite-1c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-composite-1-ref.html (==)
@@ -2533,7 +2585,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-composite-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0412] [WPT reftest] css/css-masking/mask-image/mask-composite-2c.html
+- [0426] [WPT reftest] css/css-masking/mask-image/mask-composite-2c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-composite-2-ref.html (==)
@@ -2546,7 +2598,7 @@
   stable page 1: diffRatio=0.02981642622700557, diffPixels=25000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-composite-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0416] [WPT reftest] css/css-masking/mask-image/mask-image-1c.html
+- [0430] [WPT reftest] css/css-masking/mask-image/mask-image-1c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-1-ref.html (==)
@@ -2559,7 +2611,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0419] [WPT reftest] css/css-masking/mask-image/mask-image-3a.html
+- [0433] [WPT reftest] css/css-masking/mask-image/mask-image-3a.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2572,7 +2624,7 @@
   stable page 1: diffRatio=0.004637050606823906, diffPixels=3888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0420] [WPT reftest] css/css-masking/mask-image/mask-image-3b.html
+- [0434] [WPT reftest] css/css-masking/mask-image/mask-image-3b.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2585,7 +2637,7 @@
   stable page 1: diffRatio=0.0016554079841233495, diffPixels=1388
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0421] [WPT reftest] css/css-masking/mask-image/mask-image-3c.html
+- [0435] [WPT reftest] css/css-masking/mask-image/mask-image-3c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2598,7 +2650,7 @@
   stable page 1: diffRatio=0.0016554079841233495, diffPixels=1388
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0422] [WPT reftest] css/css-masking/mask-image/mask-image-3d.html
+- [0436] [WPT reftest] css/css-masking/mask-image/mask-image-3d.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2611,7 +2663,7 @@
   stable page 1: diffRatio=0.004637050606823906, diffPixels=3888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0423] [WPT reftest] css/css-masking/mask-image/mask-image-3e.html
+- [0437] [WPT reftest] css/css-masking/mask-image/mask-image-3e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2624,7 +2676,7 @@
   stable page 1: diffRatio=0.0016554079841233495, diffPixels=1388
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0424] [WPT reftest] css/css-masking/mask-image/mask-image-3f.html
+- [0438] [WPT reftest] css/css-masking/mask-image/mask-image-3f.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2637,7 +2689,7 @@
   stable page 1: diffRatio=0.004637050606823906, diffPixels=3888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0425] [WPT reftest] css/css-masking/mask-image/mask-image-3g.html
+- [0439] [WPT reftest] css/css-masking/mask-image/mask-image-3g.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2650,7 +2702,7 @@
   stable page 1: diffRatio=0.004637050606823906, diffPixels=3888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0426] [WPT reftest] css/css-masking/mask-image/mask-image-3h.html
+- [0440] [WPT reftest] css/css-masking/mask-image/mask-image-3h.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2663,7 +2715,7 @@
   stable page 1: diffRatio=0.004637050606823906, diffPixels=3888
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0427] [WPT reftest] css/css-masking/mask-image/mask-image-3i.html
+- [0441] [WPT reftest] css/css-masking/mask-image/mask-image-3i.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
@@ -2676,7 +2728,7 @@
   stable page 1: diffRatio=0.0016554079841233495, diffPixels=1388
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0435] [WPT reftest] css/css-masking/mask-image/mask-image-cors-001.sub.html
+- [0449] [WPT reftest] css/css-masking/mask-image/mask-image-cors-001.sub.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-cors-001-ref.html (==)
@@ -2689,20 +2741,16 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-cors-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0441] [WPT reftest] css/css-masking/mask-image/mask-image-multi-layer-while-loading.tentative.html
+- [0455] [WPT reftest] css/css-masking/mask-image/mask-image-multi-layer-while-loading.tentative.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-multi-layer-while-loading-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-image-multi-layer-while-loading.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.008587130753377605, diffPixels=7200
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-masking/mask-image/mask-image-multi-layer-while-loading-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-multi-layer-while-loading.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.008587130753377605, diffPixels=7200
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-image-multi-layer-while-loading-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0450] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask-mutated.html
+- [0464] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask-mutated.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/reference/mask-image-url-local-mask-mutated-ref.html (==)
@@ -2715,7 +2763,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/reference/mask-image-url-local-mask-mutated-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0451] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask-shadow-dom.html
+- [0465] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask-shadow-dom.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -2728,7 +2776,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0452] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask.html
+- [0466] [WPT reftest] css/css-masking/mask-image/mask-image-url-local-mask.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/reference/mask-image-ref.html (==)
@@ -2741,7 +2789,7 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/reference/mask-image-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0453] [WPT reftest] css/css-masking/mask-image/mask-image-url-remote-mask.html
+- [0467] [WPT reftest] css/css-masking/mask-image/mask-image-url-remote-mask.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/reference/mask-image-ref.html (==)
@@ -2754,7 +2802,7 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/reference/mask-image-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0460] [WPT reftest] css/css-masking/mask-image/mask-mode-to-mask-type-svg.html
+- [0474] [WPT reftest] css/css-masking/mask-image/mask-mode-to-mask-type-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-mode-to-mask-type-ref.html (==)
@@ -2767,7 +2815,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-mode-to-mask-type-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0461] [WPT reftest] css/css-masking/mask-image/mask-mode-to-mask-type.html
+- [0475] [WPT reftest] css/css-masking/mask-image/mask-mode-to-mask-type.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-mode-to-mask-type-ref.html (==)
@@ -2780,7 +2828,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-mode-to-mask-type-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0465] [WPT reftest] css/css-masking/mask-image/mask-opacity-1d.html
+- [0479] [WPT reftest] css/css-masking/mask-image/mask-opacity-1d.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-opacity-1-ref.html (==)
@@ -2793,7 +2841,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-opacity-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0480] [WPT reftest] css/css-masking/mask-image/mask-position-4d.html
+- [0494] [WPT reftest] css/css-masking/mask-image/mask-position-4d.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-position-4-ref.html (==)
@@ -2806,7 +2854,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-image/mask-position-4-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0510] [WPT reftest] css/css-masking/mask-svg-content/mask-ancestor-transform-scale-change.svg
+- [0524] [WPT reftest] css/css-masking/mask-svg-content/mask-ancestor-transform-scale-change.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2819,7 +2867,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0511] [WPT reftest] css/css-masking/mask-svg-content/mask-content-filter-larger-than-content.svg
+- [0525] [WPT reftest] css/css-masking/mask-svg-content/mask-content-filter-larger-than-content.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2832,7 +2880,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0512] [WPT reftest] css/css-masking/mask-svg-content/mask-empty-container-with-filter.svg
+- [0526] [WPT reftest] css/css-masking/mask-svg-content/mask-empty-container-with-filter.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2845,7 +2893,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0513] [WPT reftest] css/css-masking/mask-svg-content/mask-in-pattern-different-scales.svg
+- [0527] [WPT reftest] css/css-masking/mask-svg-content/mask-in-pattern-different-scales.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-in-pattern-different-scales-ref.svg (==)
@@ -2858,7 +2906,7 @@
   stable page 1: diffRatio=0.011807304785894207, diffPixels=9900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-in-pattern-different-scales-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0515] [WPT reftest] css/css-masking/mask-svg-content/mask-negative-scale.svg
+- [0529] [WPT reftest] css/css-masking/mask-svg-content/mask-negative-scale.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-negative-scale-001-ref.svg (==)
@@ -2871,7 +2919,7 @@
   stable page 1: diffRatio=0.027908174948477214, diffPixels=23400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-negative-scale-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0516] [WPT reftest] css/css-masking/mask-svg-content/mask-on-thin-stroked-path-default.svg
+- [0530] [WPT reftest] css/css-masking/mask-svg-content/mask-on-thin-stroked-path-default.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/mask-on-thin-stroked-path-default-ref.svg (==)
@@ -2884,7 +2932,7 @@
   stable page 1: diffRatio=0.0021467826883444013, diffPixels=1800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/mask-on-thin-stroked-path-default-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0518] [WPT reftest] css/css-masking/mask-svg-content/mask-target-bbox-change.svg
+- [0532] [WPT reftest] css/css-masking/mask-svg-content/mask-target-bbox-change.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2897,7 +2945,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0519] [WPT reftest] css/css-masking/mask-svg-content/mask-text-001.svg
+- [0533] [WPT reftest] css/css-masking/mask-svg-content/mask-text-001.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-text-001-ref.svg (==)
@@ -2910,7 +2958,7 @@
   stable page 1: diffRatio=0.01113583886726204, diffPixels=9337
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-text-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0520] [WPT reftest] css/css-masking/mask-svg-content/mask-type-001.svg
+- [0534] [WPT reftest] css/css-masking/mask-svg-content/mask-type-001.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2923,7 +2971,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0521] [WPT reftest] css/css-masking/mask-svg-content/mask-type-002.svg
+- [0535] [WPT reftest] css/css-masking/mask-svg-content/mask-type-002.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2936,7 +2984,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0522] [WPT reftest] css/css-masking/mask-svg-content/mask-type-003.svg
+- [0536] [WPT reftest] css/css-masking/mask-svg-content/mask-type-003.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2949,7 +2997,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0523] [WPT reftest] css/css-masking/mask-svg-content/mask-with-filter-clipped-to-region.svg
+- [0537] [WPT reftest] css/css-masking/mask-svg-content/mask-with-filter-clipped-to-region.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2962,7 +3010,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0524] [WPT reftest] css/css-masking/mask-svg-content/mask-with-filter.svg
+- [0538] [WPT reftest] css/css-masking/mask-svg-content/mask-with-filter.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2975,7 +3023,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0525] [WPT reftest] css/css-masking/mask-svg-content/mask-with-rotation.svg
+- [0539] [WPT reftest] css/css-masking/mask-svg-content/mask-with-rotation.svg
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-svg-content/reference/mask-green-square-001-ref.svg (==)
@@ -2990,7 +3038,7 @@
 
 ## Errors
 
-- [0436] [WPT reftest] css/css-masking/mask-image/mask-image-cross-site-iframe-offset.sub.html
+- [0450] [WPT reftest] css/css-masking/mask-image/mask-image-cross-site-iframe-offset.sub.html
   triage: pending
   side: canary, stable
   canary timeout: true

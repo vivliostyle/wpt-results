@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 227
-- Entries with differences: 122 (pending: 122, triaged: 0)
+- Entries with differences: 122 (improvement: 1, pending: 121, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":104,"known-fail":122,"unchanged":1}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":104,"known-fail":121,"improvement":1,"unchanged":1}
 
 ## Differences
 
@@ -544,13 +544,9 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-flow-root-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0081] [WPT reftest] css/css-display/display-flow-root-list-item-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-display/display-flow-root-list-item-001-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-flow-root-list-item-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04061712846347607, diffPixels=34056
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-flow-root-list-item-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-flow-root-list-item-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.04061712846347607, diffPixels=34056

@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 774
-- Entries with differences: 473 (pending: 473, triaged: 0)
+- Compared entries: 776
+- Entries with differences: 475 (improvement: 1, pending: 474, triaged: 0)
 - Entries with errors: 4 (pending: 4, triaged: 0)
 - Timeout entries: 2
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"pass":295,"known-fail":473,"error":4,"unchanged":2}
+- Screenshot mismatches: 4
+- Outcome summary: {"pass":295,"known-fail":471,"changed-fail":2,"error":4,"improvement":1,"expected-change":1,"unchanged":2}
 
 ## Differences
 
@@ -90,28 +90,28 @@
 
 - [0031] [WPT reftest] css/css-overflow/incremental-scroll-002.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/incremental-scroll-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0026154969086329286, diffPixels=2193
+  canary page 1: diffRatio=0.002403203953896649, diffPixels=2015
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0026154969086329286, diffPixels=2193
+  stable page 1: diffRatio=0.002579717197160522, diffPixels=2163
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0032] [WPT reftest] css/css-overflow/incremental-scroll.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/incremental-scroll-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.005344296236928479, diffPixels=4481
+  canary page 1: diffRatio=0.005259617586443783, diffPixels=4410
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.005344296236928479, diffPixels=4481
+  stable page 1: diffRatio=0.005316865124799634, diffPixels=4458
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0035] [WPT reftest] css/css-overflow/line-clamp/block-ellipsis-001.html
@@ -3972,7 +3972,20 @@
   stable page 1: diffRatio=0.001192657049080223, diffPixels=1000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0365] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-popover-001.html
+- [0365] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-floats-018.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-overflow/line-clamp/reference/line-clamp-with-floats-018-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/line-clamp/line-clamp-with-floats-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.007944288603923365, diffPixels=6661
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-floats-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/line-clamp-with-floats-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.007944288603923365, diffPixels=6661
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-floats-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0366] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-popover-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-popover-001-ref.html (==)
@@ -3985,7 +3998,7 @@
   stable page 1: diffRatio=0.5661435672849401, diffPixels=474691
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-popover-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0366] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-bidi-001.html
+- [0367] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-bidi-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-bidi-001-ref.html (==)
@@ -3998,7 +4011,7 @@
   stable page 1: diffRatio=0.006960346538432181, diffPixels=5836
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-bidi-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0367] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-first-character-001.html
+- [0368] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-first-character-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-first-character-001-ref.html (==)
@@ -4011,7 +4024,7 @@
   stable page 1: diffRatio=0.0015468761926570491, diffPixels=1297
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-first-character-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0368] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-first-line-001.html
+- [0369] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-first-line-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-first-line-001-ref.html (==)
@@ -4024,7 +4037,7 @@
   stable page 1: diffRatio=0.001707884894282879, diffPixels=1432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-first-line-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0369] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-grapheme-001.html
+- [0370] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-grapheme-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-grapheme-001-ref.html (==)
@@ -4037,7 +4050,7 @@
   stable page 1: diffRatio=0.0010316483474543928, diffPixels=865
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-grapheme-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0370] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-hanging-punctuation-001.html
+- [0371] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-hanging-punctuation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-hanging-punctuation-001-ref.html (==)
@@ -4050,7 +4063,7 @@
   stable page 1: diffRatio=0.0018068754293565376, diffPixels=1515
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-hanging-punctuation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0377] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-string-007.html
+- [0378] [WPT reftest] css/css-overflow/line-clamp/line-clamp-with-text-overflow-string-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-string-007-ref.html (==)
@@ -4063,7 +4076,7 @@
   stable page 1: diffRatio=0.0015850412182276162, diffPixels=1329
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-with-text-overflow-string-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0380] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vlr-001.html
+- [0381] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vlr-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-wm-vlr-001-ref.html (==)
@@ -4076,7 +4089,7 @@
   stable page 1: diffRatio=0.012433449736661323, diffPixels=10425
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-wm-vlr-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0381] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vrl-001.html
+- [0382] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vrl-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-wm-vrl-001-ref.html (==)
@@ -4089,7 +4102,7 @@
   stable page 1: diffRatio=0.012463266162888328, diffPixels=10450
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-wm-vrl-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0382] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vrl-002.html
+- [0383] [WPT reftest] css/css-overflow/line-clamp/line-clamp-wm-vrl-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/line-clamp-wm-vrl-001-ref.html (==)
@@ -4102,7 +4115,7 @@
   stable page 1: diffRatio=0.012463266162888328, diffPixels=10450
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/line-clamp-wm-vrl-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0416] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-035.html
+- [0417] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-035.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-035-ref.html (==)
@@ -4115,7 +4128,7 @@
   stable page 1: diffRatio=0.0008587130753377604, diffPixels=720
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-035-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0421] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-040.html
+- [0422] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-040.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-040-ref.html (==)
@@ -4128,7 +4141,7 @@
   stable page 1: diffRatio=0.00027431112128845124, diffPixels=230
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-040-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0427] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-050.html
+- [0428] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-050.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-050-ref.html (==)
@@ -4141,7 +4154,7 @@
   stable page 1: diffRatio=0.00014311884588962676, diffPixels=120
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-050-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0428] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-051.html
+- [0429] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-051.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-051-ref.html (==)
@@ -4154,7 +4167,7 @@
   stable page 1: diffRatio=0.000176513243263873, diffPixels=148
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-051-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0429] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-052.html
+- [0430] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-052.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-052-ref.html (==)
@@ -4167,7 +4180,7 @@
   stable page 1: diffRatio=0.000197981070147317, diffPixels=166
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-052-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0430] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-053.html
+- [0431] [WPT reftest] css/css-overflow/line-clamp/webkit-line-clamp-053.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/line-clamp/reference/webkit-line-clamp-053-ref.html (==)
@@ -4180,7 +4193,7 @@
   stable page 1: diffRatio=0.00007155942294481338, diffPixels=60
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/line-clamp/reference/webkit-line-clamp-053-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0436] [WPT reftest] css/css-overflow/margin-block-end-scroll-area-001.html
+- [0438] [WPT reftest] css/css-overflow/margin-block-end-scroll-area-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/ref-if-there-is-no-red.xht (==)
@@ -4193,7 +4206,7 @@
   stable page 1: diffRatio=0.1514674452331883, diffPixels=127000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/ref-if-there-is-no-red.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0456] [WPT reftest] css/css-overflow/overflow-body-propagation-007.html
+- [0458] [WPT reftest] css/css-overflow/overflow-body-propagation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-body-propagation-007-ref.html (==)
@@ -4206,7 +4219,7 @@
   stable page 1: diffRatio=0.08461901763224182, diffPixels=70950
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0457] [WPT reftest] css/css-overflow/overflow-body-propagation-008.html
+- [0459] [WPT reftest] css/css-overflow/overflow-body-propagation-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-body-propagation-008-ref.html (==)
@@ -4219,7 +4232,7 @@
   stable page 1: diffRatio=0.01150914052362415, diffPixels=9650
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0458] [WPT reftest] css/css-overflow/overflow-body-propagation-009.html
+- [0460] [WPT reftest] css/css-overflow/overflow-body-propagation-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-body-propagation-009-ref.html (==)
@@ -4232,7 +4245,7 @@
   stable page 1: diffRatio=0.037449431341119, diffPixels=31400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0477] [WPT reftest] css/css-overflow/overflow-clip-margin-007.html
+- [0479] [WPT reftest] css/css-overflow/overflow-clip-margin-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-clip-margin-007-ref.html (==)
@@ -4245,7 +4258,7 @@
   stable page 1: diffRatio=0.010733913441722006, diffPixels=9000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-clip-margin-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0482] [WPT reftest] css/css-overflow/overflow-clip-margin-012.html
+- [0484] [WPT reftest] css/css-overflow/overflow-clip-margin-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-clip-margin-007-ref.html (==)
@@ -4258,7 +4271,7 @@
   stable page 1: diffRatio=0.010733913441722006, diffPixels=9000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-clip-margin-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0488] [WPT reftest] css/css-overflow/overflow-clip-margin-018.html
+- [0490] [WPT reftest] css/css-overflow/overflow-clip-margin-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -4271,7 +4284,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0489] [WPT reftest] css/css-overflow/overflow-clip-margin-019.html
+- [0491] [WPT reftest] css/css-overflow/overflow-clip-margin-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -4284,7 +4297,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0490] [WPT reftest] css/css-overflow/overflow-clip-margin-020.html
+- [0492] [WPT reftest] css/css-overflow/overflow-clip-margin-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -4297,7 +4310,7 @@
   stable page 1: diffRatio=0.005247691015952981, diffPixels=4400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0496] [WPT reftest] css/css-overflow/overflow-clip-margin-invalidation.html
+- [0498] [WPT reftest] css/css-overflow/overflow-clip-margin-invalidation.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-clip-margin-invalidation-ref.html (==)
@@ -4310,7 +4323,7 @@
   stable page 1: diffRatio=0.010495382031905962, diffPixels=8800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-clip-margin-invalidation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0510] [WPT reftest] css/css-overflow/overflow-ellipsis-dynamic-001.html
+- [0512] [WPT reftest] css/css-overflow/overflow-ellipsis-dynamic-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/overflow-ellipsis-dynamic-001-ref.html (==)
@@ -4323,7 +4336,7 @@
   stable page 1: diffRatio=0.0008110067933745516, diffPixels=680
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/overflow-ellipsis-dynamic-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0515] [WPT reftest] css/css-overflow/overflow-img-scroll-non-replaced.html
+- [0517] [WPT reftest] css/css-overflow/overflow-img-scroll-non-replaced.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-img-scroll-non-replaced-ref.html (==)
@@ -4336,20 +4349,23 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-img-scroll-non-replaced-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0525] [WPT reftest] css/css-overflow/overflow-replaced-element-002.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+- [0527] [WPT reftest] css/css-overflow/overflow-replaced-element-002.html
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-overflow/overflow-replaced-element-002-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000009541256392641783, diffPixels=8
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.000019082512785283566, diffPixels=16
+  stable page 1: diffRatio=0.000023853140981604456, diffPixels=20
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0530] [WPT reftest] css/css-overflow/overflow-video.html
+- [0531] [WPT reftest] css/css-overflow/overflow-video-hidden.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.011807304785894207, diffPixels=9900
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0532] [WPT reftest] css/css-overflow/overflow-video.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/overflow-video-ref.html (==)
@@ -4362,7 +4378,7 @@
   stable page 1: diffRatio=0.09121441111365544, diffPixels=76480
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0534] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-001.html
+- [0536] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-001-ref.html (==)
@@ -4375,7 +4391,7 @@
   stable page 1: diffRatio=0.06813530455690406, diffPixels=57129
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0535] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-002.html
+- [0537] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-002-ref.html (==)
@@ -4388,7 +4404,7 @@
   stable page 1: diffRatio=0.06812814861460957, diffPixels=57123
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0536] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-004.html
+- [0538] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4401,7 +4417,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0537] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-006.html
+- [0539] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-006-ref.html (==)
@@ -4414,7 +4430,7 @@
   stable page 1: diffRatio=0.06813530455690406, diffPixels=57129
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0538] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-007.html
+- [0540] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-007-ref.html (==)
@@ -4427,7 +4443,7 @@
   stable page 1: diffRatio=0.06810668078772612, diffPixels=57105
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0539] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-008.html
+- [0541] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-011-ref.html (==)
@@ -4440,7 +4456,7 @@
   stable page 1: diffRatio=0.00008110067933745515, diffPixels=68
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0540] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-011.html
+- [0542] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4453,7 +4469,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0541] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-012.html
+- [0543] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4466,7 +4482,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0542] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-013.html
+- [0544] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4479,7 +4495,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0543] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-014.html
+- [0545] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4492,7 +4508,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0544] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-activation-target-current.html
+- [0546] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-activation-target-current.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-activation-target-current-ref.html (==)
@@ -4505,7 +4521,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-activation-target-current-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0545] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-counters.html
+- [0547] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-counters.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-counters-ref.html (==)
@@ -4518,7 +4534,7 @@
   stable page 1: diffRatio=0.03034000267155179, diffPixels=25439
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-counters-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0546] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-dynamic-style-update.html
+- [0548] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-dynamic-style-update.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4531,7 +4547,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0548] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-in-flex-intrinsic-sizing.html
+- [0550] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-in-flex-intrinsic-sizing.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4544,7 +4560,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0549] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-reattach-target-current.html
+- [0551] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-reattach-target-current.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/column-scroll-marker-reattach-target-current-ref.html (==)
@@ -4557,7 +4573,7 @@
   stable page 1: diffRatio=0.00017532058621479277, diffPixels=147
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/column-scroll-marker-reattach-target-current-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0551] [WPT reftest] css/css-overflow/scroll-markers/root-scroll-button.html
+- [0553] [WPT reftest] css/css-overflow/scroll-markers/root-scroll-button.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/root-scroll-button-ref.html (==)
@@ -4570,7 +4586,7 @@
   stable page 1: diffRatio=0.0009720154950003816, diffPixels=815
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/root-scroll-button-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0552] [WPT reftest] css/css-overflow/scroll-markers/root-scroll-marker.html
+- [0554] [WPT reftest] css/css-overflow/scroll-markers/root-scroll-marker.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/root-scroll-marker-ref.html (==)
@@ -4583,7 +4599,7 @@
   stable page 1: diffRatio=0.0008014655369819098, diffPixels=672
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/root-scroll-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0554] [WPT reftest] css/css-overflow/scroll-markers/scroll-button-reattachment-position.html
+- [0556] [WPT reftest] css/css-overflow/scroll-markers/scroll-button-reattachment-position.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-button-reattachment-position-ref.html (==)
@@ -4596,7 +4612,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-button-reattachment-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0555] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-001.html
+- [0557] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-001-ref.html (==)
@@ -4609,7 +4625,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0556] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-002.html
+- [0558] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-001-ref.html (==)
@@ -4622,7 +4638,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0557] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-003.html
+- [0559] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-001-ref.html (==)
@@ -4635,7 +4651,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0558] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-004.html
+- [0560] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-001-ref.html (==)
@@ -4648,7 +4664,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0559] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-appearance.html
+- [0561] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-appearance.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-appearance-ref.html (==)
@@ -4661,7 +4677,7 @@
   stable page 1: diffRatio=0.0013155007251354858, diffPixels=1103
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-appearance-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0560] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-contents-appearance.html
+- [0562] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-contents-appearance.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-contents-appearance-ref.html (==)
@@ -4674,7 +4690,7 @@
   stable page 1: diffRatio=0.020871498358903902, diffPixels=17500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-contents-appearance-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0561] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-counter-appearance.html
+- [0563] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-counter-appearance.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-counter-appearance-ref.html (==)
@@ -4687,7 +4703,7 @@
   stable page 1: diffRatio=0.001257060529730555, diffPixels=1054
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-counter-appearance-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0562] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-rtl.html
+- [0564] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-disabled-rtl-ref.html (==)
@@ -4700,7 +4716,7 @@
   stable page 1: diffRatio=0.0011962350202274635, diffPixels=1003
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-disabled-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0563] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-snapping.html
+- [0565] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-snapping.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-disabled-snapping-ref.html (==)
@@ -4713,7 +4729,7 @@
   stable page 1: diffRatio=0.013194364933974505, diffPixels=11063
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-disabled-snapping-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0564] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-vertical-ltr.html
+- [0566] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled-vertical-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-disabled-vertical-ltr-ref.html (==)
@@ -4726,7 +4742,7 @@
   stable page 1: diffRatio=0.0011914643920311427, diffPixels=999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-disabled-vertical-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0565] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled.html
+- [0567] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-disabled.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-disabled-ref.html (==)
@@ -4739,7 +4755,7 @@
   stable page 1: diffRatio=0.0011914643920311427, diffPixels=999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-disabled-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0567] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled-rtl.html
+- [0569] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled-rtl.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-enabled-rtl-ref.html (==)
@@ -4752,7 +4768,7 @@
   stable page 1: diffRatio=0.0011914643920311427, diffPixels=999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-enabled-rtl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0568] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled-vertical-ltr.html
+- [0570] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled-vertical-ltr.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-enabled-vertical-ltr-ref.html (==)
@@ -4765,7 +4781,7 @@
   stable page 1: diffRatio=0.0011855011067857415, diffPixels=994
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-enabled-vertical-ltr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0569] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled.html
+- [0571] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-enabled.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-buttons-enabled-ref.html (==)
@@ -4778,7 +4794,7 @@
   stable page 1: diffRatio=0.0011902717349820625, diffPixels=998
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-buttons-enabled-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0570] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-layout-parent.html
+- [0572] [WPT reftest] css/css-overflow/scroll-markers/scroll-buttons-layout-parent.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4791,7 +4807,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0571] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-001.html
+- [0573] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-001-ref.html (==)
@@ -4804,7 +4820,7 @@
   stable page 1: diffRatio=0.004892279215327074, diffPixels=4102
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0572] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-002.html
+- [0574] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-002-ref.html (==)
@@ -4817,7 +4833,7 @@
   stable page 1: diffRatio=0.03745181665521716, diffPixels=31402
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0573] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-003.html
+- [0575] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-003-ref.html (==)
@@ -4830,7 +4846,7 @@
   stable page 1: diffRatio=0.08012270055720937, diffPixels=67180
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0574] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-004.html
+- [0576] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-004-ref.html (==)
@@ -4843,7 +4859,7 @@
   stable page 1: diffRatio=0.0057223685214869095, diffPixels=4798
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0575] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-005.html
+- [0577] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4856,7 +4872,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0576] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-006.html
+- [0578] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4869,7 +4885,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0577] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-007.html
+- [0579] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4882,7 +4898,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0578] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-008.html
+- [0580] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4895,7 +4911,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0579] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-009.html
+- [0581] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -4908,7 +4924,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0580] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-010.html
+- [0582] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-010-ref.html (==)
@@ -4921,7 +4937,7 @@
   stable page 1: diffRatio=0.006558421112892145, diffPixels=5499
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0581] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-011.html
+- [0583] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-011-ref.html (==)
@@ -4934,7 +4950,7 @@
   stable page 1: diffRatio=0.00017293527211663232, diffPixels=145
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0582] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-012.html
+- [0584] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-011-ref.html (==)
@@ -4947,7 +4963,7 @@
   stable page 1: diffRatio=0.00017293527211663232, diffPixels=145
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0583] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-counters.html
+- [0585] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-counters.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-counters-ref.html (==)
@@ -4960,7 +4976,7 @@
   stable page 1: diffRatio=0.03034000267155179, diffPixels=25439
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-counters-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0584] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-dynamic.html
+- [0586] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-dynamic-ref.html (==)
@@ -4973,7 +4989,7 @@
   stable page 1: diffRatio=0.2195037592550187, diffPixels=184046
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0585] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-001.html
+- [0587] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-001-ref.html (==)
@@ -4986,7 +5002,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0586] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-002.html
+- [0588] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-001-ref.html (==)
@@ -4999,7 +5015,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0587] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-005.html
+- [0589] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-005-ref.html (==)
@@ -5012,7 +5028,7 @@
   stable page 1: diffRatio=0.0007609151973131822, diffPixels=638
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0589] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-007.html
+- [0591] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-007-ref.html (==)
@@ -5025,7 +5041,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0590] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-008.html
+- [0592] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-008-ref.html (==)
@@ -5038,7 +5054,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0591] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-009.html
+- [0593] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-009-ref.html (==)
@@ -5051,7 +5067,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0593] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-011.html
+- [0595] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-011-ref.html (==)
@@ -5064,7 +5080,7 @@
   stable page 1: diffRatio=0.15136249141286925, diffPixels=126912
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0594] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-013.html
+- [0596] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-013-ref.html (==)
@@ -5077,7 +5093,7 @@
   stable page 1: diffRatio=0.15468284863750859, diffPixels=129696
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0595] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-015.html
+- [0597] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5090,7 +5106,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0596] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-016.html
+- [0598] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5103,7 +5119,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0597] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-017.html
+- [0599] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5116,7 +5132,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0598] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-018.html
+- [0600] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5129,7 +5145,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0599] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-019.html
+- [0601] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5142,7 +5158,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0600] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-020.html
+- [0602] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5155,7 +5171,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0601] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-001.html
+- [0603] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-001-ref.html (==)
@@ -5168,7 +5184,7 @@
   stable page 1: diffRatio=0.00014431150293870698, diffPixels=121
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0602] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-002.html
+- [0604] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5181,7 +5197,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0603] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-003.html
+- [0605] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5194,7 +5210,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0604] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-004.html
+- [0606] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-add-dynamic-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5207,7 +5223,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0605] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-001.html
+- [0607] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5220,7 +5236,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0606] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-002.html
+- [0608] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5233,7 +5249,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0607] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-003.html
+- [0609] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5246,7 +5262,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0608] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-004.html
+- [0610] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5259,7 +5275,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0610] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-006.html
+- [0612] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5272,7 +5288,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0611] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-007.html
+- [0613] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5285,7 +5301,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0612] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-008.html
+- [0614] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html (==)
@@ -5298,7 +5314,7 @@
   stable page 1: diffRatio=0.01279482482253263, diffPixels=10728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0613] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-keeps-active-in-view.html
+- [0615] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-keeps-active-in-view.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-keeps-active-in-view-ref.html (==)
@@ -5311,7 +5327,7 @@
   stable page 1: diffRatio=0.006269798107014731, diffPixels=5257
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-keeps-active-in-view-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0614] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-layout-parent.html
+- [0616] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-layout-parent.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5324,7 +5340,7 @@
   stable page 1: diffRatio=0.02134856117853599, diffPixels=17900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0615] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-001.html
+- [0617] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html (==)
@@ -5337,7 +5353,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0616] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-002.html
+- [0618] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-position-change-002-ref.html (==)
@@ -5350,7 +5366,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-position-change-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0617] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-003.html
+- [0619] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-position-change-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html (==)
@@ -5363,7 +5379,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0618] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-001.html
+- [0620] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html (==)
@@ -5376,7 +5392,7 @@
   stable page 1: diffRatio=0.0029816426227005574, diffPixels=2500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-position-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0620] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-003.html
+- [0622] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5389,7 +5405,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0621] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-004.html
+- [0623] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-scroll-container-change-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -5402,7 +5418,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0622] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-snap-aligns-to-active.tentative.html
+- [0624] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-snap-aligns-to-active.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-group-snap-aligns-to-active-ref.html (==)
@@ -5415,7 +5431,7 @@
   stable page 1: diffRatio=0.003462283413479887, diffPixels=2903
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-group-snap-aligns-to-active-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0624] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-selection-in-2d.html
+- [0626] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-selection-in-2d.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-marker-selection-in-2d-ref.html (==)
@@ -5428,7 +5444,7 @@
   stable page 1: diffRatio=0.023342683764598124, diffPixels=19572
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-marker-selection-in-2d-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0628] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-001.html
+- [0630] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-001-ref.html (==)
@@ -5441,7 +5457,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0629] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-002.html
+- [0631] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-002-ref.html (==)
@@ -5454,7 +5470,7 @@
   stable page 1: diffRatio=0.00004651362491412869, diffPixels=39
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0630] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-003.html
+- [0632] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-003-ref.html (==)
@@ -5467,7 +5483,7 @@
   stable page 1: diffRatio=0.003035312189909167, diffPixels=2545
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0631] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-004.html
+- [0633] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-001-ref.html (==)
@@ -5480,7 +5496,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0632] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-005.html
+- [0634] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-001-ref.html (==)
@@ -5493,7 +5509,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0633] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-006.html
+- [0635] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-001-ref.html (==)
@@ -5506,7 +5522,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0634] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-007.html
+- [0636] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-001-ref.html (==)
@@ -5519,7 +5535,7 @@
   stable page 1: diffRatio=0.00003816502557056713, diffPixels=32
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0636] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-009.html
+- [0638] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-009-ref.html (==)
@@ -5532,7 +5548,7 @@
   stable page 1: diffRatio=0.00005009159606136936, diffPixels=42
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0637] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-010.html
+- [0639] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-009-ref.html (==)
@@ -5545,7 +5561,7 @@
   stable page 1: diffRatio=0.00005009159606136936, diffPixels=42
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0638] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-011.html
+- [0640] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-009-ref.html (==)
@@ -5558,7 +5574,7 @@
   stable page 1: diffRatio=0.00005009159606136936, diffPixels=42
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0639] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-012.html
+- [0641] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-012-ref.html (==)
@@ -5571,7 +5587,7 @@
   stable page 1: diffRatio=0.00005009159606136936, diffPixels=42
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0640] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-inline-targets.html
+- [0642] [WPT reftest] css/css-overflow/scroll-markers/scroll-target-group-inline-targets.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/scroll-target-group-inline-targets-ref.html (==)
@@ -5584,7 +5600,7 @@
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/scroll-target-group-inline-targets-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0641] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-001.html
+- [0643] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-001-ref.html (==)
@@ -5597,7 +5613,7 @@
   stable page 1: diffRatio=0.003938153576062896, diffPixels=3302
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0642] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-002.html
+- [0644] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-002-ref.html (==)
@@ -5610,7 +5626,7 @@
   stable page 1: diffRatio=0.002348341729638959, diffPixels=1969
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0643] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-003.html
+- [0645] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-003-ref.html (==)
@@ -5623,7 +5639,7 @@
   stable page 1: diffRatio=0.002397240668651248, diffPixels=2010
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0644] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-004.html
+- [0646] [WPT reftest] css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-004-ref.html (==)
@@ -5636,7 +5652,7 @@
   stable page 1: diffRatio=0.0033680635066025495, diffPixels=2824
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scroll-markers/targeted-column-scroll-marker-selection-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0651] [WPT reftest] css/css-overflow/scrollbar-gutter-002.html
+- [0653] [WPT reftest] css/css-overflow/scrollbar-gutter-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-002-ref.html (==)
@@ -5649,7 +5665,7 @@
   stable page 1: diffRatio=0.01717426150675521, diffPixels=14400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0652] [WPT reftest] css/css-overflow/scrollbar-gutter-003.html
+- [0654] [WPT reftest] css/css-overflow/scrollbar-gutter-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-002-ref.html (==)
@@ -5662,7 +5678,7 @@
   stable page 1: diffRatio=0.01718141744904969, diffPixels=14406
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0658] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-001.html
+- [0660] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fixedpos-001-ref.html (==)
@@ -5675,7 +5691,7 @@
   stable page 1: diffRatio=0.03792649416075109, diffPixels=31800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fixedpos-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0659] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-002.html
+- [0661] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fixedpos-002-ref.html (==)
@@ -5688,7 +5704,7 @@
   stable page 1: diffRatio=0.03792649416075109, diffPixels=31800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fixedpos-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0662] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-005.html
+- [0664] [WPT reftest] css/css-overflow/scrollbar-gutter-fixedpos-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fixedpos-005-ref.html (==)
@@ -5701,7 +5717,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fixedpos-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0663] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-001.html
+- [0665] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fullscreen-001-ref.html (==)
@@ -5714,7 +5730,7 @@
   stable page 1: diffRatio=0.6401992214334784, diffPixels=536784
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fullscreen-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0664] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-002.html
+- [0666] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fullscreen-001-ref.html (==)
@@ -5727,7 +5743,7 @@
   stable page 1: diffRatio=0.6401992214334784, diffPixels=536784
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fullscreen-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0666] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-004.html
+- [0668] [WPT reftest] css/css-overflow/scrollbar-gutter-fullscreen-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-fullscreen-004-ref.html (==)
@@ -5740,7 +5756,7 @@
   stable page 1: diffRatio=0.6399499561102205, diffPixels=536575
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-fullscreen-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0667] [WPT reftest] css/css-overflow/scrollbar-gutter-root-both-edges.html
+- [0669] [WPT reftest] css/css-overflow/scrollbar-gutter-root-both-edges.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-root-both-edges-ref.html (==)
@@ -5753,7 +5769,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-root-both-edges-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0668] [WPT reftest] css/css-overflow/scrollbar-gutter-root.html
+- [0670] [WPT reftest] css/css-overflow/scrollbar-gutter-root.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-root-ref.html (==)
@@ -5766,7 +5782,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-root-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0669] [WPT reftest] css/css-overflow/scrollbar-gutter-rtl-002.html
+- [0671] [WPT reftest] css/css-overflow/scrollbar-gutter-rtl-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-rtl-002-ref.html (==)
@@ -5779,7 +5795,7 @@
   stable page 1: diffRatio=0.01717426150675521, diffPixels=14400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-rtl-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0670] [WPT reftest] css/css-overflow/scrollbar-gutter-scroll-into-view.html
+- [0672] [WPT reftest] css/css-overflow/scrollbar-gutter-scroll-into-view.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-scroll-into-view-ref.html (==)
@@ -5792,7 +5808,7 @@
   stable page 2: diffRatio=0.01391115182047172, diffPixels=11664
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-scroll-into-view-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0671] [WPT reftest] css/css-overflow/scrollbar-gutter-vertical-lr-002.html
+- [0673] [WPT reftest] css/css-overflow/scrollbar-gutter-vertical-lr-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-vertical-lr-002-ref.html (==)
@@ -5805,7 +5821,7 @@
   stable page 1: diffRatio=0.016458667277307076, diffPixels=13800
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-vertical-lr-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0672] [WPT reftest] css/css-overflow/scrollbar-gutter-vertical-rl-002.html
+- [0674] [WPT reftest] css/css-overflow/scrollbar-gutter-vertical-rl-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbar-gutter-vertical-rl-002-ref.html (==)
@@ -5818,7 +5834,7 @@
   stable page 1: diffRatio=0.01643004350812915, diffPixels=13776
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbar-gutter-vertical-rl-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0675] [WPT reftest] css/css-overflow/scrollbars-chrome-bug-001.html
+- [0677] [WPT reftest] css/css-overflow/scrollbars-chrome-bug-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/scrollbars-chrome-bug-001-ref.html (==)
@@ -5831,7 +5847,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/scrollbars-chrome-bug-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0678] [WPT reftest] css/css-overflow/single-axis-overflow-scroll-to-clip.html
+- [0680] [WPT reftest] css/css-overflow/single-axis-overflow-scroll-to-clip.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/single-axis-overflow-scroll-to-clip-ref.html (==)
@@ -5844,7 +5860,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/single-axis-overflow-scroll-to-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0698] [WPT reftest] css/css-overflow/text-overflow-021.html
+- [0700] [WPT reftest] css/css-overflow/text-overflow-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-021-ref.html (==)
@@ -5857,7 +5873,7 @@
   stable page 1: diffRatio=0.00000834859934356156, diffPixels=7
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-021-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0702] [WPT reftest] css/css-overflow/text-overflow-026.html
+- [0704] [WPT reftest] css/css-overflow/text-overflow-026.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-026-ref.html (==)
@@ -5870,7 +5886,7 @@
   stable page 1: diffRatio=0.002862376917792535, diffPixels=2400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/text-overflow-026-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0703] [WPT reftest] css/css-overflow/text-overflow-027.html
+- [0705] [WPT reftest] css/css-overflow/text-overflow-027.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-027-ref.html (==)
@@ -5883,7 +5899,7 @@
   stable page 1: diffRatio=0.0000023853140981604458, diffPixels=2
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-027-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0704] [WPT reftest] css/css-overflow/text-overflow-028.html
+- [0706] [WPT reftest] css/css-overflow/text-overflow-028.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-028-ref.html (==)
@@ -5896,7 +5912,7 @@
   stable page 1: diffRatio=0.000019082512785283566, diffPixels=16
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-028-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0713] [WPT reftest] css/css-overflow/text-overflow-ellipsis-editable-div-with-caret.html
+- [0715] [WPT reftest] css/css-overflow/text-overflow-ellipsis-editable-div-with-caret.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-ellipsis-editable-div-with-caret-ref.html (==)
@@ -5909,7 +5925,7 @@
   stable page 1: diffRatio=0.00005366956720861003, diffPixels=45
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-ellipsis-editable-div-with-caret-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0714] [WPT reftest] css/css-overflow/text-overflow-ellipsis-editing-input.html
+- [0716] [WPT reftest] css/css-overflow/text-overflow-ellipsis-editing-input.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-ellipsis-editing-input-ref.html (==)
@@ -5922,7 +5938,7 @@
   stable page 1: diffRatio=0.00004532096786504847, diffPixels=38
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/text-overflow-ellipsis-editing-input-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0717] [WPT reftest] css/css-overflow/text-overflow-ellipsis-multiline-001.html
+- [0719] [WPT reftest] css/css-overflow/text-overflow-ellipsis-multiline-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-ellipsis-multiline-001-ref.html (==)
@@ -5935,7 +5951,7 @@
   stable page 1: diffRatio=0.0000035779711472406687, diffPixels=3
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-ellipsis-multiline-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0719] [WPT reftest] css/css-overflow/text-overflow-ellipsis-textarea-with-caret.html
+- [0721] [WPT reftest] css/css-overflow/text-overflow-ellipsis-textarea-with-caret.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-ellipsis-textarea-with-caret-ref.html (==)
@@ -5948,7 +5964,7 @@
   stable page 1: diffRatio=0.00005009159606136936, diffPixels=42
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-ellipsis-textarea-with-caret-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0723] [WPT reftest] css/css-overflow/text-overflow-in-readonly-textarea-focused.html
+- [0725] [WPT reftest] css/css-overflow/text-overflow-in-readonly-textarea-focused.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-in-readonly-textarea-focused-ref.html (==)
@@ -5961,7 +5977,7 @@
   stable page 1: diffRatio=0.000026238455079764903, diffPixels=22
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/text-overflow-in-readonly-textarea-focused-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0726] [WPT reftest] css/css-overflow/text-overflow-scroll-001.html
+- [0728] [WPT reftest] css/css-overflow/text-overflow-scroll-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-001-ref.html (==)
@@ -5974,7 +5990,7 @@
   stable page 1: diffRatio=0.04274482863903519, diffPixels=35840
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0727] [WPT reftest] css/css-overflow/text-overflow-scroll-rtl-001.html
+- [0729] [WPT reftest] css/css-overflow/text-overflow-scroll-rtl-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-rtl-001-ref.html (==)
@@ -5987,7 +6003,7 @@
   stable page 1: diffRatio=0.0405491470116785, diffPixels=33999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-rtl-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0728] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-lr-001.html
+- [0730] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-lr-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-vertical-lr-001-ref.html (==)
@@ -6000,7 +6016,7 @@
   stable page 1: diffRatio=0.04279134226394932, diffPixels=35879
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-vertical-lr-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0729] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-lr-rtl-001.html
+- [0731] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-lr-rtl-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-vertical-lr-rtl-001-ref.html (==)
@@ -6013,7 +6029,7 @@
   stable page 1: diffRatio=0.040573000152660105, diffPixels=34019
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-vertical-lr-rtl-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0730] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-rl-001.html
+- [0732] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-rl-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-vertical-lr-001-ref.html (==)
@@ -6026,7 +6042,7 @@
   stable page 1: diffRatio=0.04279134226394932, diffPixels=35879
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-vertical-lr-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0731] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-rl-rtl-001.html
+- [0733] [WPT reftest] css/css-overflow/text-overflow-scroll-vertical-rl-rtl-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-scroll-vertical-lr-rtl-001-ref.html (==)
@@ -6039,7 +6055,7 @@
   stable page 1: diffRatio=0.040573000152660105, diffPixels=34019
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-scroll-vertical-lr-rtl-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0740] [WPT reftest] css/css-overflow/text-overflow-string-009.html
+- [0742] [WPT reftest] css/css-overflow/text-overflow-string-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-009-ref.html (==)
@@ -6052,7 +6068,7 @@
   stable page 1: diffRatio=0.0002242195252270819, diffPixels=188
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0741] [WPT reftest] css/css-overflow/text-overflow-string-010.html
+- [0743] [WPT reftest] css/css-overflow/text-overflow-string-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-010-ref.html (==)
@@ -6065,7 +6081,7 @@
   stable page 1: diffRatio=0.00023614609571788412, diffPixels=198
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-010-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0743] [WPT reftest] css/css-overflow/text-overflow-string-012.html
+- [0745] [WPT reftest] css/css-overflow/text-overflow-string-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-012-ref.html (==)
@@ -6078,7 +6094,7 @@
   stable page 1: diffRatio=0.00017054995801847188, diffPixels=143
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0744] [WPT reftest] css/css-overflow/text-overflow-string-013.html
+- [0746] [WPT reftest] css/css-overflow/text-overflow-string-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-013-ref.html (==)
@@ -6091,7 +6107,7 @@
   stable page 1: diffRatio=0.00013715556064422562, diffPixels=115
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0755] [WPT reftest] css/css-overflow/text-overflow-string-024.tentative.html
+- [0757] [WPT reftest] css/css-overflow/text-overflow-string-024.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-024-ref.tentative.html (==)
@@ -6104,7 +6120,7 @@
   stable page 1: diffRatio=0.0010877032287611632, diffPixels=912
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-024-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0756] [WPT reftest] css/css-overflow/text-overflow-string-025.tentative.html
+- [0758] [WPT reftest] css/css-overflow/text-overflow-string-025.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-025-ref.tentative.html (==)
@@ -6117,7 +6133,7 @@
   stable page 1: diffRatio=0.0011807304785894208, diffPixels=990
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-025-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0757] [WPT reftest] css/css-overflow/text-overflow-string-026.tentative.html
+- [0759] [WPT reftest] css/css-overflow/text-overflow-string-026.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/reference/text-overflow-string-026-ref.tentative.html (==)
@@ -6130,7 +6146,7 @@
   stable page 1: diffRatio=0.0010399969467979543, diffPixels=872
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/reference/text-overflow-string-026-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0765] [WPT reftest] css/css-overflow/text-overflow-string-in-textarea-focused.html
+- [0767] [WPT reftest] css/css-overflow/text-overflow-string-in-textarea-focused.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-string-in-textarea-focused-ref.html (==)
@@ -6143,7 +6159,7 @@
   stable page 1: diffRatio=0.00015504541638042897, diffPixels=130
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/text-overflow-string-in-textarea-focused-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0769] [WPT reftest] css/css-overflow/text-overflow-string-in-textarea-scrolled.html
+- [0771] [WPT reftest] css/css-overflow/text-overflow-string-in-textarea-scrolled.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-string-in-textarea-scrolled-ref.html (==)
@@ -6156,7 +6172,7 @@
   stable page 1: diffRatio=0.00015504541638042897, diffPixels=130
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/text-overflow-string-in-textarea-scrolled-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0770] [WPT reftest] css/css-overflow/text-overflow-with-selection-first-line.html
+- [0772] [WPT reftest] css/css-overflow/text-overflow-with-selection-first-line.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-overflow/text-overflow-with-selection-first-line-ref.html (==)
@@ -6171,7 +6187,7 @@
 
 ## Errors
 
-- [0463] [WPT reftest] css/css-overflow/overflow-body-propagation-014.html
+- [0465] [WPT reftest] css/css-overflow/overflow-body-propagation-014.html
   triage: pending
   side: canary, stable
   canary timeout: false
@@ -6193,7 +6209,7 @@ Call log:
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0464] [WPT reftest] css/css-overflow/overflow-body-propagation-015.html
+- [0466] [WPT reftest] css/css-overflow/overflow-body-propagation-015.html
   triage: pending
   side: canary, stable
   canary timeout: true
@@ -6203,7 +6219,7 @@ Call log:
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-015.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-015.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0465] [WPT reftest] css/css-overflow/overflow-body-propagation-016.html
+- [0467] [WPT reftest] css/css-overflow/overflow-body-propagation-016.html
   triage: pending
   side: canary, stable
   canary timeout: false
@@ -6225,7 +6241,7 @@ Call log:
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-016.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-body-propagation-016.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0609] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-005.html
+- [0611] [WPT reftest] css/css-overflow/scroll-markers/scroll-marker-group-body-overflow-propagation-005.html
   triage: pending
   side: canary, stable
   canary timeout: true

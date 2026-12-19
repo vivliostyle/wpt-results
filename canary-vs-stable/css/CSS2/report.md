@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 6867
-- Entries with differences: 825 (pending: 825, triaged: 0)
+- Entries with differences: 824 (pending: 824, triaged: 0)
 - Entries with errors: 3 (pending: 3, triaged: 0)
 - Timeout entries: 3
 - Page count changed: 0
 - Screenshot mismatches: 2
-- Outcome summary: {"pass":5483,"known-fail":821,"regression":2,"error":3,"unchanged":556,"changed":2}
+- Outcome summary: {"pass":5484,"known-fail":822,"error":3,"unchanged":556,"changed":2}
 
 ## Differences
 
@@ -3520,15 +3520,6 @@
   stable page 1: diffRatio=0.0005891725822456301, diffPixels=494
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_filler_text_match_bold.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1867] [WPT reftest] css/CSS2/generated-content/after-content-display-003.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/generated-content/after-content-display-003-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000010733913441722006, diffPixels=9
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [1868] [WPT reftest] css/CSS2/generated-content/after-content-display-005.xht
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -3645,15 +3636,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/before-content-display-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000027431112128845128, diffPixels=23
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/after-content-display-001-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [1901] [WPT reftest] css/CSS2/generated-content/before-content-display-003.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/generated-content/before-content-display-003-ref.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/before-content-display-003.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000010733913441722006, diffPixels=9
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/generated-content/before-content-display-003-ref.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [1902] [WPT reftest] css/CSS2/generated-content/before-content-display-005.xht
   triage: pending
@@ -4187,6 +4169,19 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/generated-content/quotes-applies-to-014.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00016935730096939166, diffPixels=142
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/pass_if_pass_below.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [2091] [WPT reftest] css/CSS2/inline-svg-100-percent-in-body.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/reference/inline-svg-100-percent-in-body-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/inline-svg-100-percent-in-body.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.46576239409205406, diffPixels=390525
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/reference/inline-svg-100-percent-in-body-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/inline-svg-100-percent-in-body.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.46576239409205406, diffPixels=390525
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/reference/inline-svg-100-percent-in-body-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [2199] [WPT reftest] css/CSS2/linebox/line-height-applies-to-014.xht
   triage: pending
@@ -10756,19 +10751,19 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/table-page-break-inside-avoid-8-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [6523] [WPT manual] css/CSS2/backgrounds/background-animated-001.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.00013954087474238607, diffPixels=117
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/backgrounds/background-animated-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/backgrounds/background-animated-001.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [6704] [WPT manual] css/CSS2/pagination/page-break-margins-004.xht
   triage: pending
   outcome: changed (baseline=MANUAL, actual=MANUAL)
   page 1: diffRatio=0.03623769177925349, diffPixels=30384
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/pagination/page-break-margins-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/pagination/page-break-margins-004.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [6835] [WPT manual] css/CSS2/ui/cursor-024.xht
-  triage: pending
-  outcome: changed (baseline=MANUAL, actual=MANUAL)
-  page 1: diffRatio=0.00013954087474238607, diffPixels=117
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/CSS2/ui/cursor-024.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/CSS2/ui/cursor-024.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 ## Errors
 

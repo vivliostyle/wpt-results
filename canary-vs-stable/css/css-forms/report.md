@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"known-fail":14,"pass":3}
+- Screenshot mismatches: 1
+- Outcome summary: {"known-fail":13,"pass":3,"changed-fail":1}
 
 ## Differences
 
@@ -42,11 +42,11 @@
   reference: css/css-forms/button-base-appearance-rendering-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-forms/input-button-base-appearance-rendering.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0009362357835279749, diffPixels=785
+  canary page 1: diffRatio=0.0009529329822150981, diffPixels=799
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-forms/button-base-appearance-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-forms/input-button-base-appearance-rendering.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0009362357835279749, diffPixels=785
+  stable page 1: diffRatio=0.0009529329822150981, diffPixels=799
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-forms/button-base-appearance-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0005] [WPT reftest] css/css-forms/input-checkbox-base-appearance-rendering.html
@@ -155,7 +155,7 @@
 
 - [0014] [WPT reftest] css/css-forms/progress-base-appearance-rendering.tentative.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-forms/progress-base-appearance-rendering-ref.tentative.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-forms/progress-base-appearance-rendering.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

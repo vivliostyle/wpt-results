@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 205
-- Entries with differences: 102 (pending: 102, triaged: 0)
+- Entries with differences: 102 (improvement: 2, pending: 100, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":103,"known-fail":101,"changed-fail":1}
+- Screenshot mismatches: 6
+- Outcome summary: {"pass":103,"known-fail":96,"changed-fail":4,"improvement":2}
 
 ## Differences
 
@@ -181,11 +181,11 @@
 
 - [0039] [WPT reftest] css/css-lists/counter-reset-reversed-list-item-start.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-lists/counter-7-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/counter-reset-reversed-list-item-start.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00006082550950309137, diffPixels=51
+  canary page 1: diffRatio=0.000022660483932524234, diffPixels=19
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/counter-7-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/counter-reset-reversed-list-item-start.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -194,11 +194,11 @@
 
 - [0040] [WPT reftest] css/css-lists/counter-reset-reversed-list-item.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-lists/counter-7-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/counter-reset-reversed-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00008944927868101672, diffPixels=75
+  canary page 1: diffRatio=0.000014311884588962675, diffPixels=12
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/counter-7-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/counter-reset-reversed-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1090,13 +1090,9 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/li-value-reversed-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0138] [WPT reftest] css/css-lists/list-item-definition.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-lists/list-item-definition-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/list-item-definition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000042935653766888026, diffPixels=36
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/list-item-definition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/list-item-definition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000042935653766888026, diffPixels=36
@@ -1234,11 +1230,11 @@
 
 - [0171] [WPT reftest] css/css-lists/nested-marker-dynamic.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-lists/nested-marker-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006762365468284863, diffPixels=567
+  canary page 1: diffRatio=0.0006774292038775666, diffPixels=568
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/nested-marker-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1251,7 +1247,7 @@
   reference: css/css-lists/nested-marker-styling-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-styling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0075161247233035645, diffPixels=6302
+  canary page 1: diffRatio=0.00003339439737424624, diffPixels=28
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-styling-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/nested-marker-styling.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -1259,13 +1255,9 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/nested-marker-styling-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0173] [WPT reftest] css/css-lists/nested-marker.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-lists/nested-marker-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00008706396458285627, diffPixels=73
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/nested-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/nested-marker.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00008706396458285627, diffPixels=73
@@ -1277,7 +1269,7 @@
   reference: css/css-lists/ol-change-display-type-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/ol-change-display-type.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00005009159606136936, diffPixels=42
+  canary page 1: diffRatio=0.0000882566216319365, diffPixels=74
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-lists/ol-change-display-type-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-lists/ol-change-display-type.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

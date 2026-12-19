@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 1236
-- Entries with differences: 252 (pending: 252, triaged: 0)
+- Compared entries: 1241
+- Entries with differences: 257 (pending: 257, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":984,"known-fail":252}
+- Outcome summary: {"pass":984,"known-fail":257}
 
 ## Differences
 
@@ -1570,7 +1570,33 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-breaks-017-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0684] [WPT reftest] css/css-break/grid/grid-lanes/row-early-breaks-001.html
+- [0684] [WPT reftest] css/css-break/grid/grid-lanes/row-breaks-019.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-breaks-019.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-breaks-019.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0685] [WPT reftest] css/css-break/grid/grid-lanes/row-breaks-020.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-breaks-020.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-breaks-020.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0686] [WPT reftest] css/css-break/grid/grid-lanes/row-early-breaks-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-early-breaks-001-ref.html (==)
@@ -1583,7 +1609,7 @@
   stable page 1: diffRatio=0.01144950767117014, diffPixels=9600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-early-breaks-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0685] [WPT reftest] css/css-break/grid/grid-lanes/row-early-breaks-002.html
+- [0687] [WPT reftest] css/css-break/grid/grid-lanes/row-early-breaks-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-early-breaks-001-ref.html (==)
@@ -1596,7 +1622,7 @@
   stable page 1: diffRatio=0.01144950767117014, diffPixels=9600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-early-breaks-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0686] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-001.html
+- [0688] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-001-ref.html (==)
@@ -1609,7 +1635,7 @@
   stable page 1: diffRatio=0.007871536523929471, diffPixels=6600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0687] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-002.html
+- [0689] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-002-ref.html (==)
@@ -1622,7 +1648,7 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0688] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-003.html
+- [0690] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-003-ref.html (==)
@@ -1635,7 +1661,7 @@
   stable page 1: diffRatio=0.007633005114113426, diffPixels=6400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0689] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-004.html
+- [0691] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-004-ref.html (==)
@@ -1648,7 +1674,7 @@
   stable page 1: diffRatio=0.01717426150675521, diffPixels=14400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0690] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-005.html
+- [0692] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-005-ref.html (==)
@@ -1661,7 +1687,7 @@
   stable page 1: diffRatio=0.006678879474849248, diffPixels=5600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0691] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-006.html
+- [0693] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-005-ref.html (==)
@@ -1674,7 +1700,7 @@
   stable page 1: diffRatio=0.006678879474849248, diffPixels=5600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0692] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-007.html
+- [0694] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-007-ref.html (==)
@@ -1687,7 +1713,7 @@
   stable page 1: diffRatio=0.006678879474849248, diffPixels=5600
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0693] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-008.html
+- [0695] [WPT reftest] css/css-break/grid/grid-lanes/row-expansion-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-expansion-008-ref.html (==)
@@ -1700,7 +1726,7 @@
   stable page 1: diffRatio=0.010018319212273872, diffPixels=8400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-expansion-008-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0695] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-001.html
+- [0697] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1713,7 +1739,7 @@
   stable page 1: diffRatio=0.011726204106556752, diffPixels=9832
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0696] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-002.html
+- [0698] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1726,7 +1752,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0699] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-005.html
+- [0701] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1739,7 +1765,7 @@
   stable page 1: diffRatio=0.011534186321654835, diffPixels=9671
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0700] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-006.html
+- [0702] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1752,7 +1778,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0701] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-007.html
+- [0703] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1765,7 +1791,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0702] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-008.html
+- [0704] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1778,7 +1804,7 @@
   stable page 1: diffRatio=0.011726204106556752, diffPixels=9832
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0703] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-009.html
+- [0705] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-item-oof-013-ref.html (==)
@@ -1791,7 +1817,7 @@
   stable page 1: diffRatio=0.011330241966262117, diffPixels=9500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-item-oof-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0704] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-010.html
+- [0706] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1804,7 +1830,7 @@
   stable page 1: diffRatio=0.0035779711472406685, diffPixels=3000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0705] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-011.html
+- [0707] [WPT reftest] css/css-break/grid/grid-lanes/row-grid-lanes-oof-fragmentation-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1817,7 +1843,7 @@
   stable page 1: diffRatio=0.007752270819021449, diffPixels=6500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0706] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-001.html
+- [0708] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1830,7 +1856,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0708] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-003.html
+- [0710] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1843,7 +1869,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0709] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-004.html
+- [0711] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1856,7 +1882,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0710] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-005.html
+- [0712] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1869,7 +1895,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0711] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-006.html
+- [0713] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1882,7 +1908,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0712] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-007.html
+- [0714] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1895,7 +1921,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0713] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-008.html
+- [0715] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-008.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1908,7 +1934,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0714] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-009.html
+- [0716] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1921,7 +1947,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0715] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-010.html
+- [0717] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1934,7 +1960,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0716] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-011.html
+- [0718] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-011.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1947,7 +1973,7 @@
   stable page 1: diffRatio=0.009541256392641783, diffPixels=8000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0717] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-012.html
+- [0719] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-012.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1960,7 +1986,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0718] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-013.html
+- [0720] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-013.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1973,7 +1999,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0719] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-014.html
+- [0721] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1986,7 +2012,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0720] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-015.html
+- [0722] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -1999,7 +2025,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0721] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-016.html
+- [0723] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2012,7 +2038,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0722] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-017.html
+- [0724] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2025,7 +2051,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0723] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-018.html
+- [0725] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2038,7 +2064,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0724] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-019.html
+- [0726] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-019.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-019-ref.html (==)
@@ -2051,7 +2077,7 @@
   stable page 1: diffRatio=0.005366956720861003, diffPixels=4500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-019-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0725] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-020.html
+- [0727] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-020.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2064,7 +2090,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0726] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-021.tentative.html
+- [0728] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-021.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-021-ref.html (==)
@@ -2077,7 +2103,7 @@
   stable page 1: diffRatio=0.005128425311044959, diffPixels=4300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-021-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0727] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-022.html
+- [0729] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-022.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2090,7 +2116,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0728] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-023.html
+- [0730] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2103,7 +2129,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0729] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-024.html
+- [0731] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-024.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2116,7 +2142,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0730] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-025.html
+- [0732] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-025.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-025-ref.html (==)
@@ -2129,7 +2155,7 @@
   stable page 1: diffRatio=0.002862376917792535, diffPixels=2400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-025-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0731] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-026.tentative.html
+- [0733] [WPT reftest] css/css-break/grid/grid-lanes/row-multi-lane-fragmentation-026.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2142,7 +2168,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0732] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-001.html
+- [0734] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2155,7 +2181,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0734] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-003.html
+- [0736] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2168,7 +2194,7 @@
   stable page 1: diffRatio=0.0035779711472406685, diffPixels=3000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0735] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-004.tentative.html
+- [0737] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-004.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2181,7 +2207,7 @@
   stable page 1: diffRatio=0.017889855736203344, diffPixels=15000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0736] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-005.tentative.html
+- [0738] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-005.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2194,7 +2220,7 @@
   stable page 1: diffRatio=0.001192657049080223, diffPixels=1000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0740] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-009.html
+- [0742] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2207,7 +2233,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0741] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-010.html
+- [0743] [WPT reftest] css/css-break/grid/grid-lanes/row-single-lane-fragmentation-010.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2220,7 +2246,46 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0807] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-016.html
+- [0744] [WPT reftest] css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0745] [WPT reftest] css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00417429967178078, diffPixels=3500
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00417429967178078, diffPixels=3500
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0746] [WPT reftest] css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.006559613769941226, diffPixels=5500
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.006559613769941226, diffPixels=5500
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/grid/grid-lanes/row-subgrid-fragmentation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0812] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2233,7 +2298,7 @@
   stable page 1: diffRatio=0.0034587054423326465, diffPixels=2900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0808] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-017.html
+- [0813] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2246,7 +2311,7 @@
   stable page 1: diffRatio=0.0034587054423326465, diffPixels=2900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0846] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-055.html
+- [0851] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-055.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2259,7 +2324,7 @@
   stable page 1: diffRatio=0.00010733913441722005, diffPixels=90
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0884] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-093.html
+- [0889] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-093.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/out-of-flow-in-multicolumn-093-ref.html (==)
@@ -2272,7 +2337,7 @@
   stable page 1: diffRatio=0.0001777059003129532, diffPixels=149
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/out-of-flow-in-multicolumn-093-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0888] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-097.html
+- [0893] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-097.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2285,7 +2350,7 @@
   stable page 1: diffRatio=0.004055033966872758, diffPixels=3400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0889] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-098.html
+- [0894] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-098.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-200px-square.html (==)
@@ -2298,7 +2363,7 @@
   stable page 1: diffRatio=0.004055033966872758, diffPixels=3400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0896] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-105.html
+- [0901] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-105.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/out-of-flow-in-multicolumn-105-ref.html (==)
@@ -2311,7 +2376,7 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/out-of-flow-in-multicolumn-105-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0897] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-106.html
+- [0902] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-106.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/out-of-flow-in-multicolumn-106-ref.html (==)
@@ -2324,7 +2389,7 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/out-of-flow-in-multicolumn-106-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0899] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-109.html
+- [0904] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-109.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2337,7 +2402,7 @@
   stable page 1: diffRatio=0.004770628196320892, diffPixels=4000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0910] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-120.html
+- [0915] [WPT reftest] css/css-break/out-of-flow-in-multicolumn-120.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2350,7 +2415,7 @@
   stable page 1: diffRatio=0.0035779711472406685, diffPixels=3000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0937] [WPT reftest] css/css-break/overflow-clip-014.html
+- [0942] [WPT reftest] css/css-break/overflow-clip-014.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2363,7 +2428,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0938] [WPT reftest] css/css-break/overflow-clip-015.html
+- [0943] [WPT reftest] css/css-break/overflow-clip-015.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2376,7 +2441,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0939] [WPT reftest] css/css-break/overflow-clip-016.html
+- [0944] [WPT reftest] css/css-break/overflow-clip-016.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2389,7 +2454,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0940] [WPT reftest] css/css-break/overflow-clip-017.html
+- [0945] [WPT reftest] css/css-break/overflow-clip-017.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2402,7 +2467,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0941] [WPT reftest] css/css-break/overflow-clip-018.html
+- [0946] [WPT reftest] css/css-break/overflow-clip-018.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2415,7 +2480,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0944] [WPT reftest] css/css-break/overflow-clip-021.html
+- [0949] [WPT reftest] css/css-break/overflow-clip-021.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2428,7 +2493,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0946] [WPT reftest] css/css-break/overflow-clip-023.html
+- [0951] [WPT reftest] css/css-break/overflow-clip-023.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2441,7 +2506,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0947] [WPT reftest] css/css-break/overflow-clip-024.html
+- [0952] [WPT reftest] css/css-break/overflow-clip-024.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2454,7 +2519,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0948] [WPT reftest] css/css-break/overflow-clip-025.html
+- [0953] [WPT reftest] css/css-break/overflow-clip-025.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2467,7 +2532,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1000] [WPT reftest] css/css-break/table/monolithic-overflow-006.html
+- [1005] [WPT reftest] css/css-break/table/monolithic-overflow-006.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2480,7 +2545,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1034] [WPT reftest] css/css-break/table/repeated-section/svg-dynamic-opacity.tentative.html
+- [1039] [WPT reftest] css/css-break/table/repeated-section/svg-dynamic-opacity.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2493,7 +2558,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1088] [WPT reftest] css/css-break/table/table-rowspan-001.html
+- [1093] [WPT reftest] css/css-break/table/table-rowspan-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -2506,7 +2571,7 @@
   stable page 1: diffRatio=0.002113388290970155, diffPixels=1772
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1125] [WPT reftest] css/css-break/transform-009.html
+- [1130] [WPT reftest] css/css-break/transform-009.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/transform-009-ref.html (==)
@@ -2519,7 +2584,7 @@
   stable page 1: diffRatio=0.014697112815815587, diffPixels=12323
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/transform-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1139] [WPT reftest] css/css-break/webkit-box-decoration-break-clone-inline-001.html
+- [1144] [WPT reftest] css/css-break/webkit-box-decoration-break-clone-inline-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/box-decoration-break-clone-inline-001-ref.html (==)
@@ -2532,7 +2597,7 @@
   stable page 1: diffRatio=0.0009064193573009694, diffPixels=760
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/box-decoration-break-clone-inline-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1165] [WPT print-reftest] css/css-break/abspos-001-print.html
+- [1170] [WPT print-reftest] css/css-break/abspos-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/abspos-001-print-ref.html (==)
@@ -2545,7 +2610,7 @@
   stable page 2: diffRatio=0.0625, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/abspos-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1166] [WPT print-reftest] css/css-break/abspos-002-print.html
+- [1171] [WPT print-reftest] css/css-break/abspos-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/abspos-002-print-ref.html (==)
@@ -2560,7 +2625,7 @@
   stable page 3: diffRatio=0.1875, diffPixels=15000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/abspos-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1167] [WPT print-reftest] css/css-break/abspos-003-print.html
+- [1172] [WPT print-reftest] css/css-break/abspos-003-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/abspos-003-print-ref.html (==)
@@ -2573,7 +2638,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/abspos-003-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1170] [WPT print-reftest] css/css-break/block-001-wm-vlr-print.html
+- [1175] [WPT print-reftest] css/css-break/block-001-wm-vlr-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/block-001-wm-vlr-ref.html (==)
@@ -2586,7 +2651,7 @@
   stable selected pages: test=[1], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/block-001-wm-vlr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1171] [WPT print-reftest] css/css-break/block-001-wm-vrl-print.html
+- [1176] [WPT print-reftest] css/css-break/block-001-wm-vrl-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/block-001-wm-vrl-ref.html (==)
@@ -2599,7 +2664,7 @@
   stable selected pages: test=[1], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/block-001-wm-vrl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1172] [WPT print-reftest] css/css-break/block-002-wm-vlr-print.html
+- [1177] [WPT print-reftest] css/css-break/block-002-wm-vlr-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/block-002-wm-vlr-ref.html (==)
@@ -2612,7 +2677,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/block-002-wm-vlr-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1173] [WPT print-reftest] css/css-break/block-002-wm-vrl-print.html
+- [1178] [WPT print-reftest] css/css-break/block-002-wm-vrl-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/block-002-wm-vrl-ref.html (==)
@@ -2625,7 +2690,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/block-002-wm-vrl-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1175] [WPT print-reftest] css/css-break/break-inside-avoid-multicol-001-print.html
+- [1180] [WPT print-reftest] css/css-break/break-inside-avoid-multicol-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/break-inside-avoid-multicol-001-print-ref.html (==)
@@ -2640,7 +2705,7 @@
   stable page 2: diffRatio=0.2, diffPixels=27648
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/break-inside-avoid-multicol-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1179] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-063-print.html
+- [1184] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-063-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-063-print-ref.html (==)
@@ -2657,7 +2722,7 @@
   stable page 3: diffRatio=0.21878616898148148, diffPixels=30245
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-063-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1180] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-064-print.html
+- [1185] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-064-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-064-print-ref.html (==)
@@ -2670,7 +2735,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2, 3, 4]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-064-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1181] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-075-print.html
+- [1186] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-075-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-075-print-ref.html (==)
@@ -2683,7 +2748,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-075-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1182] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-076-print.html
+- [1187] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-076-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-076-print-ref.html (==)
@@ -2696,7 +2761,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-076-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1183] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-080-print.html
+- [1188] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-080-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-080-print-ref.html (==)
@@ -2711,7 +2776,7 @@
   stable page 2: diffRatio=0.2029441550925926, diffPixels=28055
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-080-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1184] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081a-print.html
+- [1189] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html (==)
@@ -2724,7 +2789,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1185] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081b-print.html
+- [1190] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html (==)
@@ -2737,7 +2802,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1186] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081c-print.html
+- [1191] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html (==)
@@ -2750,7 +2815,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1187] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081d-print.html
+- [1192] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-081d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html (==)
@@ -2763,7 +2828,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-081-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1188] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082a-print.html
+- [1193] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html (==)
@@ -2776,7 +2841,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1189] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082b-print.html
+- [1194] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html (==)
@@ -2789,7 +2854,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1190] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082c-print.html
+- [1195] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html (==)
@@ -2802,7 +2867,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1191] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082d-print.html
+- [1196] [WPT print-reftest] css/css-break/flexbox/multi-line-row-flex-fragmentation-082d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html (==)
@@ -2815,7 +2880,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/multi-line-row-flex-fragmentation-082-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1192] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-060-print.html
+- [1197] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-060-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-060-print-ref.html (==)
@@ -2832,7 +2897,7 @@
   stable page 3: diffRatio=0.21889467592592593, diffPixels=30260
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-060-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1193] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-065-print.html
+- [1198] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-065-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-065-print-ref.html (==)
@@ -2845,7 +2910,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-065-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1194] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-066-print.html
+- [1199] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-066-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-066-print-ref.html (==)
@@ -2858,7 +2923,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-066-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1195] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068a-print.html
+- [1200] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html (==)
@@ -2871,7 +2936,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1196] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068b-print.html
+- [1201] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html (==)
@@ -2884,7 +2949,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1197] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068c-print.html
+- [1202] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html (==)
@@ -2897,7 +2962,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1198] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068d-print.html
+- [1203] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-068d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html (==)
@@ -2910,7 +2975,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-068-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1199] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069a-print.html
+- [1204] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html (==)
@@ -2923,7 +2988,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1200] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069b-print.html
+- [1205] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html (==)
@@ -2936,7 +3001,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1201] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069c-print.html
+- [1206] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html (==)
@@ -2949,7 +3014,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1202] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069d-print.html
+- [1207] [WPT print-reftest] css/css-break/flexbox/single-line-column-flex-fragmentation-069d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html (==)
@@ -2962,7 +3027,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-column-flex-fragmentation-069-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1203] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-042-print.html
+- [1208] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-042-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-row-flex-fragmentation-042-print-ref.html (==)
@@ -2975,7 +3040,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-row-flex-fragmentation-042-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1204] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-045-print.html
+- [1209] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-045-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-row-flex-fragmentation-045-print-ref.html (==)
@@ -2988,7 +3053,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-row-flex-fragmentation-045-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1205] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-046-print.html
+- [1210] [WPT print-reftest] css/css-break/flexbox/single-line-row-flex-fragmentation-046-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/flexbox/single-line-row-flex-fragmentation-046-print-ref.html (==)
@@ -3001,7 +3066,7 @@
   stable selected pages: test=[1, 2, 3], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/flexbox/single-line-row-flex-fragmentation-046-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1206] [WPT print-reftest] css/css-break/float-with-large-margin-bottom-cross-page-001-print.html
+- [1211] [WPT print-reftest] css/css-break/float-with-large-margin-bottom-cross-page-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/float-with-large-margin-bottom-cross-page-001-print-ref.html (==)
@@ -3016,7 +3081,7 @@
   stable page 2: diffRatio=0.08981481481481482, diffPixels=12416
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/float-with-large-margin-bottom-cross-page-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1209] [WPT print-reftest] css/css-break/ink-overflow-001-print.html
+- [1214] [WPT print-reftest] css/css-break/ink-overflow-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: about:blank (==)
@@ -3029,7 +3094,7 @@
   stable page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
   stable reference render: https://vivliostyle.org/viewer/#src=about:blank&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1210] [WPT print-reftest] css/css-break/overflowed-abs-pos-with-percentage-height-print.html
+- [1215] [WPT print-reftest] css/css-break/overflowed-abs-pos-with-percentage-height-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/overflowed-abs-pos-with-percentage-height-print-ref.html (==)
@@ -3042,7 +3107,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/overflowed-abs-pos-with-percentage-height-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1211] [WPT print-reftest] css/css-break/overflowing-block-002-print.html
+- [1216] [WPT print-reftest] css/css-break/overflowing-block-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/overflowing-block-002-print-ref.html (==)
@@ -3055,7 +3120,7 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/overflowing-block-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1213] [WPT print-reftest] css/css-break/root-margin-001-print.html
+- [1218] [WPT print-reftest] css/css-break/root-margin-001-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/root-margin-001-print-ref.html (==)
@@ -3068,7 +3133,7 @@
   stable selected pages: test=[1], reference=[1, 2]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/root-margin-001-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1214] [WPT print-reftest] css/css-break/table/repeated-section/fixedpos-in-footer-forced-break-print.html
+- [1219] [WPT print-reftest] css/css-break/table/repeated-section/fixedpos-in-footer-forced-break-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/repeated-section/fixedpos-in-footer-forced-break-print-ref.html (==)
@@ -3081,7 +3146,7 @@
   stable page 4: diffRatio=0.001272565071368598, diffPixels=1067
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/repeated-section/fixedpos-in-footer-forced-break-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1215] [WPT print-reftest] css/css-break/table/table-fragmentation-001a-print.html
+- [1220] [WPT print-reftest] css/css-break/table/table-fragmentation-001a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-001a-print-ref.html (==)
@@ -3094,7 +3159,7 @@
   stable page 2: diffRatio=0.125, diffPixels=17280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-001a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1216] [WPT print-reftest] css/css-break/table/table-fragmentation-001b-print.html
+- [1221] [WPT print-reftest] css/css-break/table/table-fragmentation-001b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-001a-print-ref.html (==)
@@ -3107,7 +3172,7 @@
   stable page 2: diffRatio=0.125, diffPixels=17280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-001a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1217] [WPT print-reftest] css/css-break/table/table-fragmentation-001c-print.html
+- [1222] [WPT print-reftest] css/css-break/table/table-fragmentation-001c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-001c-print-ref.html (==)
@@ -3120,7 +3185,7 @@
   stable page 2: diffRatio=0.125, diffPixels=17280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-001c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1218] [WPT print-reftest] css/css-break/table/table-fragmentation-001d-print.html
+- [1223] [WPT print-reftest] css/css-break/table/table-fragmentation-001d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-001c-print-ref.html (==)
@@ -3133,7 +3198,7 @@
   stable page 2: diffRatio=0.125, diffPixels=17280
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-001c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1219] [WPT print-reftest] css/css-break/table/table-fragmentation-002a-print.html
+- [1224] [WPT print-reftest] css/css-break/table/table-fragmentation-002a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-002a-print-ref.html (==)
@@ -3146,7 +3211,7 @@
   stable page 3: diffRatio=0.1267722800925926, diffPixels=17525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-002a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1220] [WPT print-reftest] css/css-break/table/table-fragmentation-002b-print.html
+- [1225] [WPT print-reftest] css/css-break/table/table-fragmentation-002b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-002a-print-ref.html (==)
@@ -3159,7 +3224,7 @@
   stable page 3: diffRatio=0.1267722800925926, diffPixels=17525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-002a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1221] [WPT print-reftest] css/css-break/table/table-fragmentation-002c-print.html
+- [1226] [WPT print-reftest] css/css-break/table/table-fragmentation-002c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-002c-print-ref.html (==)
@@ -3172,7 +3237,7 @@
   stable page 3: diffRatio=0.1267722800925926, diffPixels=17525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-002c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1222] [WPT print-reftest] css/css-break/table/table-fragmentation-002d-print.html
+- [1227] [WPT print-reftest] css/css-break/table/table-fragmentation-002d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-002c-print-ref.html (==)
@@ -3185,7 +3250,7 @@
   stable page 3: diffRatio=0.1267722800925926, diffPixels=17525
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-002c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1223] [WPT print-reftest] css/css-break/table/table-fragmentation-003a-print.html
+- [1228] [WPT print-reftest] css/css-break/table/table-fragmentation-003a-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-003a-print-ref.html (==)
@@ -3198,7 +3263,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-003a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1224] [WPT print-reftest] css/css-break/table/table-fragmentation-003b-print.html
+- [1229] [WPT print-reftest] css/css-break/table/table-fragmentation-003b-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-003a-print-ref.html (==)
@@ -3211,7 +3276,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-003a-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1225] [WPT print-reftest] css/css-break/table/table-fragmentation-003c-print.html
+- [1230] [WPT print-reftest] css/css-break/table/table-fragmentation-003c-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-003c-print-ref.html (==)
@@ -3224,7 +3289,7 @@
   stable selected pages: test=[1], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-003c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1226] [WPT print-reftest] css/css-break/table/table-fragmentation-003d-print.html
+- [1231] [WPT print-reftest] css/css-break/table/table-fragmentation-003d-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-fragmentation-003c-print-ref.html (==)
@@ -3237,7 +3302,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-fragmentation-003c-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1229] [WPT print-reftest] css/css-break/table/table-row-group-break-inside-avoid-later-forced-break-print.html
+- [1234] [WPT print-reftest] css/css-break/table/table-row-group-break-inside-avoid-later-forced-break-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/table/table-row-group-break-inside-avoid-later-forced-break-print-ref.html (==)
@@ -3250,7 +3315,7 @@
   stable selected pages: test=[1, 2, 3, 4], reference=[1, 2, 3]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/table/table-row-group-break-inside-avoid-later-forced-break-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1231] [WPT print-reftest] css/css-break/trailing-margin-before-empty-block-002-print.html
+- [1236] [WPT print-reftest] css/css-break/trailing-margin-before-empty-block-002-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/trailing-margin-before-empty-block-002-print-ref.html (==)
@@ -3263,7 +3328,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/trailing-margin-before-empty-block-002-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1232] [WPT print-reftest] css/css-break/transform-022-print.html
+- [1237] [WPT print-reftest] css/css-break/transform-022-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/transform-022-print-ref.html (==)
@@ -3276,7 +3341,7 @@
   stable selected pages: test=[1, 2], reference=[1]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/transform-022-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1234] [WPT print-reftest] css/css-break/transform-024-print.html
+- [1239] [WPT print-reftest] css/css-break/transform-024-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/transform-024-print-ref.html (==)
@@ -3289,7 +3354,7 @@
   stable selected pages: test=[1, 2], reference=[1, 2, 3, 4, 5]
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-break/transform-024-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [1235] [WPT print-reftest] css/css-break/underflow-from-next-page-print.html
+- [1240] [WPT print-reftest] css/css-break/underflow-from-next-page-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-break/underflow-from-next-page-print-ref.html (==)

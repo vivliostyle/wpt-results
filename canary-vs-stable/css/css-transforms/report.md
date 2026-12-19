@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 799
-- Entries with differences: 251 (improvement: 1, pending: 250, triaged: 0)
+- Entries with differences: 250 (pending: 250, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":547,"known-fail":250,"improvement":1,"unchanged":1}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":548,"known-fail":250,"unchanged":1}
 
 ## Differences
 
@@ -1907,15 +1907,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform-background-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.006542916571254102, diffPixels=5486
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform-background-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0418] [WPT reftest] css/css-transforms/transform-box/fill-box-mutation-002.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/css-transforms/transform-box/reference/greensquare200x200.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform-box/fill-box-mutation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.04770628196320892, diffPixels=40000
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform-box/reference/greensquare200x200.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0431] [WPT reftest] css/css-transforms/transform-box/svgbox-stroke-box-005.html
   triage: pending

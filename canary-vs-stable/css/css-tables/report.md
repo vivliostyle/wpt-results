@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 185
+- Compared entries: 187
 - Entries with differences: 39 (pending: 39, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":39,"pass":146}
+- Outcome summary: {"known-fail":39,"pass":148}
 
 ## Differences
 

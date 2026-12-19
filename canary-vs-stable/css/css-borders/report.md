@@ -192,7 +192,7 @@
   stable page 1: diffRatio=0.002385314098160446, diffPixels=2000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/reference/border-right-width-1px-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0114] [WPT reftest] css/css-borders/border-shape/border-shape-backdrop-filter.html
+- [0115] [WPT reftest] css/css-borders/border-shape/border-shape-backdrop-filter.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-backdrop-filter-ref.html (==)
@@ -205,7 +205,7 @@
   stable page 1: diffRatio=0.015534358064269903, diffPixels=13025
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-backdrop-filter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0115] [WPT reftest] css/css-borders/border-shape/border-shape-background-clip.html
+- [0116] [WPT reftest] css/css-borders/border-shape/border-shape-background-clip.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-background-clip-ref.html (==)
@@ -220,7 +220,7 @@
   stable page 2: diffRatio=0.00047706281963208914, diffPixels=400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-background-clip-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0116] [WPT reftest] css/css-borders/border-shape/border-shape-background-extents.html
+- [0117] [WPT reftest] css/css-borders/border-shape/border-shape-background-extents.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-background-extents-ref.html (==)
@@ -233,7 +233,7 @@
   stable page 1: diffRatio=0.040671990687733764, diffPixels=34102
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-background-extents-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0119] [WPT reftest] css/css-borders/border-shape/border-shape-background-repeat.html
+- [0120] [WPT reftest] css/css-borders/border-shape/border-shape-background-repeat.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-background-repeat-ref.html (==)
@@ -246,7 +246,7 @@
   stable page 1: diffRatio=0.10246235974353103, diffPixels=85911
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-background-repeat-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0121] [WPT reftest] css/css-borders/border-shape/border-shape-circle-extent-keywords.html
+- [0122] [WPT reftest] css/css-borders/border-shape/border-shape-circle-extent-keywords.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-circle-extent-keywords-ref.html (==)
@@ -259,7 +259,7 @@
   stable page 3: diffRatio=0.11274544882070071, diffPixels=94533
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-circle-extent-keywords-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0123] [WPT reftest] css/css-borders/border-shape/border-shape-collapsed-shape-clips-background.html
+- [0124] [WPT reftest] css/css-borders/border-shape/border-shape-collapsed-shape-clips-background.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-collapsed-shape-clips-background-ref.html (==)
@@ -272,7 +272,7 @@
   stable page 1: diffRatio=0.04675692695214106, diffPixels=39204
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-collapsed-shape-clips-background-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0126] [WPT reftest] css/css-borders/border-shape/border-shape-dynamic-color.html
+- [0127] [WPT reftest] css/css-borders/border-shape/border-shape-dynamic-color.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-dynamic-color-ref.html (==)
@@ -285,7 +285,7 @@
   stable page 1: diffRatio=0.009851347225402641, diffPixels=8260
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-dynamic-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0127] [WPT reftest] css/css-borders/border-shape/border-shape-ellipse-corner-keywords.tentative.html
+- [0128] [WPT reftest] css/css-borders/border-shape/border-shape-ellipse-corner-keywords.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-ellipse-corner-keywords-ref.html (==)
@@ -298,7 +298,7 @@
   stable page 1: diffRatio=0.11274544882070071, diffPixels=94533
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-ellipse-corner-keywords-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0129] [WPT reftest] css/css-borders/border-shape/border-shape-filter-drop-shadow.html
+- [0130] [WPT reftest] css/css-borders/border-shape/border-shape-filter-drop-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-filter-drop-shadow-ref.html (==)
@@ -311,7 +311,7 @@
   stable page 1: diffRatio=0.0026548545912525763, diffPixels=2226
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-filter-drop-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0140] [WPT reftest] css/css-borders/border-shape/border-shape-outline-dashed.html
+- [0141] [WPT reftest] css/css-borders/border-shape/border-shape-outline-dashed.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-outline-dashed-ref.html (==)
@@ -324,7 +324,7 @@
   stable page 1: diffRatio=0.003377604762995191, diffPixels=2832
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-outline-dashed-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0147] [WPT reftest] css/css-borders/border-shape/border-shape-outline-groove.html
+- [0148] [WPT reftest] css/css-borders/border-shape/border-shape-outline-groove.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-outline-groove-ref.html (==)
@@ -337,7 +337,7 @@
   stable page 1: diffRatio=0.005306131211357912, diffPixels=4449
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-outline-groove-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0148] [WPT reftest] css/css-borders/border-shape/border-shape-outline-inset.html
+- [0149] [WPT reftest] css/css-borders/border-shape/border-shape-outline-inset.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-outline-inset-ref.html (==)
@@ -350,7 +350,7 @@
   stable page 1: diffRatio=0.0056066807877261276, diffPixels=4701
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-outline-inset-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0151] [WPT reftest] css/css-borders/border-shape/border-shape-outline-outset.html
+- [0152] [WPT reftest] css/css-borders/border-shape/border-shape-outline-outset.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-outline-outset-ref.html (==)
@@ -363,7 +363,7 @@
   stable page 1: diffRatio=0.0056066807877261276, diffPixels=4701
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-outline-outset-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0152] [WPT reftest] css/css-borders/border-shape/border-shape-outline-ridge.html
+- [0153] [WPT reftest] css/css-borders/border-shape/border-shape-outline-ridge.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-outline-ridge-ref.html (==)
@@ -376,7 +376,7 @@
   stable page 1: diffRatio=0.0052524616441493015, diffPixels=4404
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-outline-ridge-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0176] [WPT reftest] css/css-borders/border-shape/border-shape-stroke-from-border.html
+- [0177] [WPT reftest] css/css-borders/border-shape/border-shape-stroke-from-border.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-stroke-from-border-ref.html (==)
@@ -389,7 +389,7 @@
   stable page 1: diffRatio=0.03935291199145104, diffPixels=32996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-borders/border-shape/border-shape-stroke-from-border-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0178] [WPT reftest] css/css-borders/border-shape/border-shape-two-shapes-shadow.html
+- [0179] [WPT reftest] css/css-borders/border-shape/border-shape-two-shapes-shadow.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-borders/border-shape/border-shape-two-shapes-shadow-ref.html (==)
