@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 507
-- Entries with differences: 151 (pending: 151, triaged: 0)
+- Compared entries: 509
+- Entries with differences: 152 (pending: 152, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 2
-- Outcome summary: {"pass":356,"known-fail":149,"regression":2}
+- Screenshot mismatches: 1
+- Outcome summary: {"pass":357,"known-fail":151,"regression":1}
 
 ## Differences
 
@@ -569,7 +569,20 @@
   stable page 1: diffRatio=0.02385314098160446, diffPixels=20000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/image-set/image-set-resolution-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0210] [WPT reftest] css/css-images/image-set/image-set-type-rendering-2.html
+- [0210] [WPT reftest] css/css-images/image-set/image-set-resolution-svg.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-images/image-set/image-set-resolution-svg-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-images/image-set/image-set-resolution-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.07155942294481338, diffPixels=60000
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-images/image-set/image-set-resolution-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/image-set/image-set-resolution-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.07155942294481338, diffPixels=60000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/image-set/image-set-resolution-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0212] [WPT reftest] css/css-images/image-set/image-set-type-rendering-2.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/image-set/reference/image-set-rendering-ref.html (==)
@@ -582,7 +595,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/image-set/reference/image-set-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0216] [WPT reftest] css/css-images/image-set/image-set-unordered-res-rendering.html
+- [0218] [WPT reftest] css/css-images/image-set/image-set-unordered-res-rendering.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/image-set/reference/image-set-rendering-ref.html (==)
@@ -595,7 +608,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/image-set/reference/image-set-rendering-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0222] [WPT reftest] css/css-images/linear-gradient-body-sibling-index.html
+- [0224] [WPT reftest] css/css-images/linear-gradient-body-sibling-index.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/linear-gradient-body-sibling-index-ref.html (==)
@@ -608,7 +621,7 @@
   stable page 1: diffRatio=0.005493378368063507, diffPixels=4606
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/linear-gradient-body-sibling-index-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0244] [WPT reftest] css/css-images/object-fit-change-svg-001o.html
+- [0246] [WPT reftest] css/css-images/object-fit-change-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-change-svg-001-ref.html (==)
@@ -621,7 +634,7 @@
   stable page 1: diffRatio=0.020718838256621634, diffPixels=17372
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-change-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0245] [WPT reftest] css/css-images/object-fit-contain-png-001c.html
+- [0247] [WPT reftest] css/css-images/object-fit-contain-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-png-001-ref.html (==)
@@ -634,7 +647,7 @@
   stable page 1: diffRatio=0.014054270666361347, diffPixels=11784
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0250] [WPT reftest] css/css-images/object-fit-contain-png-002c.html
+- [0252] [WPT reftest] css/css-images/object-fit-contain-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-png-002-ref.html (==)
@@ -647,7 +660,7 @@
   stable page 1: diffRatio=0.013944546217845966, diffPixels=11692
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0255] [WPT reftest] css/css-images/object-fit-contain-svg-001e.html
+- [0257] [WPT reftest] css/css-images/object-fit-contain-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-001-ref.html (==)
@@ -660,7 +673,7 @@
   stable page 1: diffRatio=0.014569498511564003, diffPixels=12216
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0257] [WPT reftest] css/css-images/object-fit-contain-svg-001o.html
+- [0259] [WPT reftest] css/css-images/object-fit-contain-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-001-ref.html (==)
@@ -673,7 +686,7 @@
   stable page 1: diffRatio=0.014569498511564003, diffPixels=12216
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0259] [WPT reftest] css/css-images/object-fit-contain-svg-002e.html
+- [0261] [WPT reftest] css/css-images/object-fit-contain-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-002-ref.html (==)
@@ -686,7 +699,7 @@
   stable page 1: diffRatio=0.014803259293183726, diffPixels=12412
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0261] [WPT reftest] css/css-images/object-fit-contain-svg-002o.html
+- [0263] [WPT reftest] css/css-images/object-fit-contain-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-002-ref.html (==)
@@ -699,7 +712,7 @@
   stable page 1: diffRatio=0.014803259293183726, diffPixels=12412
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0263] [WPT reftest] css/css-images/object-fit-contain-svg-003e.html
+- [0265] [WPT reftest] css/css-images/object-fit-contain-svg-003e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-003-ref.html (==)
@@ -712,7 +725,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0265] [WPT reftest] css/css-images/object-fit-contain-svg-003o.html
+- [0267] [WPT reftest] css/css-images/object-fit-contain-svg-003o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-003-ref.html (==)
@@ -725,7 +738,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0267] [WPT reftest] css/css-images/object-fit-contain-svg-004e.html
+- [0269] [WPT reftest] css/css-images/object-fit-contain-svg-004e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-004-ref.html (==)
@@ -738,7 +751,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0269] [WPT reftest] css/css-images/object-fit-contain-svg-004o.html
+- [0271] [WPT reftest] css/css-images/object-fit-contain-svg-004o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-004-ref.html (==)
@@ -751,7 +764,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0271] [WPT reftest] css/css-images/object-fit-contain-svg-005e.html
+- [0273] [WPT reftest] css/css-images/object-fit-contain-svg-005e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-005-ref.html (==)
@@ -764,7 +777,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0273] [WPT reftest] css/css-images/object-fit-contain-svg-005o.html
+- [0275] [WPT reftest] css/css-images/object-fit-contain-svg-005o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-005-ref.html (==)
@@ -777,7 +790,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0275] [WPT reftest] css/css-images/object-fit-contain-svg-006e.html
+- [0277] [WPT reftest] css/css-images/object-fit-contain-svg-006e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-006-ref.html (==)
@@ -790,7 +803,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0277] [WPT reftest] css/css-images/object-fit-contain-svg-006o.html
+- [0279] [WPT reftest] css/css-images/object-fit-contain-svg-006o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-006-ref.html (==)
@@ -803,7 +816,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0279] [WPT reftest] css/css-images/object-fit-contain-svg-zero-height.html
+- [0281] [WPT reftest] css/css-images/object-fit-contain-svg-zero-height.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-contain-svg-zero-height-ref.html (==)
@@ -816,7 +829,7 @@
   stable page 1: diffRatio=0.005963285245401115, diffPixels=5000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-contain-svg-zero-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0280] [WPT reftest] css/css-images/object-fit-containcontainintrinsicsize-png-001c.tentative.html
+- [0282] [WPT reftest] css/css-images/object-fit-containcontainintrinsicsize-png-001c.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-containsize-png-001-ref.tentative.html (==)
@@ -829,7 +842,7 @@
   stable page 1: diffRatio=0.004885123273032593, diffPixels=4096
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-containsize-png-001-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0284] [WPT reftest] css/css-images/object-fit-containsize-png-001c.tentative.html
+- [0286] [WPT reftest] css/css-images/object-fit-containsize-png-001c.tentative.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-containsize-png-001-ref.tentative.html (==)
@@ -842,7 +855,7 @@
   stable page 1: diffRatio=0.004885123273032593, diffPixels=4096
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-containsize-png-001-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0288] [WPT reftest] css/css-images/object-fit-cover-png-001c.html
+- [0290] [WPT reftest] css/css-images/object-fit-cover-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-png-001-ref.html (==)
@@ -855,7 +868,7 @@
   stable page 1: diffRatio=0.025549099305396533, diffPixels=21422
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0293] [WPT reftest] css/css-images/object-fit-cover-png-002c.html
+- [0295] [WPT reftest] css/css-images/object-fit-cover-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-png-002-ref.html (==)
@@ -868,7 +881,7 @@
   stable page 1: diffRatio=0.025558640561789175, diffPixels=21430
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0298] [WPT reftest] css/css-images/object-fit-cover-svg-001e.html
+- [0300] [WPT reftest] css/css-images/object-fit-cover-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-001-ref.html (==)
@@ -881,7 +894,7 @@
   stable page 1: diffRatio=0.006993740935806427, diffPixels=5864
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0300] [WPT reftest] css/css-images/object-fit-cover-svg-001o.html
+- [0302] [WPT reftest] css/css-images/object-fit-cover-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-001-ref.html (==)
@@ -894,7 +907,7 @@
   stable page 1: diffRatio=0.006993740935806427, diffPixels=5864
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0302] [WPT reftest] css/css-images/object-fit-cover-svg-002e.html
+- [0304] [WPT reftest] css/css-images/object-fit-cover-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-002-ref.html (==)
@@ -907,7 +920,7 @@
   stable page 1: diffRatio=0.006965117166628502, diffPixels=5840
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0304] [WPT reftest] css/css-images/object-fit-cover-svg-002o.html
+- [0306] [WPT reftest] css/css-images/object-fit-cover-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-002-ref.html (==)
@@ -920,7 +933,7 @@
   stable page 1: diffRatio=0.006965117166628502, diffPixels=5840
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0306] [WPT reftest] css/css-images/object-fit-cover-svg-003e.html
+- [0308] [WPT reftest] css/css-images/object-fit-cover-svg-003e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-003-ref.html (==)
@@ -933,7 +946,7 @@
   stable page 1: diffRatio=0.014562342569269521, diffPixels=12210
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0308] [WPT reftest] css/css-images/object-fit-cover-svg-003o.html
+- [0310] [WPT reftest] css/css-images/object-fit-cover-svg-003o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-003-ref.html (==)
@@ -946,7 +959,7 @@
   stable page 1: diffRatio=0.014562342569269521, diffPixels=12210
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0310] [WPT reftest] css/css-images/object-fit-cover-svg-004e.html
+- [0312] [WPT reftest] css/css-images/object-fit-cover-svg-004e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-004-ref.html (==)
@@ -959,7 +972,7 @@
   stable page 1: diffRatio=0.014710232043355469, diffPixels=12334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0312] [WPT reftest] css/css-images/object-fit-cover-svg-004o.html
+- [0314] [WPT reftest] css/css-images/object-fit-cover-svg-004o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-004-ref.html (==)
@@ -972,7 +985,7 @@
   stable page 1: diffRatio=0.014710232043355469, diffPixels=12334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0314] [WPT reftest] css/css-images/object-fit-cover-svg-005e.html
+- [0316] [WPT reftest] css/css-images/object-fit-cover-svg-005e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-005-ref.html (==)
@@ -985,7 +998,7 @@
   stable page 1: diffRatio=0.014562342569269521, diffPixels=12210
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0316] [WPT reftest] css/css-images/object-fit-cover-svg-005o.html
+- [0318] [WPT reftest] css/css-images/object-fit-cover-svg-005o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-005-ref.html (==)
@@ -998,7 +1011,7 @@
   stable page 1: diffRatio=0.014562342569269521, diffPixels=12210
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0318] [WPT reftest] css/css-images/object-fit-cover-svg-006e.html
+- [0320] [WPT reftest] css/css-images/object-fit-cover-svg-006e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-006-ref.html (==)
@@ -1011,7 +1024,7 @@
   stable page 1: diffRatio=0.014710232043355469, diffPixels=12334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0320] [WPT reftest] css/css-images/object-fit-cover-svg-006o.html
+- [0322] [WPT reftest] css/css-images/object-fit-cover-svg-006o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-cover-svg-006-ref.html (==)
@@ -1024,7 +1037,7 @@
   stable page 1: diffRatio=0.014710232043355469, diffPixels=12334
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-cover-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0322] [WPT reftest] css/css-images/object-fit-dyn-aspect-ratio-001.html
+- [0324] [WPT reftest] css/css-images/object-fit-dyn-aspect-ratio-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-dyn-aspect-ratio-001-ref.html (==)
@@ -1037,7 +1050,7 @@
   stable page 1: diffRatio=0.008167315472101366, diffPixels=6848
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-dyn-aspect-ratio-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0323] [WPT reftest] css/css-images/object-fit-dyn-aspect-ratio-002.html
+- [0325] [WPT reftest] css/css-images/object-fit-dyn-aspect-ratio-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-dyn-aspect-ratio-002-ref.html (==)
@@ -1050,7 +1063,7 @@
   stable page 1: diffRatio=0.009011716662850165, diffPixels=7556
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-dyn-aspect-ratio-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0324] [WPT reftest] css/css-images/object-fit-embedded-svg-dynamic-change.html
+- [0326] [WPT reftest] css/css-images/object-fit-embedded-svg-dynamic-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-embedded-svg-dynamic-change-ref.html (==)
@@ -1063,7 +1076,7 @@
   stable page 1: diffRatio=0.0024807266620868636, diffPixels=2080
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-embedded-svg-dynamic-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0325] [WPT reftest] css/css-images/object-fit-embedded-svg-root-will-change-dynamic-change.html
+- [0327] [WPT reftest] css/css-images/object-fit-embedded-svg-root-will-change-dynamic-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-embedded-svg-root-will-change-dynamic-change-ref.html (==)
@@ -1076,7 +1089,7 @@
   stable page 1: diffRatio=0.0027860468666514007, diffPixels=2336
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-embedded-svg-root-will-change-dynamic-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0326] [WPT reftest] css/css-images/object-fit-embedded-svg-root-will-change.html
+- [0328] [WPT reftest] css/css-images/object-fit-embedded-svg-root-will-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-embedded-svg-root-will-change-ref.html (==)
@@ -1089,7 +1102,7 @@
   stable page 1: diffRatio=0.0025570567132279978, diffPixels=2144
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-embedded-svg-root-will-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0327] [WPT reftest] css/css-images/object-fit-embedded-svg-will-change.html
+- [0329] [WPT reftest] css/css-images/object-fit-embedded-svg-will-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-embedded-svg-will-change-ref.html (==)
@@ -1102,7 +1115,7 @@
   stable page 1: diffRatio=0.0020990764063811922, diffPixels=1760
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-embedded-svg-will-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0328] [WPT reftest] css/css-images/object-fit-fill-png-001c.html
+- [0330] [WPT reftest] css/css-images/object-fit-fill-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-png-001-ref.html (==)
@@ -1115,7 +1128,7 @@
   stable page 1: diffRatio=0.025549099305396533, diffPixels=21422
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0333] [WPT reftest] css/css-images/object-fit-fill-png-002c.html
+- [0335] [WPT reftest] css/css-images/object-fit-fill-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-png-002-ref.html (==)
@@ -1128,7 +1141,7 @@
   stable page 1: diffRatio=0.025549099305396533, diffPixels=21422
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0338] [WPT reftest] css/css-images/object-fit-fill-svg-001e.html
+- [0340] [WPT reftest] css/css-images/object-fit-fill-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-001-ref.html (==)
@@ -1141,7 +1154,7 @@
   stable page 1: diffRatio=0.00123082207465079, diffPixels=1032
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0340] [WPT reftest] css/css-images/object-fit-fill-svg-001o.html
+- [0342] [WPT reftest] css/css-images/object-fit-fill-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-001-ref.html (==)
@@ -1154,7 +1167,7 @@
   stable page 1: diffRatio=0.00123082207465079, diffPixels=1032
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0342] [WPT reftest] css/css-images/object-fit-fill-svg-002e.html
+- [0344] [WPT reftest] css/css-images/object-fit-fill-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-002-ref.html (==)
@@ -1167,7 +1180,7 @@
   stable page 1: diffRatio=0.00123082207465079, diffPixels=1032
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0344] [WPT reftest] css/css-images/object-fit-fill-svg-002o.html
+- [0346] [WPT reftest] css/css-images/object-fit-fill-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-002-ref.html (==)
@@ -1180,7 +1193,7 @@
   stable page 1: diffRatio=0.00123082207465079, diffPixels=1032
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0346] [WPT reftest] css/css-images/object-fit-fill-svg-003e.html
+- [0348] [WPT reftest] css/css-images/object-fit-fill-svg-003e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-003-ref.html (==)
@@ -1193,7 +1206,7 @@
   stable page 1: diffRatio=0.0013954087474238608, diffPixels=1170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0348] [WPT reftest] css/css-images/object-fit-fill-svg-003o.html
+- [0350] [WPT reftest] css/css-images/object-fit-fill-svg-003o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-003-ref.html (==)
@@ -1206,7 +1219,7 @@
   stable page 1: diffRatio=0.0013954087474238608, diffPixels=1170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0350] [WPT reftest] css/css-images/object-fit-fill-svg-004e.html
+- [0352] [WPT reftest] css/css-images/object-fit-fill-svg-004e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-004-ref.html (==)
@@ -1219,7 +1232,7 @@
   stable page 1: diffRatio=0.0010137584917181894, diffPixels=850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0352] [WPT reftest] css/css-images/object-fit-fill-svg-004o.html
+- [0354] [WPT reftest] css/css-images/object-fit-fill-svg-004o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-004-ref.html (==)
@@ -1232,7 +1245,7 @@
   stable page 1: diffRatio=0.0010137584917181894, diffPixels=850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0354] [WPT reftest] css/css-images/object-fit-fill-svg-005e.html
+- [0356] [WPT reftest] css/css-images/object-fit-fill-svg-005e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-005-ref.html (==)
@@ -1245,7 +1258,7 @@
   stable page 1: diffRatio=0.0013954087474238608, diffPixels=1170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0356] [WPT reftest] css/css-images/object-fit-fill-svg-005o.html
+- [0358] [WPT reftest] css/css-images/object-fit-fill-svg-005o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-005-ref.html (==)
@@ -1258,7 +1271,7 @@
   stable page 1: diffRatio=0.0013954087474238608, diffPixels=1170
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0358] [WPT reftest] css/css-images/object-fit-fill-svg-006e.html
+- [0360] [WPT reftest] css/css-images/object-fit-fill-svg-006e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-006-ref.html (==)
@@ -1271,7 +1284,7 @@
   stable page 1: diffRatio=0.0010137584917181894, diffPixels=850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0360] [WPT reftest] css/css-images/object-fit-fill-svg-006o.html
+- [0362] [WPT reftest] css/css-images/object-fit-fill-svg-006o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-fill-svg-006-ref.html (==)
@@ -1284,7 +1297,7 @@
   stable page 1: diffRatio=0.0010137584917181894, diffPixels=850
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-fill-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0363] [WPT reftest] css/css-images/object-fit-none-png-001c.html
+- [0365] [WPT reftest] css/css-images/object-fit-none-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-png-001-ref.html (==)
@@ -1297,7 +1310,7 @@
   stable page 1: diffRatio=0.0026071483092893672, diffPixels=2186
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0368] [WPT reftest] css/css-images/object-fit-none-png-002c.html
+- [0370] [WPT reftest] css/css-images/object-fit-none-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-png-002-ref.html (==)
@@ -1310,7 +1323,7 @@
   stable page 1: diffRatio=0.002616689565682009, diffPixels=2194
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0373] [WPT reftest] css/css-images/object-fit-none-svg-001e.html
+- [0375] [WPT reftest] css/css-images/object-fit-none-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-001-ref.html (==)
@@ -1323,7 +1336,7 @@
   stable page 1: diffRatio=0.024897908556598732, diffPixels=20876
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0375] [WPT reftest] css/css-images/object-fit-none-svg-001o.html
+- [0377] [WPT reftest] css/css-images/object-fit-none-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-001-ref.html (==)
@@ -1336,7 +1349,7 @@
   stable page 1: diffRatio=0.024897908556598732, diffPixels=20876
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0377] [WPT reftest] css/css-images/object-fit-none-svg-002e.html
+- [0379] [WPT reftest] css/css-images/object-fit-none-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-002-ref.html (==)
@@ -1349,7 +1362,7 @@
   stable page 1: diffRatio=0.024902679184795055, diffPixels=20880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0379] [WPT reftest] css/css-images/object-fit-none-svg-002o.html
+- [0381] [WPT reftest] css/css-images/object-fit-none-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-002-ref.html (==)
@@ -1362,7 +1375,7 @@
   stable page 1: diffRatio=0.024902679184795055, diffPixels=20880
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0381] [WPT reftest] css/css-images/object-fit-none-svg-003e.html
+- [0383] [WPT reftest] css/css-images/object-fit-none-svg-003e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-003-ref.html (==)
@@ -1375,7 +1388,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0383] [WPT reftest] css/css-images/object-fit-none-svg-003o.html
+- [0385] [WPT reftest] css/css-images/object-fit-none-svg-003o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-003-ref.html (==)
@@ -1388,7 +1401,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0385] [WPT reftest] css/css-images/object-fit-none-svg-004e.html
+- [0387] [WPT reftest] css/css-images/object-fit-none-svg-004e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-004-ref.html (==)
@@ -1401,7 +1414,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0387] [WPT reftest] css/css-images/object-fit-none-svg-004o.html
+- [0389] [WPT reftest] css/css-images/object-fit-none-svg-004o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-004-ref.html (==)
@@ -1414,7 +1427,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0389] [WPT reftest] css/css-images/object-fit-none-svg-005e.html
+- [0391] [WPT reftest] css/css-images/object-fit-none-svg-005e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-005-ref.html (==)
@@ -1427,7 +1440,7 @@
   stable page 1: diffRatio=0.014583810396152965, diffPixels=12228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0391] [WPT reftest] css/css-images/object-fit-none-svg-005o.html
+- [0393] [WPT reftest] css/css-images/object-fit-none-svg-005o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-005-ref.html (==)
@@ -1440,7 +1453,7 @@
   stable page 1: diffRatio=0.014583810396152965, diffPixels=12228
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0393] [WPT reftest] css/css-images/object-fit-none-svg-006e.html
+- [0395] [WPT reftest] css/css-images/object-fit-none-svg-006e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-006-ref.html (==)
@@ -1453,7 +1466,7 @@
   stable page 1: diffRatio=0.014493168460422869, diffPixels=12152
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0395] [WPT reftest] css/css-images/object-fit-none-svg-006o.html
+- [0397] [WPT reftest] css/css-images/object-fit-none-svg-006o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-006-ref.html (==)
@@ -1466,7 +1479,7 @@
   stable page 1: diffRatio=0.014493168460422869, diffPixels=12152
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0397] [WPT reftest] css/css-images/object-fit-none-svg-cross-origin-001o.sub.html
+- [0399] [WPT reftest] css/css-images/object-fit-none-svg-cross-origin-001o.sub.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -1479,7 +1492,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0398] [WPT reftest] css/css-images/object-fit-none-svg-width-only.html
+- [0400] [WPT reftest] css/css-images/object-fit-none-svg-width-only.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-none-svg-width-only-ref.html (==)
@@ -1492,7 +1505,7 @@
   stable page 1: diffRatio=0.0035779711472406685, diffPixels=3000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-none-svg-width-only-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0399] [WPT reftest] css/css-images/object-fit-scale-down-png-001c.html
+- [0401] [WPT reftest] css/css-images/object-fit-scale-down-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-png-001-ref.html (==)
@@ -1505,7 +1518,7 @@
   stable page 1: diffRatio=0.0023948553545530874, diffPixels=2008
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0404] [WPT reftest] css/css-images/object-fit-scale-down-png-002c.html
+- [0406] [WPT reftest] css/css-images/object-fit-scale-down-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-png-002-ref.html (==)
@@ -1518,7 +1531,7 @@
   stable page 1: diffRatio=0.002380543469964125, diffPixels=1996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0409] [WPT reftest] css/css-images/object-fit-scale-down-svg-001e.html
+- [0411] [WPT reftest] css/css-images/object-fit-scale-down-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-001-ref.html (==)
@@ -1531,7 +1544,7 @@
   stable page 1: diffRatio=0.025012403633310434, diffPixels=20972
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0411] [WPT reftest] css/css-images/object-fit-scale-down-svg-001o.html
+- [0413] [WPT reftest] css/css-images/object-fit-scale-down-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-001-ref.html (==)
@@ -1544,7 +1557,7 @@
   stable page 1: diffRatio=0.025012403633310434, diffPixels=20972
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0413] [WPT reftest] css/css-images/object-fit-scale-down-svg-002e.html
+- [0415] [WPT reftest] css/css-images/object-fit-scale-down-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-002-ref.html (==)
@@ -1557,7 +1570,7 @@
   stable page 1: diffRatio=0.02504102740248836, diffPixels=20996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0415] [WPT reftest] css/css-images/object-fit-scale-down-svg-002o.html
+- [0417] [WPT reftest] css/css-images/object-fit-scale-down-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-002-ref.html (==)
@@ -1570,7 +1583,7 @@
   stable page 1: diffRatio=0.02504102740248836, diffPixels=20996
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0417] [WPT reftest] css/css-images/object-fit-scale-down-svg-003e.html
+- [0419] [WPT reftest] css/css-images/object-fit-scale-down-svg-003e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-003-ref.html (==)
@@ -1583,7 +1596,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0419] [WPT reftest] css/css-images/object-fit-scale-down-svg-003o.html
+- [0421] [WPT reftest] css/css-images/object-fit-scale-down-svg-003o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-003-ref.html (==)
@@ -1596,7 +1609,7 @@
   stable page 1: diffRatio=0.008303278375696511, diffPixels=6962
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0421] [WPT reftest] css/css-images/object-fit-scale-down-svg-004e.html
+- [0423] [WPT reftest] css/css-images/object-fit-scale-down-svg-004e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-004-ref.html (==)
@@ -1609,7 +1622,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0423] [WPT reftest] css/css-images/object-fit-scale-down-svg-004o.html
+- [0425] [WPT reftest] css/css-images/object-fit-scale-down-svg-004o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-004-ref.html (==)
@@ -1622,7 +1635,7 @@
   stable page 1: diffRatio=0.00834859934356156, diffPixels=7000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0425] [WPT reftest] css/css-images/object-fit-scale-down-svg-005e.html
+- [0427] [WPT reftest] css/css-images/object-fit-scale-down-svg-005e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-005-ref.html (==)
@@ -1635,7 +1648,7 @@
   stable page 1: diffRatio=0.014452618120754141, diffPixels=12118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0427] [WPT reftest] css/css-images/object-fit-scale-down-svg-005o.html
+- [0429] [WPT reftest] css/css-images/object-fit-scale-down-svg-005o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-005-ref.html (==)
@@ -1648,7 +1661,7 @@
   stable page 1: diffRatio=0.014452618120754141, diffPixels=12118
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0429] [WPT reftest] css/css-images/object-fit-scale-down-svg-006e.html
+- [0431] [WPT reftest] css/css-images/object-fit-scale-down-svg-006e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-006-ref.html (==)
@@ -1661,7 +1674,7 @@
   stable page 1: diffRatio=0.014359590870925884, diffPixels=12040
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0431] [WPT reftest] css/css-images/object-fit-scale-down-svg-006o.html
+- [0433] [WPT reftest] css/css-images/object-fit-scale-down-svg-006o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-fit-scale-down-svg-006-ref.html (==)
@@ -1674,7 +1687,7 @@
   stable page 1: diffRatio=0.014359590870925884, diffPixels=12040
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-fit-scale-down-svg-006-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0435] [WPT reftest] css/css-images/object-position-png-001c.html
+- [0437] [WPT reftest] css/css-images/object-position-png-001c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-png-001-ref.html (==)
@@ -1687,7 +1700,7 @@
   stable page 1: diffRatio=0.0016220135867491031, diffPixels=1360
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-png-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0440] [WPT reftest] css/css-images/object-position-png-002c.html
+- [0442] [WPT reftest] css/css-images/object-position-png-002c.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-png-002-ref.html (==)
@@ -1700,7 +1713,7 @@
   stable page 1: diffRatio=0.0016220135867491031, diffPixels=1360
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-png-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0445] [WPT reftest] css/css-images/object-position-svg-001e.html
+- [0447] [WPT reftest] css/css-images/object-position-svg-001e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-svg-001-ref.html (==)
@@ -1713,7 +1726,7 @@
   stable page 1: diffRatio=0.0022386172811235784, diffPixels=1877
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0447] [WPT reftest] css/css-images/object-position-svg-001o.html
+- [0449] [WPT reftest] css/css-images/object-position-svg-001o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-svg-001-ref.html (==)
@@ -1726,7 +1739,7 @@
   stable page 1: diffRatio=0.0022386172811235784, diffPixels=1877
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-svg-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0449] [WPT reftest] css/css-images/object-position-svg-002e.html
+- [0451] [WPT reftest] css/css-images/object-position-svg-002e.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-svg-002-ref.html (==)
@@ -1739,7 +1752,7 @@
   stable page 1: diffRatio=0.0022278833676818563, diffPixels=1868
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0451] [WPT reftest] css/css-images/object-position-svg-002o.html
+- [0453] [WPT reftest] css/css-images/object-position-svg-002o.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-position-svg-002-ref.html (==)
@@ -1752,7 +1765,7 @@
   stable page 1: diffRatio=0.0022278833676818563, diffPixels=1868
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-position-svg-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0455] [WPT reftest] css/css-images/object-view-box-embedded-svg-dynamic-change.html
+- [0457] [WPT reftest] css/css-images/object-view-box-embedded-svg-dynamic-change.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-embedded-svg-dynamic-change-ref.html (==)
@@ -1765,7 +1778,7 @@
   stable page 1: diffRatio=0.0035111823524921764, diffPixels=2944
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-embedded-svg-dynamic-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0458] [WPT reftest] css/css-images/object-view-box-fit-contain-img.html
+- [0460] [WPT reftest] css/css-images/object-view-box-fit-contain-img.html
   triage: pending
   outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-images/object-view-box-fit-contain-img-ref.html (==)
@@ -1774,16 +1787,20 @@
   canary page 1: diffRatio=0.0010721986871231205, diffPixels=899
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-img-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0459] [WPT reftest] css/css-images/object-view-box-fit-contain-svg-object.html
+- [0461] [WPT reftest] css/css-images/object-view-box-fit-contain-svg-object.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-contain-svg-object-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-svg-object.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.03577971147240669, diffPixels=30000
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-svg-object-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-svg-object.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-svg-object-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0460] [WPT reftest] css/css-images/object-view-box-fit-contain-svg.html
+- [0462] [WPT reftest] css/css-images/object-view-box-fit-contain-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-contain-svg-ref.html (==)
@@ -1796,7 +1813,7 @@
   stable page 1: diffRatio=0.0010721986871231205, diffPixels=899
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-contain-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0463] [WPT reftest] css/css-images/object-view-box-fit-cover-img.html
+- [0465] [WPT reftest] css/css-images/object-view-box-fit-cover-img.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-cover-img-ref.html (==)
@@ -1809,7 +1826,7 @@
   stable page 1: diffRatio=0.0010292630333562324, diffPixels=863
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-cover-img-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0465] [WPT reftest] css/css-images/object-view-box-fit-cover-svg.html
+- [0467] [WPT reftest] css/css-images/object-view-box-fit-cover-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-cover-svg-ref.html (==)
@@ -1822,7 +1839,7 @@
   stable page 1: diffRatio=0.0010292630333562324, diffPixels=863
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-cover-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0468] [WPT reftest] css/css-images/object-view-box-fit-fill-img.html
+- [0470] [WPT reftest] css/css-images/object-view-box-fit-fill-img.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-fill-img-ref.html (==)
@@ -1835,7 +1852,7 @@
   stable page 1: diffRatio=0.03277302305167545, diffPixels=27479
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-fill-img-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0469] [WPT reftest] css/css-images/object-view-box-fit-fill-svg-object.html
+- [0471] [WPT reftest] css/css-images/object-view-box-fit-fill-svg-object.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-fill-svg-object-ref.html (==)
@@ -1848,7 +1865,7 @@
   stable page 1: diffRatio=0.0342590737348294, diffPixels=28725
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-fill-svg-object-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0470] [WPT reftest] css/css-images/object-view-box-fit-fill-svg.html
+- [0472] [WPT reftest] css/css-images/object-view-box-fit-fill-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-fill-svg-ref.html (==)
@@ -1861,7 +1878,7 @@
   stable page 1: diffRatio=0.03277302305167545, diffPixels=27479
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-fill-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0471] [WPT reftest] css/css-images/object-view-box-fit-fill-video.html
+- [0473] [WPT reftest] css/css-images/object-view-box-fit-fill-video.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-fill-video-ref.html (==)
@@ -1874,7 +1891,7 @@
   stable page 1: diffRatio=0.26843728532173117, diffPixels=225075
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-fill-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0473] [WPT reftest] css/css-images/object-view-box-fit-none-img.html
+- [0475] [WPT reftest] css/css-images/object-view-box-fit-none-img.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-none-img-ref.html (==)
@@ -1887,7 +1904,7 @@
   stable page 1: diffRatio=0.00039357682619647357, diffPixels=330
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-none-img-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0474] [WPT reftest] css/css-images/object-view-box-fit-none-svg-object.html
+- [0476] [WPT reftest] css/css-images/object-view-box-fit-none-svg-object.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-none-svg-object-ref.html (==)
@@ -1900,7 +1917,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-none-svg-object-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0475] [WPT reftest] css/css-images/object-view-box-fit-none-svg.html
+- [0477] [WPT reftest] css/css-images/object-view-box-fit-none-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-fit-none-svg-ref.html (==)
@@ -1913,7 +1930,7 @@
   stable page 1: diffRatio=0.00039357682619647357, diffPixels=330
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-fit-none-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0479] [WPT reftest] css/css-images/object-view-box-property-changed.html
+- [0481] [WPT reftest] css/css-images/object-view-box-property-changed.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-property-changed-ref.html (==)
@@ -1926,7 +1943,7 @@
   stable page 1: diffRatio=0.00594301007556675, diffPixels=4983
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-property-changed-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0487] [WPT reftest] css/css-images/object-view-box-writing-mode-img.html
+- [0489] [WPT reftest] css/css-images/object-view-box-writing-mode-img.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-writing-mode-img-ref.html (==)
@@ -1939,7 +1956,7 @@
   stable page 1: diffRatio=0.00018724715670559498, diffPixels=157
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-writing-mode-img-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0488] [WPT reftest] css/css-images/object-view-box-writing-mode-svg.html
+- [0490] [WPT reftest] css/css-images/object-view-box-writing-mode-svg.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-writing-mode-svg-ref.html (==)
@@ -1952,7 +1969,7 @@
   stable page 1: diffRatio=0.00018724715670559498, diffPixels=157
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-images/object-view-box-writing-mode-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0489] [WPT reftest] css/css-images/object-view-box-writing-mode-video.html
+- [0491] [WPT reftest] css/css-images/object-view-box-writing-mode-video.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-images/object-view-box-writing-mode-video-ref.html (==)

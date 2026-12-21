@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 251
-- Entries with differences: 117 (pending: 117, triaged: 0)
+- Entries with differences: 120 (pending: 120, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":114,"known-fail":116,"changed-fail":1,"unchanged":20}
+- Screenshot mismatches: 4
+- Outcome summary: {"pass":111,"known-fail":116,"regression":3,"changed-fail":1,"unchanged":20}
 
 ## Differences
 
@@ -389,6 +389,40 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/margin-boxes/content-009-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000014311884588962675, diffPixels=12
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-page/margin-boxes/content-009-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0044] [WPT print-reftest] css/css-page/margin-boxes/content-010-print.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-page/margin-boxes/content-010-print-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-010-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0000572475383558507, diffPixels=48
+  canary page 2: diffRatio=0.00003220174032516602, diffPixels=27
+  canary page 3: diffRatio=0.000026238455079764903, diffPixels=22
+  canary page 4: diffRatio=0.00003220174032516602, diffPixels=27
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-010-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0045] [WPT print-reftest] css/css-page/margin-boxes/content-011-print.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-page/margin-boxes/content-011-print-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-011-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.0000572475383558507, diffPixels=48
+  canary page 2: diffRatio=0.00003220174032516602, diffPixels=27
+  canary page 3: diffRatio=0.000026238455079764903, diffPixels=22
+  canary page 4: diffRatio=0.00003220174032516602, diffPixels=27
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-011-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0046] [WPT print-reftest] css/css-page/margin-boxes/content-012-print.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-page/margin-boxes/content-012-print-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-012-print.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00012165101900618274, diffPixels=102
+  canary page 3: diffRatio=0.0000989905350736585, diffPixels=83
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-page/margin-boxes/content-012-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0051] [WPT print-reftest] css/css-page/margin-boxes/dimensions-004-print.html
   triage: pending

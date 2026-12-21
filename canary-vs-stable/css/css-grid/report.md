@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1892
-- Entries with differences: 991 (improvement: 1, pending: 990, triaged: 0)
+- Entries with differences: 990 (improvement: 1, pending: 989, triaged: 0)
 - Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 1
-- Outcome summary: {"pass":900,"known-fail":990,"improvement":1,"error":1}
+- Outcome summary: {"pass":901,"known-fail":989,"improvement":1,"error":1}
 
 ## Differences
 
@@ -400,30 +400,17 @@
   stable page 1: diffRatio=0.0007454106556751394, diffPixels=625
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/abspos/positioned-grid-items-023-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0161] [WPT reftest] css/css-grid/alignment/grid-baseline-align-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-grid/alignment/references/grid-baseline-align-001-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/alignment/grid-baseline-align-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00310329364170674, diffPixels=2602
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/alignment/references/grid-baseline-align-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/alignment/grid-baseline-align-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00310329364170674, diffPixels=2602
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/alignment/references/grid-baseline-align-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0163] [WPT reftest] css/css-grid/alignment/grid-baseline-justify-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-grid/alignment/references/grid-baseline-justify-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/alignment/grid-baseline-justify-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.014780598809251201, diffPixels=12393
+  canary page 1: diffRatio=0.006020532783756965, diffPixels=5048
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-grid/alignment/references/grid-baseline-justify-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/alignment/grid-baseline-justify-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.014780598809251201, diffPixels=12393
+  stable page 1: diffRatio=0.006020532783756965, diffPixels=5048
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-grid/alignment/references/grid-baseline-justify-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0169] [WPT reftest] css/css-grid/alignment/grid-container-baseline-item-without-baseline-001.html

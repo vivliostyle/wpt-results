@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 587
-- Entries with differences: 194 (pending: 194, triaged: 0)
+- Entries with differences: 192 (pending: 192, triaged: 0)
 - Entries with errors: 3 (pending: 3, triaged: 0)
 - Timeout entries: 3
 - Page count changed: 0
 - Screenshot mismatches: 2
-- Outcome summary: {"known-fail":191,"pass":388,"error":3,"changed-fail":2,"regression":1,"unchanged":2}
+- Outcome summary: {"known-fail":190,"pass":390,"error":3,"changed-fail":2,"unchanged":2}
 
 ## Differences
 
@@ -1141,15 +1141,6 @@
   stable page 1: diffRatio=0.00030889817571177775, diffPixels=259
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/reference/background-position-negative-percentage-comparison-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0231] [WPT reftest] css/css-backgrounds/background-repeat/background-repeat-round.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/css-backgrounds/background-repeat/reference/background-repeat-round.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-repeat/background-repeat-round.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00023614609571788412, diffPixels=198
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-repeat/reference/background-repeat-round.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0254] [WPT reftest] css/css-backgrounds/background-rounded-image-clip-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -1175,19 +1166,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-rounded-image-clip-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.002060911380810625, diffPixels=1728
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0257] [WPT reftest] css/css-backgrounds/background-size/background-size-contain.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-backgrounds/background-size/reference/background-size-contain.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/background-size-contain.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00024330203801236548, diffPixels=204
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-size/reference/background-size-contain.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/background-size-contain.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.00024330203801236548, diffPixels=204
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-size/reference/background-size-contain.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0265] [WPT reftest] css/css-backgrounds/background-size/background-size-near-zero-png.html
   triage: pending
@@ -2536,16 +2514,6 @@
   canary timeout: true
   canary error: TimeoutError: Timeout (10000ms): navigating to page 1
   stable timeout: true
-  stable error: TimeoutError: Timeout (10000ms): navigating to page 1
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-color-body-propagation-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-color-body-propagation-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0161] [WPT reftest] css/css-backgrounds/background-color-root-propagation-002.html
-  triage: pending
-  side: canary, stable
-  canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): navigating to page 1
-  stable timeout: true
   stable error: TimeoutError: locator.fill: Timeout 10000ms exceeded.
 Call log:
   - waiting for locator('#vivliostyle-page-number')
@@ -2560,11 +2528,21 @@ Call log:
       - element is not visible
     - retrying fill action
       - waiting 100ms
-    17 × waiting for element to be visible, enabled and editable
+    20 × waiting for element to be visible, enabled and editable
        - element is not visible
      - retrying fill action
        - waiting 500ms
 
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-color-body-propagation-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-color-body-propagation-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0161] [WPT reftest] css/css-backgrounds/background-color-root-propagation-002.html
+  triage: pending
+  side: canary, stable
+  canary timeout: true
+  canary error: TimeoutError: Timeout (10000ms): navigating to page 1
+  stable timeout: true
+  stable error: TimeoutError: Timeout (10000ms): navigating to page 1
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-backgrounds/background-color-root-propagation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-backgrounds/background-color-root-propagation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

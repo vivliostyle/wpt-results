@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1603
-- Entries with differences: 427 (improvement: 24, pending: 403, triaged: 0)
+- Entries with differences: 427 (improvement: 25, pending: 402, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 27
-- Outcome summary: {"pass":1174,"known-fail":400,"improvement":24,"changed-fail":3,"unchanged":2}
+- Outcome summary: {"pass":1174,"known-fail":399,"improvement":25,"changed-fail":3,"unchanged":2}
 
 ## Differences
 
@@ -2611,21 +2611,17 @@
   reference: css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/text-transform-tailoring-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0012212808182581482, diffPixels=1024
+  canary page 1: diffRatio=0.0008181627356690328, diffPixels=686
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-tailoring-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0012212808182581482, diffPixels=1024
+  stable page 1: diffRatio=0.0008181627356690328, diffPixels=686
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-tailoring-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0921] [WPT reftest] css/css-text/text-transform/text-transform-uppercase-dynamic.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/text-transform-uppercase-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000015504541638042898, diffPixels=13
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-text/text-transform/reference/text-transform-uppercase-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-text/text-transform/text-transform-uppercase-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000015504541638042898, diffPixels=13

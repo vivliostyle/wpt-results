@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 799
-- Entries with differences: 250 (pending: 250, triaged: 0)
-- Entries with errors: 0 (pending: 0, triaged: 0)
-- Timeout entries: 0
+- Entries with differences: 252 (pending: 252, triaged: 0)
+- Entries with errors: 2 (pending: 2, triaged: 0)
+- Timeout entries: 2
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":548,"known-fail":250,"unchanged":1}
+- Outcome summary: {"pass":546,"known-fail":250,"regression":2,"unchanged":1}
 
 ## Differences
 
@@ -3247,6 +3247,18 @@
   stable page 1: diffRatio=0.6401992214334784, diffPixels=536784
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform-translate-background-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0727] [WPT reftest] css/css-transforms/transform3d-preserve3d-005.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform3d-preserve3d-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform3d-preserve3d-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0753] [WPT reftest] css/css-transforms/transform3d-sorting-001.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform3d-sorting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/transform3d-sorting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0793] [WPT reftest] css/css-transforms/ttwf-reftest-rotate.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -3259,4 +3271,24 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/ttwf-reftest-rotate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00942199068773376, diffPixels=7900
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-transforms/reference/ttwf-reftest-rotate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+## Errors
+
+- [0727] [WPT reftest] css/css-transforms/transform3d-preserve3d-005.html
+  triage: pending
+  side: canary-reference
+  reference: css/css-transforms/transform-lime-square-ref.html
+  timeout: true
+  error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform3d-preserve3d-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-lime-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0753] [WPT reftest] css/css-transforms/transform3d-sorting-001.html
+  triage: pending
+  side: canary-reference
+  reference: css/css-transforms/transform-lime-square-ref.html
+  timeout: true
+  error: TimeoutError: Timeout (10000ms): loading page
+  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform3d-sorting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-lime-square-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

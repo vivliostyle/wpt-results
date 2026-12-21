@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 776
-- Entries with differences: 475 (improvement: 1, pending: 474, triaged: 0)
+- Entries with differences: 474 (pending: 474, triaged: 0)
 - Entries with errors: 4 (pending: 4, triaged: 0)
 - Timeout entries: 2
 - Page count changed: 0
-- Screenshot mismatches: 4
-- Outcome summary: {"pass":295,"known-fail":471,"changed-fail":2,"error":4,"improvement":1,"expected-change":1,"unchanged":2}
+- Screenshot mismatches: 3
+- Outcome summary: {"pass":296,"known-fail":471,"changed-fail":2,"error":4,"regression":1,"unchanged":2}
 
 ## Differences
 
@@ -94,11 +94,11 @@
   reference: css/css-overflow/incremental-scroll-002-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.002403203953896649, diffPixels=2015
+  canary page 1: diffRatio=0.0024950385466758263, diffPixels=2092
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.002579717197160522, diffPixels=2163
+  stable page 1: diffRatio=0.0021253148614609574, diffPixels=1782
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0032] [WPT reftest] css/css-overflow/incremental-scroll.html
@@ -107,11 +107,11 @@
   reference: css/css-overflow/incremental-scroll-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.005259617586443783, diffPixels=4410
+  canary page 1: diffRatio=0.005176131593008167, diffPixels=4340
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/incremental-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.005316865124799634, diffPixels=4458
+  stable page 1: diffRatio=0.005482644454621785, diffPixels=4597
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/incremental-scroll-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0035] [WPT reftest] css/css-overflow/line-clamp/block-ellipsis-001.html
@@ -4350,32 +4350,25 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-img-scroll-non-replaced-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0527] [WPT reftest] css/css-overflow/overflow-replaced-element-002.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-overflow/overflow-replaced-element-002-ref.html (==)
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.000023853140981604456, diffPixels=20
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00003816502557056713, diffPixels=32
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-replaced-element-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0531] [WPT reftest] css/css-overflow/overflow-video-hidden.html
   triage: pending
-  outcome: expected-change (baseline=PASS, actual=PASS)
-  page 1: diffRatio=0.011807304785894207, diffPixels=9900
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0532] [WPT reftest] css/css-overflow/overflow-video.html
-  triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-overflow/overflow-video-ref.html (==)
+  reference: css/css-overflow/overflow-video-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-video.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.09121441111365544, diffPixels=76480
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary unexpected equality: comparison matched but relation is !=
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-overflow/overflow-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.09121441111365544, diffPixels=76480
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video-hidden.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable unexpected equality: comparison matched but relation is !=
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-overflow/overflow-video-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0536] [WPT reftest] css/css-overflow/scroll-markers/column-scroll-marker-001.html

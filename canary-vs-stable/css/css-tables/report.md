@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
-- Compared entries: 187
+- Compared entries: 196
 - Entries with differences: 39 (pending: 39, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"known-fail":39,"pass":148}
+- Outcome summary: {"known-fail":39,"pass":157}
 
 ## Differences
 
@@ -205,7 +205,7 @@
   stable page 1: diffRatio=0.0005092645599572552, diffPixels=427
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/collapsed-border-partial-invalidation-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0055] [WPT reftest] css/css-tables/colspan-004.html
+- [0064] [WPT reftest] css/css-tables/colspan-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -218,7 +218,7 @@
   stable page 1: diffRatio=0.0018319212273872224, diffPixels=1536
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0071] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-007.html
+- [0080] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-007.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/height-distribution/percentage-sizing-of-table-cell-007-ref.html (==)
@@ -231,7 +231,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/height-distribution/percentage-sizing-of-table-cell-007-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0072] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-children-002.html
+- [0081] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-children-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/height-distribution/percentage-sizing-of-table-cell-children-002-ref.html (==)
@@ -244,7 +244,7 @@
   stable page 1: diffRatio=0.008230526295702619, diffPixels=6901
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/height-distribution/percentage-sizing-of-table-cell-children-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0077] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-replaced-children-001.html
+- [0086] [WPT reftest] css/css-tables/height-distribution/percentage-sizing-of-table-cell-replaced-children-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/height-distribution/percentage-sizing-of-table-cell-replaced-children-001-ref.html (==)
@@ -257,7 +257,7 @@
   stable page 1: diffRatio=0.007839334783604305, diffPixels=6573
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/height-distribution/percentage-sizing-of-table-cell-replaced-children-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0082] [WPT reftest] css/css-tables/insert-after-col.html
+- [0091] [WPT reftest] css/css-tables/insert-after-col.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/insert-after-col-ref.html (==)
@@ -270,7 +270,7 @@
   stable page 1: diffRatio=0.07573372261659415, diffPixels=63500
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/insert-after-col-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0090] [WPT reftest] css/css-tables/paint/col-change-span-bg-invalidation-001.html
+- [0099] [WPT reftest] css/css-tables/paint/col-change-span-bg-invalidation-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -283,7 +283,7 @@
   stable page 1: diffRatio=0.003935768261964736, diffPixels=3300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0091] [WPT reftest] css/css-tables/paint/col-change-span-bg-invalidation-002.html
+- [0100] [WPT reftest] css/css-tables/paint/col-change-span-bg-invalidation-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -296,7 +296,7 @@
   stable page 1: diffRatio=0.003935768261964736, diffPixels=3300
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0094] [WPT reftest] css/css-tables/paint/row-background-paint-remove-last-cell.html
+- [0103] [WPT reftest] css/css-tables/paint/row-background-paint-remove-last-cell.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/paint/row-background-paint-remove-last-cell-ref.html (==)
@@ -309,7 +309,7 @@
   stable page 1: diffRatio=0.00038284291275475155, diffPixels=321
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/paint/row-background-paint-remove-last-cell-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0097] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-002.html
+- [0106] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -322,7 +322,7 @@
   stable page 1: diffRatio=0.03577971147240669, diffPixels=30000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0098] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-003.html
+- [0107] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -335,7 +335,7 @@
   stable page 1: diffRatio=0.011925377833753149, diffPixels=9999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0099] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-004.html
+- [0108] [WPT reftest] css/css-tables/percent-height-replaced-in-percent-cell-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -348,7 +348,7 @@
   stable page 1: diffRatio=0.011925377833753149, diffPixels=9999
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0104] [WPT reftest] css/css-tables/percentages-grandchildren-quirks-mode-002.html
+- [0113] [WPT reftest] css/css-tables/percentages-grandchildren-quirks-mode-002.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
@@ -361,7 +361,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0111] [WPT reftest] css/css-tables/rules-groups.html
+- [0120] [WPT reftest] css/css-tables/rules-groups.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/rules-groups-ref.html (==)
@@ -374,7 +374,7 @@
   stable page 1: diffRatio=0.007046217845965957, diffPixels=5908
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/rules-groups-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0124] [WPT reftest] css/css-tables/table-cell-child-overflow-measure.html
+- [0133] [WPT reftest] css/css-tables/table-cell-child-overflow-measure.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/table-cell-child-overflow-measure-ref.html (==)
@@ -387,7 +387,7 @@
   stable page 1: diffRatio=0.01192657049080223, diffPixels=10000
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-child-overflow-measure-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0132] [WPT reftest] css/css-tables/table-cell-width-0.html
+- [0141] [WPT reftest] css/css-tables/table-cell-width-0.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/table-cell-width-0-ref.html (==)
@@ -400,7 +400,7 @@
   stable page 1: diffRatio=0.00003220174032516602, diffPixels=27
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-width-0-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0161] [WPT reftest] css/css-tables/tentative/padding-percentage.html
+- [0170] [WPT reftest] css/css-tables/tentative/padding-percentage.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
@@ -413,7 +413,7 @@
   stable page 1: diffRatio=0.004114666819326769, diffPixels=3450
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0167] [WPT reftest] css/css-tables/tentative/paint/overflow-hidden-table.html
+- [0176] [WPT reftest] css/css-tables/tentative/paint/overflow-hidden-table.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/tentative/paint/overflow-hidden-table-ref.html (==)
@@ -426,7 +426,7 @@
   stable page 1: diffRatio=0.002862376917792535, diffPixels=2400
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/tentative/paint/overflow-hidden-table-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0170] [WPT reftest] css/css-tables/th-text-align.html
+- [0179] [WPT reftest] css/css-tables/th-text-align.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/th-text-align-ref.html (==)
@@ -439,7 +439,7 @@
   stable page 1: diffRatio=0.00005366956720861003, diffPixels=45
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/th-text-align-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0171] [WPT reftest] css/css-tables/toggle-row-display-property-001.html
+- [0180] [WPT reftest] css/css-tables/toggle-row-display-property-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/toggle-row-display-property-001-ref.html (==)
@@ -452,7 +452,7 @@
   stable page 1: diffRatio=0.005667506297229219, diffPixels=4752
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/toggle-row-display-property-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0174] [WPT reftest] css/css-tables/visibility-collapse-colspan-003.html
+- [0183] [WPT reftest] css/css-tables/visibility-collapse-colspan-003.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/visibility-collapse-colspan-003-ref.html (==)
@@ -465,7 +465,7 @@
   stable page 1: diffRatio=0.00032082474620257997, diffPixels=269
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-colspan-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0175] [WPT reftest] css/css-tables/visibility-collapse-rowspan-005.html
+- [0184] [WPT reftest] css/css-tables/visibility-collapse-rowspan-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/visibility-collapse-rowspan-005-ref.html (==)
@@ -478,7 +478,7 @@
   stable page 1: diffRatio=0.0005879799251965499, diffPixels=493
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/visibility-collapse-rowspan-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0177] [WPT reftest] css/css-tables/whitespace-001.html
+- [0186] [WPT reftest] css/css-tables/whitespace-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/whitespace-001-ref.html (==)
@@ -491,7 +491,7 @@
   stable page 1: diffRatio=0.016019769483245554, diffPixels=13432
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/whitespace-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0182] [WPT print-reftest] css/css-tables/table-cell-percent-height-row-groups-print.html
+- [0191] [WPT print-reftest] css/css-tables/table-cell-percent-height-row-groups-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/table-cell-percent-height-row-groups-print-ref.html (==)
@@ -506,7 +506,7 @@
   stable page 2: diffRatio=0.0859375, diffPixels=7920
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-tables/table-cell-percent-height-row-groups-print-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0183] [WPT print-reftest] css/css-tables/table-cell-percent-height-rowspan-fragmented-print.html
+- [0192] [WPT print-reftest] css/css-tables/table-cell-percent-height-rowspan-fragmented-print.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-tables/table-cell-percent-height-rowspan-fragmented-print-ref.html (==)

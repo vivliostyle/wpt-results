@@ -172,11 +172,11 @@
   reference: css/css-highlight-api/highlight-text-across-elements-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/highlight-text-across-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.009757127318525304, diffPixels=8181
+  canary page 1: diffRatio=0.006281724677505534, diffPixels=5267
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-highlight-api/highlight-text-across-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/highlight-text-across-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.009757127318525304, diffPixels=8181
+  stable page 1: diffRatio=0.006281724677505534, diffPixels=5267
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-highlight-api/highlight-text-across-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0015] [WPT reftest] css/css-highlight-api/highlight-text-cascade.html

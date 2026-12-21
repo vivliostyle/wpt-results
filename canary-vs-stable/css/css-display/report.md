@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 227
-- Entries with differences: 122 (improvement: 1, pending: 121, triaged: 0)
+- Entries with differences: 122 (improvement: 2, pending: 120, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":104,"known-fail":121,"improvement":1,"unchanged":1}
+- Screenshot mismatches: 3
+- Outcome summary: {"pass":104,"known-fail":118,"changed-fail":2,"improvement":2,"unchanged":1}
 
 ## Differences
 
@@ -337,11 +337,11 @@
 
 - [0038] [WPT reftest] css/css-display/display-contents-first-letter-001.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-pass-green-no-red-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-first-letter-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0001204583619571025, diffPixels=101
+  canary page 1: diffRatio=0.00010376116326997939, diffPixels=87
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-pass-green-no-red-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-first-letter-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
@@ -349,13 +349,9 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-pass-green-no-red-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0039] [WPT reftest] css/css-display/display-contents-first-letter-002.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-display/display-contents-pass-green-no-red-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-first-letter-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.000005963285245401114, diffPixels=5
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-pass-green-no-red-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-first-letter-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.000005963285245401114, diffPixels=5
@@ -363,11 +359,11 @@
 
 - [0040] [WPT reftest] css/css-display/display-contents-first-line-001.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-display/display-contents-pass-green-no-red-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-first-line-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0005796313258529883, diffPixels=486
+  canary page 1: diffRatio=0.0005140351881535761, diffPixels=431
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-display/display-contents-pass-green-no-red-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-display/display-contents-first-line-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

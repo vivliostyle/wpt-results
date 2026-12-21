@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 618
-- Entries with differences: 100 (pending: 100, triaged: 0)
+- Entries with differences: 103 (pending: 103, triaged: 0)
 - Entries with errors: 3 (pending: 3, triaged: 0)
 - Timeout entries: 3
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":515,"known-fail":100,"error":3}
+- Outcome summary: {"pass":512,"known-fail":103,"error":3}
 
 ## Differences
 
@@ -361,17 +361,30 @@
   stable page 1: diffRatio=0.008199517212426533, diffPixels=6875
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0415] [WPT reftest] css/css-sizing/image-max-width-and-height-behaves-as-auto.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square-only.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-max-width-and-height-behaves-as-auto.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011839506526219373, diffPixels=9927
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-max-width-and-height-behaves-as-auto.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011839506526219373, diffPixels=9927
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0416] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  canary page 1: diffRatio=0.0003041275475154568, diffPixels=255
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  stable page 1: diffRatio=0.0003041275475154568, diffPixels=255
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0417] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-002.html
@@ -380,11 +393,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  canary page 1: diffRatio=0.0003041275475154568, diffPixels=255
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  stable page 1: diffRatio=0.0003041275475154568, diffPixels=255
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0418] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-003.html
@@ -393,11 +406,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006094477520799939, diffPixels=5110
+  canary page 1: diffRatio=0.00047109953438668805, diffPixels=395
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.006094477520799939, diffPixels=5110
+  stable page 1: diffRatio=0.00047109953438668805, diffPixels=395
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0419] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-004.html
@@ -406,11 +419,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006094477520799939, diffPixels=5110
+  canary page 1: diffRatio=0.00047109953438668805, diffPixels=395
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.006094477520799939, diffPixels=5110
+  stable page 1: diffRatio=0.00047109953438668805, diffPixels=395
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0420] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-005.html
@@ -419,11 +432,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  canary page 1: diffRatio=0.0003041275475154568, diffPixels=255
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  stable page 1: diffRatio=0.0003041275475154568, diffPixels=255
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0421] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-006.html
@@ -432,11 +445,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  canary page 1: diffRatio=0.0003041275475154568, diffPixels=255
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.0018271505991909014, diffPixels=1532
+  stable page 1: diffRatio=0.0003041275475154568, diffPixels=255
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0422] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-007.html
@@ -445,11 +458,11 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006177963514235554, diffPixels=5180
+  canary page 1: diffRatio=0.0006845851461720479, diffPixels=574
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.006177963514235554, diffPixels=5180
+  stable page 1: diffRatio=0.0006845851461720479, diffPixels=574
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0423] [WPT reftest] css/css-sizing/image-min-max-content-intrinsic-size-change-008.html
@@ -458,12 +471,38 @@
   reference: css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006177963514235554, diffPixels=5180
+  canary page 1: diffRatio=0.0006845851461720479, diffPixels=574
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.006177963514235554, diffPixels=5180
+  stable page 1: diffRatio=0.0006845851461720479, diffPixels=574
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/image-min-max-content-intrinsic-size-change-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0426] [WPT reftest] css/css-sizing/intrinsic-fixed-width-with-max-content-height.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square-only.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/intrinsic-fixed-width-with-max-content-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011864552324250058, diffPixels=9948
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/intrinsic-fixed-width-with-max-content-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011864552324250058, diffPixels=9948
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0427] [WPT reftest] css/css-sizing/intrinsic-fixed-width-with-min-content-height.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square-only.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/intrinsic-fixed-width-with-min-content-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011864552324250058, diffPixels=9948
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-sizing/intrinsic-fixed-width-with-min-content-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011864552324250058, diffPixels=9948
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0432] [WPT reftest] css/css-sizing/intrinsic-height-abspos-stretch-percentage-child.html
   triage: pending
@@ -1336,7 +1375,7 @@
   triage: pending
   side: canary, stable
   canary timeout: true
-  canary error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-sizing/responsive-iframe/responsive-iframe-cross-origin.sub.html&pixelRatio=0&bookMode=false&zoom=1&spread=false

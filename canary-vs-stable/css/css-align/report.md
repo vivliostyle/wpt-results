@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 98
-- Entries with differences: 26 (pending: 26, triaged: 0)
+- Entries with differences: 25 (pending: 25, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":72,"known-fail":26}
+- Outcome summary: {"pass":73,"known-fail":25}
 
 ## Differences
 
@@ -94,25 +94,12 @@
   reference: css/css-align/blocks/align-content-block-001-ref.html (==)
   canary result: FAIL
   canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-align/blocks/align-content-block-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.2532965040836577, diffPixels=212380
+  canary page 1: diffRatio=0.23212684146248377, diffPixels=194630
   canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-align/blocks/align-content-block-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-align/blocks/align-content-block-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.2532965040836577, diffPixels=212380
+  stable page 1: diffRatio=0.23212684146248377, diffPixels=194630
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-align/blocks/align-content-block-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0038] [WPT reftest] css/css-align/blocks/align-content-block-012.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-align/blocks/align-content-block-012-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-align/blocks/align-content-block-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.002926780398442867, diffPixels=2454
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-align/blocks/align-content-block-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable result: FAIL
-  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-align/blocks/align-content-block-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable page 1: diffRatio=0.002926780398442867, diffPixels=2454
-  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-align/blocks/align-content-block-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0057] [WPT reftest] css/css-align/blocks/align-content-block-inline-sticky.html
   triage: pending

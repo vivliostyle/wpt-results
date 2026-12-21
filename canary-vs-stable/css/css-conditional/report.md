@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 173
-- Entries with differences: 55 (pending: 55, triaged: 0)
+- Entries with differences: 54 (pending: 54, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"pass":118,"known-fail":54,"regression":1}
+- Screenshot mismatches: 0
+- Outcome summary: {"pass":119,"known-fail":54}
 
 ## Differences
 
@@ -360,15 +360,6 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-conditional/container-queries/change-display-in-container.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00016577932982215097, diffPixels=139
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-conditional/container-queries/change-display-in-container-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0087] [WPT reftest] css/css-conditional/container-queries/container-for-cue.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/css-conditional/container-queries/container-for-cue-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-conditional/container-queries/container-for-cue.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00034706320128234484, diffPixels=291
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-conditional/container-queries/container-for-cue-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0088] [WPT reftest] css/css-conditional/container-queries/container-units-gradient-invalidation.html
   triage: pending

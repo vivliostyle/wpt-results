@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 1051
-- Entries with differences: 63 (pending: 63, triaged: 0)
+- Entries with differences: 65 (pending: 65, triaged: 0)
 - Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 0
-- Outcome summary: {"pass":966,"known-fail":63,"error":1,"unchanged":21}
+- Outcome summary: {"pass":964,"known-fail":65,"error":1,"unchanged":21}
 
 ## Differences
 
@@ -778,6 +778,32 @@
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/multiline-shrink-to-fit.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.0033895313334859935, diffPixels=2842
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/reference/multiline-shrink-to-fit-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0947] [WPT reftest] css/css-flexbox/percentage-max-height-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-flexbox/percentage-max-height-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.011837121212121212, diffPixels=9925
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/percentage-max-height-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.011837121212121212, diffPixels=9925
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0950] [WPT reftest] css/css-flexbox/percentage-max-height-004.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-flexbox/percentage-max-height-004-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-flexbox/percentage-max-height-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.012067304022593695, diffPixels=10118
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-flexbox/percentage-max-height-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/percentage-max-height-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.012067304022593695, diffPixels=10118
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-flexbox/percentage-max-height-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0959] [WPT reftest] css/css-flexbox/position-absolute-scrollbar-freeze.html
   triage: pending

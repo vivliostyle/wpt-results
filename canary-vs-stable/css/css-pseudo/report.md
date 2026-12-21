@@ -1,12 +1,12 @@
 # canary vs stable comparison report
 
 - Compared entries: 288
-- Entries with differences: 138 (improvement: 8, pending: 130, triaged: 0)
-- Entries with errors: 24 (pending: 24, triaged: 0)
+- Entries with differences: 139 (improvement: 10, pending: 129, triaged: 0)
+- Entries with errors: 23 (pending: 23, triaged: 0)
 - Timeout entries: 23
 - Page count changed: 0
-- Screenshot mismatches: 14
-- Outcome summary: {"known-fail":124,"pass":119,"changed-fail":4,"improvement":8,"error":24,"regression":1,"expected-change":1,"unchanged":7}
+- Screenshot mismatches: 17
+- Outcome summary: {"known-fail":122,"pass":119,"changed-fail":5,"improvement":10,"error":23,"regression":1,"expected-change":1,"unchanged":7}
 
 ## Differences
 
@@ -240,6 +240,19 @@
   stable page 1: diffRatio=0.00009064193573009694, diffPixels=76
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0035] [WPT reftest] css/css-pseudo/first-letter-and-whitespace.html
+  triage: pending
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-pseudo/first-letter-and-whitespace-ref.html (==)
+  canary result: FAIL
+  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00019678841309823678, diffPixels=165
+  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable result: FAIL
+  stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  stable page 1: diffRatio=0.00005844019540493092, diffPixels=49
+  stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0036] [WPT reftest] css/css-pseudo/first-letter-background-image-dynamic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
@@ -463,26 +476,18 @@
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0063] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span-nested.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/first-letter-skip-empty-span-nested-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00003577971147240669, diffPixels=30
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
   stable reference render: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0064] [WPT reftest] css/css-pseudo/first-letter-skip-empty-span.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/first-letter-skip-empty-span-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00003577971147240669, diffPixels=30
-  canary reference render: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable result: FAIL
   stable test: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-skip-empty-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   stable page 1: diffRatio=0.00003577971147240669, diffPixels=30
@@ -1784,14 +1789,6 @@
 
 ## Errors
 
-- [0035] [WPT reftest] css/css-pseudo/first-letter-and-whitespace.html
-  triage: pending
-  side: canary
-  timeout: false
-  error: Error: Viewer error: TypeError: Cannot read properties of null (reading 'insertBefore')
-  canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  stable: https://vivliostyle.org/viewer/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0057] [WPT reftest] css/css-pseudo/first-letter-of-html-root-refcrash.html
   triage: pending
   side: canary, stable
@@ -1953,7 +1950,7 @@
   canary-reference timeout: true
   canary-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable timeout: true
-  stable error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   stable-reference reference: css/css-pseudo/target-text-011-ref.html
   stable-reference timeout: true
   stable-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
@@ -1964,7 +1961,7 @@
   triage: pending
   side: canary, stable
   canary timeout: true
-  canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
   stable timeout: true
   stable error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   canary: https://vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
