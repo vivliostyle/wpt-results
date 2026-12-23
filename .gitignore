@@ -8,6 +8,10 @@ diff
 report.json
 triage.yaml
 
+# Image comparison viewer: not published until its images are
+viewer.html
+viewer-data.js
+
 # Unfinished and partial runs of ./wpt
 /.wpt-state/
 /partial/
