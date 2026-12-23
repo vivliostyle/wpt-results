@@ -1,6 +1,6 @@
 // Runs the WPT comparison, updates the data and pages, and publishes them.
 // See README.md for usage.
-import { spawn, spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { build } from "./build.mjs";
@@ -11,19 +11,25 @@ import {
   root,
   writeRunData,
 } from "./extract.mjs";
+import { git, UserError } from "./git.mjs";
+import { buildSite, checkCanBuildSite, publishSite } from "./site.mjs";
 
 const usage = `Usage:
   ./wpt canary              canary (master) vs the latest release
   ./wpt release             the latest release vs the release before it
   ./wpt <version> <version> any two releases, e.g. ./wpt v2.47.2 v2.47.1
   ./wpt build               regenerate the pages from data/
-  ./wpt publish <run>       commit and push a finished run, e.g. canary-vs-stable
+  ./wpt site                generate the whole site in _site/, to look at it
+  ./wpt publish [<run>]     publish the site, after committing and pushing the
+                            finished run when given, e.g. canary-vs-stable
 
 Options:
-  --publish        commit and push when the run has finished without failures
+  --publish        publish the run when it has finished without failures
   --resume         continue an interrupted run, or retry its failed modules
   --only <module>  run only this module, e.g. css/css-page (repeatable);
                    writes to partial/ and changes no published file
+  --regenerate     (site, publish) make the published runs again from their
+                   reports, where these are still on this computer
   --dry-run        show what would be compared, without running it
 `;
 
@@ -33,8 +39,6 @@ const toolRepo = path.resolve(
 const stateDir = path.join(root, ".wpt-state");
 const versionPattern = /^v\d+\.\d+\.\d+$/;
 
-class UserError extends Error {}
-
 function parseArgs(argv) {
   const opts = { args: [], only: [] };
   for (let i = 0; i < argv.length; i++) {
@@ -42,6 +46,7 @@ function parseArgs(argv) {
     if (arg === "--publish") opts.publish = true;
     else if (arg === "--resume") opts.resume = true;
     else if (arg === "--dry-run") opts.dryRun = true;
+    else if (arg === "--regenerate") opts.regenerate = true;
     else if (arg === "--only") {
       const name = String(argv[++i] || "").replace(/\/$/, "");
       if (!modulePaths.includes(name)) {
@@ -76,9 +81,7 @@ async function github(apiPath) {
 async function listReleases() {
   const releases = await github("releases?per_page=100");
   return releases
-    .filter(
-      (r) => !r.draft && !r.prerelease && versionPattern.test(r.tag_name),
-    )
+    .filter((r) => !r.draft && !r.prerelease && versionPattern.test(r.tag_name))
     .sort((a, b) => b.published_at.localeCompare(a.published_at));
 }
 
@@ -294,32 +297,22 @@ async function run(opts) {
   fs.rmSync(stateFile);
   fs.rmSync(manifestFile);
   console.log(`Updated index.html and ${state.id}/index.html`);
-  if (opts.publish) publish(state.id);
+  if (opts.publish) await publish(state.id);
   else console.log(`Publish with:\n  ./wpt publish ${state.id}`);
 }
 
 // ---- Publishing
-
-function git(...args) {
-  const result = spawnSync("git", args, { cwd: root, encoding: "utf8" });
-  if (result.status !== 0) {
-    throw new UserError(`git ${args[0]} failed:\n${result.stderr.trim()}`);
-  }
-  return result.stdout.trim();
-}
 
 function checkCanPublish() {
   const branch = git("branch", "--show-current");
   if (branch !== "main") {
     throw new UserError(`Publishing is done from main, not from ${branch}`);
   }
+  checkCanBuildSite();
 }
 
-function publish(id) {
-  if (!fs.existsSync(path.join(dataDir, `${id}.json`))) {
-    throw new UserError(`There is no finished run named "${id}" in data/`);
-  }
-  checkCanPublish();
+/** Commit the data and reports of a finished run to main, and push. */
+function pushRun(id) {
   const exists = git("ls-files", "--", `data/${id}.json`) !== "";
   const paths = [id, "data", "assets", "index.html"];
   // Every page is regenerated, so include the pages of the other runs too.
@@ -335,8 +328,22 @@ function publish(id) {
     console.log("Nothing new to commit");
   }
   git("push");
+}
+
+async function publish(id, options) {
+  if (id && !fs.existsSync(path.join(dataDir, `${id}.json`))) {
+    throw new UserError(`There is no finished run named "${id}" in data/`);
+  }
+  checkCanPublish();
+  // First, so that nothing is pushed when the site cannot be made.
+  const published = await buildSite(options);
+  if (id) pushRun(id);
+  if (!publishSite(published)) {
+    console.log("The site has not changed");
+    return;
+  }
   console.log(
-    `Pushed. https://vivliostyle.github.io/wpt-results/${id}/ will be updated in a few minutes.`,
+    `Pushed. https://vivliostyle.github.io/wpt-results/${id ? `${id}/` : ""} will be updated in a few minutes.`,
   );
 }
 
@@ -348,8 +355,12 @@ async function main() {
   } else if (command === "build") {
     build();
   } else if (command === "publish") {
-    if (!opts.args[1]) throw new UserError(usage);
-    publish(opts.args[1]);
+    await publish(opts.args[1], opts);
+  } else if (command === "site") {
+    await buildSite(opts);
+    console.log(
+      "Look at it with:\n  python3 -m http.server --directory _site\nand open http://localhost:8000/",
+    );
   } else {
     await run(opts);
   }

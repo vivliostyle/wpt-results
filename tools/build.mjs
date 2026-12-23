@@ -307,7 +307,7 @@ const viewerLink = (viewer, test) =>
 // For canary, name the release instead of calling it "canary" / "stable".
 const shortName = (viewer) => viewer.version ?? viewer.label;
 
-function testList(run, type) {
+function testList(run, type, site) {
   const modules = run.modules
     .map((module) => ({
       path: module.path,
@@ -324,7 +324,10 @@ function testList(run, type) {
       const items = tests
         .map((name) => {
           const test = `${modulePath}/${name}`;
-          return `<li><a href="https://wpt.live/${esc(test)}">${esc(name)}</a> <span class="views"><a href="${esc(viewerLink(run.baseline, test))}">${before}</a> <a href="${esc(viewerLink(run.actual, test))}">${after}</a></span></li>`;
+          const compare = site.hasImages(run)
+            ? `<a href="${esc(site.reportUrl(run, modulePath, test))}">compare images</a> `
+            : "";
+          return `<li><a href="https://wpt.live/${esc(test)}">${esc(name)}</a> <span class="views">${compare}<a href="${esc(viewerLink(run.baseline, test))}">${before}</a> <a href="${esc(viewerLink(run.actual, test))}">${after}</a></span></li>`;
         })
         .join("\n");
       return `<details${total <= 30 ? " open" : ""}><summary>${esc(modulePath.slice(4))} <span class="count">${num(tests.length)}</span></summary>
@@ -367,7 +370,7 @@ function runDetails(run) {
   return `<dl class="details">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
 }
 
-function runPage(run) {
+function runPage(run, site) {
   const summary = summarize(run.modules);
   const [before, after] = [shortName(run.baseline), shortName(run.actual)];
   const heading =
@@ -389,7 +392,7 @@ function runPage(run) {
       ];
       const rate = tests ? s.to.PASS / tests : -1;
       return `<tr>
-<th scope="row" data-sort="${esc(module.path)}"><a href="${module.path}/report.html">${esc(module.path.slice(4))}</a></th>
+<th scope="row" data-sort="${esc(module.path)}"><a href="${esc(site.reportUrl(run, module.path))}">${esc(module.path.slice(4))}</a></th>
 <td class="n" data-sort="${rate}">${pct(s.to.PASS, tests)}</td>
 <td class="wide">${tests ? meter(s.to) : ""}</td>
 <td class="n" data-sort="${s.to.PASS}">${num(s.to.PASS)}</td>
@@ -428,12 +431,12 @@ ${statusBar(summary.to)}
 <section>
 <h2>${improved(improvements)} ${improvements === 1 ? "test" : "tests"} improved</h2>
 ${improvements ? `<p>These did not pass in ${esc(before)} and pass in ${esc(after)}. Open a test in either version to see how it renders.</p>` : ""}
-${testList(run, "improvement")}
+${testList(run, "improvement", site)}
 </section>
 <section>
 <h2>${regressed(regressions)} ${regressions === 1 ? "test" : "tests"} regressed</h2>
 ${regressions ? `<p>These passed in ${esc(before)} and fail in ${esc(after)}.</p>` : ""}
-${testList(run, "regression")}
+${testList(run, "regression", site)}
 </section>
 <section>
 <h2>Other tests</h2>
@@ -458,7 +461,15 @@ ${rows}
   });
 }
 
-export function build() {
+/** The site as published from main: a report.html for every module. */
+const defaultSite = {
+  outDir: root,
+  reportUrl: (run, modulePath) => `${modulePath}/report.html`,
+  hasImages: () => false,
+};
+
+export function build(site = defaultSite) {
+  const { outDir } = site;
   const runs = loadRuns();
   const releaseRuns = runs
     .filter((run) => run.kind === "release")
@@ -470,11 +481,14 @@ export function build() {
   const canary = runs.find((run) => run.kind === "canary");
   if (!releaseRuns.length) throw new Error("No release runs in data/");
   fs.writeFileSync(
-    path.join(root, "index.html"),
+    path.join(outDir, "index.html"),
     indexPage(releaseRuns, canary),
   );
   for (const run of runs) {
-    fs.mkdirSync(path.join(root, run.id), { recursive: true });
-    fs.writeFileSync(path.join(root, run.id, "index.html"), runPage(run));
+    fs.mkdirSync(path.join(outDir, run.id), { recursive: true });
+    fs.writeFileSync(
+      path.join(outDir, run.id, "index.html"),
+      runPage(run, site),
+    );
   }
 }

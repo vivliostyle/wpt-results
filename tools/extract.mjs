@@ -42,32 +42,71 @@ const unescapeHtml = (s) =>
     .replace(/&amp;/g, "&");
 
 // Runs up to v2.44.0 have no report.json, but report.html has the same rows.
-export function readHtmlReport(file) {
+export function readHtmlRows(file) {
   const html = fs.readFileSync(file, "utf8");
   const generatedAt = html.match(/report generated at (\S+)/)?.[1];
-  const entries = [];
+  const rows = [];
   for (const row of html.split('<tr data-filter-change-type="').slice(1)) {
-    const type = row.slice(0, row.indexOf('"'));
-    const title = row.match(/class="test-link"[^>]*>([^<]*)</)?.[1];
-    const status = (side) =>
-      row.match(
+    const get = (pattern) => {
+      const value = row.match(pattern)?.[1];
+      return value === undefined ? undefined : unescapeHtml(value);
+    };
+    const side = (name) => ({
+      url: get(
+        new RegExp(`class="badge-link" href="([^"]*)" target="lr-${name}"`),
+      ),
+      status: get(
         new RegExp(
-          `target="lr-${side}"><span class="badge [^"]*">(PASS|FAIL|ERROR|MANUAL)<`,
+          `target="lr-${name}"><span class="badge [^"]*">(PASS|FAIL|ERROR|MANUAL)<`,
         ),
-      )?.[1];
-    const from = status("baseline");
-    const to = status("actual");
-    if (!title || !from || !to) {
+      ),
+    });
+    const baseline = side("baseline");
+    const actual = side("actual");
+    const title = get(/class="test-link"[^>]*>([^<]*)</);
+    if (!title || !baseline.status || !actual.status) {
       throw new Error(`Unexpected row in ${file}: ${row.slice(0, 300)}`);
     }
-    entries.push({
-      title: unescapeHtml(title),
+    // The last column has the errors as "<label>[-reference (<file>)]: ...".
+    const notes = unescapeHtml(
+      row.slice(row.lastIndexOf("<td>") + 4, row.lastIndexOf("</td>")),
+    );
+    rows.push({
+      type: row.slice(0, row.indexOf('"')),
+      id: get(/class="entry-id">(\d+)</),
+      category: get(/class="entry-category">([^<]*)</),
+      title,
+      sourceUrl: get(/class="test-link" href="([^"]*)"/),
+      references: [
+        ...row.matchAll(
+          /class="entry-ref">([!=]=) <a class="ref-link"[^>]*>([^<]*)</g,
+        ),
+      ].map(([, relation, referenceFile]) => ({
+        relation,
+        referenceFile: unescapeHtml(referenceFile),
+      })),
+      baselineUrl: baseline.url,
+      actualUrl: actual.url,
+      from: baseline.status,
+      to: actual.status,
+      pageCountMismatch: row.includes('data-filter-page-count-mismatch="1"'),
+      notes,
+    });
+  }
+  return { generatedAt, rows };
+}
+
+export function readHtmlReport(file) {
+  const { generatedAt, rows } = readHtmlRows(file);
+  return {
+    generatedAt,
+    entries: rows.map(({ title, type, from, to }) => ({
+      title,
       type,
       from,
       to,
-    });
-  }
-  return { generatedAt, entries };
+    })),
+  };
 }
 
 export function readReport(moduleDir) {
@@ -79,7 +118,9 @@ export function readReport(moduleDir) {
 
 export function extractRun(id, meta) {
   const modules = modulePaths.map((modulePath) => {
-    const { generatedAt, entries } = readReport(path.join(root, id, modulePath));
+    const { generatedAt, entries } = readReport(
+      path.join(root, id, modulePath),
+    );
     const groups = new Map();
     for (const { title, type, from, to } of entries) {
       if (!title.startsWith(`${modulePath}/`)) {
