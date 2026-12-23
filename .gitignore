@@ -8,6 +8,10 @@ diff
 report.json
 triage.yaml
 
+# Unfinished and partial runs of ./wpt
+/.wpt-state/
+/partial/
+
 # VSCode settings
 .vscode/
 

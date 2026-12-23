@@ -1,0 +1,6 @@
+# GitHub Pages: files that are not part of the site
+exclude:
+  - data
+  - tools
+  - wpt
+  - run-vivliostyle-wpt.sh
