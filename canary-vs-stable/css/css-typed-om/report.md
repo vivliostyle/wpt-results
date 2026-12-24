@@ -1,4 +1,4 @@
-# canary vs stable comparison report
+# canary vs v2.47.2 comparison report
 
 - Compared entries: 5
 - Entries with differences: 0 (pending: 0, triaged: 0)
