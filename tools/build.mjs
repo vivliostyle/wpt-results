@@ -217,6 +217,18 @@ const releaseLink = (version) =>
 
 // ---- Pages
 
+const readingNote = (base) =>
+  `<p class="caution"><strong>Results are judged automatically, and some may be inaccurate.</strong> Recheck a test before relying on its result, above all when it is listed as improved or regressed. See <a href="${base}#reading-results">how to read the results</a>.</p>`;
+
+const readingGuide = `<section id="reading-results">
+<h2>How to read the results</h2>
+<ul class="guide">
+<li><strong>A pass or fail may be inaccurate.</strong> Each test is judged by comparing screenshots of a test page and its reference page. A test can pass by chance, when the feature does not work but both pages happen to look the same. A test can also fail or end in an error although the feature works, because of small differences in rendering timing or antialiasing, or because the server did not deliver an image. Some tests give different results from run to run.</li>
+<li><strong>Improved and regressed tests need rechecking.</strong> For the same reasons, a changed result does not always come from a change in Vivliostyle.js. Before drawing a conclusion, compare the images and run the test again.</li>
+<li><strong>Some features are out of scope.</strong> Vivliostyle.js is a tool for typesetting static pages. It does not support animations or dynamic behavior driven by JavaScript. Many tests of these features therefore fail or end in an error, and they are still counted in the pass rate.</li>
+</ul>
+</section>`;
+
 function indexPage(releaseRuns, canary) {
   const { steps, modules, gaps, total } = measureProgress(releaseRuns);
   const first = steps[0].version;
@@ -272,6 +284,7 @@ function indexPage(releaseRuns, canary) {
 </section>
 ${canaryCard}
 </div>
+${readingNote("")}
 <section>
 <h2>Tests gained since ${first}</h2>
 <p>Newly passing tests minus newly failing ones, added up release by release.</p>
@@ -292,7 +305,8 @@ ${rows}
 </tbody>
 </table></div>
 <p class="note">Improved and regressed tests are counted within one run, which tests both versions with the same list of tests. The pass rate is the result at the time of the run: it also moves when WPT adds tests or our test tool changes, so a difference between two rows is not all due to Vivliostyle.js. Tests that need manual judgment are not counted.</p>
-</section>`;
+</section>
+${readingGuide}`;
   return page({
     title: "Vivliostyle.js Web Platform Tests results",
     description,
@@ -428,6 +442,7 @@ ${runDetails(run)}
 </div>
 ${statusBar(summary.to)}
 </section>
+${readingNote("../")}
 <section>
 <h2>${improved(improvements)} ${improvements === 1 ? "test" : "tests"} improved</h2>
 ${improvements ? `<p>These did not pass in ${esc(before)} and pass in ${esc(after)}. Open a test in either version to see how it renders.</p>` : ""}

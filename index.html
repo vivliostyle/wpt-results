@@ -30,6 +30,7 @@
 <p><a class="more" href="canary-vs-stable/">Compare canary with v2.47.2</a></p>
 </section>
 </div>
+<p class="caution"><strong>Results are judged automatically, and some may be inaccurate.</strong> Recheck a test before relying on its result, above all when it is listed as improved or regressed. See <a href="#reading-results">how to read the results</a>.</p>
 <section>
 <h2>Tests gained since v2.40.0</h2>
 <p>Newly passing tests minus newly failing ones, added up release by release.</p>
@@ -266,6 +267,14 @@ Since v2.40.0: +1,324"><rect x="844.5" y="20" width="63.1" height="260"/><line x
 </tbody>
 </table></div>
 <p class="note">Improved and regressed tests are counted within one run, which tests both versions with the same list of tests. The pass rate is the result at the time of the run: it also moves when WPT adds tests or our test tool changes, so a difference between two rows is not all due to Vivliostyle.js. Tests that need manual judgment are not counted.</p>
+</section>
+<section id="reading-results">
+<h2>How to read the results</h2>
+<ul class="guide">
+<li><strong>A pass or fail may be inaccurate.</strong> Each test is judged by comparing screenshots of a test page and its reference page. A test can pass by chance, when the feature does not work but both pages happen to look the same. A test can also fail or end in an error although the feature works, because of small differences in rendering timing or antialiasing, or because the server did not deliver an image. Some tests give different results from run to run.</li>
+<li><strong>Improved and regressed tests need rechecking.</strong> For the same reasons, a changed result does not always come from a change in Vivliostyle.js. Before drawing a conclusion, compare the images and run the test again.</li>
+<li><strong>Some features are out of scope.</strong> Vivliostyle.js is a tool for typesetting static pages. It does not support animations or dynamic behavior driven by JavaScript. Many tests of these features therefore fail or end in an error, and they are still counted in the pass rate.</li>
+</ul>
 </section>
 </main>
 <footer>
