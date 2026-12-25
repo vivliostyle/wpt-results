@@ -1,12 +1,12 @@
 # canary vs v2.47.2 comparison report
 
 - Compared entries: 799
-- Entries with differences: 262 (improvement: 198, pending: 64, triaged: 0)
+- Entries with differences: 274 (improvement: 208, pending: 66, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 209
-- Outcome summary: {"pass":536,"known-fail":53,"improvement":198,"expected-change":11,"unchanged":1}
+- Screenshot mismatches: 225
+- Outcome summary: {"pass":524,"known-fail":42,"improvement":208,"expected-change":24,"unchanged":1}
 
 ## Differences
 
@@ -15,9 +15,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/add-child-in-empty-layer-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/add-child-in-empty-layer.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/add-child-in-empty-layer.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002173021143424166, diffPixels=1822
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/add-child-in-empty-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/add-child-in-empty-layer-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/add-child-in-empty-layer.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002173021143424166, diffPixels=1822
@@ -28,9 +28,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/canvas-webgl-translate-in-animation-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/canvas-webgl-translate-in-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/canvas-webgl-translate-in-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.053669567208610026, diffPixels=45000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/canvas-webgl-translate-in-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/canvas-webgl-translate-in-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/canvas-webgl-translate-in-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.053669567208610026, diffPixels=45000
@@ -41,9 +41,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/rotate-animation-on-svg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02385314098160446, diffPixels=20000
@@ -54,9 +54,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/rotate-animation-with-will-change-transform-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-with-will-change-transform-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-with-will-change-transform-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.003339439737424624, diffPixels=2800
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-with-will-change-transform-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-with-will-change-transform-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/rotate-animation-with-will-change-transform-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.003339439737424624, diffPixels=2800
@@ -67,9 +67,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/rotate-explicit-and-implicit-keyframes-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02472020265628578, diffPixels=20727
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/rotate-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/rotate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02472020265628578, diffPixels=20727
@@ -80,9 +80,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/scale-and-rotate-both-specified-on-animation-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02385314098160446, diffPixels=20000
@@ -93,9 +93,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/scale-animation-on-svg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.03577971147240669, diffPixels=30000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/scale-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.03577971147240669, diffPixels=30000
@@ -106,9 +106,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/scale-explicit-and-implicit-keyframes-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02969716052209755, diffPixels=24900
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/scale-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/scale-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02969716052209755, diffPixels=24900
@@ -119,9 +119,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/transform-additive-animation-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-additive-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-additive-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.03577971147240669, diffPixels=30000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-additive-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-additive-animation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/transform-additive-animation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.03577971147240669, diffPixels=30000
@@ -132,9 +132,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/transform-non-invertible-discrete-interpolation-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-non-invertible-discrete-interpolation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-non-invertible-discrete-interpolation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-non-invertible-discrete-interpolation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-non-invertible-discrete-interpolation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/transform-non-invertible-discrete-interpolation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -145,9 +145,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/transform-percent-with-width-and-height-separate-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.04782554766811694, diffPixels=40100
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-separate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-separate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.04782554766811694, diffPixels=40100
@@ -158,9 +158,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/transform-percent-with-width-and-height-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.04782554766811694, diffPixels=40100
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/transform-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.04782554766811694, diffPixels=40100
@@ -171,9 +171,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/translate-animation-on-svg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.05963285245401114, diffPixels=50000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-animation-on-svg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/translate-animation-on-svg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.05963285245401114, diffPixels=50000
@@ -184,9 +184,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/translate-explicit-and-implicit-keyframes-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.08348599343561561, diffPixels=70000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-explicit-and-implicit-keyframes-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/translate-explicit-and-implicit-keyframes.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.08348599343561561, diffPixels=70000
@@ -197,9 +197,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/translate-percent-with-width-and-height-separate-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.04782554766811694, diffPixels=40100
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-separate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-separate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-separate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.04782554766811694, diffPixels=40100
@@ -210,9 +210,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/animation/translate-percent-with-width-and-height-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.04758701625830089, diffPixels=39900
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/animation/translate-percent-with-width-and-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.04758701625830089, diffPixels=39900
@@ -223,9 +223,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/backface-visibility-hidden-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.023478646668193267, diffPixels=19686
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.023478646668193267, diffPixels=19686
@@ -236,9 +236,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/backface-visibility-hidden-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1, 2], reference=[1]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1, 2], reference=[1]
@@ -249,9 +249,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/backface-visibility-hidden-animated-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.042568315395771314, diffPixels=35692
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.042568315395771314, diffPixels=35692
@@ -262,9 +262,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/backface-visibility-hidden-animated-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.042568315395771314, diffPixels=35692
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/backface-visibility-hidden-animated-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.042568315395771314, diffPixels=35692
@@ -275,9 +275,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/change-perspective-property.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/change-perspective-property.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0000011926570490802229, diffPixels=1
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/change-perspective-property.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0000011926570490802229, diffPixels=1
@@ -414,9 +414,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/dynamic-fixed-pos-cb-change-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/dynamic-fixed-pos-cb-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/dynamic-fixed-pos-cb-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/dynamic-fixed-pos-cb-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/dynamic-fixed-pos-cb-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/dynamic-fixed-pos-cb-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=Infinity, diffPixels=Infinity (dimension mismatch)
@@ -544,9 +544,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001006602549423708, diffPixels=844
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/fractional-scale-gradient-bg-obscure-red-bg.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001006602549423708, diffPixels=844
@@ -584,9 +584,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/individual-transform/animation/individual-transform-combine-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/animation/individual-transform-combine.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/animation/individual-transform-combine.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.03721089993130296, diffPixels=31200
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/animation/individual-transform-combine-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/animation/individual-transform-combine-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/individual-transform/animation/individual-transform-combine.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.03721089993130296, diffPixels=31200
@@ -597,9 +597,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/individual-transform/stacking-context-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/stacking-context-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/stacking-context-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.005963285245401115, diffPixels=5000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/stacking-context-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/individual-transform/stacking-context-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/individual-transform/stacking-context-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.005963285245401115, diffPixels=5000
@@ -1375,9 +1375,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/containing-block-dynamic-1-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02385314098160446, diffPixels=20000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/containing-block-dynamic-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/containing-block-dynamic-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/perspective-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02385314098160446, diffPixels=20000
@@ -1392,14 +1392,21 @@
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
+- [0286] [WPT reftest] css/css-transforms/perspective-split-by-zero-w.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.19295402068544387, diffPixels=161785
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-split-by-zero-w.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/perspective-split-by-zero-w.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
 - [0288] [WPT reftest] css/css-transforms/perspective-svg-child-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/perspective-svg-child-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.012880696130066408, diffPixels=10800
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/perspective-svg-child-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.012880696130066408, diffPixels=10800
@@ -1410,22 +1417,29 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/perspective-svg-child-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.008587130753377605, diffPixels=7200
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/perspective-svg-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/perspective-svg-child-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.008587130753377605, diffPixels=7200
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/perspective-svg-child-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0315] [WPT reftest] css/css-transforms/preserve3d-overflow-percent.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.014298765361422792, diffPixels=11989
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/preserve3d-overflow-percent.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/preserve3d-overflow-percent.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0354] [WPT reftest] css/css-transforms/scale-animation-with-var-001.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/scale-animation-with-var-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/scale-animation-with-var-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.008944927868101672, diffPixels=7500
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/scale-animation-with-var-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.008944927868101672, diffPixels=7500
@@ -1436,39 +1450,33 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-background-ref-2.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-background-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-background-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.006542916571254102, diffPixels=5486
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-background-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-background-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-background-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.006542916571254102, diffPixels=5486
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-background-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
-- [0418] [WPT reftest] css/css-transforms/transform-box/fill-box-mutation-002.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/css-transforms/transform-box/reference/greensquare200x200.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/fill-box-mutation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.04770628196320892, diffPixels=40000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/reference/greensquare200x200.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-box/fill-box-mutation-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.04770628196320892, diffPixels=40000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-box/reference/greensquare200x200.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0431] [WPT reftest] css/css-transforms/transform-box/svgbox-stroke-box-005.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-box/reference/svgbox-rect-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/svgbox-stroke-box-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/svgbox-stroke-box-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.005605488130677048, diffPixels=4700
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/reference/svgbox-rect-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-box/reference/svgbox-rect-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-box/svgbox-stroke-box-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.005605488130677048, diffPixels=4700
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-box/reference/svgbox-rect-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0442] [WPT reftest] css/css-transforms/transform-compound-001.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.07780656056789557, diffPixels=65238
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-compound-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-compound-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0443] [WPT reftest] css/css-transforms/transform-containing-block-and-scrolling-area-for-fixed.html
   triage: not-needed
@@ -1484,9 +1492,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/containing-block-dynamic-1-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.024330203801236547, diffPixels=20400
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/containing-block-dynamic-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/containing-block-dynamic-1-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-containing-block-dynamic-1a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.024330203801236547, diffPixels=20400
@@ -1497,9 +1505,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-fixed-bg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.011688039080986184, diffPixels=9800
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011688039080986184, diffPixels=9800
@@ -1510,35 +1518,27 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-fixed-bg-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.011688039080986184, diffPixels=9800
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011688039080986184, diffPixels=9800
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0456] [WPT reftest] css/css-transforms/transform-fixed-bg-006.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-fixed-bg-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0014311884588962675, diffPixels=1200
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014311884588962675, diffPixels=1200
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0457] [WPT reftest] css/css-transforms/transform-fixed-bg-007.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-fixed-bg-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.004412831081596825, diffPixels=3700
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-fixed-bg-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004412831081596825, diffPixels=3700
@@ -1549,22 +1549,18 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-iframe-scroll-position-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014908213113502787, diffPixels=1250
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014908213113502787, diffPixels=1250
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-iframe-scroll-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0466] [WPT reftest] css/css-transforms/transform-inherit-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-inherit-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-inherit-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0029816426227005574, diffPixels=2500
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-inherit-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-inherit-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0029816426227005574, diffPixels=2500
@@ -1574,77 +1570,77 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0491] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-002.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0492] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-003.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0493] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-004.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0494] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-005.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0495] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-006.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0496] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-007.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0497] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-008.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0498] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-009.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0499] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-010.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0500] [WPT reftest] css/css-transforms/transform-list-separation/svg-transform-list-separations-011.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-list-separation/svg-transform-list-separations-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0510] [WPT reftest] css/css-transforms/transform-origin/svg-origin-length-001.html
@@ -2381,9 +2377,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-origin-ref-2.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-origin-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-origin-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0012594458438287153, diffPixels=1056
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-origin-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-origin-ref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-origin-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0012594458438287153, diffPixels=1056
@@ -2394,9 +2390,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-table-009-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00016339401572399052, diffPixels=137
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-table-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00016339401572399052, diffPixels=137
@@ -2407,9 +2403,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-table-009-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00016339401572399052, diffPixels=137
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-table-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00016339401572399052, diffPixels=137
@@ -2420,100 +2416,142 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-table-009-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00016339401572399052, diffPixels=137
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-table-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00016339401572399052, diffPixels=137
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-table-009-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0671] [WPT reftest] css/css-transforms/transform-transformed-caption-contains-fixed-position.html
+- [0661] [WPT reftest] css/css-transforms/transform-transformable-inline-block.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-inline-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-inline-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0662] [WPT reftest] css/css-transforms/transform-transformable-inline-table.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-inline-table.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-inline-table.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0663] [WPT reftest] css/css-transforms/transform-transformable-list-item.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.0001777059003129532, diffPixels=149
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0664] [WPT reftest] css/css-transforms/transform-transformable-table-caption.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016577932982215097, diffPixels=139
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-caption.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-caption.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0665] [WPT reftest] css/css-transforms/transform-transformable-table-cell.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-cell.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-cell.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0666] [WPT reftest] css/css-transforms/transform-transformable-table-footer-group.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-footer-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-footer-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0667] [WPT reftest] css/css-transforms/transform-transformable-table-header-group.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-header-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-header-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0668] [WPT reftest] css/css-transforms/transform-transformable-table-row-group.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-row-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-row-group.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0669] [WPT reftest] css/css-transforms/transform-transformable-table-row.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table-row.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table-row.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0670] [WPT reftest] css/css-transforms/transform-transformable-table.html
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.00016697198687123122, diffPixels=140
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformable-table.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformable-table.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+
+- [0671] [WPT reftest] css/css-transforms/transform-transformed-caption-contains-fixed-position.html
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-caption-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-caption-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-caption-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-caption-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-caption-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0672] [WPT reftest] css/css-transforms/transform-transformed-tbody-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-tbody-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tbody-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tbody-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-tbody-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-tbody-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0673] [WPT reftest] css/css-transforms/transform-transformed-td-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-td-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-td-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-td-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-td-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-td-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0674] [WPT reftest] css/css-transforms/transform-transformed-tfoot-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-tfoot-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tfoot-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tfoot-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-tfoot-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-tfoot-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0675] [WPT reftest] css/css-transforms/transform-transformed-th-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-th-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-th-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006392641783069994, diffPixels=536
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-th-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-th-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006392641783069994, diffPixels=536
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-th-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0676] [WPT reftest] css/css-transforms/transform-transformed-thead-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-thead-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-thead-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-thead-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-thead-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-thead-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0677] [WPT reftest] css/css-transforms/transform-transformed-tr-contains-fixed-position.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-transforms/transform-transformed-tr-contains-fixed-position-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tr-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006106404091290741, diffPixels=512
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-transformed-tr-contains-fixed-position-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-transformed-tr-contains-fixed-position.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006106404091290741, diffPixels=512
@@ -2524,9 +2562,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-translate-background-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.3200996107167392, diffPixels=268392
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-translate-background-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.3200996107167392, diffPixels=268392
@@ -2537,9 +2575,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/transform-translate-background-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.6401992214334784, diffPixels=536784
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/transform-translate-background-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/transform-translate-background-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.6401992214334784, diffPixels=536784
@@ -2550,9 +2588,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-transforms/reference/ttwf-reftest-rotate-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/ttwf-reftest-rotate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/ttwf-reftest-rotate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00942199068773376, diffPixels=7900
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/reference/ttwf-reftest-rotate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-transforms/reference/ttwf-reftest-rotate-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-transforms/ttwf-reftest-rotate.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00942199068773376, diffPixels=7900

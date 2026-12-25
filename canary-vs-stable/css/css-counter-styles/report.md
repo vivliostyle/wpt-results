@@ -1,12 +1,12 @@
 # canary vs v2.47.2 comparison report
 
 - Compared entries: 424
-- Entries with differences: 199 (improvement: 20, pending: 179, triaged: 0)
+- Entries with differences: 199 (improvement: 22, pending: 177, triaged: 0)
 - Entries with errors: 2 (pending: 2, triaged: 0)
 - Timeout entries: 2
 - Page count changed: 1
-- Screenshot mismatches: 32
-- Outcome summary: {"pass":224,"improvement":20,"known-fail":166,"changed-fail":9,"expected-change":4,"unchanged":1}
+- Screenshot mismatches: 35
+- Outcome summary: {"pass":224,"improvement":22,"known-fail":163,"changed-fail":10,"expected-change":4,"unchanged":1}
 
 ## Differences
 
@@ -24,9 +24,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014073353179146631, diffPixels=118
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/access-from-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014073353179146631, diffPixels=118
@@ -55,9 +55,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -68,9 +68,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -81,9 +81,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-closed-extends-direction-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -94,9 +94,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/disclosure-styles-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-styles.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-styles.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0010018319212273872, diffPixels=840
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-styles-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-styles-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/disclosure-styles.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0010018319212273872, diffPixels=840
@@ -107,9 +107,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014073353179146631, diffPixels=118
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/fallbacks-in-shadow-dom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014073353179146631, diffPixels=118
@@ -129,9 +129,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/counter-style-at-rule/shadow-dom-part-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/shadow-dom-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/shadow-dom-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014073353179146631, diffPixels=118
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/shadow-dom-part-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/shadow-dom-part-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/shadow-dom-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014073353179146631, diffPixels=118
@@ -149,7 +149,7 @@
 - [0065] [WPT reftest] css/css-counter-styles/counter-style-at-rule/system-additive.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0066] [WPT reftest] css/css-counter-styles/counter-style-at-rule/system-alphabetic-invalid.html
@@ -209,7 +209,7 @@
 - [0080] [WPT reftest] css/css-counter-styles/counter-style-at-rule/system-symbolic.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0083] [WPT reftest] css/css-counter-styles/cssom/cssom-additive-symbols-setter.html
@@ -217,9 +217,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-additive-symbols-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-additive-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-additive-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00011210976261354095, diffPixels=94
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-additive-symbols-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-additive-symbols-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-additive-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00011210976261354095, diffPixels=94
@@ -230,9 +230,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-fallback-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-fallback-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-fallback-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00005605488130677048, diffPixels=47
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-fallback-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-fallback-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-fallback-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00005605488130677048, diffPixels=47
@@ -243,9 +243,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-name-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-name-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-name-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0002599992366994886, diffPixels=218
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-name-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-name-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-name-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002599992366994886, diffPixels=218
@@ -256,9 +256,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-negative-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-negative-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-negative-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00006440348065033204, diffPixels=54
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-negative-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-negative-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-negative-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00006440348065033204, diffPixels=54
@@ -269,9 +269,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-pad-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-pad-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-pad-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00021944889703076102, diffPixels=184
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-pad-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-pad-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-pad-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00021944889703076102, diffPixels=184
@@ -282,9 +282,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-prefix-suffix-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-prefix-suffix-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-prefix-suffix-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00020394435539271811, diffPixels=171
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-prefix-suffix-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-prefix-suffix-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-prefix-suffix-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00020394435539271811, diffPixels=171
@@ -295,9 +295,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-range-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-range-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-range-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00004770628196320891, diffPixels=40
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-range-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-range-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-range-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00004770628196320891, diffPixels=40
@@ -308,9 +308,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-symbols-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014311884588962676, diffPixels=120
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-symbols-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-symbols-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-symbols-setter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014311884588962676, diffPixels=120
@@ -321,9 +321,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-system-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00013357758949698496, diffPixels=112
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00013357758949698496, diffPixels=112
@@ -334,9 +334,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/cssom/cssom-system-setter-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014073353179146631, diffPixels=118
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/cssom/cssom-system-setter-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014073353179146631, diffPixels=118
@@ -347,9 +347,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0002289901534234028, diffPixels=192
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ethiopic-numeric/counter-ethiopic-numeric-extends-non-positive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002289901534234028, diffPixels=192
@@ -360,9 +360,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/hebrew/counter-hebrew-nested-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/hebrew/counter-hebrew-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/hebrew/counter-hebrew-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024318277230745743, diffPixels=2039
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/hebrew/counter-hebrew-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/hebrew/counter-hebrew-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/hebrew/counter-hebrew-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024318277230745743, diffPixels=2039
@@ -382,9 +382,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01011134646210213, diffPixels=8478
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01011134646210213, diffPixels=8478
@@ -395,10 +395,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.022597273108922983, diffPixels=18947
   canary page 2: diffRatio=0.013386382718876422, diffPixels=11224
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/japanese-formal/counter-japanese-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.020970488893977558, diffPixels=17583
@@ -410,9 +410,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0058726433096710174, diffPixels=4924
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0058726433096710174, diffPixels=4924
@@ -423,10 +423,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01562857797114724, diffPixels=13104
   canary page 2: diffRatio=0.01000519998473399, diffPixels=8389
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/japanese-informal/counter-japanese-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.013420969773299748, diffPixels=11253
@@ -447,9 +447,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.008552543698954279, diffPixels=7171
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.008552543698954279, diffPixels=7171
@@ -460,10 +460,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0200151705976643, diffPixels=16782
   canary page 2: diffRatio=0.00856089229829784, diffPixels=7178
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/counter-korean-hangul-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.019199393176093427, diffPixels=16098
@@ -476,11 +476,11 @@
   reference: css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html (==)
   reference: css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
-  canary reference render (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html): diffRatio=0.0018378845126326235, diffPixels=1541
-  canary reference render (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1 (css/css-counter-styles/korean-hangul-formal/css3-counter-styles-054-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
@@ -502,9 +502,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.011003453934814136, diffPixels=9226
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011003453934814136, diffPixels=9226
@@ -515,10 +515,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02440653385237768, diffPixels=20464
   canary page 2: diffRatio=0.01449913174566827, diffPixels=12157
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/counter-korean-hanja-formal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.023181675062972293, diffPixels=19437
@@ -531,11 +531,11 @@
   reference: css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html (==)
   reference: css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
-  canary reference render (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html): diffRatio=0.002638157392565453, diffPixels=2212
-  canary reference render (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1 (css/css-counter-styles/korean-hanja-formal/css3-counter-styles-064-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
@@ -548,9 +548,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0072310796885733915, diffPixels=6063
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-range.optional.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0072310796885733915, diffPixels=6063
@@ -561,10 +561,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.017963800473246316, diffPixels=15062
   canary page 2: diffRatio=0.010878224944660713, diffPixels=9121
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/counter-korean-hanja-informal-extended.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.016495639645828564, diffPixels=13831
@@ -577,11 +577,11 @@
   reference: css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html (==)
   reference: css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
-  canary reference render (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html): diffRatio=0.0019571502175406456, diffPixels=1641
-  canary reference render (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html): https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-alt-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1 (css/css-counter-styles/korean-hanja-informal/css3-counter-styles-059-ref.html): diffRatio=0.0018772421952522708, diffPixels=1574
@@ -594,9 +594,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/nko-ordinal/counter-nko-ordinal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/nko-ordinal/counter-nko-ordinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/nko-ordinal/counter-nko-ordinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0025248549729028316, diffPixels=2117
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/nko-ordinal/counter-nko-ordinal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/nko-ordinal/counter-nko-ordinal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/nko-ordinal/counter-nko-ordinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0025248549729028316, diffPixels=2117
@@ -607,9 +607,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/persian/css3-counter-styles-105-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/persian/css3-counter-styles-105.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/persian/css3-counter-styles-105.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00018128387146019388, diffPixels=152
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/persian/css3-counter-styles-105-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/persian/css3-counter-styles-105-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/persian/css3-counter-styles-105.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00018128387146019388, diffPixels=152
@@ -620,9 +620,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-adlam-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-adlam.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-adlam.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014132986031600641, diffPixels=1185
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-adlam-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-adlam-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-adlam.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014132986031600641, diffPixels=1185
@@ -633,9 +633,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-afar-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-afar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-afar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001792563544767575, diffPixels=1503
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-afar-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-afar-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-afar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001792563544767575, diffPixels=1503
@@ -646,9 +646,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-agaw-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-agaw.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-agaw.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002328066559804595, diffPixels=1952
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-agaw-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-agaw-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-agaw.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002328066559804595, diffPixels=1952
@@ -659,9 +659,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ancient-tamil-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ancient-tamil.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ancient-tamil.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004904205785817876, diffPixels=4112
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ancient-tamil-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ancient-tamil-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ancient-tamil.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004904205785817876, diffPixels=4112
@@ -672,9 +672,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-arabic-abjad-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-arabic-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-arabic-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018068754293565376, diffPixels=1515
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-arabic-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-arabic-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-arabic-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018068754293565376, diffPixels=1515
@@ -685,9 +685,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ari-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016899950385466757, diffPixels=1417
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016899950385466757, diffPixels=1417
@@ -698,9 +698,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-balinese-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-balinese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-balinese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0020621040378597053, diffPixels=1729
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-balinese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-balinese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-balinese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0020621040378597053, diffPixels=1729
@@ -711,9 +711,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-bamum-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bamum.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bamum.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014633901992214336, diffPixels=1227
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bamum-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bamum-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bamum.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014633901992214336, diffPixels=1227
@@ -724,9 +724,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-bangla-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bangla.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bangla.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bangla-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bangla-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bangla.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -737,9 +737,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-binary-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-binary.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-binary.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0007215575146935348, diffPixels=605
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-binary-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-binary-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-binary.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0007215575146935348, diffPixels=605
@@ -750,9 +750,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-blin-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-blin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-blin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002188525685062209, diffPixels=1835
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-blin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-blin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-blin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002188525685062209, diffPixels=1835
@@ -763,9 +763,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-bodo-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bodo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bodo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bodo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bodo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-bodo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -776,10 +776,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0043174185176704065, diffPixels=3620
   canary page 2: diffRatio=0.0023566903289825203, diffPixels=1976
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0043174185176704065, diffPixels=3620
@@ -791,9 +791,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-ideograph-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0012141248759636669, diffPixels=1018
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-ideograph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-ideograph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0012141248759636669, diffPixels=1018
@@ -804,10 +804,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-katakana-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-katakana.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-katakana.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0035565033203572246, diffPixels=2982
   canary page 2: diffRatio=0.0020418288680253416, diffPixels=1712
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-katakana-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-katakana-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-katakana.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0035565033203572246, diffPixels=2982
@@ -819,9 +819,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-korean-consonant-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016136649874055416, diffPixels=1353
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016136649874055416, diffPixels=1353
@@ -832,9 +832,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-korean-syllable-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001760361804442409, diffPixels=1476
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001760361804442409, diffPixels=1476
@@ -845,9 +845,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-lower-latin-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024580661781543394, diffPixels=2061
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-lower-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-lower-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024580661781543394, diffPixels=2061
@@ -858,9 +858,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-circled-upper-latin-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-upper-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-upper-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002883844744675979, diffPixels=2418
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-upper-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-upper-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-circled-upper-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002883844744675979, diffPixels=2418
@@ -871,10 +871,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-cjk-stem-branch-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-stem-branch.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.006878053202045645, diffPixels=5767
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-stem-branch.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.006981814365315624, diffPixels=5854
   canary page 2: diffRatio=0.004796866651400657, diffPixels=4022
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-stem-branch-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-stem-branch-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-stem-branch.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.006878053202045645, diffPixels=5767
@@ -886,9 +886,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-cjk-tally-mark-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011306388825280513, diffPixels=948
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-tally-mark-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-tally-mark-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-cjk-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011306388825280513, diffPixels=948
@@ -899,9 +899,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-dizi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dizi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dizi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001947608961148004, diffPixels=1633
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dizi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dizi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dizi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001947608961148004, diffPixels=1633
@@ -912,9 +912,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-dogri-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dogri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dogri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dogri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dogri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dogri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -925,9 +925,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-dotted-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dotted-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dotted-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0013667849782459354, diffPixels=1146
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dotted-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dotted-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-dotted-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0013667849782459354, diffPixels=1146
@@ -938,9 +938,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-double-circled-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-double-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-double-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0015540321349515303, diffPixels=1303
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-double-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-double-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-double-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0015540321349515303, diffPixels=1303
@@ -951,9 +951,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ethiopic-halehame-am-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-am.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-am.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-am-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-am-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-am.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -964,9 +964,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0027896248377986413, diffPixels=2339
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-er.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0027896248377986413, diffPixels=2339
@@ -977,9 +977,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ti-et.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -990,9 +990,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ethiopic-halehame-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002289901534234028, diffPixels=1920
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ethiopic-halehame.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002289901534234028, diffPixels=1920
@@ -1003,9 +1003,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-filled-circled-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-filled-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-filled-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002803936722387604, diffPixels=2351
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-filled-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-filled-circled-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-filled-circled-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002803936722387604, diffPixels=2351
@@ -1016,9 +1016,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-fullwidth-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0012832989848103199, diffPixels=1076
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0012832989848103199, diffPixels=1076
@@ -1029,10 +1029,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023626536142279217, diffPixels=1981
   canary page 2: diffRatio=0.00003816502557056713, diffPixels=32
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023626536142279217, diffPixels=1981
@@ -1044,9 +1044,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-fullwidth-lower-roman-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0006750438897794061, diffPixels=566
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006750438897794061, diffPixels=566
@@ -1057,10 +1057,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0025665979696206397, diffPixels=2152
   canary page 2: diffRatio=0.00005009159606136936, diffPixels=42
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0025665979696206397, diffPixels=2152
@@ -1072,9 +1072,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-fullwidth-upper-roman-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000834859934356156, diffPixels=700
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-fullwidth-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000834859934356156, diffPixels=700
@@ -1085,9 +1085,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-gedeo-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gedeo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gedeo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0019392603618044425, diffPixels=1626
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gedeo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gedeo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gedeo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019392603618044425, diffPixels=1626
@@ -1098,9 +1098,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-greek-lower-ancient-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023423784443935575, diffPixels=1964
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-ancient-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-ancient-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023423784443935575, diffPixels=1964
@@ -1111,9 +1111,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-greek-lower-modern-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023841214411113656, diffPixels=1999
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-modern-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-modern-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-lower-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023841214411113656, diffPixels=1999
@@ -1124,9 +1124,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-greek-upper-ancient-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023674242424242425, diffPixels=1985
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-ancient-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-ancient-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-ancient.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023674242424242425, diffPixels=1985
@@ -1137,9 +1137,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-greek-upper-modern-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024163231814365318, diffPixels=2026
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-modern-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-modern-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-greek-upper-modern.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024163231814365318, diffPixels=2026
@@ -1150,9 +1150,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-gujarati-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gujarati-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gujarati-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gujarati-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gujarati-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gujarati-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1163,9 +1163,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-gumuz-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gumuz.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gumuz.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0019452236470498434, diffPixels=1631
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gumuz-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gumuz-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-gumuz.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019452236470498434, diffPixels=1631
@@ -1176,9 +1176,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-hadiyya-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hadiyya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hadiyya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018987100221357148, diffPixels=1592
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hadiyya-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hadiyya-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hadiyya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018987100221357148, diffPixels=1592
@@ -1189,9 +1189,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-hangul-consonant-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014025646897183421, diffPixels=1176
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014025646897183421, diffPixels=1176
@@ -1202,9 +1202,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-hangul-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016876097244485154, diffPixels=1415
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hangul.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016876097244485154, diffPixels=1415
@@ -1215,9 +1215,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-hanifi-rohingya-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hanifi-rohingya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hanifi-rohingya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016422887565834669, diffPixels=1377
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hanifi-rohingya-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hanifi-rohingya-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hanifi-rohingya.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016422887565834669, diffPixels=1377
@@ -1228,9 +1228,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-harari-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-harari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-harari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018021048011602168, diffPixels=1511
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-harari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-harari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-harari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018021048011602168, diffPixels=1511
@@ -1241,9 +1241,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-hindi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hindi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hindi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hindi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hindi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-hindi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1254,9 +1254,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-javanese-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-javanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-javanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0032511831157926874, diffPixels=2726
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-javanese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-javanese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-javanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0032511831157926874, diffPixels=2726
@@ -1267,9 +1267,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kaffa-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kaffa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kaffa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0020525627814670638, diffPixels=1721
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kaffa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kaffa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kaffa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0020525627814670638, diffPixels=1721
@@ -1280,9 +1280,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kannada-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kannada-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kannada-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002385314098160446, diffPixels=2000
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kannada-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kannada-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kannada-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002385314098160446, diffPixels=2000
@@ -1293,9 +1293,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kashmiri-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kashmiri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kashmiri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1, 2], reference=[1, 2, 3]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kashmiri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kashmiri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kashmiri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1, 2], reference=[1, 2, 3]
@@ -1306,9 +1306,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kayah-li-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kayah-li.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kayah-li.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0017794443172276925, diffPixels=1492
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kayah-li-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kayah-li-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kayah-li.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0017794443172276925, diffPixels=1492
@@ -1319,9 +1319,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kebena-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kebena.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kebena.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018987100221357148, diffPixels=1592
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kebena-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kebena-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kebena.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018987100221357148, diffPixels=1592
@@ -1332,9 +1332,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kembata-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kembata.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kembata.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0019249484772154797, diffPixels=1614
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kembata-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kembata-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kembata.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019249484772154797, diffPixels=1614
@@ -1345,9 +1345,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-khmer-consonant-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-khmer-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-khmer-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-khmer-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-khmer-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-khmer-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1358,9 +1358,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-konkani-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konkani.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konkani.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konkani-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konkani-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konkani.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1371,9 +1371,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-konso-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konso.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konso.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016577932982215098, diffPixels=1390
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konso-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konso-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-konso.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016577932982215098, diffPixels=1390
@@ -1384,9 +1384,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-korean-consonant-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014025646897183421, diffPixels=1176
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014025646897183421, diffPixels=1176
@@ -1397,9 +1397,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-korean-syllable-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016876097244485154, diffPixels=1415
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-korean-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016876097244485154, diffPixels=1415
@@ -1410,9 +1410,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-kunama-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kunama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kunama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014383444011907488, diffPixels=1206
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kunama-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kunama-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-kunama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014383444011907488, diffPixels=1206
@@ -1423,9 +1423,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lanna-hora-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-hora.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-hora.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0013775188916876574, diffPixels=1155
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-hora-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-hora-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-hora.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0013775188916876574, diffPixels=1155
@@ -1436,9 +1436,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lanna-tham-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-tham.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-tham.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001663756583466911, diffPixels=1395
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-tham-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-tham-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lanna-tham.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001663756583466911, diffPixels=1395
@@ -1449,9 +1449,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lepcha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lepcha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lepcha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0015421055644607282, diffPixels=1293
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lepcha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lepcha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lepcha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0015421055644607282, diffPixels=1293
@@ -1462,9 +1462,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-limbu-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-limbu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-limbu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0015230230516754446, diffPixels=1277
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-limbu-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-limbu-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-limbu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0015230230516754446, diffPixels=1277
@@ -1475,9 +1475,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-alpha-symbolic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0015588027631478513, diffPixels=1307
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-alpha-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-alpha-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0015588027631478513, diffPixels=1307
@@ -1488,9 +1488,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-belorussian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024413689794672163, diffPixels=2047
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-belorussian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-belorussian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024413689794672163, diffPixels=2047
@@ -1501,9 +1501,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-bulgarian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002220727425387375, diffPixels=1862
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-bulgarian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-bulgarian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002220727425387375, diffPixels=1862
@@ -1514,9 +1514,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-hexadecimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008682543317304022, diffPixels=728
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-hexadecimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-hexadecimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008682543317304022, diffPixels=728
@@ -1527,9 +1527,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-macedonian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0022433879093198992, diffPixels=1881
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-macedonian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-macedonian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0022433879093198992, diffPixels=1881
@@ -1540,10 +1540,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-oromo-qubee-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002771734982062438, diffPixels=2324
   canary page 2: diffRatio=0.000031009083276085796, diffPixels=26
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-oromo-qubee-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-oromo-qubee-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002771734982062438, diffPixels=2324
@@ -1555,9 +1555,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-russian-full-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002400818639798489, diffPixels=2013
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-russian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-russian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002400818639798489, diffPixels=2013
@@ -1568,9 +1568,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-serbian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0022243053965346157, diffPixels=1865
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-serbian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-serbian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0022243053965346157, diffPixels=1865
@@ -1581,9 +1581,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-ukrainian-full-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023077913899702315, diffPixels=1935
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023077913899702315, diffPixels=1935
@@ -1594,9 +1594,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-lower-ukrainian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0020835718647431493, diffPixels=1747
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-lower-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0020835718647431493, diffPixels=1747
@@ -1607,9 +1607,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-maghrebi-abjad-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maghrebi-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maghrebi-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0017913708877184949, diffPixels=1502
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maghrebi-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maghrebi-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maghrebi-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0017913708877184949, diffPixels=1502
@@ -1620,9 +1620,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-maithili-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maithili.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maithili.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maithili-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maithili-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-maithili.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1633,10 +1633,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-malayalam-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-malayalam-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-malayalam-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0034479715288909243, diffPixels=2891
   canary page 2: diffRatio=0.0013846748339821388, diffPixels=1161
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-malayalam-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-malayalam-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-malayalam-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0034479715288909243, diffPixels=2891
@@ -1648,9 +1648,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-manipuri-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-manipuri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-manipuri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.003402650561025876, diffPixels=2853
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-manipuri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-manipuri-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-manipuri.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.003402650561025876, diffPixels=2853
@@ -1661,9 +1661,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-marathi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-marathi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-marathi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-marathi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-marathi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-marathi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1674,9 +1674,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-meen-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meen.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meen.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002044214182123502, diffPixels=1714
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meen-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meen-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meen.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002044214182123502, diffPixels=1714
@@ -1687,9 +1687,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-meetei-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meetei.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meetei.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002103847034577513, diffPixels=1764
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meetei-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meetei-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-meetei.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002103847034577513, diffPixels=1764
@@ -1700,9 +1700,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-mro-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-mro.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-mro.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018152240287000992, diffPixels=1522
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-mro-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-mro-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-mro.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018152240287000992, diffPixels=1522
@@ -1713,9 +1713,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-nag-mundari-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nag-mundari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nag-mundari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014455003434852302, diffPixels=1212
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nag-mundari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nag-mundari-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nag-mundari.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014455003434852302, diffPixels=1212
@@ -1726,10 +1726,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-new-base-60-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-new-base-60.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-new-base-60.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002065682009006946, diffPixels=1732
   canary page 2: diffRatio=0.001503940538890161, diffPixels=1261
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-new-base-60-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-new-base-60-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-new-base-60.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002065682009006946, diffPixels=1732
@@ -1741,9 +1741,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-newa-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-newa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-newa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014729314556140754, diffPixels=1235
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-newa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-newa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-newa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014729314556140754, diffPixels=1235
@@ -1754,9 +1754,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-nko-cardinal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nko-cardinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nko-cardinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001401372032669262, diffPixels=1175
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nko-cardinal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nko-cardinal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-nko-cardinal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001401372032669262, diffPixels=1175
@@ -1767,9 +1767,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-octal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-octal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-octal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0005772460117548279, diffPixels=484
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-octal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-octal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-octal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0005772460117548279, diffPixels=484
@@ -1780,10 +1780,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-odia-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-odia.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-odia.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.003221366689565682, diffPixels=2701
   canary page 2: diffRatio=0.00021587092588352033, diffPixels=181
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-odia-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-odia-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-odia.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.003221366689565682, diffPixels=2701
@@ -1795,9 +1795,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-ol-chiki-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ol-chiki.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ol-chiki.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016840317533012748, diffPixels=1412
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ol-chiki-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ol-chiki-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-ol-chiki.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016840317533012748, diffPixels=1412
@@ -1808,9 +1808,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-oromo-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-oromo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-oromo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002363846271277002, diffPixels=1982
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-oromo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-oromo-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-oromo.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002363846271277002, diffPixels=1982
@@ -1821,9 +1821,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-parenthesized-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0020108197847492557, diffPixels=1686
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0020108197847492557, diffPixels=1686
@@ -1834,9 +1834,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001545683535607969, diffPixels=1296
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-consonant.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001545683535607969, diffPixels=1296
@@ -1847,9 +1847,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001632747500190825, diffPixels=1369
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-hangul-syllable.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001632747500190825, diffPixels=1369
@@ -1860,9 +1860,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-parenthesized-ideograph-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0009612815815586597, diffPixels=806
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-ideograph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-ideograph-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-ideograph.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0009612815815586597, diffPixels=806
@@ -1873,9 +1873,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-parenthesized-lower-latin-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0021384340890008395, diffPixels=1793
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-lower-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-lower-latin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-parenthesized-lower-latin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0021384340890008395, diffPixels=1793
@@ -1886,9 +1886,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-persian-abjad-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001809260743454698, diffPixels=1517
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001809260743454698, diffPixels=1517
@@ -1899,9 +1899,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-persian-alphabetic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0019941225860621325, diffPixels=1672
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-alphabetic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-alphabetic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-persian-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019941225860621325, diffPixels=1672
@@ -1912,9 +1912,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-punjabi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-punjabi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-punjabi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-punjabi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-punjabi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-punjabi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1925,9 +1925,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-saho-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-saho.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-saho.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0016935730096939165, diffPixels=1420
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-saho-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-saho-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-saho.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0016935730096939165, diffPixels=1420
@@ -1938,9 +1938,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-sanskrit-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sanskrit.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sanskrit.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sanskrit-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sanskrit-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sanskrit.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1951,9 +1951,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-santali-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-santali.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-santali.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-santali-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-santali-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-santali.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -1964,9 +1964,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-shan-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-shan.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-shan.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0014943992824975193, diffPixels=1253
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-shan-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-shan-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-shan.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014943992824975193, diffPixels=1253
@@ -1977,9 +1977,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-sidama-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sidama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sidama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002363846271277002, diffPixels=1982
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sidama-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sidama-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sidama.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002363846271277002, diffPixels=1982
@@ -1990,9 +1990,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-silti-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-silti.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-silti.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0019142145637737577, diffPixels=1605
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-silti-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-silti-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-silti.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019142145637737577, diffPixels=1605
@@ -2003,9 +2003,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-simple-lower-roman-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0034634760705289673, diffPixels=2904
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-lower-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-lower-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-lower-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0034634760705289673, diffPixels=2904
@@ -2016,9 +2016,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-simple-upper-roman-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004137327303259293, diffPixels=3469
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-upper-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-upper-roman-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-simple-upper-roman.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004137327303259293, diffPixels=3469
@@ -2029,10 +2029,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-sindhi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sindhi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sindhi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0026632031905961377, diffPixels=2233
   canary page 2: diffRatio=0.001424032516601786, diffPixels=1194
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sindhi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sindhi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sindhi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0026632031905961377, diffPixels=2233
@@ -2044,9 +2044,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-sundanese-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sundanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sundanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0021324708037554385, diffPixels=1788
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sundanese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sundanese-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-sundanese.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0021324708037554385, diffPixels=1788
@@ -2057,9 +2057,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-super-decimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-super-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-super-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011115563697427677, diffPixels=932
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-super-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-super-decimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-super-decimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011115563697427677, diffPixels=932
@@ -2070,9 +2070,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-tai-lue-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tai-lue.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tai-lue.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001407335317914663, diffPixels=1180
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tai-lue-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tai-lue-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tai-lue.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001407335317914663, diffPixels=1180
@@ -2083,9 +2083,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-tally-mark-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.009411256774292038, diffPixels=7891
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tally-mark-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tally-mark-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tally-mark.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.009411256774292038, diffPixels=7891
@@ -2096,10 +2096,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-telugu-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-telugu-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-telugu-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.003081825814823296, diffPixels=2584
   canary page 2: diffRatio=0.0009433917258224563, diffPixels=791
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-telugu-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-telugu-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-telugu-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.003081825814823296, diffPixels=2584
@@ -2111,10 +2111,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-thai-alpha-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-thai-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-thai-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0029554041676207923, diffPixels=2478
   canary page 2: diffRatio=0.001048345546141516, diffPixels=879
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-thai-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-thai-alpha-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-thai-alpha.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0029554041676207923, diffPixels=2478
@@ -2126,9 +2126,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-tigre-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tigre.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tigre.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024902679184795056, diffPixels=2088
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tigre-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tigre-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-tigre.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024902679184795056, diffPixels=2088
@@ -2139,9 +2139,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-alpha-symbolic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0018021048011602168, diffPixels=1511
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-alpha-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-alpha-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-alpha-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0018021048011602168, diffPixels=1511
@@ -2152,9 +2152,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-belorussian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00262146019387833, diffPixels=2198
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-belorussian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-belorussian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-belorussian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00262146019387833, diffPixels=2198
@@ -2165,9 +2165,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-bulgarian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0025033871460193877, diffPixels=2099
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-bulgarian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-bulgarian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-bulgarian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0025033871460193877, diffPixels=2099
@@ -2178,9 +2178,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-hexadecimal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000979171437294863, diffPixels=821
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-hexadecimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-hexadecimal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-hexadecimal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000979171437294863, diffPixels=821
@@ -2191,9 +2191,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-macedonian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0025606346843752383, diffPixels=2147
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-macedonian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-macedonian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-macedonian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0025606346843752383, diffPixels=2147
@@ -2204,10 +2204,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-oromo-qubee-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0031927429203877566, diffPixels=2677
   canary page 2: diffRatio=0.00002981642622700557, diffPixels=25
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-oromo-qubee-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-oromo-qubee-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-oromo-qubee.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0031927429203877566, diffPixels=2677
@@ -2219,9 +2219,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-russian-full-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0027526524692771544, diffPixels=2308
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-russian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-russian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-russian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0027526524692771544, diffPixels=2308
@@ -2232,9 +2232,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-serbian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024473322647126173, diffPixels=2052
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-serbian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-serbian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-serbian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0024473322647126173, diffPixels=2052
@@ -2245,9 +2245,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-ukrainian-full-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.002819441264025647, diffPixels=2364
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-full-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-full.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.002819441264025647, diffPixels=2364
@@ -2258,9 +2258,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-upper-ukrainian-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023292592168536754, diffPixels=1953
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-upper-ukrainian.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023292592168536754, diffPixels=1953
@@ -2271,9 +2271,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-urdu-abjad-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-abjad-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-abjad.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -2284,9 +2284,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-urdu-alphabetic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1], reference=[1, 2]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-alphabetic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-alphabetic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-alphabetic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1], reference=[1, 2]
@@ -2297,9 +2297,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-urdu-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0010781619723685214, diffPixels=904
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-urdu.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0010781619723685214, diffPixels=904
@@ -2310,9 +2310,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-warang-citi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-warang-citi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-warang-citi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001695958323792077, diffPixels=1422
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-warang-citi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-warang-citi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-warang-citi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001695958323792077, diffPixels=1422
@@ -2323,9 +2323,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-wolaita-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-wolaita.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-wolaita.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0020358655827799406, diffPixels=1707
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-wolaita-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-wolaita-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-wolaita.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0020358655827799406, diffPixels=1707
@@ -2336,9 +2336,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-yemsa-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-yemsa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-yemsa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00208714983589039, diffPixels=1750
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-yemsa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-yemsa-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-yemsa.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00208714983589039, diffPixels=1750
@@ -2349,10 +2349,10 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/ready-made/counter-zhuyin-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-zhuyin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-zhuyin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0026787077322341806, diffPixels=2246
   canary page 2: diffRatio=0.0009779787802457827, diffPixels=820
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-zhuyin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-zhuyin-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/ready-made/counter-zhuyin.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0026787077322341806, diffPixels=2246
@@ -2382,9 +2382,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1, 2], reference=[1, 2, 3]
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/counter-simp-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.009481623540187773, diffPixels=7950
@@ -2396,7 +2396,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0018700862529577895, diffPixels=1568
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/css3-counter-styles-078.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/css3-counter-styles-078.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/simp-chinese-formal/css3-counter-styles-078.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0367] [WPT reftest] css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal-extended-range.optional.html
@@ -2413,10 +2413,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 2: diffRatio=0.027247442943286772, diffPixels=22846
   canary page 3: diffRatio=0.001359629035951454, diffPixels=1140
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/counter-simp-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004535674757652088, diffPixels=3803
@@ -2428,43 +2428,35 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0011628406228532174, diffPixels=975
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/css3-counter-styles-073.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/css3-counter-styles-073.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/simp-chinese-informal/css3-counter-styles-073.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0374] [WPT reftest] css/css-counter-styles/symbols-function/dynamic.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/symbols-function/dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00047109953438668805, diffPixels=395
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.00048660407602473096, diffPixels=408
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00047109953438668805, diffPixels=395
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/symbols-function/dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0382] [WPT reftest] css/css-counter-styles/symbols-function/used-in-counter.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-counter-styles/symbols-function/used-in-counter-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0002910083199755744, diffPixels=244
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counter.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002910083199755744, diffPixels=244
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counter-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0383] [WPT reftest] css/css-counter-styles/symbols-function/used-in-counters.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-counter-styles/symbols-function/used-in-counters-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counters.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0006702732615830853, diffPixels=562
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counters-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/symbols-function/used-in-counters.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006702732615830853, diffPixels=562
@@ -2493,10 +2485,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 2: diffRatio=0.06186431379284024, diffPixels=51871
   canary page 3: diffRatio=0.0032893481413632545, diffPixels=2758
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/counter-trad-chinese-formal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011256297229219144, diffPixels=9438
@@ -2508,7 +2500,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0022445805663689794, diffPixels=1882
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/css3-counter-styles-088.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/css3-counter-styles-088.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/trad-chinese-formal/css3-counter-styles-088.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0404] [WPT reftest] css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal-extended-range.optional.html
@@ -2525,10 +2517,10 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 2: diffRatio=0.033358617662773836, diffPixels=27970
   canary page 3: diffRatio=0.0016303621860926647, diffPixels=1367
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/counter-trad-chinese-informal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.006352091443401267, diffPixels=5326
@@ -2540,7 +2532,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0015373349362644074, diffPixels=1289
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/css3-counter-styles-083.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/css3-counter-styles-083.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-counter-styles/trad-chinese-informal/css3-counter-styles-083.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 ## Errors
@@ -2554,8 +2546,8 @@
   v2.47.2-reference reference: css/css-counter-styles/counter-style-at-rule/system-additive-ref.html
   v2.47.2-reference timeout: true
   v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  v2.47.2: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-additive-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0080] [WPT reftest] css/css-counter-styles/counter-style-at-rule/system-symbolic.html
   triage: pending
@@ -2566,6 +2558,6 @@
   v2.47.2-reference reference: css/css-counter-styles/counter-style-at-rule/system-symbolic-ref.html
   v2.47.2-reference timeout: true
   v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  v2.47.2: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-counter-styles/counter-style-at-rule/system-symbolic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 

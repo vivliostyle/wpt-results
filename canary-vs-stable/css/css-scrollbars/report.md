@@ -15,9 +15,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-006-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-006-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-006-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -28,9 +28,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-007-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-007-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-007-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -41,9 +41,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-008-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-008-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-008-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -54,9 +54,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-009-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-009-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-009-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -67,9 +67,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-010-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-010-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-010-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -80,9 +80,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-011-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-011-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-011-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -93,9 +93,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-1-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-1-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-1-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -106,9 +106,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-2-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-2-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-2-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -119,9 +119,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-3-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-3-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-3-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -132,9 +132,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-4-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-4.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-4.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-4-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-4-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-4.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -145,9 +145,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-5-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-5.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-5.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-5-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-5-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-5.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -158,9 +158,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-6-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-6.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-6.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-6-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-6-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-6.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -171,9 +171,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-color-dynamic-7-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-7.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-7.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-7-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-7-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-color-dynamic-7.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -184,9 +184,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-width-paint-001-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-001-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-001-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -197,9 +197,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-width-paint-004-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-004-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-004-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -210,9 +210,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/scrollbar-width-paint-006-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-006-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-006-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/scrollbar-width-paint-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -223,9 +223,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/viewport-scrollbar-body-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-body.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-body.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-body-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-body-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-body.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -236,9 +236,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-scrollbars/viewport-scrollbar-mis-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-g7qbk4xt5-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar-mis-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-scrollbars/viewport-scrollbar.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
