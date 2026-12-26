@@ -1,0 +1,22 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-06-10T03:58:58.410Z","labels":{"actual":"v2.43.1","baseline":"v2.43.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.43.1/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.43.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT manual","change":"unchanged","actual":"MANUAL","baseline":"MANUAL"},{"category":"WPT manual","change":"changed","actual":"MANUAL","baseline":"MANUAL"}],"images":{"base":"../../../images/","names":[]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-gcpm/leader-001.html"},
+{"name":"css/css-gcpm/leader-002.html"},
+{"name":"css/css-gcpm/leader-003.html"},
+{"name":"css/css-gcpm/string-set-001.html"},
+{"name":"css/css-gcpm/string-set-002.html"},
+{"name":"css/css-gcpm/string-set-003.html"},
+{"name":"css/css-gcpm/string-set-004.html"},
+{"name":"css/css-gcpm/string-set-005.html","outcome":1},
+{"name":"css/css-gcpm/string-set-006.html"},
+{"name":"css/css-gcpm/string-set-007.html"},
+{"name":"css/css-gcpm/string-set-008.html"},
+{"name":"css/css-gcpm/string-set-009.html","outcome":1},
+{"name":"css/css-gcpm/string-set-010.html"},
+{"name":"css/css-gcpm/string-set-011.html"},
+{"name":"css/css-gcpm/string-set-012.html"},
+{"name":"css/css-gcpm/using-strings-001.html"},
+{"name":"css/css-gcpm/using-strings-002.html"},
+{"name":"css/css-gcpm/using-strings-003.html"},
+{"name":"css/css-gcpm/using-strings-004.html"},
+{"name":"css/css-gcpm/using-strings-005.html"}
+]});

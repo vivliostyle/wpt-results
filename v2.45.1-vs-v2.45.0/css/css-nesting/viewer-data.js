@@ -1,0 +1,19 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-09-07T06:16:43.724Z","labels":{"actual":"v2.45.1","baseline":"v2.45.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.45.1/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.45.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"pass","actual":"PASS","baseline":"PASS"}],"images":{"base":"../../../images/","names":["a7/4b470f2e9baad2643a.webp","0f/2d5126f1075b904650.webp","0f/2d2ac590b9dd438529.webp","ae/661c88373c6b30362d.webp","09/2780d7d38220418361.webp","ad/0413b2e844965f71b5.webp","d8/95d82865a8537f2cfb.webp","5c/5368edc6a8e307b141.webp"]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-nesting/conditional-properties.html","refs":["conditional-properties-ref.html"],"images":{"a":[0],"b":[0],"a1":[0],"b1":[0]}},
+{"name":"css/css-nesting/conditional-rules.html","refs":["conditional-rules-ref.html"],"images":{"a":[1],"b":[1],"a1":[1],"b1":[1]}},
+{"name":"css/css-nesting/contextually-invalid-selectors-001.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/contextually-invalid-selectors-002.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/contextually-invalid-selectors-003.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/has-nesting.html","refs":["has-nesting-ref.html"],"images":{"a":[3],"b":[3],"a1":[3],"b1":[3]}},
+{"name":"css/css-nesting/host-nesting-001.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/host-nesting-002.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/host-nesting-003.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/host-nesting-004.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/host-nesting-005.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/implicit-nesting.html","refs":["implicit-nesting-ref.html"],"images":{"a":[4],"b":[4],"a1":[4],"b1":[4]}},
+{"name":"css/css-nesting/nest-containing-forgiving.html","refs":["nest-containing-forgiving-ref.html"],"images":{"a":[0],"b":[0],"a1":[0],"b1":[0]}},
+{"name":"css/css-nesting/nesting-basic.html","refs":["nesting-basic-ref.html"],"images":{"a":[5],"b":[5],"a1":[5],"b1":[5]}},
+{"name":"css/css-nesting/nesting-type-selector.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-nesting/supports-is-consistent.html","refs":["supports-is-consistent-ref.html"],"images":{"a":[6],"b":[6],"a1":[6],"b1":[6]}},
+{"name":"css/css-nesting/supports-rule.html","refs":["supports-rule-ref.html"],"images":{"a":[7],"b":[7],"a1":[7],"b1":[7]}}
+]});

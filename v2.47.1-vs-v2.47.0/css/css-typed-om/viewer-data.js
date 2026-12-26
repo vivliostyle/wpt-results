@@ -1,0 +1,7 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-12-04T17:54:28.824Z","labels":{"actual":"v2.47.1","baseline":"v2.47.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.47.1/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.47.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"pass","actual":"PASS","baseline":"PASS"}],"images":{"base":"../../../images/","names":["ba/b99bd847090a114b3c.webp","84/daf6dd9b7e04ed0290.webp","5a/40f726448f7f5f6f71.webp"]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-typed-om/background-image-gradient.html","refs":["background-image-gradient-ref.html"],"images":{"a":[0],"b":[0],"a1":[0],"b1":[0]}},
+{"name":"css/css-typed-om/rotate-by-added-angle.html","refs":["rotate-by-added-angle-ref.html"],"images":{"a":[1],"b":[1],"a1":[1],"b1":[1]}},
+{"name":"css/css-typed-om/width-by-clamp-px-em.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-typed-om/width-by-max-px-em.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}},
+{"name":"css/css-typed-om/width-by-min-px-em.html","refs":["../reference/ref-filled-green-100px-square-only.html"],"images":{"a":[2],"b":[2],"a1":[2],"b1":[2]}}
+]});

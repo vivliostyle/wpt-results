@@ -1,0 +1,19 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-05-10T03:44:46.921Z","labels":{"actual":"v2.42.0","baseline":"v2.40.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.42.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.40.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"improvement","actual":"PASS","baseline":"FAIL"},{"category":"WPT reftest","change":"pass","actual":"PASS","baseline":"PASS"},{"category":"WPT reftest","change":"expected-change","actual":"PASS","baseline":"PASS"}],"images":{"base":"../../../images/","names":[]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-nesting/conditional-properties.html","refs":["conditional-properties-ref.html"]},
+{"name":"css/css-nesting/conditional-rules.html","refs":["conditional-rules-ref.html"]},
+{"name":"css/css-nesting/contextually-invalid-selectors-001.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/contextually-invalid-selectors-002.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/contextually-invalid-selectors-003.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/has-nesting.html","outcome":2,"refs":["has-nesting-ref.html"]},
+{"name":"css/css-nesting/host-nesting-001.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/host-nesting-002.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/host-nesting-003.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/host-nesting-004.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/host-nesting-005.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/implicit-nesting.html","refs":["implicit-nesting-ref.html"]},
+{"name":"css/css-nesting/nest-containing-forgiving.html","refs":["nest-containing-forgiving-ref.html"]},
+{"name":"css/css-nesting/nesting-basic.html","refs":["nesting-basic-ref.html"]},
+{"name":"css/css-nesting/nesting-type-selector.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-nesting/supports-is-consistent.html","outcome":1,"refs":["supports-is-consistent-ref.html"]},
+{"name":"css/css-nesting/supports-rule.html","refs":["supports-rule-ref.html"]}
+]});

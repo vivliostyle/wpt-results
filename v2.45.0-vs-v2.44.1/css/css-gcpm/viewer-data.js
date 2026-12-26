@@ -1,0 +1,22 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-08-22T15:13:12.893Z","labels":{"actual":"v2.45.0","baseline":"v2.44.1"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.45.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.44.1/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT manual","change":"unchanged","actual":"MANUAL","baseline":"MANUAL"}],"images":{"base":"../../../images/","names":["cf/8a6e689d1a26cac063.webp","8a/0d714a6e6cfb533dfc.webp","06/cd5d44a1ab467a551f.webp","44/90d53bc360b013b1e6.webp","77/ec82537b12e4f888e4.webp","32/cfdcfbee5035a75bc3.webp","1e/42a8734da19f2801a4.webp","9a/e65b261f17dfd18925.webp","a4/64851992184ecec191.webp","a5/dff6fbeca6bd58cbe7.webp","d6/94f20bc42ba7828985.webp","c4/91a03944741bfea48e.webp","0e/690f4e04e931964ba1.webp","fc/f29a4d2710ee7ae87a.webp","c4/ba615b76d0a45f7f09.webp","ee/5827918c6bf1c69a2b.webp","68/271a6193dd3f8f6869.webp","28/bb2792b71ed1934168.webp","50/1d1a82b5f1ac772dc0.webp","5b/875f980ecef72b879e.webp","c2/7d4fdf08e1188c5a50.webp","23/244d24598ce945a875.webp","e4/48c20362131bc4c388.webp","24/f5ca50f6b6bc16eaba.webp","df/4ece62fa8b96b1d6c6.webp","73/95a138bcd8e93a3fda.webp","9c/e00a57e4734c914353.webp","71/f9b594c5fdd32b4dad.webp"]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-gcpm/leader-001.html","images":{"a":[0],"b":[0]}},
+{"name":"css/css-gcpm/leader-002.html","images":{"a":[1],"b":[1]}},
+{"name":"css/css-gcpm/leader-003.html","images":{"a":[2],"b":[2]}},
+{"name":"css/css-gcpm/string-set-001.html","images":{"a":[3],"b":[3]}},
+{"name":"css/css-gcpm/string-set-002.html","images":{"a":[4],"b":[4]}},
+{"name":"css/css-gcpm/string-set-003.html","images":{"a":[5],"b":[5]}},
+{"name":"css/css-gcpm/string-set-004.html","images":{"a":[6],"b":[6]}},
+{"name":"css/css-gcpm/string-set-005.html","images":{"a":[7],"b":[7]}},
+{"name":"css/css-gcpm/string-set-006.html","images":{"a":[8],"b":[8]}},
+{"name":"css/css-gcpm/string-set-007.html","images":{"a":[9],"b":[9]}},
+{"name":"css/css-gcpm/string-set-008.html","images":{"a":[10],"b":[10]}},
+{"name":"css/css-gcpm/string-set-009.html","images":{"a":[11],"b":[11]}},
+{"name":"css/css-gcpm/string-set-010.html","images":{"a":[12],"b":[12]}},
+{"name":"css/css-gcpm/string-set-011.html","images":{"a":[13,14],"b":[13,14]}},
+{"name":"css/css-gcpm/string-set-012.html","images":{"a":[15],"b":[15]}},
+{"name":"css/css-gcpm/using-strings-001.html","images":{"a":[16],"b":[16]}},
+{"name":"css/css-gcpm/using-strings-002.html","images":{"a":[17],"b":[17]}},
+{"name":"css/css-gcpm/using-strings-003.html","images":{"a":[18,19,20],"b":[18,19,20]}},
+{"name":"css/css-gcpm/using-strings-004.html","images":{"a":[21,22,23,24],"b":[21,22,23,24]}},
+{"name":"css/css-gcpm/using-strings-005.html","images":{"a":[25,26,27],"b":[25,26,27]}}
+]});

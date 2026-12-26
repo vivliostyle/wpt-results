@@ -1,0 +1,20 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-07-04T16:04:01.118Z","labels":{"actual":"v2.44.0","baseline":"v2.43.3"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.44.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.43.3/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"known-fail","actual":"FAIL","baseline":"FAIL"},{"category":"WPT reftest","change":"pass","actual":"PASS","baseline":"PASS"}],"images":{"base":"../../../images/","names":[]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-rhythm/block-step-size-establishes-block-formatting-context-list-item.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/block-step-size-establishes-block-formatting-context.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/block-step-size-establishes-independent-formatting-context-list-item.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/block-step-size-establishes-independent-formatting-context.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/block-step-size-none-does-not-establish-block-formatting-context.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square.xht"]},
+{"name":"css/css-rhythm/block-step-size-none-does-not-establish-indepdendent-formatting-context.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square.xht"]},
+{"name":"css/css-rhythm/content-based-height-rounds-up-to-step-unit.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/definite-height-rounds-up-to-next-multiple-of-step-unit.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/definite-height-rounds-up-to-step-unit.html","refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/definite-height-same-as-step-unit.html","outcome":1,"refs":["../reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-canvas-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-embed-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-iframe-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-img-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-object-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-svg-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/replaced-elements/block-level-video-margins-affected-by-block-step-size.html","refs":["/css/reference/ref-filled-green-100px-square-only.html"]},
+{"name":"css/css-rhythm/zero-outer-size-rounded-up-to-block-step-size.html","refs":["../reference/ref-filled-green-100px-square-only.html"]}
+]});
