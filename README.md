@@ -37,6 +37,8 @@ a run it only updates the site, for example after a change to the pages.
 - The site has the page images of all tests from v2.44.1 on, shown by the image
   comparison viewer of the vivliostyle.js layout regression tool. Each image is
   stored once, named by its content, as lossless WebP.
+- The viewer is always the one of `origin/master` in the vivliostyle.js checkout.
+  To put a change to it on the site, merge it and run `./wpt publish`.
 - `gh-pages` always has a single commit and is force-pushed, so replaced images
   do not pile up in its history. Do not commit to it by hand.
 - The images are not in `main`. Runs that are already published are taken over

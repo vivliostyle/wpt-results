@@ -7,7 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { build } from "./build.mjs";
+import { build, siteTitle } from "./build.mjs";
 import { loadRuns, modulePaths, readHtmlRows, root } from "./extract.mjs";
 import { command, git, UserError } from "./git.mjs";
 import { convertImages, hashImages, imageName, webpDir } from "./images.mjs";
@@ -22,20 +22,19 @@ const toolDir = path.resolve(
 );
 
 /**
- * The viewer generator of the vivliostyle.js checkout, or the one of
- * origin/master when an older branch is checked out.
+ * The viewer generator of vivliostyle.js. Always the one of origin/master, so
+ * that the site does not depend on the branch that is checked out.
  */
-function findViewerScript() {
+function fetchViewerScript() {
   const name = "layout-regression-viewer";
-  const script = path.join(toolDir, `scripts/${name}.mjs`);
-  if (fs.existsSync(script)) return script;
+  const toolGit = (...args) => command("git", ["-C", toolDir, ...args]);
+  toolGit("fetch", "--quiet", "origin", "master");
   const copyDir = path.join(stateDir, "viewer");
   fs.mkdirSync(copyDir, { recursive: true });
   for (const file of [`${name}.mjs`, `${name}.html`]) {
-    const source = `origin/master:scripts/${file}`;
     fs.writeFileSync(
       path.join(copyDir, file),
-      `${command("git", ["-C", toolDir, "show", source])}\n`,
+      `${toolGit("show", `origin/master:scripts/${file}`)}\n`,
     );
   }
   return path.join(copyDir, `${name}.mjs`);
@@ -43,7 +42,7 @@ function findViewerScript() {
 
 /** Check early what is needed later, because a run takes hours. */
 export function checkCanBuildSite() {
-  findViewerScript();
+  fetchViewerScript();
   try {
     command("cwebp", ["-version"]);
   } catch {
@@ -118,6 +117,8 @@ const redirect = (href) => `<!DOCTYPE html>
 const dataFile = "viewer-data.js";
 const parseData = (text) =>
   JSON.parse(text.slice("showReport(".length, text.lastIndexOf(")")));
+const stringifyData = (data, viewer) =>
+  `showReport(${viewer.stringifyViewerData(data)});\n`;
 
 /** Fetch the published site and return its commit, or null when none. */
 function fetchPublished() {
@@ -196,7 +197,7 @@ async function makeRun(run, viewer, images) {
         return imageName(image.hash);
       },
     });
-    texts.set(modulePath, `showReport(${viewer.stringifyViewerData(data)});\n`);
+    texts.set(modulePath, stringifyData(data, viewer));
   }
   return texts;
 }
@@ -209,7 +210,7 @@ async function makeRun(run, viewer, images) {
  * @returns The commit of the published site it was made from, or null.
  */
 export async function buildSite({ regenerate = false } = {}) {
-  const viewerScript = findViewerScript();
+  const viewerScript = fetchViewerScript();
   const viewer = await import(pathToFileURL(viewerScript));
   fs.mkdirSync(stateDir, { recursive: true });
   const published = fetchPublished();
@@ -233,15 +234,20 @@ export async function buildSite({ regenerate = false } = {}) {
       regenerate && hasOriginals(run) ? null : readPublishedRun(run, published);
     const texts = takenOver ?? (await makeRun(run, viewer, originals));
     for (const [modulePath, text] of texts) {
-      for (const name of parseData(text).images.names) {
+      const data = parseData(text);
+      const up = "../".repeat(modulePath.split("/").length + 1);
+      data.site = { label: siteTitle, href: up };
+      for (const name of data.images.names) {
         names.add(name);
         runsWithImages.add(run.id);
       }
       const moduleOut = path.join(outDir, run.id, modulePath);
       fs.mkdirSync(moduleOut, { recursive: true });
-      fs.writeFileSync(path.join(moduleOut, dataFile), text);
+      fs.writeFileSync(
+        path.join(moduleOut, dataFile),
+        stringifyData(data, viewer),
+      );
       // The reports were at this address before.
-      const up = "../".repeat(modulePath.split("/").length + 1);
       fs.writeFileSync(
         path.join(moduleOut, "report.html"),
         redirect(`${up}viewer.html?data=${run.id}/${modulePath}/${dataFile}`),
