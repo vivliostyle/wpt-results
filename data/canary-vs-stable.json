@@ -4,9 +4,9 @@
  "kind": "canary",
  "actual": {
   "label": "canary",
-  "commit": "f0cbd13fef9134f9ed6e18d4da54d757ed42d332",
-  "deployedAt": "2026-12-25T17:44:46Z",
-  "url": "https://vivliostyle-rc1uany76-vivliostyle.vercel.app/"
+  "commit": "2a212e548b70fa56917c6d54f679d7f6fc3b878e",
+  "deployedAt": "2026-12-26T18:08:55Z",
+  "url": "https://vivliostyle-p24grsryl-vivliostyle.vercel.app/"
  },
  "baseline": {
   "label": "v2.47.2",
@@ -14,19 +14,19 @@
   "releasedAt": "2026-12-05T13:30:38Z",
   "url": "https://vivliostyle.github.io/viewer/v2.47.2/"
  },
- "startedAt": "2026-12-25T17:46:36.078Z",
+ "startedAt": "2026-12-26T18:12:59.606Z",
  "wpt": {
-  "revision": "cbfb23506d3770cbb9fc06688b297f75e330e40b"
+  "revision": "632168c802cb34916c0400998424dbe0e4f65a9e"
  },
  "browser": {
   "name": "Chromium",
   "version": "161.0.8219.4"
  },
- "completedAt": "2026-12-25T23:20:26.892Z",
+ "completedAt": "2026-12-26T23:53:55.598Z",
  "modules": [
   {
    "path": "css/CSS2",
-   "generatedAt": "2026-12-25T19:13:16.199Z",
+   "generatedAt": "2026-12-26T19:32:47.996Z",
    "groups": [
     {
      "type": "pass",
@@ -62,8 +62,10 @@
       "backgrounds/background-008.xht",
       "backgrounds/background-009.xht",
       "backgrounds/background-010.xht",
+      "backgrounds/background-014.xht",
       "backgrounds/background-016.xht",
       "backgrounds/background-017.xht",
+      "backgrounds/background-018.xht",
       "backgrounds/background-020.xht",
       "backgrounds/background-021.xht",
       "backgrounds/background-022.xht",
@@ -148,14 +150,9 @@
       "backgrounds/background-188.xht",
       "backgrounds/background-190.xht",
       "backgrounds/background-194.xht",
-      "backgrounds/background-195.xht",
-      "backgrounds/background-196.xht",
-      "backgrounds/background-198.xht",
-      "backgrounds/background-201.xht",
       "backgrounds/background-204.xht",
       "backgrounds/background-326.xht",
       "backgrounds/background-327.xht",
-      "backgrounds/background-328.xht",
       "backgrounds/background-329.xht",
       "backgrounds/background-applies-to-001.xht",
       "backgrounds/background-applies-to-002.xht",
@@ -554,6 +551,10 @@
       "borders/border-color-applies-to-001.xht",
       "borders/border-color-applies-to-002.xht",
       "borders/border-color-applies-to-003.xht",
+      "borders/border-color-applies-to-004.xht",
+      "borders/border-color-applies-to-005.xht",
+      "borders/border-color-applies-to-006.xht",
+      "borders/border-color-applies-to-007.xht",
       "borders/border-color-applies-to-009.xht",
       "borders/border-color-applies-to-012.xht",
       "borders/border-color-applies-to-013.xht",
@@ -1639,11 +1640,9 @@
       "generated-content/after-location-001.xht",
       "generated-content/before-after-001.xht",
       "generated-content/before-after-011.xht",
-      "generated-content/before-after-display-types-001.xht",
       "generated-content/before-after-floated-001.xht",
       "generated-content/before-after-positioned-003.html",
       "generated-content/before-after-positioned-004.html",
-      "generated-content/before-after-table-parts-001.xht",
       "generated-content/before-content-display-002.xht",
       "generated-content/before-content-display-003.xht",
       "generated-content/before-content-display-006.xht",
@@ -2844,7 +2843,6 @@
       "normal-flow/block-in-inline-empty-004.xht",
       "normal-flow/block-in-inline-first-line-001.html",
       "normal-flow/block-in-inline-first-line-002.html",
-      "normal-flow/block-in-inline-float-between-001.xht",
       "normal-flow/block-in-inline-insert-001-nosplit-ref.xht",
       "normal-flow/block-in-inline-insert-001-ref.xht",
       "normal-flow/block-in-inline-insert-002-nosplit-ref.xht",
@@ -4691,6 +4689,7 @@
       "syntax/uri-009.xht",
       "syntax/uri-010.xht",
       "syntax/uri-011.xht",
+      "syntax/uri-012.xht",
       "syntax/uri-014.xht",
       "syntax/uri-016.xht",
       "syntax/uri-017.xht",
@@ -5065,7 +5064,6 @@
       "text/text-indent-overflow-004.xht",
       "text/text-indent-percent-001.xht",
       "text/text-indent-rtl-001.xht",
-      "text/text-indent-rtl-002.xht",
       "text/text-indent-wrap-001-notref-block-margin.xht",
       "text/text-indent-wrap-001-ref-float.xht",
       "text/text-indent-wrap-001-ref-inline-margin.xht",
@@ -5432,7 +5430,6 @@
       "visuren/emptyspan-3.html",
       "visuren/emptyspan-4.html",
       "visuren/fixed-pos-stacking-001.xht",
-      "visuren/float-inside-inline-between-blocks-1.html",
       "visuren/inherit-static-offset-001.xht",
       "visuren/inherit-static-offset-002.xht",
       "visuren/inherit-static-offset-003.xht",
@@ -5511,6 +5508,7 @@
       "abspos/abspos-containing-block-initial-009b.xht",
       "abspos/abspos-containing-block-initial-009e.xht",
       "abspos/abspos-containing-block-initial-009f.xht",
+      "backgrounds/background-328.xht",
       "backgrounds/background-attachment-applies-to-001.xht",
       "backgrounds/background-attachment-applies-to-002.xht",
       "backgrounds/background-attachment-applies-to-003.xht",
@@ -5527,8 +5525,6 @@
       "backgrounds/background-bg-pos-206.xht",
       "backgrounds/background-bg-pos-208.xht",
       "backgrounds/background-intrinsic-006.xht",
-      "backgrounds/background-position-001.xht",
-      "backgrounds/background-position-002.xht",
       "backgrounds/background-position-applies-to-001a.xht",
       "backgrounds/background-position-applies-to-001b.xht",
       "backgrounds/background-position-applies-to-001c.xht",
@@ -5577,8 +5573,6 @@
       "bidi-text/bidi-breaking-002.xht",
       "bidi-text/bidi-breaking-003.xht",
       "bidi-text/bidi-glyph-mirroring-002.xht",
-      "bidi-text/unicode-bidi-applies-to-007.xht",
-      "borders/border-color-applies-to-006.xht",
       "borders/border-dynamic-002.xht",
       "borders/border-left-applies-to-014.xht",
       "borders/border-left-color-applies-to-014.xht",
@@ -5647,8 +5641,6 @@
       "colors/color-applies-to-006.xht",
       "colors/color-applies-to-013.xht",
       "colors/color-applies-to-015.xht",
-      "css-e-notation-test-2.html",
-      "css1/c11-import-000.xht",
       "css1/c42-ibx-pad-000.xht",
       "css1/c44-ln-box-001.xht",
       "css1/c536-bgpos-000.xht",
@@ -5659,7 +5651,6 @@
       "css1/c5504-imrgn-l-003.xht",
       "css1/c5507-ipadn-r-003.xht",
       "css1/c5509-ipadn-l-003.xht",
-      "css1/c5525-fltmrgn-000.xht",
       "css21-errata/s-11-1-1b-001.html",
       "css21-errata/s-11-1-1b-002.html",
       "css21-errata/s-11-1-1b-003.html",
@@ -5669,15 +5660,10 @@
       "css21-errata/s-11-1-1b-008.html",
       "css21-errata/s-11-1-1b-009.html",
       "floats/float-in-block-in-inline-001.html",
-      "floats/float-in-block-inside-inline-paint-order.html",
-      "floats/float-nowrap-1.html",
       "floats/float-nowrap-2.html",
-      "floats/float-nowrap-7.html",
-      "floats/float-nowrap-8.html",
       "floats/float-paint-relayout.html",
       "floats/float-stops-intruding-flex-grid-table-dynamic.html",
       "floats/float-stops-intruding-formatting-context-root-dynamic.html",
-      "floats/float-under-flatten-under-preserve-3d.html",
       "floats/floats-line-wrap-shifted-001.html",
       "floats/floats-placement-vertical-001a.xht",
       "floats/floats-placement-vertical-001b.xht",
@@ -5692,20 +5678,12 @@
       "floats/floats-wrap-bfc-with-margin-008.tentative.html",
       "floats/floats-wrap-bfc-with-margin-009.tentative.html",
       "floats-clear/clear-applies-to-000.xht",
-      "floats-clear/float-006.xht",
       "floats-clear/floats-114.xht",
       "floats-clear/floats-139.xht",
       "floats-clear/floats-150.xht",
       "floats-clear/floats-152.xht",
       "floats-clear/floats-154.xht",
-      "floats-clear/margin-collapse-018.xht",
-      "floats-clear/margin-collapse-027.xht",
       "floats-clear/margin-collapse-031.xht",
-      "floats-clear/margin-collapse-033.xht",
-      "floats-clear/margin-collapse-034.xht",
-      "floats-clear/margin-collapse-035.xht",
-      "floats-clear/margin-collapse-clear-012.xht",
-      "floats-clear/margin-collapse-clear-013.xht",
       "fonts/font-family-invalid-characters-002.xht",
       "fonts/font-family-invalid-characters-003.xht",
       "fonts/font-family-invalid-characters-004.xht",
@@ -5717,22 +5695,16 @@
       "generated-content/before-after-002.xht",
       "generated-content/before-after-dynamic-attr-001.xht",
       "generated-content/before-after-dynamic-restyle-001.xht",
-      "generated-content/before-after-images-001.xht",
       "generated-content/before-after-positioned-002.html",
-      "generated-content/before-after-table-whitespace-001.xht",
       "generated-content/before-content-display-001.xht",
       "generated-content/before-content-display-005.xht",
       "generated-content/before-content-display-007.xht",
       "generated-content/before-content-display-018.xht",
       "generated-content/bidi-generated-content-001.xht",
-      "generated-content/content-048.xht",
-      "generated-content/content-056.xht",
       "generated-content/content-072.xht",
       "generated-content/content-090.xht",
       "generated-content/content-138.xht",
-      "generated-content/content-145.xht",
       "generated-content/content-152.xht",
-      "generated-content/content-173.xht",
       "generated-content/content-175.xht",
       "generated-content/content-177.xht",
       "generated-content/content-counter-000.xht",
@@ -5817,9 +5789,7 @@
       "normal-flow/block-in-inline-remove-005.xht",
       "normal-flow/block-in-inline-remove-006.xht",
       "normal-flow/float-percentage-resolution-quirks-mode.html",
-      "normal-flow/inline-block-valign-001.xht",
       "normal-flow/inlines-020.xht",
-      "normal-flow/max-width-106.xht",
       "normal-flow/max-width-applies-to-005.xht",
       "normal-flow/max-width-applies-to-006.xht",
       "normal-flow/max-width-applies-to-014.xht",
@@ -5848,9 +5818,7 @@
       "positioning/abspos-containing-block-008.xht",
       "positioning/abspos-containing-block-009.xht",
       "positioning/abspos-containing-block-010.xht",
-      "positioning/abspos-float-with-inline-container.html",
       "positioning/abspos-inline-007.xht",
-      "positioning/position-absolute-007.xht",
       "positioning/position-fixed-007.xht",
       "positioning/position-relative-031.xht",
       "positioning/position-relative-035.xht",
@@ -5866,19 +5834,13 @@
       "selectors/first-letter-quote-003.xht",
       "selectors/first-letter-quote-004.xht",
       "selectors/first-letter-quote-006.xht",
-      "selectors/first-letter-selector-002.xht",
-      "selectors/first-letter-selector-004.xht",
-      "selectors/first-letter-selector-005.xht",
-      "selectors/first-letter-selector-007.xht",
       "selectors/first-line-floats-002.xht",
       "selectors/first-line-floats-004.xht",
       "selectors/first-line-inherit-002.xht",
       "selectors/first-line-inherit-003.xht",
       "selectors/first-line-pseudo-013.xht",
-      "selectors/first-line-pseudo-016.xht",
       "selectors/id-selector-005.xht",
       "selectors/lang-selector-005.xht",
-      "selectors/lang-selector-006.xht",
       "selectors/pseudo-007.xht",
       "stacking-context/root-element-creates-stacking-context.html",
       "syntax/at-charset-002.xht",
@@ -5892,18 +5854,11 @@
       "syntax/at-charset-010.xht",
       "syntax/at-charset-011.xht",
       "syntax/at-charset-012.xht",
-      "syntax/at-charset-015.xht",
-      "syntax/at-charset-016.xht",
-      "syntax/at-charset-020.xht",
-      "syntax/at-charset-021.xht",
       "syntax/at-charset-024.xht",
       "syntax/at-charset-025.xht",
       "syntax/at-charset-026.xht",
       "syntax/at-charset-027.xht",
-      "syntax/at-charset-043.xht",
-      "syntax/at-charset-045.xht",
       "syntax/at-charset-053.xht",
-      "syntax/at-charset-060.xht",
       "syntax/at-charset-071.xht",
       "syntax/at-charset-072.xht",
       "syntax/at-charset-073.xht",
@@ -5911,10 +5866,6 @@
       "syntax/at-charset-075.xht",
       "syntax/at-charset-076.xht",
       "syntax/at-charset-077.xht",
-      "syntax/at-charset-utf16-be-002.xht",
-      "syntax/at-charset-utf16-be-003.xht",
-      "syntax/at-charset-utf16-le-002.xht",
-      "syntax/at-charset-utf16-le-003.xht",
       "syntax/at-rule-006.xht",
       "syntax/at-rule-007.xht",
       "syntax/at-rule-011.xht",
@@ -5931,14 +5882,9 @@
       "syntax/charset-attr-001.xht",
       "syntax/content-type-000.xht",
       "syntax/content-type-001.xht",
-      "syntax/eof-003.xht",
       "syntax/eof-004.xht",
-      "syntax/eof-005.xht",
       "syntax/escaped-ident-002.xht",
-      "syntax/escaped-ident-spaces-007.xht",
-      "syntax/escaped-newline-001.xht",
       "syntax/escaped-url-001.xht",
-      "syntax/escapes-000.xht",
       "syntax/escapes-014.xht",
       "syntax/escapes-015.xht",
       "syntax/escapes-016.xht",
@@ -5949,11 +5895,7 @@
       "syntax/invalid-decl-at-rule-001.xht",
       "syntax/invalid-decl-at-rule-002.xht",
       "syntax/matching-brackets-001.xht",
-      "syntax/sgml-comments-000.xht",
-      "syntax/sgml-comments-001.xht",
-      "syntax/sgml-comments-002.xht",
       "syntax/square-brackets-001.xht",
-      "syntax/strings-000.xht",
       "syntax/uri-015.xht",
       "tables/border-collapse-dynamic-cell-001.xht",
       "tables/border-collapse-dynamic-cell-002.xht",
@@ -5971,7 +5913,6 @@
       "tables/border-collapse-dynamic-row-003.xht",
       "tables/caption-side-applies-to-007.xht",
       "tables/column-visibility-004.xht",
-      "tables/empty-cells-applies-to-014.xht",
       "tables/table-anonymous-border-spacing.xht",
       "tables/table-anonymous-objects-009.xht",
       "tables/table-anonymous-objects-010.xht",
@@ -6065,19 +6006,232 @@
       "visuren/remove-from-split-inline-4.html",
       "visuren/remove-from-split-inline-5.html",
       "visuren/remove-from-split-inline-6.html",
+      "zindex/z-index-020.html",
+      "zindex/z-index-dynamic-001.xht",
+      "pagination/float-page-break-inside-avoid-1-print.html",
+      "pagination/inline-page-break-inside-avoid-1-print.html",
+      "pagination/rowgroup-page-break-inside-avoid-3-print.html",
+      "pagination/table-page-break-inside-avoid-2-print.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "abspos/between-float-and-text.html",
+      "abspos/remove-block-between-inline-and-abspos.html",
+      "backgrounds/background-195.xht",
+      "backgrounds/background-applies-to-014.xht",
+      "backgrounds/background-color-applies-to-014.xht",
+      "backgrounds/background-image-applies-to-014.xht",
+      "backgrounds/background-position-applies-to-014.xht",
+      "backgrounds/background-repeat-applies-to-014.xht",
+      "bidi-text/direction-applies-to-014.xht",
+      "bidi-text/unicode-bidi-applies-to-007.xht",
+      "bidi-text/unicode-bidi-applies-to-014.xht",
+      "borders/border-applies-to-014.xht",
+      "borders/border-color-applies-to-014.xht",
+      "borders/border-conflict-style-107.html",
+      "box-display/containing-block-002.xht",
+      "box-display/containing-block-005.xht",
+      "cascade-import/cascade-import-001.xht",
+      "css-e-notation-test-2.html",
+      "css1/c5525-fltmrgn-000.xht",
+      "css1/c5526-fltclr-000.xht",
+      "floats/float-after-float-with-negative-margin-avoids-earlier-float.html",
+      "floats/float-in-block-inside-inline-paint-order.html",
+      "floats/float-nowrap-1.html",
+      "floats/float-nowrap-3.html",
+      "floats/float-root.html",
+      "floats/float-table-align-left-quirk.html",
+      "floats/float-under-flatten-under-preserve-3d.html",
+      "floats/floated-table-wider-than-specified.html",
+      "floats/remove-block-between-inline-and-float.html",
+      "floats-clear/adjoining-float-before-clearance.html",
+      "floats-clear/clear-on-child-with-margins.html",
+      "floats-clear/clear-on-parent-and-child.html",
+      "floats-clear/clear-on-parent-with-margins-no-clearance.html",
+      "floats-clear/clear-on-parent-with-margins.html",
+      "floats-clear/float-006.xht",
+      "floats-clear/float-applies-to-001.xht",
+      "floats-clear/float-applies-to-001a.xht",
+      "floats-clear/float-applies-to-002.xht",
+      "floats-clear/float-applies-to-003.xht",
+      "floats-clear/float-applies-to-004.xht",
+      "floats-clear/float-applies-to-004a.xht",
+      "floats-clear/float-applies-to-005.xht",
+      "floats-clear/float-applies-to-006.xht",
+      "floats-clear/float-applies-to-007.xht",
+      "floats-clear/float-applies-to-015.xht",
+      "floats-clear/floats-001.xht",
+      "floats-clear/floats-006.xht",
+      "floats-clear/margin-collapse-018.xht",
+      "floats-clear/margin-collapse-027.xht",
+      "floats-clear/margin-collapse-033.xht",
+      "floats-clear/margin-collapse-034.xht",
+      "floats-clear/margin-collapse-035.xht",
+      "floats-clear/margin-collapse-clear-012.xht",
+      "floats-clear/margin-collapse-clear-013.xht",
+      "floats-clear/margin-collapse-clear-015.xht",
+      "floats-clear/negative-clearance-after-adjoining-float.html",
+      "floats-clear/negative-clearance-after-bottom-margin.html",
+      "floats-clear/nested-clearance-new-formatting-context.html",
+      "floats-clear/no-clearance-due-to-large-margin-after-left-right.html",
+      "floats-clear/table-among-floats-001.html",
+      "fonts/font-148.xht",
+      "fonts/font-applies-to-007.xht",
+      "fonts/font-style-applies-to-007.xht",
+      "fonts/font-variant-applies-to-007.xht",
+      "fonts/font-weight-applies-to-007.xht",
+      "generated-content/before-after-images-001.xht",
+      "generated-content/before-after-table-whitespace-001.xht",
+      "generated-content/content-048.xht",
+      "generated-content/content-056.xht",
+      "generated-content/content-145.xht",
+      "generated-content/quotes-applies-to-014.xht",
+      "linebox/line-height-applies-to-014.xht",
+      "lists/counter-increment-applies-to-014.xht",
+      "lists/counter-reset-applies-to-014.xht",
+      "lists/counter-reset-increment-002.xht",
+      "lists/list-style-applies-to-014.xht",
+      "lists/list-style-image-004.xht",
+      "lists/list-style-image-007.html",
+      "lists/list-style-image-applies-to-014.xht",
+      "lists/list-style-position-applies-to-014.xht",
+      "lists/list-style-type-applies-to-014.xht",
+      "normal-flow/block-in-inline-float-in-layer-001.html",
+      "normal-flow/height-applies-to-013.xht",
+      "normal-flow/height-applies-to-014.xht",
+      "normal-flow/height-percentage-003.xht",
+      "normal-flow/inline-block-valign-001.xht",
+      "normal-flow/inline-table-valign-001.xht",
+      "normal-flow/margin-collapse-through-percentage-padding.html",
+      "normal-flow/max-width-106.xht",
+      "normal-flow/min-height-applies-to-013.xht",
+      "normal-flow/width-applies-to-014.xht",
+      "positioning/abspos-028.xht",
+      "positioning/abspos-float-with-inline-container.html",
+      "positioning/abspos-negative-margin-001.html",
+      "positioning/position-absolute-007.xht",
+      "selectors/attribute-value-selector-007.html",
+      "selectors/attribute-value-selector-010.html",
+      "selectors/first-letter-abspos.html",
+      "selectors/first-letter-nested-006.xht",
+      "selectors/first-letter-selector-000.xht",
+      "selectors/first-letter-selector-002.xht",
+      "selectors/first-letter-selector-004.xht",
+      "selectors/first-letter-selector-005.xht",
+      "selectors/first-letter-selector-007.xht",
+      "selectors/first-letter-selector-028.xht",
+      "selectors/first-line-pseudo-007.xht",
+      "selectors/first-line-pseudo-008.xht",
+      "selectors/first-line-selector-004.xht",
+      "selectors/lang-selector-006.xht",
+      "syntax/at-charset-015.xht",
+      "syntax/at-charset-016.xht",
+      "syntax/at-charset-020.xht",
+      "syntax/at-charset-021.xht",
+      "syntax/at-charset-043.xht",
+      "syntax/at-charset-045.xht",
+      "syntax/at-charset-060.xht",
+      "syntax/at-charset-utf16-be-002.xht",
+      "syntax/at-charset-utf16-be-003.xht",
+      "syntax/at-charset-utf16-le-002.xht",
+      "syntax/at-charset-utf16-le-003.xht",
+      "syntax/blocks-001.xht",
+      "syntax/blocks-and-strings-001.xht",
+      "syntax/case-sensitive-001.xht",
+      "syntax/core-syntax-001.xht",
+      "syntax/eof-003.xht",
+      "syntax/eof-005.xht",
+      "syntax/escaped-ident-spaces-007.xht",
+      "syntax/escaped-newline-001.xht",
+      "syntax/malformed-decl-008.xht",
+      "syntax/sgml-comments-000.xht",
+      "syntax/sgml-comments-001.xht",
+      "syntax/sgml-comments-002.xht",
+      "syntax/strings-000.xht",
+      "tables/border-collapse-offset-001.xht",
+      "tables/border-collapse-offset-002.xht",
+      "tables/border-conflict-element-001e.xht",
+      "tables/collapsing-border-model-010b.xht",
+      "tables/empty-cells-applies-to-014.xht",
+      "tables/separated-border-model-004a.xht",
+      "tables/separated-border-model-004b.xht",
+      "tables/separated-border-model-004c.xht",
+      "tables/separated-border-model-004d.xht",
+      "tables/table-anonymous-objects-059.xht",
+      "tables/table-anonymous-objects-060.xht",
+      "tables/table-anonymous-objects-061.xht",
+      "tables/table-anonymous-objects-062.xht",
+      "tables/table-anonymous-objects-063.xht",
+      "tables/table-anonymous-objects-064.xht",
+      "tables/table-anonymous-objects-065.xht",
+      "tables/table-anonymous-objects-066.xht",
+      "tables/table-anonymous-objects-067.xht",
+      "tables/table-anonymous-objects-068.xht",
+      "tables/table-anonymous-objects-069.xht",
+      "tables/table-anonymous-objects-070.xht",
+      "tables/table-anonymous-objects-071.xht",
+      "tables/table-anonymous-objects-072.xht",
+      "tables/table-anonymous-objects-073.xht",
+      "tables/table-anonymous-objects-074.xht",
+      "tables/table-anonymous-objects-075.xht",
+      "tables/table-anonymous-objects-076.xht",
+      "tables/table-anonymous-objects-077.xht",
+      "tables/table-anonymous-objects-078.xht",
+      "tables/table-anonymous-objects-087.xht",
+      "tables/table-anonymous-objects-088.xht",
+      "tables/table-anonymous-objects-089.xht",
+      "tables/table-anonymous-objects-090.xht",
+      "tables/table-anonymous-objects-091.xht",
+      "tables/table-anonymous-objects-092.xht",
+      "tables/table-anonymous-objects-093.xht",
+      "tables/table-anonymous-objects-094.xht",
+      "tables/table-anonymous-objects-095.xht",
+      "tables/table-anonymous-objects-096.xht",
+      "tables/table-anonymous-objects-097.xht",
+      "tables/table-anonymous-objects-098.xht",
+      "tables/table-anonymous-objects-165.xht",
+      "text/text-decoration-applies-to-007.xht",
+      "text/text-transform-applies-to-007.xht",
+      "text/white-space-applies-to-007.xht",
+      "visufx/overflow-propagation-001a.html",
       "zindex/stack-floats-001.xht",
       "zindex/stack-floats-002.xht",
       "zindex/stack-floats-003.xht",
       "zindex/stack-floats-004.xht",
-      "zindex/z-index-020.html",
-      "zindex/z-index-dynamic-001.xht",
+      "zindex/z-index-016.xht",
       "zorder/z-index-020.xht",
-      "pagination/float-page-break-inside-avoid-1-print.html",
-      "pagination/inline-page-break-inside-avoid-1-print.html",
+      "pagination/block-page-break-inside-avoid-11-print.html",
+      "pagination/block-page-break-inside-avoid-13-print.html",
+      "pagination/block-page-break-inside-avoid-8-print.html",
+      "pagination/block-page-break-inside-avoid-9-print.html",
+      "pagination/float-page-break-inside-avoid-2-print.html",
       "pagination/row-page-break-inside-avoid-2-print.html",
-      "pagination/rowgroup-page-break-inside-avoid-1-print.html",
-      "pagination/rowgroup-page-break-inside-avoid-3-print.html",
-      "pagination/table-page-break-inside-avoid-2-print.html"
+      "pagination/rowgroup-page-break-inside-avoid-1-print.html"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "abspos/hypothetical-box-dynamic.html",
+      "backgrounds/background-198.xht",
+      "backgrounds/background-201.xht"
+     ]
+    },
+    {
+     "type": "error",
+     "from": "ERROR",
+     "to": "ERROR",
+     "tests": [
+      "backgrounds/background-196.xht",
+      "normal-flow/cross-domain-iframe-paint-order.sub.html",
+      "visufx/overflow-propagation-001b.html",
+      "visufx/overflow-propagation-001c.html"
      ]
     },
     {
@@ -6085,15 +6239,16 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
-      "abspos/between-float-and-text.html",
-      "borders/border-conflict-style-107.html",
+      "backgrounds/background-position-001.xht",
+      "backgrounds/background-position-002.xht",
       "box-display/block-in-inline-relpos-002.xht",
       "box-display/display-007.xht",
       "colors/color-applies-to-014.xht",
+      "css1/c11-import-000.xht",
       "css1/c5525-fltmult-000.xht",
+      "floats/float-nowrap-7.html",
+      "floats/float-nowrap-8.html",
       "floats/float-nowrap-9.html",
-      "floats/float-table-align-left-quirk.html",
-      "floats/remove-block-between-inline-and-float.html",
       "floats-clear/clear-applies-to-001.xht",
       "floats-clear/clear-applies-to-002.xht",
       "floats-clear/clear-applies-to-003.xht",
@@ -6109,6 +6264,7 @@
       "generated-content/content-096.xht",
       "generated-content/content-123.xht",
       "generated-content/content-131.xht",
+      "generated-content/content-173.xht",
       "linebox/vertical-align-baseline-004a.xht",
       "linebox/vertical-align-baseline-005a.xht",
       "margin-padding-clear/margin-collapse-020.xht",
@@ -6123,7 +6279,9 @@
       "positioning/abspos-containing-block-006.xht",
       "selectors/first-letter-quote-002.xht",
       "selectors/first-letter-quote-005.xht",
+      "selectors/first-line-pseudo-016.xht",
       "syntax/declarations-009.xht",
+      "syntax/escapes-000.xht",
       "syntax/uri-013.xht",
       "tables/border-collapse-dynamic-rowgroup-001.xht",
       "tables/border-collapse-dynamic-rowgroup-002.xht",
@@ -6206,167 +6364,19 @@
      ]
     },
     {
-     "type": "regression",
-     "from": "PASS",
-     "to": "FAIL",
-     "tests": [
-      "abspos/hypothetical-box-dynamic.html",
-      "backgrounds/background-018.xht",
-      "borders/border-color-applies-to-005.xht",
-      "borders/border-color-applies-to-007.xht",
-      "syntax/uri-012.xht"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "abspos/remove-block-between-inline-and-abspos.html",
-      "backgrounds/background-014.xht",
-      "backgrounds/background-applies-to-014.xht",
-      "backgrounds/background-color-applies-to-014.xht",
-      "backgrounds/background-image-applies-to-014.xht",
-      "backgrounds/background-position-applies-to-014.xht",
-      "backgrounds/background-repeat-applies-to-014.xht",
-      "bidi-text/direction-applies-to-014.xht",
-      "bidi-text/unicode-bidi-applies-to-014.xht",
-      "borders/border-applies-to-014.xht",
-      "borders/border-color-applies-to-004.xht",
-      "borders/border-color-applies-to-014.xht",
-      "box-display/containing-block-002.xht",
-      "box-display/containing-block-005.xht",
-      "cascade-import/cascade-import-001.xht",
-      "css1/c5526-fltclr-000.xht",
-      "floats/float-after-float-with-negative-margin-avoids-earlier-float.html",
-      "floats/float-nowrap-3.html",
-      "floats/float-root.html",
-      "floats/floated-table-wider-than-specified.html",
-      "floats-clear/adjoining-float-before-clearance.html",
-      "floats-clear/clear-on-child-with-margins.html",
-      "floats-clear/clear-on-parent-and-child.html",
-      "floats-clear/clear-on-parent-with-margins-no-clearance.html",
-      "floats-clear/clear-on-parent-with-margins.html",
-      "floats-clear/float-applies-to-001.xht",
-      "floats-clear/float-applies-to-001a.xht",
-      "floats-clear/float-applies-to-002.xht",
-      "floats-clear/float-applies-to-003.xht",
-      "floats-clear/float-applies-to-004.xht",
-      "floats-clear/float-applies-to-004a.xht",
-      "floats-clear/float-applies-to-005.xht",
-      "floats-clear/float-applies-to-006.xht",
-      "floats-clear/float-applies-to-007.xht",
-      "floats-clear/float-applies-to-015.xht",
-      "floats-clear/floats-001.xht",
-      "floats-clear/floats-006.xht",
-      "floats-clear/margin-collapse-clear-015.xht",
-      "floats-clear/negative-clearance-after-adjoining-float.html",
-      "floats-clear/negative-clearance-after-bottom-margin.html",
-      "floats-clear/nested-clearance-new-formatting-context.html",
-      "floats-clear/no-clearance-due-to-large-margin-after-left-right.html",
-      "floats-clear/table-among-floats-001.html",
-      "fonts/font-148.xht",
-      "fonts/font-applies-to-007.xht",
-      "fonts/font-style-applies-to-007.xht",
-      "fonts/font-variant-applies-to-007.xht",
-      "fonts/font-weight-applies-to-007.xht",
-      "generated-content/quotes-applies-to-014.xht",
-      "linebox/line-height-applies-to-014.xht",
-      "lists/counter-increment-applies-to-014.xht",
-      "lists/counter-reset-applies-to-014.xht",
-      "lists/counter-reset-increment-002.xht",
-      "lists/list-style-applies-to-014.xht",
-      "lists/list-style-image-004.xht",
-      "lists/list-style-image-007.html",
-      "lists/list-style-image-applies-to-014.xht",
-      "lists/list-style-position-applies-to-014.xht",
-      "lists/list-style-type-applies-to-014.xht",
-      "normal-flow/block-in-inline-float-in-layer-001.html",
-      "normal-flow/height-applies-to-013.xht",
-      "normal-flow/height-applies-to-014.xht",
-      "normal-flow/height-percentage-003.xht",
-      "normal-flow/inline-table-valign-001.xht",
-      "normal-flow/margin-collapse-through-percentage-padding.html",
-      "normal-flow/min-height-applies-to-013.xht",
-      "normal-flow/width-applies-to-014.xht",
-      "positioning/abspos-028.xht",
-      "positioning/abspos-negative-margin-001.html",
-      "selectors/attribute-value-selector-007.html",
-      "selectors/attribute-value-selector-010.html",
-      "selectors/first-letter-abspos.html",
-      "selectors/first-letter-nested-006.xht",
-      "selectors/first-letter-selector-000.xht",
-      "selectors/first-letter-selector-028.xht",
-      "selectors/first-line-pseudo-007.xht",
-      "selectors/first-line-pseudo-008.xht",
-      "selectors/first-line-selector-004.xht",
-      "syntax/blocks-001.xht",
-      "syntax/blocks-and-strings-001.xht",
-      "syntax/case-sensitive-001.xht",
-      "syntax/core-syntax-001.xht",
-      "syntax/malformed-decl-008.xht",
-      "tables/border-collapse-offset-001.xht",
-      "tables/border-collapse-offset-002.xht",
-      "tables/border-conflict-element-001e.xht",
-      "tables/collapsing-border-model-010b.xht",
-      "tables/separated-border-model-004a.xht",
-      "tables/separated-border-model-004b.xht",
-      "tables/separated-border-model-004c.xht",
-      "tables/separated-border-model-004d.xht",
-      "tables/table-anonymous-objects-059.xht",
-      "tables/table-anonymous-objects-060.xht",
-      "tables/table-anonymous-objects-061.xht",
-      "tables/table-anonymous-objects-062.xht",
-      "tables/table-anonymous-objects-063.xht",
-      "tables/table-anonymous-objects-064.xht",
-      "tables/table-anonymous-objects-065.xht",
-      "tables/table-anonymous-objects-066.xht",
-      "tables/table-anonymous-objects-067.xht",
-      "tables/table-anonymous-objects-068.xht",
-      "tables/table-anonymous-objects-069.xht",
-      "tables/table-anonymous-objects-070.xht",
-      "tables/table-anonymous-objects-071.xht",
-      "tables/table-anonymous-objects-072.xht",
-      "tables/table-anonymous-objects-073.xht",
-      "tables/table-anonymous-objects-074.xht",
-      "tables/table-anonymous-objects-075.xht",
-      "tables/table-anonymous-objects-076.xht",
-      "tables/table-anonymous-objects-077.xht",
-      "tables/table-anonymous-objects-078.xht",
-      "tables/table-anonymous-objects-087.xht",
-      "tables/table-anonymous-objects-088.xht",
-      "tables/table-anonymous-objects-089.xht",
-      "tables/table-anonymous-objects-090.xht",
-      "tables/table-anonymous-objects-091.xht",
-      "tables/table-anonymous-objects-092.xht",
-      "tables/table-anonymous-objects-093.xht",
-      "tables/table-anonymous-objects-094.xht",
-      "tables/table-anonymous-objects-095.xht",
-      "tables/table-anonymous-objects-096.xht",
-      "tables/table-anonymous-objects-097.xht",
-      "tables/table-anonymous-objects-098.xht",
-      "tables/table-anonymous-objects-165.xht",
-      "text/text-decoration-applies-to-007.xht",
-      "text/text-transform-applies-to-007.xht",
-      "text/white-space-applies-to-007.xht",
-      "visufx/overflow-propagation-001a.html",
-      "zindex/z-index-016.xht",
-      "pagination/block-page-break-inside-avoid-11-print.html",
-      "pagination/block-page-break-inside-avoid-13-print.html",
-      "pagination/block-page-break-inside-avoid-8-print.html",
-      "pagination/block-page-break-inside-avoid-9-print.html",
-      "pagination/float-page-break-inside-avoid-2-print.html"
-     ]
-    },
-    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
       "floats/float-nowrap-3-ref.html",
+      "generated-content/before-after-display-types-001.xht",
       "generated-content/before-after-positioned-001.xht",
+      "generated-content/before-after-table-parts-001.xht",
+      "normal-flow/block-in-inline-float-between-001.xht",
       "text/letter-spacing-applies-to-007.xht",
       "text/text-indent-applies-to-007.xht",
+      "text/text-indent-rtl-002.xht",
+      "visuren/float-inside-inline-between-blocks-1.html",
       "pagination/float-page-break-inside-avoid-5-print.html",
       "pagination/float-page-break-inside-avoid-6-print.html",
       "pagination/float-page-break-inside-avoid-9-print.html",
@@ -6376,19 +6386,6 @@
       "pagination/rowgroup-page-break-inside-avoid-6-print.html",
       "pagination/table-page-break-inside-avoid-6-print.html",
       "pagination/table-page-break-inside-avoid-7-print.html"
-     ]
-    },
-    {
-     "type": "error",
-     "from": "ERROR",
-     "to": "ERROR",
-     "tests": [
-      "normal-flow/cross-domain-iframe-paint-order.sub.html",
-      "visufx/overflow-propagation-001b.html",
-      "visufx/overflow-propagation-001c.html",
-      "cascade/cascade-004.xht",
-      "cascade/cascade-006.xht",
-      "cascade/cascade-010.xht"
      ]
     },
     {
@@ -6619,6 +6616,7 @@
       "backgrounds/background-attachment-007.xht",
       "backgrounds/background-attachment-008.xht",
       "backgrounds/background-attachment-010.xht",
+      "backgrounds/background-bg-pos-207.xht",
       "backgrounds/background-position-201.xht",
       "backgrounds/background-root-012a.xht",
       "backgrounds/background-root-013a.xht",
@@ -6637,6 +6635,10 @@
       "cascade/cascade-001.xht",
       "cascade/cascade-002.xht",
       "cascade/cascade-003.xht",
+      "cascade/cascade-004.xht",
+      "cascade/cascade-006.xht",
+      "cascade/cascade-010.xht",
+      "cascade/cascade-011.xht",
       "cascade/html-attribute-002.xht",
       "cascade/html-attribute-029.xht",
       "cascade/html-precedence-003.xht",
@@ -6740,7 +6742,6 @@
       "pagination/page-break-after-002.xht",
       "pagination/page-break-after-003.xht",
       "pagination/page-break-after-004.xht",
-      "pagination/page-break-after-005.xht",
       "pagination/page-break-after-007.xht",
       "pagination/page-break-after-008.xht",
       "pagination/page-break-after-010.xht",
@@ -6754,7 +6755,6 @@
       "pagination/page-break-before-007-b.xht",
       "pagination/page-break-before-007.xht",
       "pagination/page-break-before-008.xht",
-      "pagination/page-break-before-011.xht",
       "pagination/page-break-before-020.xht",
       "pagination/page-break-inside-000.xht",
       "pagination/page-break-inside-001.xht",
@@ -6927,7 +6927,6 @@
      "from": "MANUAL",
      "to": "MANUAL",
      "tests": [
-      "backgrounds/background-bg-pos-207.xht",
       "floats-clear/floating-replaced-height-008.xht",
       "floats-clear/floats-129.xht",
       "floats-clear/floats-130.xht",
@@ -6944,9 +6943,11 @@
       "pagination/allowed-page-breaks-003.xht",
       "pagination/allowed-page-breaks-007a.xht",
       "pagination/allowed-page-breaks-007b.xht",
+      "pagination/page-break-after-005.xht",
       "pagination/page-break-after-009.xht",
       "pagination/page-break-before-009.xht",
       "pagination/page-break-before-010.xht",
+      "pagination/page-break-before-011.xht",
       "pagination/page-break-inside-004.xht",
       "pagination/page-break-inside-005.xht",
       "pagination/page-break-margins-002.xht",
@@ -6958,20 +6959,12 @@
       "positioning/abspos-paged-002.xht",
       "ui/overflow-005.xht"
      ]
-    },
-    {
-     "type": "error",
-     "from": "MANUAL",
-     "to": "ERROR",
-     "tests": [
-      "cascade/cascade-011.xht"
-     ]
     }
    ]
   },
   {
    "path": "css/WOFF2",
-   "generatedAt": "2026-12-25T19:18:01.478Z",
+   "generatedAt": "2026-12-26T19:36:41.888Z",
    "groups": [
     {
      "type": "pass",
@@ -7289,7 +7282,7 @@
   },
   {
    "path": "css/compositing",
-   "generatedAt": "2026-12-25T19:19:18.512Z",
+   "generatedAt": "2026-12-26T19:37:27.511Z",
    "groups": [
     {
      "type": "pass",
@@ -7350,18 +7343,11 @@
      ]
     },
     {
-     "type": "expected-change",
-     "from": "PASS",
-     "to": "PASS",
-     "tests": [
-      "mix-blend-mode/mix-blend-mode-video.html"
-     ]
-    },
-    {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "mix-blend-mode/mix-blend-mode-video.html",
       "root-element-background-image-transparency-001.html",
       "root-element-background-image-transparency-002.html",
       "root-element-background-image-transparency-003.html",
@@ -7376,7 +7362,7 @@
   },
   {
    "path": "css/css-align",
-   "generatedAt": "2026-12-25T19:21:20.987Z",
+   "generatedAt": "2026-12-26T19:38:37.377Z",
    "groups": [
     {
      "type": "pass",
@@ -7515,7 +7501,7 @@
   },
   {
    "path": "css/css-anchor-position",
-   "generatedAt": "2026-12-25T19:24:19.212Z",
+   "generatedAt": "2026-12-26T19:41:22.851Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7811,7 +7797,7 @@
   },
   {
    "path": "css/css-animations",
-   "generatedAt": "2026-12-25T19:25:09.838Z",
+   "generatedAt": "2026-12-26T19:42:11.972Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7956,7 +7942,7 @@
   },
   {
    "path": "css/css-backgrounds",
-   "generatedAt": "2026-12-25T19:31:42.660Z",
+   "generatedAt": "2026-12-26T19:49:05.181Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7999,7 +7985,6 @@
       "background-attachment-margin-root-001.html",
       "background-attachment-margin-root-002.html",
       "background-clip/clip-border-shape-table-part-background.html",
-      "background-clip/clip-text-descendants.html",
       "background-clip/clip-text-on-body-scroll.html",
       "background-clip-text-and-blend-mode.html",
       "background-color-body-propagation-003.html",
@@ -8555,6 +8540,7 @@
       "background-attachment-local/attachment-local-positioning-4.html",
       "background-clip/clip-border-area-on-body-propagated-to-root.html",
       "background-clip/clip-border-area-on-root.html",
+      "background-clip/clip-text-descendants.html",
       "background-clip/clip-text-on-root.html",
       "background-rounded-image-clip-002.html",
       "local-attachment-flex-column-reverse-scroll.html",
@@ -8598,7 +8584,7 @@
   },
   {
    "path": "css/css-borders",
-   "generatedAt": "2026-12-25T19:34:39.582Z",
+   "generatedAt": "2026-12-26T19:52:21.442Z",
    "groups": [
     {
      "type": "pass",
@@ -8836,11 +8822,33 @@
      ]
     },
     {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "border-image-color-scheme.html",
+      "border-image-shorthand-003.htm",
+      "border-left-width-medium.html",
+      "border-left-width-thick.html",
+      "border-left-width-thin.html",
+      "border-right-width-medium.html",
+      "border-right-width-thick.html",
+      "border-right-width-thin.html",
+      "border-shape/border-shape-two-shapes-shadow.html",
+      "corner-shape/corner-shape-box-shadow-spread-elliptical.html",
+      "corner-shape/corner-shape-outline-negative-offset-notch001.html",
+      "corner-shape/corner-shape-outline-negative-offset-notch002.html",
+      "corner-shape/corner-shape-outline-negative-offset-notch003.html",
+      "corner-shape/corner-shape-outline-negative-offset-square.html",
+      "corner-shape/corner-shape-outline-offset-bevel.html",
+      "corner-shape/corner-shape-outline-offset-elliptical.html"
+     ]
+    },
+    {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
-      "border-image-color-scheme.html",
       "border-image-repeat-round-003.html",
       "border-image-repeat-round-stretch-001.html",
       "border-image-repeat-stretch-round-001.html",
@@ -8864,39 +8872,17 @@
       "color-mix-currentcolor-border-repaint-parent.html",
       "color-mix-currentcolor-border-repaint.html",
       "corner-shape/corner-shape-box-shadow-spread-bevel.html",
-      "corner-shape/corner-shape-box-shadow-spread-elliptical.html",
       "corner-shape/corner-shape-opposite-scale-elliptical.html",
       "corner-shape/corner-shape-opposite-scale-mixed.html",
       "corner-shape/corner-shape-opposite-scale-notch.html",
       "corner-shape/corner-shape-opposite-scale-scoop.html",
       "corner-shape/corner-shape-opposite-scale-superellipse.html",
       "corner-shape/corner-shape-outline-negative-offset-bevel.html",
-      "corner-shape/corner-shape-outline-negative-offset-notch001.html",
-      "corner-shape/corner-shape-outline-negative-offset-notch002.html",
-      "corner-shape/corner-shape-outline-negative-offset-notch003.html",
-      "corner-shape/corner-shape-outline-negative-offset-square.html",
-      "corner-shape/corner-shape-outline-offset-bevel.html",
-      "corner-shape/corner-shape-outline-offset-elliptical.html",
       "corner-shape/corner-shape-scoop.html",
       "corner-shape/corner-shape-superellipse-scoop.html",
       "currentcolor-border-repaint-parent.html",
       "tentative/border-radius-side-shorthands/border-radius-side-shorthands-001.html",
       "tentative/border-radius-side-shorthands/border-radius-side-shorthands-002.html"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "border-image-shorthand-003.htm",
-      "border-left-width-medium.html",
-      "border-left-width-thick.html",
-      "border-left-width-thin.html",
-      "border-right-width-medium.html",
-      "border-right-width-thick.html",
-      "border-right-width-thin.html",
-      "border-shape/border-shape-two-shapes-shadow.html"
      ]
     },
     {
@@ -8914,7 +8900,7 @@
   },
   {
    "path": "css/css-box",
-   "generatedAt": "2026-12-25T19:35:06.085Z",
+   "generatedAt": "2026-12-26T19:52:52.861Z",
    "groups": [
     {
      "type": "pass",
@@ -8970,7 +8956,7 @@
   },
   {
    "path": "css/css-break",
-   "generatedAt": "2026-12-25T19:47:00.973Z",
+   "generatedAt": "2026-12-26T20:05:16.767Z",
    "groups": [
     {
      "type": "pass",
@@ -10153,7 +10139,6 @@
       "overflow-clip-021.html",
       "overflow-clip-023.html",
       "overflow-clip-024.html",
-      "overflow-clip-025.html",
       "table/repeated-section/svg-dynamic-opacity.tentative.html",
       "transform-009.html",
       "webkit-box-decoration-break-clone-inline-001.html",
@@ -10164,7 +10149,6 @@
       "block-001-wm-vrl-print.html",
       "block-002-wm-vlr-print.html",
       "block-002-wm-vrl-print.html",
-      "break-inside-avoid-multicol-001-print.html",
       "flexbox/multi-line-row-flex-fragmentation-063-print.html",
       "flexbox/multi-line-row-flex-fragmentation-064-print.html",
       "flexbox/multi-line-row-flex-fragmentation-075-print.html",
@@ -10192,7 +10176,6 @@
       "flexbox/single-line-row-flex-fragmentation-042-print.html",
       "flexbox/single-line-row-flex-fragmentation-045-print.html",
       "flexbox/single-line-row-flex-fragmentation-046-print.html",
-      "float-with-large-margin-bottom-cross-page-001-print.html",
       "ink-overflow-001-print.html",
       "overflowing-block-002-print.html",
       "table/repeated-section/fixedpos-in-footer-forced-break-print.html",
@@ -10221,6 +10204,8 @@
      "to": "FAIL",
      "tests": [
       "out-of-flow-in-multicolumn-105.html",
+      "overflow-clip-025.html",
+      "float-with-large-margin-bottom-cross-page-001-print.html",
       "root-margin-001-print.html"
      ]
     },
@@ -10236,6 +10221,7 @@
       "overflow-clip-017.html",
       "table/monolithic-overflow-006.html",
       "table/table-rowspan-001.html",
+      "break-inside-avoid-multicol-001-print.html",
       "overflowed-abs-pos-with-percentage-height-print.html"
      ]
     },
@@ -10252,7 +10238,7 @@
   },
   {
    "path": "css/css-cascade",
-   "generatedAt": "2026-12-25T19:47:34.665Z",
+   "generatedAt": "2026-12-26T20:05:50.039Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10339,7 +10325,7 @@
   },
   {
    "path": "css/css-color",
-   "generatedAt": "2026-12-25T19:50:51.023Z",
+   "generatedAt": "2026-12-26T20:09:21.386Z",
    "groups": [
     {
      "type": "pass",
@@ -10660,7 +10646,6 @@
       "currentcolor-004.html",
       "hsl-009.html",
       "hsl-010.html",
-      "inline-opacity-float-child.html",
       "lch-009.html",
       "lch-010.html",
       "oklch-009.html",
@@ -10682,12 +10667,20 @@
      "tests": [
       "color-svg-visited.html"
      ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "inline-opacity-float-child.html"
+     ]
     }
    ]
   },
   {
    "path": "css/css-color-adjust",
-   "generatedAt": "2026-12-25T19:51:24.484Z",
+   "generatedAt": "2026-12-26T20:09:54.729Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10739,7 +10732,7 @@
   },
   {
    "path": "css/css-conditional",
-   "generatedAt": "2026-12-25T19:53:06.286Z",
+   "generatedAt": "2026-12-26T20:11:52.790Z",
    "groups": [
     {
      "type": "pass",
@@ -10883,15 +10876,9 @@
       "at-supports-028.html",
       "at-supports-030.html",
       "at-supports-045.html",
-      "at-supports-at-rule-001.html",
-      "at-supports-at-rule-002.html",
-      "at-supports-at-rule-003.html",
-      "at-supports-at-rule-006.html",
       "at-supports-content-001.html",
       "at-supports-content-003.html",
       "at-supports-content-004.html",
-      "at-supports-font-format-001.html",
-      "at-supports-font-tech-001.html",
       "at-supports-namespace-001.html",
       "at-supports-namespace-002.html",
       "container-queries/canvas-as-container-001.html",
@@ -10930,6 +10917,12 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "at-supports-at-rule-001.html",
+      "at-supports-at-rule-002.html",
+      "at-supports-at-rule-003.html",
+      "at-supports-at-rule-006.html",
+      "at-supports-font-format-001.html",
+      "at-supports-font-tech-001.html",
       "container-queries/first-letter-outside-size-container.html",
       "container-queries/inner-first-line-non-matching.html",
       "container-queries/top-layer-dialog-backdrop.html"
@@ -10939,7 +10932,7 @@
   },
   {
    "path": "css/css-contain",
-   "generatedAt": "2026-12-25T19:58:13.231Z",
+   "generatedAt": "2026-12-26T20:17:33.563Z",
    "groups": [
     {
      "type": "pass",
@@ -11128,7 +11121,6 @@
       "contain-size-borders.html",
       "contain-size-breaks-001.html",
       "contain-size-button-001.html",
-      "contain-size-button-002.html",
       "contain-size-fieldset-001.html",
       "contain-size-fieldset-002.html",
       "contain-size-fieldset-003.html",
@@ -11166,9 +11158,7 @@
       "contain-size-scrollbars-004.html",
       "contain-size-select-001.html",
       "contain-size-select-002.html",
-      "contain-size-select-elem-001.html",
       "contain-size-select-elem-002.html",
-      "contain-size-select-elem-003.html",
       "contain-size-select-elem-004.html",
       "contain-size-select-elem-005.html",
       "contain-size-table-caption-001.html",
@@ -11231,8 +11221,6 @@
       "content-visibility/element-reassigned-to-skipped-slot.html",
       "content-visibility/element-reassigned-to-slot-in-skipped-subtree.html",
       "counter-scoping-006.html",
-      "quote-scoping-002.html",
-      "quote-scoping-004.html",
       "quote-scoping-empty-style-boundaries.html",
       "quote-scoping-invalidation-002.html",
       "content-visibility/content-visibility-auto-print.html"
@@ -11268,14 +11256,11 @@
       "contain-html-w-m-002.html",
       "contain-html-w-m-003.html",
       "contain-html-w-m-004.html",
-      "contain-inline-size-bfc-floats-001.html",
-      "contain-inline-size-bfc-floats-002.html",
       "contain-layout-001.html",
       "contain-layout-baseline-004.html",
       "contain-layout-baseline-006.html",
       "contain-layout-dynamic-004.html",
       "contain-layout-select-001.tentative.html",
-      "contain-paint-clip-019.html",
       "contain-paint-dynamic-002.html",
       "contain-paint-dynamic-004.html",
       "contain-size-flexbox-002.html",
@@ -11366,8 +11351,11 @@
       "contain-html-t-o-004.html",
       "contain-layout-baseline-005.html",
       "contain-layout-suppress-baseline-001.html",
+      "contain-size-button-002.html",
       "contain-size-replaced-005.html",
       "contain-size-replaced-006.html",
+      "contain-size-select-elem-001.html",
+      "contain-size-select-elem-003.html",
       "content-visibility/content-visibility-with-popover-top-layer-003.html"
      ]
     },
@@ -11378,7 +11366,9 @@
      "tests": [
       "contain-html-t-o-002.html",
       "content-visibility/content-visibility-svg-resources.html",
-      "content-visibility/content-visibility-with-popover-top-layer-hide-after-movebefore.html"
+      "content-visibility/content-visibility-with-popover-top-layer-hide-after-movebefore.html",
+      "quote-scoping-002.html",
+      "quote-scoping-004.html"
      ]
     },
     {
@@ -11386,7 +11376,10 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "contain-inline-size-bfc-floats-001.html",
+      "contain-inline-size-bfc-floats-002.html",
       "contain-layout-cell-001.html",
+      "contain-paint-clip-019.html",
       "contain-size-052.html",
       "content-visibility/content-visibility-with-popover-top-layer-004.html",
       "content-visibility/content-visibility-with-popover-top-layer-005.html",
@@ -11446,7 +11439,7 @@
   },
   {
    "path": "css/css-content",
-   "generatedAt": "2026-12-25T19:59:00.000Z",
+   "generatedAt": "2026-12-26T20:18:33.213Z",
    "groups": [
     {
      "type": "pass",
@@ -11468,8 +11461,6 @@
       "quotes-027.html",
       "quotes-031.html",
       "quotes-032.html",
-      "quotes-035.html",
-      "quotes-036.html",
       "quotes-first-line.html"
      ]
     },
@@ -11488,36 +11479,22 @@
       "quotes-001.html",
       "quotes-002.html",
       "quotes-003.html",
-      "quotes-004.html",
-      "quotes-005.html",
       "quotes-006.html",
-      "quotes-008.html",
-      "quotes-009.html",
-      "quotes-010.html",
-      "quotes-011.html",
       "quotes-012.html",
-      "quotes-013.html",
-      "quotes-015.html",
-      "quotes-016.html",
       "quotes-017.html",
       "quotes-018.html",
       "quotes-020.html",
-      "quotes-021.html",
       "quotes-023.html",
       "quotes-024.html",
-      "quotes-026.html",
       "quotes-028.html",
       "quotes-029.html",
-      "quotes-030.html",
       "quotes-033.html",
-      "quotes-034.html",
       "quotes-dynamic-remove.html",
       "quotes-first-letter-001.html",
       "quotes-first-letter-002.html",
       "quotes-first-letter-003.html",
       "quotes-first-letter-005.html",
       "quotes-lang-dynamic-001.html",
-      "quotes-match-parent-001.html",
       "quotes-slot-scoping.html"
      ]
     },
@@ -11535,7 +11512,14 @@
       "element-replacement.html",
       "pseudo-element-gradient.html",
       "pseudo-element-image-set.html",
-      "pseudo-element-replaced-before-after.tentative.html"
+      "pseudo-element-replaced-before-after.tentative.html",
+      "quotes-004.html",
+      "quotes-005.html",
+      "quotes-010.html",
+      "quotes-013.html",
+      "quotes-026.html",
+      "quotes-030.html",
+      "quotes-034.html"
      ]
     },
     {
@@ -11544,7 +11528,14 @@
      "to": "FAIL",
      "tests": [
       "element-replacement-alt.html",
-      "quotes-first-letter-004.html"
+      "quotes-008.html",
+      "quotes-009.html",
+      "quotes-011.html",
+      "quotes-015.html",
+      "quotes-016.html",
+      "quotes-021.html",
+      "quotes-first-letter-004.html",
+      "quotes-match-parent-001.html"
      ]
     },
     {
@@ -11552,14 +11543,16 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
-      "element-replacement-on-replaced-element.tentative.html"
+      "element-replacement-on-replaced-element.tentative.html",
+      "quotes-035.html",
+      "quotes-036.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-counter-styles",
-   "generatedAt": "2026-12-25T20:04:04.547Z",
+   "generatedAt": "2026-12-26T20:25:14.893Z",
    "groups": [
     {
      "type": "pass",
@@ -12031,7 +12024,7 @@
   },
   {
    "path": "css/css-display",
-   "generatedAt": "2026-12-25T20:06:27.923Z",
+   "generatedAt": "2026-12-26T20:28:08.730Z",
    "groups": [
     {
      "type": "pass",
@@ -12057,6 +12050,7 @@
       "display-contents-list-001.html",
       "display-contents-multicol-001.html",
       "display-contents-oof-002.html",
+      "display-contents-replaced-content.html",
       "display-contents-root-background.html",
       "display-contents-shadow-host-whitespace.html",
       "display-contents-sharing-001.html",
@@ -12149,7 +12143,6 @@
       "display-contents-button.html",
       "display-contents-dynamic-before-after-001.html",
       "display-contents-dynamic-before-after-first-letter-001.html",
-      "display-contents-dynamic-fieldset-legend-001.html",
       "display-contents-dynamic-flex-001-inline.html",
       "display-contents-dynamic-flex-001-none.html",
       "display-contents-dynamic-flex-002-inline.html",
@@ -12173,8 +12166,6 @@
       "display-contents-svg-tspan-text-fill.html",
       "display-contents-text-line-height.html",
       "display-contents-unusual-html-elements-none.html",
-      "display-first-line-002.html",
-      "display-flow-root-002.html",
       "display-inline-dynamic-001.html",
       "display-on-svg-text-content-element.html",
       "display-table-cell-dynamic-replaced.html",
@@ -12206,7 +12197,6 @@
       "run-in/run-in-contains-block-003.xht",
       "run-in/run-in-contains-block-005.xht",
       "run-in/run-in-contains-block-inside-inline-003.xht",
-      "run-in/run-in-contains-float-001.xht",
       "run-in/run-in-contains-inline-001.xht",
       "run-in/run-in-contains-inline-002.xht",
       "run-in/run-in-contains-inline-003.xht",
@@ -12262,8 +12252,11 @@
      "to": "FAIL",
      "tests": [
       "display-contents-details.html",
+      "display-contents-dynamic-fieldset-legend-001.html",
       "display-contents-td-001.html",
+      "display-first-line-002.html",
       "run-in/run-in-contains-abspos-001.xht",
+      "run-in/run-in-contains-float-001.xht",
       "run-in/run-in-contains-inline-006.xht"
      ]
     },
@@ -12290,15 +12283,8 @@
       "display-contents-inline-001.html",
       "display-contents-oof-001.html",
       "display-contents-svg-elements.html",
+      "display-flow-root-002.html",
       "display-flow-root-list-item-001.html"
-     ]
-    },
-    {
-     "type": "regression",
-     "from": "PASS",
-     "to": "FAIL",
-     "tests": [
-      "display-contents-replaced-content.html"
      ]
     },
     {
@@ -12313,7 +12299,7 @@
   },
   {
    "path": "css/css-exclusions",
-   "generatedAt": "2026-12-25T20:06:32.667Z",
+   "generatedAt": "2026-12-26T20:28:14.514Z",
    "groups": [
     {
      "type": "known-fail",
@@ -12330,7 +12316,7 @@
   },
   {
    "path": "css/css-flexbox",
-   "generatedAt": "2026-12-25T20:16:31.333Z",
+   "generatedAt": "2026-12-26T20:40:54.931Z",
    "groups": [
     {
      "type": "pass",
@@ -12350,11 +12336,6 @@
       "abspos/flex-abspos-staticpos-align-self-safe-001.html",
       "abspos/flex-abspos-staticpos-align-self-safe-002.html",
       "abspos/flex-abspos-staticpos-align-self-safe-003.html",
-      "abspos/flex-abspos-staticpos-fallback-justify-content-001.html",
-      "abspos/flex-abspos-staticpos-justify-self-001.html",
-      "abspos/flex-abspos-staticpos-margin-001.html",
-      "abspos/flex-abspos-staticpos-margin-002.html",
-      "abspos/flex-abspos-staticpos-margin-003.html",
       "abspos/flexbox-abspos-child-001a.html",
       "abspos/flexbox-abspos-child-001b.html",
       "abspos/flexbox-abspos-child-002.html",
@@ -12704,8 +12685,6 @@
       "flex-wrap-006.html",
       "flexbox-align-items-center-nested-001.html",
       "flexbox-align-self-baseline-compatability.html",
-      "flexbox-align-self-baseline-horiz-002.xhtml",
-      "flexbox-align-self-baseline-horiz-003.xhtml",
       "flexbox-align-self-baseline-horiz-004.xhtml",
       "flexbox-align-self-baseline-horiz-005.xhtml",
       "flexbox-align-self-baseline-horiz-006.xhtml",
@@ -12882,7 +12861,6 @@
       "flexbox-writing-mode-013.html",
       "flexbox-writing-mode-014.html",
       "flexbox-writing-mode-015.html",
-      "flexbox-writing-mode-016.html",
       "flexbox-writing-mode-slr-row-mix.html",
       "flexbox-writing-mode-slr-rtl.html",
       "flexbox-writing-mode-slr.html",
@@ -13304,6 +13282,24 @@
      ]
     },
     {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "abspos/flex-abspos-staticpos-fallback-justify-content-001.html",
+      "abspos/flex-abspos-staticpos-justify-self-001.html",
+      "abspos/flex-abspos-staticpos-margin-001.html",
+      "abspos/flex-abspos-staticpos-margin-002.html",
+      "abspos/flex-abspos-staticpos-margin-003.html",
+      "flex-item-aspect-ratio-svg-use-symbol-001.html",
+      "flex-item-aspect-ratio-svg-use-symbol-002.html",
+      "flexbox-align-self-baseline-horiz-002.xhtml",
+      "flexbox-align-self-baseline-horiz-003.xhtml",
+      "flexbox-writing-mode-016.html",
+      "flexbox_quirks_body.html"
+     ]
+    },
+    {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
@@ -13326,7 +13322,6 @@
       "flexbox-collapsed-item-baseline-001.html",
       "flexbox-collapsed-item-horiz-003.html",
       "flexbox-dyn-resize-001.html",
-      "flexbox-items-as-stacking-contexts-001.xhtml",
       "flexbox-justify-content-horiz-004.xhtml",
       "flexbox-justify-content-vert-004.xhtml",
       "flexbox_order-box.html",
@@ -13338,16 +13333,6 @@
       "position-absolute-scrollbar-freeze.html",
       "remove-wrapped-001.html",
       "table-flex-item-borders-001.html"
-     ]
-    },
-    {
-     "type": "expected-change",
-     "from": "PASS",
-     "to": "PASS",
-     "tests": [
-      "flex-item-aspect-ratio-svg-use-symbol-001.html",
-      "flex-item-aspect-ratio-svg-use-symbol-002.html",
-      "flexbox_quirks_body.html"
      ]
     },
     {
@@ -13375,6 +13360,7 @@
       "flexbox-flex-basis-content-004b.html",
       "flexbox-flex-wrap-horiz-002.html",
       "flexbox-flex-wrap-vert-002.html",
+      "flexbox-items-as-stacking-contexts-001.xhtml",
       "flexbox-justify-content-horiz-001b.xhtml",
       "flexbox-justify-content-vert-005.xhtml",
       "flexbox-justify-content-wmvert-001.xhtml",
@@ -13437,7 +13423,7 @@
   },
   {
    "path": "css/css-font-loading",
-   "generatedAt": "2026-12-25T20:16:37.927Z",
+   "generatedAt": "2026-12-26T20:41:03.557Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13464,39 +13450,14 @@
   },
   {
    "path": "css/css-fonts",
-   "generatedAt": "2026-12-25T20:20:17.708Z",
+   "generatedAt": "2026-12-26T20:46:00.170Z",
    "groups": [
     {
-     "type": "known-fail",
+     "type": "improvement",
      "from": "FAIL",
-     "to": "FAIL",
+     "to": "PASS",
      "tests": [
       "alternates-order.html",
-      "colr-foreground-color-alpha-001.html",
-      "colr-foreground-color-alpha-002.html",
-      "font-display/font-display-preload.html",
-      "font-family-name-000.xht",
-      "font-family-name-001.xht",
-      "font-family-name-002.xht",
-      "font-family-name-003.xht",
-      "font-family-name-004.xht",
-      "font-family-name-005.xht",
-      "font-family-name-006.xht",
-      "font-family-name-007.xht",
-      "font-family-name-008.xht",
-      "font-family-name-009.xht",
-      "font-family-name-010.xht",
-      "font-family-name-011.xht",
-      "font-family-name-012.xht",
-      "font-family-name-013.xht",
-      "font-family-name-014.xht",
-      "font-family-name-015.xht",
-      "font-family-name-021.xht",
-      "font-family-name-024.xht",
-      "font-family-name-025.html",
-      "font-feature-resolution-001.html",
-      "font-feature-resolution-002.html",
-      "font-kerning-03.html",
       "font-palette-11.html",
       "font-palette-12.html",
       "font-palette-13.html",
@@ -13507,14 +13468,10 @@
       "font-palette-2.html",
       "font-palette-22.html",
       "font-palette-add.html",
-      "font-palette-empty-font-family.html",
       "font-palette-mix.html",
       "font-palette-modify.html",
       "font-palette-remove.html",
       "font-palette.html",
-      "font-size-adjust-reload.html",
-      "font-synthesis-position-001.html",
-      "font-synthesis-style-oblique-only.html",
       "font-variant-alternates-03.html",
       "font-variant-alternates-04.html",
       "font-variant-alternates-05.html",
@@ -13533,44 +13490,9 @@
       "font-variant-alternates-18.html",
       "font-variant-alternates-19.html",
       "font-variant-alternates-layers.html",
-      "font-variant-caps.html",
-      "font-variant-east-asian.html",
-      "font-variant-ligatures.html",
-      "font-variant-numeric.html",
-      "font-variant-position-04.html",
-      "font-variant-position-05.html",
-      "font-variant-position.html",
-      "font-weight-bolder-001.xht",
-      "font-weight-lighter-001.xht",
-      "font-weight-normal-001.xht",
-      "generic-family-lang-attr-cascade.html",
-      "italic-oblique-fallback.html",
-      "metrics-override-small-lineheight.html",
-      "palette-values-rule-add.html",
-      "palette-values-rule-delete.html",
-      "remove-loaded-font-face-rule.html",
-      "small-caps-letter-spacing-001.html",
-      "small-caps-letter-spacing-002.html",
-      "standard-font-family-11.html",
-      "standard-font-family-12.html",
-      "standard-font-family-13.html",
-      "standard-font-family-14.html",
-      "standard-font-family-15.html",
-      "standard-font-family-16.html",
-      "standard-font-family-19.html",
-      "standard-font-family-20.html",
-      "system-ui-ar.html",
-      "system-ui-ja-vs-zh.html",
-      "system-ui-ja.html",
-      "system-ui-mixed.html",
-      "system-ui-ur-vs-ar.html",
-      "system-ui-ur.html",
-      "system-ui-zh.html",
-      "test-synthetic-italic-2.html",
-      "test-synthetic-italic-3.html",
       "variations/variable-avar2-rvrn.html",
       "variations/variable-avar2-warp.html",
-      "web-font-no-longer-accessible-when-stylesheet-removed.html"
+      "downloadable-font-in-iframe-print.html"
      ]
     },
     {
@@ -13631,37 +13553,20 @@
       "font-language-override-02.html",
       "font-language-override-03.html",
       "font-palette-10.html",
-      "font-palette-14.html",
-      "font-palette-15.html",
-      "font-palette-20.html",
-      "font-palette-21.html",
-      "font-palette-23.html",
-      "font-palette-23b.html",
       "font-palette-24.html",
       "font-palette-25.html",
       "font-palette-26.html",
       "font-palette-27.html",
       "font-palette-28.html",
-      "font-palette-29.html",
       "font-palette-3.html",
-      "font-palette-30.html",
-      "font-palette-31.html",
-      "font-palette-32.html",
-      "font-palette-33.html",
-      "font-palette-34.html",
-      "font-palette-35.html",
-      "font-palette-36.html",
       "font-palette-4.html",
       "font-palette-5.html",
       "font-palette-6.html",
       "font-palette-7.html",
       "font-palette-8.html",
       "font-palette-9.html",
-      "font-palette-add-2.html",
       "font-palette-modify-2.html",
-      "font-palette-non-ident-font-family.html",
       "font-palette-remove-2.html",
-      "font-palette-values-relative-colors.html",
       "font-size-adjust-001.html",
       "font-size-adjust-002.html",
       "font-size-adjust-005.xht",
@@ -13807,8 +13712,6 @@
       "math-script-level-and-math-style/math-script-level-font-size-clamping-001.tentative.html",
       "metrics-override-normal-keyword.html",
       "oblique-last-resort-weight-selection.html",
-      "palette-values-rule-add-2.html",
-      "palette-values-rule-delete-2.html",
       "quoted-generic-ignored.html",
       "rcap-in-monospace.html",
       "rch-in-monospace.html",
@@ -13867,28 +13770,125 @@
      ]
     },
     {
+     "type": "known-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "colr-foreground-color-alpha-001.html",
+      "colr-foreground-color-alpha-002.html",
+      "font-display/font-display-preload.html",
+      "font-family-name-000.xht",
+      "font-family-name-001.xht",
+      "font-family-name-002.xht",
+      "font-family-name-003.xht",
+      "font-family-name-004.xht",
+      "font-family-name-005.xht",
+      "font-family-name-006.xht",
+      "font-family-name-007.xht",
+      "font-family-name-008.xht",
+      "font-family-name-009.xht",
+      "font-family-name-010.xht",
+      "font-family-name-011.xht",
+      "font-family-name-012.xht",
+      "font-family-name-013.xht",
+      "font-family-name-014.xht",
+      "font-family-name-015.xht",
+      "font-family-name-021.xht",
+      "font-family-name-024.xht",
+      "font-family-name-025.html",
+      "font-feature-resolution-001.html",
+      "font-feature-resolution-002.html",
+      "font-kerning-03.html",
+      "font-palette-empty-font-family.html",
+      "font-size-adjust-reload.html",
+      "font-synthesis-position-001.html",
+      "font-synthesis-style-oblique-only.html",
+      "font-variant-caps.html",
+      "font-variant-east-asian.html",
+      "font-variant-ligatures.html",
+      "font-variant-numeric.html",
+      "font-variant-position-04.html",
+      "font-variant-position-05.html",
+      "font-variant-position.html",
+      "font-weight-bolder-001.xht",
+      "font-weight-lighter-001.xht",
+      "font-weight-normal-001.xht",
+      "generic-family-lang-attr-cascade.html",
+      "italic-oblique-fallback.html",
+      "metrics-override-small-lineheight.html",
+      "palette-values-rule-add.html",
+      "remove-loaded-font-face-rule.html",
+      "small-caps-letter-spacing-001.html",
+      "small-caps-letter-spacing-002.html",
+      "standard-font-family-11.html",
+      "standard-font-family-12.html",
+      "standard-font-family-13.html",
+      "standard-font-family-14.html",
+      "standard-font-family-15.html",
+      "standard-font-family-16.html",
+      "standard-font-family-19.html",
+      "standard-font-family-20.html",
+      "system-ui-ar.html",
+      "system-ui-ja-vs-zh.html",
+      "system-ui-ja.html",
+      "system-ui-mixed.html",
+      "system-ui-ur-vs-ar.html",
+      "system-ui-ur.html",
+      "system-ui-zh.html",
+      "test-synthetic-italic-2.html",
+      "test-synthetic-italic-3.html",
+      "web-font-no-longer-accessible-when-stylesheet-removed.html"
+     ]
+    },
+    {
      "type": "changed-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
       "downloadable-font-scoped-to-document.html",
       "font-display/font-display-feature-policy-02.tentative.html",
-      "font-display/font-display.html"
+      "font-display/font-display.html",
+      "palette-values-rule-delete.html"
      ]
     },
     {
-     "type": "improvement",
-     "from": "FAIL",
+     "type": "expected-change",
+     "from": "PASS",
      "to": "PASS",
      "tests": [
-      "downloadable-font-in-iframe-print.html"
+      "font-palette-14.html",
+      "font-palette-15.html",
+      "font-palette-20.html",
+      "font-palette-21.html",
+      "font-palette-23.html",
+      "font-palette-23b.html",
+      "font-palette-29.html",
+      "font-palette-30.html",
+      "font-palette-31.html",
+      "font-palette-32.html",
+      "font-palette-33.html",
+      "font-palette-34.html",
+      "font-palette-35.html",
+      "font-palette-36.html",
+      "font-palette-add-2.html",
+      "font-palette-non-ident-font-family.html",
+      "font-palette-values-relative-colors.html"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "palette-values-rule-add-2.html",
+      "palette-values-rule-delete-2.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-forms",
-   "generatedAt": "2026-12-25T20:20:30.414Z",
+   "generatedAt": "2026-12-26T20:46:13.802Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13925,7 +13925,7 @@
   },
   {
    "path": "css/css-gaps",
-   "generatedAt": "2026-12-25T20:26:41.888Z",
+   "generatedAt": "2026-12-26T20:53:00.475Z",
    "groups": [
     {
      "type": "pass",
@@ -14536,7 +14536,7 @@
   },
   {
    "path": "css/css-gcpm",
-   "generatedAt": "2026-12-25T20:26:51.436Z",
+   "generatedAt": "2026-12-26T20:53:10.476Z",
    "groups": [
     {
      "type": "unchanged",
@@ -14576,7 +14576,7 @@
   },
   {
    "path": "css/css-grid",
-   "generatedAt": "2026-12-25T20:47:30.924Z",
+   "generatedAt": "2026-12-26T21:17:14.252Z",
    "groups": [
     {
      "type": "pass",
@@ -14596,18 +14596,14 @@
       "abspos/grid-abspos-staticpos-align-items-flex-end.html",
       "abspos/grid-abspos-staticpos-align-items-self-end-large-border-padding.html",
       "abspos/grid-abspos-staticpos-align-items-self-end.html",
-      "abspos/grid-abspos-staticpos-align-self-001.html",
       "abspos/grid-abspos-staticpos-align-self-center-large-border-padding.html",
       "abspos/grid-abspos-staticpos-align-self-center.html",
       "abspos/grid-abspos-staticpos-align-self-end-large-border-padding.html",
       "abspos/grid-abspos-staticpos-align-self-end.html",
       "abspos/grid-abspos-staticpos-align-self-flex-end-large-border-padding.html",
       "abspos/grid-abspos-staticpos-align-self-flex-end.html",
-      "abspos/grid-abspos-staticpos-align-self-img-001.html",
       "abspos/grid-abspos-staticpos-align-self-img-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-align-self-last-baseline-001.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-001.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-002.html",
       "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-002.html",
       "abspos/grid-abspos-staticpos-align-self-safe-outer-cb-001.tentative.html",
@@ -14615,20 +14611,12 @@
       "abspos/grid-abspos-staticpos-align-self-safe-outer-cb-003.tentative.html",
       "abspos/grid-abspos-staticpos-align-self-self-end-large-border-padding.html",
       "abspos/grid-abspos-staticpos-align-self-self-end.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-001.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-002.html",
       "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-001.html",
-      "abspos/grid-abspos-staticpos-justify-self-img-001.html",
       "abspos/grid-abspos-staticpos-justify-self-img-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-justify-self-last-baseline-001.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-001.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-002.html",
       "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-001.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-002.html",
       "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-001.html",
       "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-002.html",
       "abspos/grid-fixedpos-static-position-not-containing-block.html",
@@ -15488,31 +15476,7 @@
      "to": "FAIL",
      "tests": [
       "abspos/grid-abspos-sibling-of-anonymous-grid-item-001.html",
-      "abspos/grid-abspos-staticpos-align-self-002.html",
-      "abspos/grid-abspos-staticpos-align-self-img-002.html",
-      "abspos/grid-abspos-staticpos-align-self-img-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-align-self-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-003.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-004.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-003.html",
-      "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-004.html",
       "abspos/grid-abspos-staticpos-align-self-safe-001.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-003.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-004.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-003.html",
-      "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-004.html",
-      "abspos/grid-abspos-staticpos-justify-self-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-img-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-img-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-last-baseline-002.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-003.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-004.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-003.html",
-      "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-004.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-003.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-004.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-003.html",
-      "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-004.html",
       "abspos/grid-positioned-item-dynamic-change-004.html",
       "abspos/grid-positioned-item-dynamic-change-005.html",
       "abspos/positioned-grid-descendants-017.html",
@@ -16344,6 +16308,18 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "abspos/grid-abspos-staticpos-align-self-001.html",
+      "abspos/grid-abspos-staticpos-align-self-img-001.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-001.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-002.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-001.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-001.html",
+      "abspos/grid-abspos-staticpos-justify-self-img-001.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-001.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-001.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-002.html",
       "alignment/grid-baseline-001.html",
       "grid-model/grid-container-scrollbar-vertical-lr-001.html",
       "grid-model/grid-container-scrollbar-vertical-rl-001.html",
@@ -16356,6 +16332,30 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "abspos/grid-abspos-staticpos-align-self-002.html",
+      "abspos/grid-abspos-staticpos-align-self-img-002.html",
+      "abspos/grid-abspos-staticpos-align-self-img-last-baseline-002.html",
+      "abspos/grid-abspos-staticpos-align-self-last-baseline-002.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-003.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-004.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-003.html",
+      "abspos/grid-abspos-staticpos-align-self-rtl-last-baseline-004.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-003.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-004.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-003.html",
+      "abspos/grid-abspos-staticpos-align-self-vertWM-last-baseline-004.html",
+      "abspos/grid-abspos-staticpos-justify-self-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-img-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-img-last-baseline-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-last-baseline-002.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-003.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-004.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-003.html",
+      "abspos/grid-abspos-staticpos-justify-self-rtl-last-baseline-004.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-003.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-004.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-003.html",
+      "abspos/grid-abspos-staticpos-justify-self-vertWM-last-baseline-004.html",
       "alignment/grid-gutters-014.html",
       "alignment/grid-item-self-baseline-001.html",
       "alignment/self-baseline/grid-self-baseline-001.html",
@@ -16509,7 +16509,7 @@
   },
   {
    "path": "css/css-highlight-api",
-   "generatedAt": "2026-12-25T20:48:53.329Z",
+   "generatedAt": "2026-12-26T21:18:45.885Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16541,6 +16541,7 @@
       "painting/custom-highlight-container-metrics-004.html",
       "painting/custom-highlight-container-metrics-005.html",
       "painting/custom-highlight-container-metrics-006.html",
+      "painting/custom-highlight-dynamic-container-metrics-001.html",
       "painting/custom-highlight-dynamic-container-metrics-002.html",
       "painting/custom-highlight-dynamic-container-metrics-003.html",
       "painting/custom-highlight-dynamic-container-metrics-004.html",
@@ -16628,15 +16629,6 @@
      ]
     },
     {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "painting/custom-highlight-dynamic-container-metrics-001.html",
-      "painting/custom-highlight-painting-013.html"
-     ]
-    },
-    {
      "type": "pass",
      "from": "PASS",
      "to": "PASS",
@@ -16663,6 +16655,14 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "painting/custom-highlight-painting-013.html"
+     ]
+    },
+    {
      "type": "improvement",
      "from": "FAIL",
      "to": "PASS",
@@ -16674,7 +16674,7 @@
   },
   {
    "path": "css/css-image-animation",
-   "generatedAt": "2026-12-25T20:49:18.459Z",
+   "generatedAt": "2026-12-26T21:19:11.174Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16685,7 +16685,6 @@
       "image-animation-background-paused-rounded.html",
       "image-animation-background-paused.html",
       "image-animation-background-stopped.html",
-      "image-animation-body-background-no-propagation-paused.html",
       "image-animation-body-background-root-propagation-paused.html",
       "image-animation-display-none-reset.html",
       "image-animation-img-paused-normal-mixed.html",
@@ -16709,6 +16708,7 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "image-animation-body-background-no-propagation-paused.html",
       "image-animation-root-background-body-paused-no-propagation.html"
      ]
     }
@@ -16716,7 +16716,7 @@
   },
   {
    "path": "css/css-images",
-   "generatedAt": "2026-12-25T20:55:45.332Z",
+   "generatedAt": "2026-12-26T21:26:45.524Z",
    "groups": [
     {
      "type": "pass",
@@ -16919,113 +16919,7 @@
       "normalization-radial-4.html",
       "normalization-radial-degenerate.html",
       "normalization-radial.html",
-      "object-fit-contain-png-001e.html",
-      "object-fit-contain-png-001i.html",
-      "object-fit-contain-png-001o.html",
-      "object-fit-contain-png-001p.html",
-      "object-fit-contain-png-002e.html",
-      "object-fit-contain-png-002i.html",
-      "object-fit-contain-png-002o.html",
-      "object-fit-contain-png-002p.html",
-      "object-fit-contain-svg-001i.html",
-      "object-fit-contain-svg-001p.html",
-      "object-fit-contain-svg-002i.html",
-      "object-fit-contain-svg-002p.html",
-      "object-fit-contain-svg-003i.html",
-      "object-fit-contain-svg-003p.html",
-      "object-fit-contain-svg-004i.html",
-      "object-fit-contain-svg-004p.html",
-      "object-fit-contain-svg-005i.html",
-      "object-fit-contain-svg-005p.html",
-      "object-fit-contain-svg-006i.html",
-      "object-fit-contain-svg-006p.html",
-      "object-fit-containcontainintrinsicsize-png-001e.tentative.html",
-      "object-fit-containcontainintrinsicsize-png-001i.tentative.html",
-      "object-fit-containcontainintrinsicsize-png-001p.tentative.html",
-      "object-fit-containsize-png-001e.tentative.html",
-      "object-fit-containsize-png-001i.tentative.html",
-      "object-fit-containsize-png-001p.tentative.html",
-      "object-fit-cover-png-001e.html",
-      "object-fit-cover-png-001i.html",
-      "object-fit-cover-png-001o.html",
-      "object-fit-cover-png-001p.html",
-      "object-fit-cover-png-002e.html",
-      "object-fit-cover-png-002i.html",
-      "object-fit-cover-png-002o.html",
-      "object-fit-cover-png-002p.html",
-      "object-fit-cover-svg-001i.html",
-      "object-fit-cover-svg-001p.html",
-      "object-fit-cover-svg-002i.html",
-      "object-fit-cover-svg-002p.html",
-      "object-fit-cover-svg-003i.html",
-      "object-fit-cover-svg-003p.html",
-      "object-fit-cover-svg-004i.html",
-      "object-fit-cover-svg-004p.html",
-      "object-fit-cover-svg-005i.html",
-      "object-fit-cover-svg-005p.html",
-      "object-fit-cover-svg-006i.html",
-      "object-fit-cover-svg-006p.html",
-      "object-fit-fill-png-001e.html",
-      "object-fit-fill-png-001i.html",
-      "object-fit-fill-png-001o.html",
-      "object-fit-fill-png-001p.html",
-      "object-fit-fill-png-002e.html",
-      "object-fit-fill-png-002i.html",
-      "object-fit-fill-png-002o.html",
-      "object-fit-fill-png-002p.html",
-      "object-fit-fill-svg-001i.html",
-      "object-fit-fill-svg-001p.html",
-      "object-fit-fill-svg-002i.html",
-      "object-fit-fill-svg-002p.html",
-      "object-fit-fill-svg-003i.html",
-      "object-fit-fill-svg-003p.html",
-      "object-fit-fill-svg-004i.html",
-      "object-fit-fill-svg-004p.html",
-      "object-fit-fill-svg-005i.html",
-      "object-fit-fill-svg-005p.html",
-      "object-fit-fill-svg-006i.html",
-      "object-fit-fill-svg-006p.html",
       "object-fit-fill-svg-with-natural-size-and-viewbox.html",
-      "object-fit-none-png-001e.html",
-      "object-fit-none-png-001i.html",
-      "object-fit-none-png-001o.html",
-      "object-fit-none-png-001p.html",
-      "object-fit-none-png-002e.html",
-      "object-fit-none-png-002i.html",
-      "object-fit-none-png-002o.html",
-      "object-fit-none-png-002p.html",
-      "object-fit-none-svg-001i.html",
-      "object-fit-none-svg-001p.html",
-      "object-fit-none-svg-002i.html",
-      "object-fit-none-svg-002p.html",
-      "object-fit-none-svg-003i.html",
-      "object-fit-none-svg-003p.html",
-      "object-fit-none-svg-004i.html",
-      "object-fit-none-svg-004p.html",
-      "object-fit-none-svg-005i.html",
-      "object-fit-none-svg-005p.html",
-      "object-fit-none-svg-006i.html",
-      "object-fit-none-svg-006p.html",
-      "object-fit-scale-down-png-001e.html",
-      "object-fit-scale-down-png-001i.html",
-      "object-fit-scale-down-png-001o.html",
-      "object-fit-scale-down-png-001p.html",
-      "object-fit-scale-down-png-002e.html",
-      "object-fit-scale-down-png-002i.html",
-      "object-fit-scale-down-png-002o.html",
-      "object-fit-scale-down-png-002p.html",
-      "object-fit-scale-down-svg-001i.html",
-      "object-fit-scale-down-svg-001p.html",
-      "object-fit-scale-down-svg-002i.html",
-      "object-fit-scale-down-svg-002p.html",
-      "object-fit-scale-down-svg-003i.html",
-      "object-fit-scale-down-svg-003p.html",
-      "object-fit-scale-down-svg-004i.html",
-      "object-fit-scale-down-svg-004p.html",
-      "object-fit-scale-down-svg-005i.html",
-      "object-fit-scale-down-svg-005p.html",
-      "object-fit-scale-down-svg-006i.html",
-      "object-fit-scale-down-svg-006p.html",
       "object-fit-stale-image-while-revalidating.html",
       "object-fit-svg-no-natural-dimensions.html",
       "object-position-png-001e.html",
@@ -17120,28 +17014,13 @@
       "image-orientation/image-orientation-none-cross-origin-svg.html",
       "image-orientation/image-orientation-none-cross-origin.html",
       "image-set/image-set-calc-x-rendering-2.html",
-      "image-set/image-set-content-rendering.html",
       "image-set/image-set-dpi-rendering-2.html",
       "image-set/image-set-empty-url-rendering.html",
       "image-set/image-set-rendering-2.html",
-      "image-set/image-set-resolution-001.html",
-      "image-set/image-set-resolution-svg.html",
       "image-set/image-set-type-rendering-2.html",
       "image-set/image-set-unordered-res-rendering.html",
       "linear-gradient-body-sibling-index.html",
-      "object-fit-contain-png-001c.html",
-      "object-fit-contain-png-002c.html",
-      "object-fit-containcontainintrinsicsize-png-001c.tentative.html",
-      "object-fit-containsize-png-001c.tentative.html",
-      "object-fit-cover-png-001c.html",
-      "object-fit-cover-png-002c.html",
-      "object-fit-fill-png-001c.html",
-      "object-fit-fill-png-002c.html",
-      "object-fit-none-png-001c.html",
-      "object-fit-none-png-002c.html",
       "object-fit-none-svg-width-only.html",
-      "object-fit-scale-down-png-001c.html",
-      "object-fit-scale-down-png-002c.html",
       "object-position-png-001c.html",
       "object-position-png-002c.html",
       "object-view-box-fit-contain-img.html",
@@ -17169,7 +17048,9 @@
      "tests": [
       "gradient/gradient-display-p3-repeat-005.html",
       "gradient/gradient-display-p3-repeat-006.html",
+      "image-set/image-set-content-rendering.html",
       "image-set/image-set-no-url-rendering.html",
+      "image-set/image-set-resolution-001.html",
       "object-fit-change-svg-001o.html",
       "object-fit-contain-svg-001e.html",
       "object-fit-contain-svg-001o.html",
@@ -17195,7 +17076,6 @@
       "object-fit-cover-svg-005e.html",
       "object-fit-cover-svg-005o.html",
       "object-fit-cover-svg-006e.html",
-      "object-fit-cover-svg-006o.html",
       "object-fit-embedded-svg-root-will-change.html",
       "object-fit-embedded-svg-will-change.html",
       "object-fit-fill-svg-001e.html",
@@ -17205,11 +17085,7 @@
       "object-fit-fill-svg-003e.html",
       "object-fit-fill-svg-003o.html",
       "object-fit-fill-svg-004e.html",
-      "object-fit-fill-svg-004o.html",
-      "object-fit-fill-svg-005e.html",
-      "object-fit-fill-svg-005o.html",
       "object-fit-fill-svg-006e.html",
-      "object-fit-fill-svg-006o.html",
       "object-fit-none-svg-001e.html",
       "object-fit-none-svg-001o.html",
       "object-fit-none-svg-002e.html",
@@ -17245,7 +17121,113 @@
      "to": "PASS",
      "tests": [
       "image-orientation/image-orientation-from-image-content-images.html",
-      "image-orientation/image-orientation-none-content-images.html"
+      "image-orientation/image-orientation-none-content-images.html",
+      "object-fit-contain-png-001e.html",
+      "object-fit-contain-png-001i.html",
+      "object-fit-contain-png-001o.html",
+      "object-fit-contain-png-001p.html",
+      "object-fit-contain-png-002e.html",
+      "object-fit-contain-png-002i.html",
+      "object-fit-contain-png-002o.html",
+      "object-fit-contain-png-002p.html",
+      "object-fit-contain-svg-001i.html",
+      "object-fit-contain-svg-001p.html",
+      "object-fit-contain-svg-002i.html",
+      "object-fit-contain-svg-002p.html",
+      "object-fit-contain-svg-003i.html",
+      "object-fit-contain-svg-003p.html",
+      "object-fit-contain-svg-004i.html",
+      "object-fit-contain-svg-004p.html",
+      "object-fit-contain-svg-005i.html",
+      "object-fit-contain-svg-005p.html",
+      "object-fit-contain-svg-006i.html",
+      "object-fit-contain-svg-006p.html",
+      "object-fit-containcontainintrinsicsize-png-001e.tentative.html",
+      "object-fit-containcontainintrinsicsize-png-001i.tentative.html",
+      "object-fit-containcontainintrinsicsize-png-001p.tentative.html",
+      "object-fit-containsize-png-001e.tentative.html",
+      "object-fit-containsize-png-001i.tentative.html",
+      "object-fit-containsize-png-001p.tentative.html",
+      "object-fit-cover-png-001e.html",
+      "object-fit-cover-png-001i.html",
+      "object-fit-cover-png-001o.html",
+      "object-fit-cover-png-001p.html",
+      "object-fit-cover-png-002e.html",
+      "object-fit-cover-png-002i.html",
+      "object-fit-cover-png-002o.html",
+      "object-fit-cover-png-002p.html",
+      "object-fit-cover-svg-001i.html",
+      "object-fit-cover-svg-001p.html",
+      "object-fit-cover-svg-002i.html",
+      "object-fit-cover-svg-002p.html",
+      "object-fit-cover-svg-003i.html",
+      "object-fit-cover-svg-003p.html",
+      "object-fit-cover-svg-004i.html",
+      "object-fit-cover-svg-004p.html",
+      "object-fit-cover-svg-005i.html",
+      "object-fit-cover-svg-005p.html",
+      "object-fit-cover-svg-006i.html",
+      "object-fit-cover-svg-006p.html",
+      "object-fit-fill-png-001e.html",
+      "object-fit-fill-png-001i.html",
+      "object-fit-fill-png-001o.html",
+      "object-fit-fill-png-001p.html",
+      "object-fit-fill-png-002e.html",
+      "object-fit-fill-png-002i.html",
+      "object-fit-fill-png-002o.html",
+      "object-fit-fill-png-002p.html",
+      "object-fit-fill-svg-001i.html",
+      "object-fit-fill-svg-001p.html",
+      "object-fit-fill-svg-002i.html",
+      "object-fit-fill-svg-002p.html",
+      "object-fit-fill-svg-003i.html",
+      "object-fit-fill-svg-003p.html",
+      "object-fit-fill-svg-004i.html",
+      "object-fit-fill-svg-004p.html",
+      "object-fit-fill-svg-005i.html",
+      "object-fit-fill-svg-005p.html",
+      "object-fit-fill-svg-006i.html",
+      "object-fit-fill-svg-006p.html",
+      "object-fit-none-png-001e.html",
+      "object-fit-none-png-001i.html",
+      "object-fit-none-png-001o.html",
+      "object-fit-none-png-001p.html",
+      "object-fit-none-png-002e.html",
+      "object-fit-none-png-002i.html",
+      "object-fit-none-png-002o.html",
+      "object-fit-none-png-002p.html",
+      "object-fit-none-svg-001i.html",
+      "object-fit-none-svg-001p.html",
+      "object-fit-none-svg-002i.html",
+      "object-fit-none-svg-002p.html",
+      "object-fit-none-svg-003i.html",
+      "object-fit-none-svg-003p.html",
+      "object-fit-none-svg-004i.html",
+      "object-fit-none-svg-004p.html",
+      "object-fit-none-svg-005i.html",
+      "object-fit-none-svg-005p.html",
+      "object-fit-none-svg-006i.html",
+      "object-fit-none-svg-006p.html",
+      "object-fit-scale-down-png-001e.html",
+      "object-fit-scale-down-png-001i.html",
+      "object-fit-scale-down-png-001o.html",
+      "object-fit-scale-down-png-001p.html",
+      "object-fit-scale-down-png-002e.html",
+      "object-fit-scale-down-png-002i.html",
+      "object-fit-scale-down-png-002o.html",
+      "object-fit-scale-down-png-002p.html",
+      "object-fit-scale-down-svg-001i.html",
+      "object-fit-scale-down-svg-001p.html",
+      "object-fit-scale-down-svg-002i.html",
+      "object-fit-scale-down-svg-002p.html",
+      "object-fit-scale-down-svg-003i.html",
+      "object-fit-scale-down-svg-003p.html",
+      "object-fit-scale-down-svg-004i.html",
+      "object-fit-scale-down-svg-004p.html",
+      "object-fit-scale-down-svg-005i.html",
+      "object-fit-scale-down-svg-005p.html",
+      "object-fit-scale-down-svg-006i.html",
+      "object-fit-scale-down-svg-006p.html"
      ]
     },
     {
@@ -17253,20 +17235,45 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "image-set/image-set-resolution-svg.html",
+      "object-fit-contain-png-001c.html",
+      "object-fit-contain-png-002c.html",
+      "object-fit-containcontainintrinsicsize-png-001c.tentative.html",
+      "object-fit-containsize-png-001c.tentative.html",
+      "object-fit-cover-png-001c.html",
+      "object-fit-cover-png-002c.html",
       "object-fit-dyn-aspect-ratio-001.html",
       "object-fit-dyn-aspect-ratio-002.html",
       "object-fit-embedded-svg-dynamic-change.html",
       "object-fit-embedded-svg-root-will-change-dynamic-change.html",
+      "object-fit-fill-png-001c.html",
+      "object-fit-fill-png-002c.html",
+      "object-fit-none-png-001c.html",
+      "object-fit-none-png-002c.html",
+      "object-fit-scale-down-png-001c.html",
+      "object-fit-scale-down-png-002c.html",
       "object-position-svg-002e.html",
       "object-position-svg-002o.html",
       "object-view-box-embedded-svg-dynamic-change.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "ERROR",
+     "to": "PASS",
+     "tests": [
+      "object-fit-cover-svg-006o.html",
+      "object-fit-fill-svg-004o.html",
+      "object-fit-fill-svg-005e.html",
+      "object-fit-fill-svg-005o.html",
+      "object-fit-fill-svg-006o.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-inline",
-   "generatedAt": "2026-12-25T20:58:04.932Z",
+   "generatedAt": "2026-12-26T21:29:36.312Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17302,8 +17309,6 @@
       "text-box-trim/text-box-trim-end-002.html",
       "text-box-trim/text-box-trim-fieldset-001.html",
       "text-box-trim/text-box-trim-first-line-pseudo-001.html",
-      "text-box-trim/text-box-trim-float-clear-br-002.html",
-      "text-box-trim/text-box-trim-float-clear-br-003.html",
       "text-box-trim/text-box-trim-initial-letter-start-002.html",
       "text-box-trim/text-box-trim-line-clamp-003.html",
       "text-box-trim/text-box-trim-line-clamp-004.html",
@@ -17323,7 +17328,8 @@
      "to": "PASS",
      "tests": [
       "alignment-baseline/alignment-baseline-button-001.html",
-      "alignment-baseline/alignment-baseline-button-002.html"
+      "alignment-baseline/alignment-baseline-button-002.html",
+      "text-box-trim/text-box-trim-float-clear-br-001.html"
      ]
     },
     {
@@ -17450,7 +17456,6 @@
       "text-box-trim/text-box-trim-first-line-pseudo-003.html",
       "text-box-trim/text-box-trim-first-line-pseudo-004.html",
       "text-box-trim/text-box-trim-first-line-pseudo-005.html",
-      "text-box-trim/text-box-trim-float-clear-br-001.html",
       "text-box-trim/text-box-trim-float-start-001.html",
       "text-box-trim/text-box-trim-fragmented-last-inline-box-001.html",
       "text-box-trim/text-box-trim-fragmented-last-inline-box-002.html",
@@ -17517,6 +17522,8 @@
       "initial-letter/initial-letter-layout-text-decoration-underline.html",
       "initial-letter/initial-letter-raise-initial-slr.html",
       "initial-letter/initial-letter-sunk-initial-slr.html",
+      "text-box-trim/text-box-trim-float-clear-br-002.html",
+      "text-box-trim/text-box-trim-float-clear-br-003.html",
       "text-box-trim/not-at-page-edges-001-print.html",
       "text-box-trim/not-at-page-edges-002-print.html",
       "text-box-trim/not-at-page-edges-003-print.html"
@@ -17526,7 +17533,7 @@
   },
   {
    "path": "css/css-layout-api",
-   "generatedAt": "2026-12-25T20:59:38.372Z",
+   "generatedAt": "2026-12-26T21:31:23.623Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17681,7 +17688,7 @@
   },
   {
    "path": "css/css-lists",
-   "generatedAt": "2026-12-25T21:01:41.376Z",
+   "generatedAt": "2026-12-26T21:34:15.535Z",
    "groups": [
     {
      "type": "pass",
@@ -17810,7 +17817,6 @@
       "counter-reset-reversed-nested.html",
       "counter-reset-reversed-not-list-item-start.html",
       "counter-reset-reversed-not-list-item.html",
-      "counter-reset-reversed-pseudo-001.html",
       "counter-reset-reversed-pseudo-002.html",
       "counter-reset-reversed-pseudo-003.html",
       "counter-reset-reversed-siblings-001a.html",
@@ -17916,6 +17922,14 @@
      ]
     },
     {
+     "type": "error",
+     "from": "FAIL",
+     "to": "ERROR",
+     "tests": [
+      "counter-reset-reversed-pseudo-001.html"
+     ]
+    },
+    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
@@ -17927,7 +17941,7 @@
   },
   {
    "path": "css/css-logical",
-   "generatedAt": "2026-12-25T21:01:47.005Z",
+   "generatedAt": "2026-12-26T21:34:20.541Z",
    "groups": [
     {
      "type": "pass",
@@ -17953,7 +17967,7 @@
   },
   {
    "path": "css/css-masking",
-   "generatedAt": "2026-12-25T21:07:23.864Z",
+   "generatedAt": "2026-12-26T21:40:43.476Z",
    "groups": [
     {
      "type": "known-fail",
@@ -18036,7 +18050,6 @@
       "mask-image/mask-clip-no-clip-no-repeat.html",
       "mask-image/mask-clip-no-clip-repeat.html",
       "mask-image/mask-image-1c.html",
-      "mask-image/mask-image-3d.html",
       "mask-image/mask-image-cors-001.sub.html",
       "mask-image/mask-image-multi-layer-while-loading.tentative.html",
       "mask-image/mask-image-url-remote-mask.html",
@@ -18410,6 +18423,7 @@
       "clip-path-svg-content/clip-path-objectboundingbox-002.svg",
       "clip-path-svg-content/clip-path-objectboundingbox-004.svg",
       "clip-path-svg-content/clip-path-on-g-001.svg",
+      "clip-path-svg-content/clip-path-on-g-002.svg",
       "clip-path-svg-content/clip-path-on-g-003.svg",
       "clip-path-svg-content/clip-path-on-g-004.svg",
       "clip-path-svg-content/clip-path-on-g-005.svg",
@@ -18462,6 +18476,7 @@
       "mask-image/mask-image-3a.html",
       "mask-image/mask-image-3b.html",
       "mask-image/mask-image-3c.html",
+      "mask-image/mask-image-3d.html",
       "mask-image/mask-image-3e.html",
       "mask-image/mask-image-3f.html",
       "mask-image/mask-image-3g.html",
@@ -18513,7 +18528,6 @@
       "clip-path/clip-path-svg-text-font-loading.html",
       "clip-path/clip-path-url-reference-external-svg-element.html",
       "clip-path/clip-path-url-reference-text-clip-no-inherit-after-remove.html",
-      "clip-path-svg-content/clip-path-on-g-002.svg",
       "clip-path-svg-content/clip-path-on-svg-003.svg"
      ]
     },
@@ -18547,7 +18561,7 @@
   },
   {
    "path": "css/css-multicol",
-   "generatedAt": "2026-12-25T21:12:04.854Z",
+   "generatedAt": "2026-12-26T21:46:18.340Z",
    "groups": [
     {
      "type": "pass",
@@ -18807,7 +18821,6 @@
       "multicol-span-all-001.xht",
       "multicol-span-all-002.xht",
       "multicol-span-all-003.xht",
-      "multicol-span-all-004.html",
       "multicol-span-all-005.html",
       "multicol-span-all-008.html",
       "multicol-span-all-010.html",
@@ -18883,9 +18896,6 @@
       "oof-nested-in-single-column.html",
       "orthogonal-writing-mode-shrink-to-fit.html",
       "orthogonal-writing-mode-spanner.html",
-      "overflow-unsplittable-001.html",
-      "overflow-unsplittable-002.html",
-      "overflow-unsplittable-003.html",
       "paint-containment-001.html",
       "parallel-flow-after-spanner-001.html",
       "parallel-flow-after-spanner-002.html",
@@ -18946,6 +18956,10 @@
       "large-actual-column-count.html",
       "multicol-columns-004.xht",
       "multicol-count-non-integer-003.xht",
+      "multicol-fill-auto-block-children-001.xht",
+      "multicol-fill-auto-block-children-002.xht",
+      "multicol-span-all-007.html",
+      "multicol-span-all-009.html",
       "multicol-under-vertical-rl-scroll.html"
      ]
     },
@@ -18982,7 +18996,6 @@
       "multicol-dynamic-change-inside-break-inside-avoid-001.html",
       "multicol-fill-auto-004.html",
       "multicol-fill-auto-005.html",
-      "multicol-fill-auto-block-children-002.xht",
       "multicol-fill-balance-002.html",
       "multicol-fill-balance-018.html",
       "multicol-fill-balance-024.html",
@@ -18993,8 +19006,6 @@
       "multicol-reduce-000.xht",
       "multicol-rule-large-001.xht",
       "multicol-rule-stacking-001.xht",
-      "multicol-span-all-007.html",
-      "multicol-span-all-009.html",
       "multicol-span-all-dynamic-add-001.html",
       "multicol-span-all-dynamic-add-002.html",
       "multicol-span-all-dynamic-add-003.html",
@@ -19039,7 +19050,6 @@
      "tests": [
       "column-height-023.html",
       "multicol-containing-001.xht",
-      "multicol-fill-auto-block-children-001.xht",
       "multicol-span-all-dynamic-add-013.html"
      ]
     },
@@ -19050,12 +19060,23 @@
      "tests": [
       "multicol-oof-inline-cb-001.html",
       "multicol-oof-inline-cb-002.html",
+      "multicol-span-all-004.html",
       "multicol-span-all-006.html",
       "multicol-span-all-button-002.html",
       "multicol-span-all-button-003.html",
       "multicol-span-all-fieldset-002.html",
       "multicol-span-all-fieldset-003.html",
       "multicol-height-002-print.xht"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "overflow-unsplittable-001.html",
+      "overflow-unsplittable-002.html",
+      "overflow-unsplittable-003.html"
      ]
     },
     {
@@ -19070,31 +19091,47 @@
   },
   {
    "path": "css/css-namespaces",
-   "generatedAt": "2026-12-25T21:12:22.815Z",
+   "generatedAt": "2026-12-26T21:46:41.813Z",
    "groups": [
     {
-     "type": "known-fail",
+     "type": "improvement",
      "from": "FAIL",
-     "to": "FAIL",
+     "to": "PASS",
      "tests": [
       "prefix-001.xml",
       "prefix-002.xml",
-      "prefix-006.xml",
       "scope-001.xml",
       "scope-002.xml",
       "syntax-003.xml",
       "syntax-004.xml",
       "syntax-005.xml",
-      "syntax-006.xml",
       "syntax-007.xml",
       "syntax-008.xml",
       "syntax-009.xml",
       "syntax-010.xml",
       "syntax-011.xml",
       "syntax-012.xml",
-      "syntax-013.xml",
       "syntax-014.xml",
       "syntax-015.xml"
+     ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "prefix-003.xml",
+      "prefix-004.xml",
+      "prefix-005.xml"
+     ]
+    },
+    {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "prefix-006.xml",
+      "syntax-013.xml"
      ]
     },
     {
@@ -19102,18 +19139,23 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
-      "prefix-003.xml",
-      "prefix-004.xml",
-      "prefix-005.xml",
       "syntax-001.xml",
       "syntax-002.xml"
+     ]
+    },
+    {
+     "type": "known-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "syntax-006.xml"
      ]
     }
    ]
   },
   {
    "path": "css/css-nesting",
-   "generatedAt": "2026-12-25T21:12:32.730Z",
+   "generatedAt": "2026-12-26T21:46:58.711Z",
    "groups": [
     {
      "type": "pass",
@@ -19143,7 +19185,7 @@
   },
   {
    "path": "css/css-overflow",
-   "generatedAt": "2026-12-25T21:21:03.686Z",
+   "generatedAt": "2026-12-26T21:56:55.068Z",
    "groups": [
     {
      "type": "pass",
@@ -19313,9 +19355,6 @@
       "overflow-clip-margin-border-radius-002.html",
       "overflow-clip-margin-border-radius.html",
       "overflow-clip-margin-content-box-dynamic.html",
-      "overflow-clip-margin-mul-column-border-box.html",
-      "overflow-clip-margin-mul-column-content-box.html",
-      "overflow-clip-margin-mul-column-padding-box.html",
       "overflow-clip-margin-svg.html",
       "overflow-clip-margin-visual-box-and-value-with-border-radius.html",
       "overflow-clip-margin-visual-box-and-value.html",
@@ -19455,6 +19494,7 @@
       "clipped-scroller-add-content.html",
       "content-change-then-scroll-into-view.html",
       "document-element-overflow-hidden-scroll.html",
+      "incremental-scroll-002.html",
       "line-clamp/block-ellipsis-001.html",
       "line-clamp/block-ellipsis-002.html",
       "line-clamp/block-ellipsis-003.html",
@@ -19713,7 +19753,6 @@
       "line-clamp/line-clamp-with-abspos-022.html",
       "line-clamp/line-clamp-with-abspos-023.html",
       "line-clamp/line-clamp-with-abspos-024.html",
-      "line-clamp/line-clamp-with-abspos-025.html",
       "line-clamp/line-clamp-with-abspos-026.html",
       "line-clamp/line-clamp-with-block-in-inline-001.html",
       "line-clamp/line-clamp-with-fixed-pos-001.html",
@@ -19887,8 +19926,6 @@
       "text-overflow-ellipsis-multiline-001.html",
       "text-overflow-ellipsis-textarea-with-caret.html",
       "text-overflow-in-readonly-textarea-focused.html",
-      "text-overflow-scroll-001.html",
-      "text-overflow-scroll-rtl-001.html",
       "text-overflow-scroll-vertical-lr-001.html",
       "text-overflow-scroll-vertical-lr-rtl-001.html",
       "text-overflow-scroll-vertical-rl-001.html",
@@ -19910,10 +19947,10 @@
      "to": "FAIL",
      "tests": [
       "column-style-change-triggers-relayout.html",
-      "incremental-scroll-002.html",
       "incremental-scroll.html",
       "line-clamp/block-ellipsis-008.html",
       "line-clamp/discard/discard-multicol-017.html",
+      "line-clamp/line-clamp-with-abspos-025.html",
       "line-clamp/line-clamp-with-popover-001.html",
       "scroll-markers/column-scroll-marker-007.html",
       "scroll-markers/scroll-buttons-disabled-vertical-ltr.html",
@@ -19925,6 +19962,8 @@
       "scroll-markers/scroll-target-group-011.html",
       "scroll-markers/scroll-target-group-inline-targets.html",
       "scrollbar-gutter-scroll-into-view.html",
+      "text-overflow-scroll-001.html",
+      "text-overflow-scroll-rtl-001.html",
       "text-overflow-string-in-textarea-scrolled.html"
      ]
     },
@@ -19934,6 +19973,10 @@
      "to": "PASS",
      "tests": [
       "line-clamp/webkit-line-clamp-025.html",
+      "overflow-clip-margin-mul-column-border-box.html",
+      "overflow-clip-margin-mul-column-content-box.html",
+      "overflow-clip-margin-mul-column-padding-box.html",
+      "overflow-replaced-element-002.html",
       "text-overflow-024.html",
       "text-overflow-025.html"
      ]
@@ -19946,7 +19989,6 @@
       "overflow-body-propagation-007.html",
       "overflow-body-propagation-008.html",
       "overflow-body-propagation-009.html",
-      "overflow-replaced-element-002.html",
       "overflow-video.html"
      ]
     },
@@ -19974,7 +20016,7 @@
   },
   {
    "path": "css/css-page",
-   "generatedAt": "2026-12-25T21:23:57.081Z",
+   "generatedAt": "2026-12-26T22:00:04.076Z",
    "groups": [
     {
      "type": "pass",
@@ -20135,13 +20177,11 @@
       "margin-boxes/dimensions-007-print.html",
       "margin-boxes/dimensions-008-print.html",
       "margin-boxes/dimensions-009-print.html",
-      "margin-boxes/dimensions-010-print.html",
       "margin-boxes/dimensions-011-print.html",
       "margin-boxes/dimensions-012-print.html",
       "margin-boxes/dimensions-013-print.html",
       "margin-boxes/dimensions-014-print.html",
       "margin-boxes/dimensions-015-print.tentative.html",
-      "margin-boxes/inapplicable-properties-print.html",
       "margin-boxes/overconstrained-001-print.html",
       "margin-boxes/paint-order-001-print.html",
       "margin-boxes/paint-order-002-print.html",
@@ -20200,8 +20240,7 @@
       "remote-origin-iframe-print.html",
       "root-element-display-none-print.html",
       "tentative/safe-printable-inset-001-print.html",
-      "tentative/safe-printable-inset-002-print.html",
-      "tentative/safe-printable-inset-003-print.html"
+      "tentative/safe-printable-inset-002-print.html"
      ]
     },
     {
@@ -20210,6 +20249,7 @@
      "to": "PASS",
      "tests": [
       "margin-boxes/content-002-print.html",
+      "margin-boxes/dimensions-010-print.html",
       "monolithic-overflow-012-print.html",
       "page-name-abspos-001-print.html",
       "page-name-canvas-002-print.html",
@@ -20226,21 +20266,23 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "margin-boxes/inapplicable-properties-print.html",
+      "page-margin-004-print.html",
+      "page-size-007-print.html",
+      "page-size-008-print.html",
+      "tentative/safe-printable-inset-003-print.html"
+     ]
+    },
+    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
       "monolithic-overflow-020-print.html"
-     ]
-    },
-    {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "page-margin-004-print.html",
-      "page-size-007-print.html",
-      "page-size-008-print.html"
      ]
     },
     {
@@ -20281,7 +20323,7 @@
   },
   {
    "path": "css/css-paint-api",
-   "generatedAt": "2026-12-25T21:25:09.048Z",
+   "generatedAt": "2026-12-26T22:01:27.486Z",
    "groups": [
     {
      "type": "pass",
@@ -20417,7 +20459,7 @@
   },
   {
    "path": "css/css-position",
-   "generatedAt": "2026-12-25T21:27:58.685Z",
+   "generatedAt": "2026-12-26T22:04:46.506Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20740,16 +20782,14 @@
   },
   {
    "path": "css/css-properties-values-api",
-   "generatedAt": "2026-12-25T21:28:05.087Z",
+   "generatedAt": "2026-12-26T22:04:52.580Z",
    "groups": [
     {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
-      "registered-property-change-style-002.html",
-      "registered-property-computation-color-004.html",
-      "registered-property-computation-color-006.html"
+      "registered-property-change-style-002.html"
      ]
     },
     {
@@ -20762,12 +20802,21 @@
       "registered-property-computation-color-003.html",
       "registered-property-computation-color-005.html"
      ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "registered-property-computation-color-004.html",
+      "registered-property-computation-color-006.html"
+     ]
     }
    ]
   },
   {
    "path": "css/css-pseudo",
-   "generatedAt": "2026-12-25T21:32:00.335Z",
+   "generatedAt": "2026-12-26T22:09:16.126Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20798,14 +20847,10 @@
       "first-letter-block-to-inline.html",
       "first-letter-digraph-document-lang-dynamic.html",
       "first-letter-float-insert-text-before.html",
-      "first-letter-input-textarea.tentative.html",
       "first-letter-width-2.html",
       "first-line-and-marker.html",
       "first-line-inherited-with-transition.html",
-      "first-line-input-textarea.tentative.html",
       "first-line-nested-gcs.html",
-      "first-line-with-before-after.html",
-      "first-line-with-inline-block.html",
       "grammar-error-001.html",
       "grammar-spelling-errors-001.html",
       "grammar-spelling-errors-002.html",
@@ -20836,7 +20881,6 @@
       "highlight-painting-soft-hyphens-001.html",
       "highlight-styling-003.html",
       "highlight-styling-004.html",
-      "marker-and-other-pseudo-elements.html",
       "marker-animate-002.html",
       "marker-content-012.html",
       "marker-content-013.html",
@@ -20909,6 +20953,7 @@
       "first-line-and-placeholder.html",
       "first-line-font-relative-units-001.html",
       "first-line-inherited-no-transition.html",
+      "first-line-inherited.html",
       "first-line-line-height-001.html",
       "first-line-line-height-002.html",
       "first-line-opacity-001-ref.html",
@@ -21026,6 +21071,7 @@
       "first-line-insert-text-node-dynamic.html",
       "first-line-with-out-of-flow-and-nested-div.html",
       "first-line-with-out-of-flow-and-nested-span.html",
+      "marker-and-other-pseudo-elements.html",
       "marker-intrinsic-contribution-002.html",
       "slider/slider-fill-002.html",
       "slider/slider-fill-003.html",
@@ -21044,13 +21090,17 @@
       "first-letter-exclude-inline-child-marker.html",
       "first-letter-hi-001.html",
       "first-letter-hi-002.html",
+      "first-letter-input-textarea.tentative.html",
       "first-letter-skip-empty-span-nested.html",
       "first-letter-skip-empty-span.html",
       "first-letter-trailing-punctuation.html",
       "first-letter-with-preceding-new-line.html",
       "first-line-below-float.html",
+      "first-line-input-textarea.tentative.html",
       "first-line-on-ancestor-block.html",
       "first-line-on-list-item-with-block-children.html",
+      "first-line-with-before-after.html",
+      "first-line-with-inline-block.html",
       "first-line-with-out-of-flow.html",
       "marker-content-019.html",
       "marker-font-properties.html",
@@ -21094,7 +21144,6 @@
      "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "first-line-inherited.html",
       "marker-content-020.html",
       "textpath-selection-011.html"
      ]
@@ -21117,7 +21166,7 @@
   },
   {
    "path": "css/css-rhythm",
-   "generatedAt": "2026-12-25T21:32:14.039Z",
+   "generatedAt": "2026-12-26T22:09:31.812Z",
    "groups": [
     {
      "type": "known-fail",
@@ -21155,7 +21204,7 @@
   },
   {
    "path": "css/css-ruby",
-   "generatedAt": "2026-12-25T21:33:49.161Z",
+   "generatedAt": "2026-12-26T22:11:15.281Z",
    "groups": [
     {
      "type": "pass",
@@ -21333,7 +21382,7 @@
   },
   {
    "path": "css/css-scroll-anchoring",
-   "generatedAt": "2026-12-25T21:33:53.724Z",
+   "generatedAt": "2026-12-26T22:11:20.178Z",
    "groups": [
     {
      "type": "pass",
@@ -21350,7 +21399,7 @@
   },
   {
    "path": "css/css-scroll-snap",
-   "generatedAt": "2026-12-25T21:34:10.944Z",
+   "generatedAt": "2026-12-26T22:11:41.157Z",
    "groups": [
     {
      "type": "improvement",
@@ -21410,7 +21459,7 @@
   },
   {
    "path": "css/css-scrollbars",
-   "generatedAt": "2026-12-25T21:34:36.778Z",
+   "generatedAt": "2026-12-26T22:12:06.291Z",
    "groups": [
     {
      "type": "pass",
@@ -21461,7 +21510,7 @@
   },
   {
    "path": "css/css-shadow",
-   "generatedAt": "2026-12-25T21:35:49.349Z",
+   "generatedAt": "2026-12-26T22:13:27.135Z",
    "groups": [
     {
      "type": "pass",
@@ -21617,7 +21666,7 @@
   },
   {
    "path": "css/css-shapes",
-   "generatedAt": "2026-12-25T21:38:22.938Z",
+   "generatedAt": "2026-12-26T22:16:02.605Z",
    "groups": [
     {
      "type": "pass",
@@ -21625,8 +21674,6 @@
      "to": "PASS",
      "tests": [
       "shape-functions/polygon-function-rounding-clamp.html",
-      "shape-outside/assorted/float-shape-outside-removed.html",
-      "shape-outside/assorted/float-should-push.html",
       "shape-outside/formatting-context/shape-outside-formatting-context.tentative.html",
       "shape-outside/shape-box/shape-outside-border-box-003.html",
       "shape-outside/shape-box/shape-outside-border-box-border-radius-005.html",
@@ -21640,8 +21687,6 @@
       "shape-outside/shape-box/shape-outside-border-box-vertical-lr-block-start-margin.html",
       "shape-outside/shape-box/shape-outside-box-009.html",
       "shape-outside/shape-box/shape-outside-content-box-003.html",
-      "shape-outside/shape-box/shape-outside-half-border-box-radii-001.tentative.html",
-      "shape-outside/shape-box/shape-outside-half-border-box-radii-002.tentative.html",
       "shape-outside/shape-box/shape-outside-margin-box-001.html",
       "shape-outside/shape-box/shape-outside-margin-box-002.html",
       "shape-outside/shape-box/shape-outside-padding-box-003.html",
@@ -21659,12 +21704,11 @@
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-015.html",
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-016.html",
       "shape-outside/shape-image/shape-image-001.html",
-      "shape-outside/shape-image/shape-image-006.html",
+      "shape-outside/shape-image/shape-image-007.html",
       "shape-outside/shape-image/shape-image-008.html",
       "shape-outside/shape-image/shape-image-009.html",
       "shape-outside/shape-image/shape-image-010.html",
       "shape-outside/shape-image/shape-image-011.html",
-      "shape-outside/shape-image/shape-image-029.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-041.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-047.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-048.html",
@@ -21694,11 +21738,12 @@
       "shape-outside/supported-shapes/inset/shape-outside-inset-030.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-031.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-refcrash.html",
-      "shape-outside/supported-shapes/path/shape-outside-path-003.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-007.html",
+      "shape-outside/supported-shapes/polygon/shape-outside-polygon-008.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-009.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-010.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-011.html",
+      "shape-outside/supported-shapes/polygon/shape-outside-polygon-012.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-013.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-014.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-015.html",
@@ -21710,7 +21755,7 @@
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-023.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-024.html",
       "shape-outside/supported-shapes/polygon/shape-outside-polygon-025.html",
-      "shape-outside/supported-shapes/shape/shape-outside-shape-003.html",
+      "shape-outside/supported-shapes/polygon/shape-outside-polygon-032.html",
       "spec-examples/shape-outside-001.html",
       "spec-examples/shape-outside-002.html",
       "spec-examples/shape-outside-003.html",
@@ -21722,9 +21767,9 @@
      ]
     },
     {
-     "type": "known-fail",
+     "type": "improvement",
      "from": "FAIL",
-     "to": "FAIL",
+     "to": "PASS",
      "tests": [
       "shape-outside/assorted/float-retry-push-circle.html",
       "shape-outside/assorted/float-retry-push-image.html",
@@ -21753,8 +21798,6 @@
       "shape-outside/shape-box/shape-outside-content-box-border-radius-001.html",
       "shape-outside/shape-box/shape-outside-content-box-border-radius-002.html",
       "shape-outside/shape-box/shape-outside-content-box-with-margin.html",
-      "shape-outside/shape-box/shape-outside-half-border-box-001.html",
-      "shape-outside/shape-box/shape-outside-half-border-box-002.html",
       "shape-outside/shape-box/shape-outside-margin-box-border-radius-001.html",
       "shape-outside/shape-box/shape-outside-margin-box-border-radius-002.html",
       "shape-outside/shape-box/shape-outside-margin-box-border-radius-003.html",
@@ -21771,13 +21814,12 @@
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-001.html",
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-002.html",
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-003.html",
-      "shape-outside/shape-image/gradients/shape-outside-linear-gradient-horizontal-rtl.html",
       "shape-outside/shape-image/shape-image-000.html",
       "shape-outside/shape-image/shape-image-002.html",
       "shape-outside/shape-image/shape-image-003.html",
       "shape-outside/shape-image/shape-image-004.html",
       "shape-outside/shape-image/shape-image-005.html",
-      "shape-outside/shape-image/shape-image-007.html",
+      "shape-outside/shape-image/shape-image-006.html",
       "shape-outside/shape-image/shape-image-012.html",
       "shape-outside/shape-image/shape-image-013.html",
       "shape-outside/shape-image/shape-image-014.html",
@@ -21792,6 +21834,7 @@
       "shape-outside/shape-image/shape-image-023.html",
       "shape-outside/shape-image/shape-image-024.html",
       "shape-outside/shape-image/shape-image-025.html",
+      "shape-outside/shape-image/shape-image-026.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-013.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-014.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-015.html",
@@ -21808,8 +21851,6 @@
       "shape-outside/supported-shapes/circle/shape-outside-circle-027.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-028.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-029.html",
-      "shape-outside/supported-shapes/circle/shape-outside-circle-030.html",
-      "shape-outside/supported-shapes/circle/shape-outside-circle-031.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-032.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-033.html",
       "shape-outside/supported-shapes/circle/shape-outside-circle-034.html",
@@ -21835,8 +21876,6 @@
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-023.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-024.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-025.html",
-      "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-030.html",
-      "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-031.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-032.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-033.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-034.html",
@@ -21850,7 +21889,6 @@
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-042.html",
       "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-043.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-010.html",
-      "shape-outside/supported-shapes/inset/shape-outside-inset-011.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-012.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-013.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-014.html",
@@ -21859,7 +21897,6 @@
       "shape-outside/supported-shapes/inset/shape-outside-inset-017.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-020.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-021.html",
-      "shape-outside/supported-shapes/inset/shape-outside-inset-028.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-029.html",
       "shape-outside/supported-shapes/inset/shape-outside-inset-asymmetric-rtl.html",
       "shape-outside/supported-shapes/path/shape-outside-path-000.html",
@@ -21878,25 +21915,51 @@
      "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "shape-outside/shape-image/shape-image-026.html",
-      "shape-outside/supported-shapes/polygon/shape-outside-polygon-008.html",
-      "shape-outside/supported-shapes/polygon/shape-outside-polygon-012.html",
-      "shape-outside/supported-shapes/polygon/shape-outside-polygon-032.html"
+      "shape-outside/assorted/float-shape-outside-removed.html",
+      "shape-outside/assorted/float-should-push.html",
+      "shape-outside/shape-box/shape-outside-half-border-box-radii-001.tentative.html",
+      "shape-outside/shape-box/shape-outside-half-border-box-radii-002.tentative.html",
+      "shape-outside/shape-image/shape-image-029.html"
      ]
     },
     {
-     "type": "improvement",
+     "type": "known-fail",
      "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "shape-outside/shape-box/shape-outside-half-border-box-001.html",
+      "shape-outside/shape-box/shape-outside-half-border-box-002.html",
+      "shape-outside/shape-image/shape-image-027.html"
+     ]
+    },
+    {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "shape-outside/shape-image/gradients/shape-outside-linear-gradient-horizontal-rtl.html",
+      "shape-outside/supported-shapes/circle/shape-outside-circle-030.html",
+      "shape-outside/supported-shapes/circle/shape-outside-circle-031.html",
+      "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-030.html",
+      "shape-outside/supported-shapes/ellipse/shape-outside-ellipse-031.html",
+      "shape-outside/supported-shapes/inset/shape-outside-inset-011.html",
+      "shape-outside/supported-shapes/inset/shape-outside-inset-028.html"
+     ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
      "to": "PASS",
      "tests": [
-      "shape-outside/shape-image/shape-image-027.html"
+      "shape-outside/supported-shapes/path/shape-outside-path-003.html",
+      "shape-outside/supported-shapes/shape/shape-outside-shape-003.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-sizing",
-   "generatedAt": "2026-12-25T21:44:39.652Z",
+   "generatedAt": "2026-12-26T22:23:43.790Z",
    "groups": [
     {
      "type": "pass",
@@ -22479,10 +22542,6 @@
       "max-content-input-001.html",
       "range-percent-intrinsic-size-2.html",
       "range-percent-intrinsic-size-2a.html",
-      "stretch/bfc-next-to-float-1.html",
-      "stretch/bfc-next-to-float-2.html",
-      "stretch/replaced-next-to-float-1.html",
-      "stretch/replaced-next-to-float-2.html",
       "stretch/stretch-quirk-001.html",
       "stretch/stretch-quirk-002.html",
       "stretch-function-abspos-001.html",
@@ -22538,7 +22597,11 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
-      "intrinsic-percent-replaced-018.html"
+      "intrinsic-percent-replaced-018.html",
+      "stretch/bfc-next-to-float-1.html",
+      "stretch/bfc-next-to-float-2.html",
+      "stretch/replaced-next-to-float-1.html",
+      "stretch/replaced-next-to-float-2.html"
      ]
     },
     {
@@ -22555,7 +22618,7 @@
   },
   {
    "path": "css/css-speech",
-   "generatedAt": "2026-12-25T21:44:44.742Z",
+   "generatedAt": "2026-12-26T22:23:50.638Z",
    "groups": [
     {
      "type": "unchanged",
@@ -22579,7 +22642,7 @@
   },
   {
    "path": "css/css-style-attr",
-   "generatedAt": "2026-12-25T21:44:54.701Z",
+   "generatedAt": "2026-12-26T22:24:01.781Z",
    "groups": [
     {
      "type": "improvement",
@@ -22615,7 +22678,7 @@
   },
   {
    "path": "css/css-syntax",
-   "generatedAt": "2026-12-25T21:44:56.128Z",
+   "generatedAt": "2026-12-26T22:24:03.375Z",
    "groups": [
     {
      "type": "pass",
@@ -22629,7 +22692,7 @@
   },
   {
    "path": "css/css-tables",
-   "generatedAt": "2026-12-25T21:46:43.947Z",
+   "generatedAt": "2026-12-26T22:26:27.126Z",
    "groups": [
     {
      "type": "known-fail",
@@ -22728,6 +22791,7 @@
       "fixup-dynamic-anonymous-inline-table-002.html",
       "fixup-dynamic-anonymous-inline-table-003.html",
       "fixup-dynamic-anonymous-table-001.html",
+      "fixup-dynamic-anonymous-table-002.html",
       "height-distribution/extra-height-given-to-all-row-groups-001.html",
       "height-distribution/extra-height-given-to-all-row-groups-002.html",
       "height-distribution/extra-height-given-to-all-row-groups-005.html",
@@ -22823,8 +22887,7 @@
       "collapsed-border-fragmentation-001-print.html",
       "collapsed-border-fragmentation-002-print.html",
       "table-header-after-filled-page-crash-print.html",
-      "table-header-after-forced-break-crash-print.html",
-      "tfoot-crash-print.html"
+      "table-header-after-forced-break-crash-print.html"
      ]
     },
     {
@@ -22835,7 +22898,6 @@
       "col-definite-max-size-001.html",
       "col-definite-min-size-001.html",
       "col-definite-size-001.html",
-      "rules-groups.html",
       "table-cell-percent-height-row-groups-print.html",
       "table-cell-percent-height-rowspan-fragmented-print.html"
      ]
@@ -22851,7 +22913,8 @@
       "height-distribution/percentage-sizing-of-table-cell-replaced-children-001.html",
       "percent-height-replaced-in-percent-cell-002.html",
       "percent-height-replaced-in-percent-cell-003.html",
-      "percent-height-replaced-in-percent-cell-004.html"
+      "percent-height-replaced-in-percent-cell-004.html",
+      "rules-groups.html"
      ]
     },
     {
@@ -22861,14 +22924,15 @@
      "tests": [
       "insert-after-colgroup.html",
       "min-max-size-table-content-box.html",
-      "table-continuation-border-model-crash-print.html"
+      "table-continuation-border-model-crash-print.html",
+      "tfoot-crash-print.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-text",
-   "generatedAt": "2026-12-25T22:03:44.170Z",
+   "generatedAt": "2026-12-26T22:46:29.374Z",
    "groups": [
     {
      "type": "pass",
@@ -24057,6 +24121,7 @@
       "hanging-punctuation/hanging-punctuation-first-002.html",
       "hanging-punctuation/hanging-punctuation-first-ascii-quote.html",
       "hanging-punctuation/hanging-punctuation-inline-bound-001.html",
+      "hanging-punctuation/hanging-scrollable-001.html",
       "hyphens/hyphenate-character-002.html",
       "hyphens/hyphenate-character-005.html",
       "hyphens/hyphenate-limit-lines-001.html",
@@ -24224,7 +24289,6 @@
       "text-transform/text-transform-full-size-kana-008.html",
       "text-transform/text-transform-fullwidth-008.html",
       "text-transform/text-transform-tailoring-document-lang-dynamic.html",
-      "text-transform/text-transform-tailoring-dynamic.html",
       "text-transform/text-transform-upperlower-016.html",
       "white-space/break-spaces-003.html",
       "white-space/break-spaces-006.html",
@@ -24445,6 +24509,7 @@
       "line-breaking/line-breaking-019.html",
       "text-transform/text-transform-fullwidth-009.html",
       "text-transform/text-transform-multiple-001.html",
+      "text-transform/text-transform-tailoring-dynamic.html",
       "word-space-transform/word-space-transform-009.html"
      ]
     },
@@ -24468,7 +24533,6 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
-      "hanging-punctuation/hanging-scrollable-001.html",
       "text-autospace/text-autospace-dynamic-text-001.html",
       "text-autospace/text-autospace-dynamic-text-002.html",
       "text-autospace/text-autospace-dynamic-text-003.html",
@@ -24526,7 +24590,7 @@
   },
   {
    "path": "css/css-text-decor",
-   "generatedAt": "2026-12-25T22:07:56.201Z",
+   "generatedAt": "2026-12-26T22:51:21.756Z",
    "groups": [
     {
      "type": "pass",
@@ -24602,6 +24666,7 @@
       "text-decoration-propagation-04.html",
       "text-decoration-propagation-05.html",
       "text-decoration-propagation-display-contents-002.html",
+      "text-decoration-propagation-list-marker-001.html",
       "text-decoration-propagation-shadow.html",
       "text-decoration-shorthands-001.html",
       "text-decoration-shorthands-002.html",
@@ -24979,7 +25044,7 @@
   },
   {
    "path": "css/css-transforms",
-   "generatedAt": "2026-12-25T22:16:12.790Z",
+   "generatedAt": "2026-12-26T23:00:18.008Z",
    "groups": [
     {
      "type": "pass",
@@ -25819,7 +25884,7 @@
   },
   {
    "path": "css/css-transitions",
-   "generatedAt": "2026-12-25T22:16:38.862Z",
+   "generatedAt": "2026-12-26T23:00:42.335Z",
    "groups": [
     {
      "type": "known-fail",
@@ -25914,7 +25979,7 @@
   },
   {
    "path": "css/css-typed-om",
-   "generatedAt": "2026-12-25T22:16:43.881Z",
+   "generatedAt": "2026-12-26T23:00:46.758Z",
    "groups": [
     {
      "type": "pass",
@@ -25932,7 +25997,7 @@
   },
   {
    "path": "css/css-ui",
-   "generatedAt": "2026-12-25T22:32:27.261Z",
+   "generatedAt": "2026-12-26T23:12:29.222Z",
    "groups": [
     {
      "type": "pass",
@@ -27183,7 +27248,7 @@
   },
   {
    "path": "css/css-values",
-   "generatedAt": "2026-12-25T22:35:54.178Z",
+   "generatedAt": "2026-12-26T23:15:07.216Z",
    "groups": [
     {
      "type": "pass",
@@ -27307,12 +27372,14 @@
       "q-unit-case-insensitivity-001.html",
       "q-unit-case-insensitivity-002.html",
       "rem-root-font-size-restyle-1.html",
+      "resolution-with-percentage-without-context.html",
       "rlh-unit-001.html",
       "tree-counting/sibling-count-rule-cache.html",
       "urls/cross-origin/url-image-cross-origin-anonymous-negative.sub.html",
       "urls/cross-origin/url-image-cross-origin-use-credentials-negative.sub.html",
       "urls/cross-origin/url-image-set-cross-origin-anonymous-negative.sub.html",
       "urls/cross-origin/url-import-cross-origin-anonymous-negative.sub.html",
+      "urls/cross-origin/url-import-cross-origin-use-credentials-negative.sub.html",
       "urls/cross-origin/url-svg-filter-cross-origin-anonymous-negative.sub.html",
       "urls/cross-origin/url-svg-filter-cross-origin-use-credentials-negative.sub.html",
       "urls/integrity/url-font-integrity-no-cors-negative.sub.html",
@@ -27323,7 +27390,6 @@
       "urls/integrity/url-import-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-after-load-without-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-negative.sub.html",
-      "vh-update-and-transition-in-subframe.html",
       "vh-zero-support.html",
       "viewport-unit-011.html",
       "viewport-units-scrollbars-dynamic-001.html",
@@ -27342,8 +27408,6 @@
      "to": "FAIL",
      "tests": [
       "attr-dynamic-marker-content.html",
-      "attr-in-max.html",
-      "attr-namespace-case-sensitivity.xhtml",
       "attr-namespace-non-existing.html",
       "attr-namespace-valid.xhtml",
       "attr-number-invalidation.html",
@@ -27407,7 +27471,6 @@
       "urls/referrer-policy/unsafe-url/url-image-referrer-policy-same-origin.html",
       "vh-calc-support-pct.html",
       "vh-calc-support.html",
-      "vh-em-inherit.html",
       "vh-inherit.html",
       "vh-interpolate-pct.html",
       "vh-interpolate-px.html",
@@ -27417,6 +27480,29 @@
       "vh-support-transform-translate.html",
       "vh-support.html",
       "viewport-units-scrollbars-auto-vhw-001.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "attr-in-max.html",
+      "calc-in-counter-001.xhtml",
+      "calc-in-media-queries-001.html",
+      "calc-in-media-queries-002.html",
+      "calc-positive-fraction-001.html",
+      "negative-calc-to-non-negative-integer.html"
+     ]
+    },
+    {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "attr-namespace-case-sensitivity.xhtml",
+      "vh-em-inherit.html",
+      "vh-update-and-transition-in-subframe.html"
      ]
     },
     {
@@ -27430,32 +27516,11 @@
      ]
     },
     {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "calc-in-counter-001.xhtml",
-      "calc-in-media-queries-001.html",
-      "calc-in-media-queries-002.html",
-      "calc-positive-fraction-001.html",
-      "negative-calc-to-non-negative-integer.html"
-     ]
-    },
-    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "resolution-with-percentage-without-context.html",
       "viewport-units-scrollbars-custom-001.html"
-     ]
-    },
-    {
-     "type": "error",
-     "from": "ERROR",
-     "to": "ERROR",
-     "tests": [
-      "urls/cross-origin/url-import-cross-origin-use-credentials-negative.sub.html"
      ]
     },
     {
@@ -27470,7 +27535,7 @@
   },
   {
    "path": "css/css-variables",
-   "generatedAt": "2026-12-25T22:38:43.947Z",
+   "generatedAt": "2026-12-26T23:16:49.762Z",
    "groups": [
     {
      "type": "pass",
@@ -27673,7 +27738,7 @@
   },
   {
    "path": "css/css-view-transitions",
-   "generatedAt": "2026-12-25T22:44:46.603Z",
+   "generatedAt": "2026-12-26T23:22:58.122Z",
    "groups": [
     {
      "type": "pass",
@@ -27698,7 +27763,6 @@
       "fractional-translation-from-position.html",
       "fractional-translation-from-transform-old.html",
       "fractional-translation-from-transform.html",
-      "html-becomes-fixed.html",
       "iframe-new-has-scrollbar.html",
       "iframe-old-has-scrollbar.html",
       "named-element-with-fix-pos-child-new.html",
@@ -27731,8 +27795,10 @@
       "new-content-transform-change-001.html",
       "no-root-capture.html",
       "nothing-captured.html",
+      "paint-holding-in-iframe-overlap.html",
       "paint-holding-in-iframe-transformed.html",
       "reset-state-after-scrolled-view-transition.html",
+      "root-to-shared-animation-start.html",
       "rotated-cat-off-top-edge.html",
       "rtl-with-scrollbar.html",
       "scoped/auto-nesting-per-axis-clip.html",
@@ -27838,6 +27904,8 @@
       "massive-element-below-viewport-offscreen-new.html",
       "massive-element-below-viewport-offscreen-old.html",
       "massive-element-below-viewport-partially-onscreen-new.html",
+      "massive-element-below-viewport-partially-onscreen-old.html",
+      "massive-element-left-of-viewport-offscreen-new.html",
       "massive-element-left-of-viewport-offscreen-old.html",
       "massive-element-left-of-viewport-partially-onscreen-new.html",
       "massive-element-left-of-viewport-partially-onscreen-old.html",
@@ -27866,7 +27934,6 @@
       "nested/rotated-container.html",
       "nested/rounded-border-clipper.html",
       "nested-elements-in-overflow.html",
-      "new-content-ancestor-clipped-2.html",
       "new-content-ancestor-clipped.html",
       "new-content-captures-clip-path.html",
       "new-content-captures-opacity.html",
@@ -27883,6 +27950,7 @@
       "new-content-inline-with-offset-from-containing-block-clipped.html",
       "new-content-intrinsic-aspect-ratio.html",
       "new-content-is-empty-div.html",
+      "new-content-is-inline.html",
       "new-content-object-fit-fill.html",
       "new-content-object-fit-none.html",
       "new-content-object-view-box-clip-path.html",
@@ -27897,7 +27965,6 @@
       "new-content-with-overflow-zoomed.html",
       "new-content-with-overflow.html",
       "new-element-on-start.html",
-      "new-root-vertical-writing-mode.html",
       "no-named-elements.html",
       "no-painting-while-render-blocked.html",
       "no-white-flash-before-activation.html",
@@ -27914,7 +27981,6 @@
       "old-content-inline-with-offset-from-containing-block-clipped.html",
       "old-content-intrinsic-aspect-ratio.html",
       "old-content-is-empty-div.html",
-      "old-content-is-inline.html",
       "old-content-object-fit-fill.html",
       "old-content-object-fit-none.html",
       "old-content-object-view-box-clip-path.html",
@@ -27925,12 +27991,10 @@
       "old-content-with-overflow.html",
       "old-root-vertical-writing-mode.html",
       "outer-padding-inner-background.html",
-      "paint-holding-in-iframe-ancestor-opacity.html",
       "paint-holding-in-iframe-named-element.html",
-      "paint-holding-in-iframe-overlap.html",
       "paint-holding-in-iframe-scrolled-into-view.html",
+      "paint-holding-in-iframe-skipped.html",
       "paint-holding-in-iframe-transparent.html",
-      "paint-holding-in-iframe.html",
       "pseudo-element-overflow-clip-with-border-radius.html",
       "pseudo-element-overflow-hidden.html",
       "pseudo-element-preserve-3d.html",
@@ -27969,6 +28033,7 @@
       "scoped/mask-image-overlay.html",
       "scoped/new-content.html",
       "scoped/old-content.html",
+      "scoped/paint-order.html",
       "scoped/scope-background-stable-under-ancestor-clip.html",
       "scoped/scope-containment-pseudo-border.html",
       "scoped/scope-during-transition-2.html",
@@ -28015,15 +28080,26 @@
      "to": "FAIL",
      "tests": [
       "dialog-in-top-layer-during-transition-old.html",
-      "new-content-is-inline.html",
+      "new-content-ancestor-clipped-2.html",
       "new-content-object-view-box-clip-path-reference.html",
+      "new-root-vertical-writing-mode.html",
+      "old-content-is-inline.html",
       "old-content-object-view-box-clip-path-reference.html",
       "paint-holding-in-iframe-no-captured-elements.html",
-      "paint-holding-in-iframe-skipped.html",
-      "root-to-shared-animation-start.html",
-      "scoped/paint-order.html",
+      "paint-holding-in-iframe.html",
       "scoped/scope-replaced-elements.html",
+      "scoped/scroller-with-child.html",
       "view-transition-waituntil-animation-manipulation.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "html-becomes-fixed.html",
+      "new-content-has-scrollbars.html",
+      "old-content-has-scrollbars.html"
      ]
     },
     {
@@ -28032,26 +28108,15 @@
      "to": "ERROR",
      "tests": [
       "iframe-transition.sub.html",
-      "massive-element-left-of-viewport-offscreen-new.html",
       "navigation/chromium-paint-holding-timeout.html"
      ]
     },
     {
-     "type": "known-fail",
-     "from": "ERROR",
+     "type": "regression",
+     "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "massive-element-below-viewport-partially-onscreen-old.html"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "new-content-has-scrollbars.html",
-      "old-content-has-scrollbars.html",
-      "scoped/scroller-with-child.html"
+      "paint-holding-in-iframe-ancestor-opacity.html"
      ]
     },
     {
@@ -28066,7 +28131,7 @@
   },
   {
    "path": "css/css-viewport",
-   "generatedAt": "2026-12-25T22:46:22.326Z",
+   "generatedAt": "2026-12-26T23:24:38.699Z",
    "groups": [
     {
      "type": "pass",
@@ -28177,7 +28242,6 @@
       "zoom/line-height.html",
       "zoom/margin.html",
       "zoom/matrix-zoom-anim.html",
-      "zoom/svg-font-relative-units.html",
       "zoom/text-decoration-thickness.html",
       "zoom/text-indent.html",
       "zoom/text-shadow.html",
@@ -28222,12 +28286,20 @@
       "zoom/scroll-padding.html",
       "zoom/svg.html"
      ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "zoom/svg-font-relative-units.html"
+     ]
     }
    ]
   },
   {
    "path": "css/css-will-change",
-   "generatedAt": "2026-12-25T22:46:56.610Z",
+   "generatedAt": "2026-12-26T23:25:10.989Z",
    "groups": [
     {
      "type": "pass",
@@ -28301,7 +28373,7 @@
   },
   {
    "path": "css/css-writing-modes",
-   "generatedAt": "2026-12-25T23:07:06.667Z",
+   "generatedAt": "2026-12-26T23:41:57.990Z",
    "groups": [
     {
      "type": "pass",
@@ -29114,6 +29186,9 @@
       "abs-pos-non-replaced-vrl-140.xht",
       "abs-pos-non-replaced-vrl-142.xht",
       "abs-pos-non-replaced-vrl-144.xht",
+      "abs-pos-non-replaced-vrl-148.xht",
+      "abs-pos-non-replaced-vrl-150.xht",
+      "abs-pos-non-replaced-vrl-152.xht",
       "abs-pos-non-replaced-vrl-156.xht",
       "abs-pos-non-replaced-vrl-158.xht",
       "abs-pos-non-replaced-vrl-160.xht",
@@ -29142,7 +29217,13 @@
       "abs-pos-non-replaced-vrl-222.xht",
       "abs-pos-non-replaced-vrl-224.xht",
       "abs-pos-non-replaced-vrl-228.xht",
+      "available-size-001.html",
       "available-size-010.html",
+      "available-size-011.html",
+      "available-size-012.html",
+      "available-size-018.html",
+      "available-size-020.html",
+      "available-size-021.html",
       "border-conflict-element-vlr-013.xht",
       "border-conflict-element-vrl-012.xht",
       "border-spacing-vlr-005.xht",
@@ -29235,8 +29316,6 @@
       "available-size-015.html",
       "available-size-016.html",
       "available-size-019.html",
-      "available-size-020.html",
-      "available-size-021.html",
       "available-size-022.html",
       "available-size-023.html",
       "direction-upright-001.html",
@@ -29265,23 +29344,6 @@
      ]
     },
     {
-     "type": "error",
-     "from": "ERROR",
-     "to": "ERROR",
-     "tests": [
-      "abs-pos-non-replaced-vrl-148.xht",
-      "abs-pos-non-replaced-vrl-150.xht"
-     ]
-    },
-    {
-     "type": "error",
-     "from": "FAIL",
-     "to": "ERROR",
-     "tests": [
-      "abs-pos-non-replaced-vrl-152.xht"
-     ]
-    },
-    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
@@ -29297,14 +29359,10 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
-      "available-size-001.html",
       "available-size-003.html",
       "available-size-005.html",
-      "available-size-011.html",
-      "available-size-012.html",
       "available-size-013.html",
       "available-size-014.html",
-      "available-size-018.html",
       "background-position-vrl-018.xht",
       "background-position-vrl-020.xht",
       "background-position-vrl-022.xht",
@@ -29620,7 +29678,7 @@
   },
   {
    "path": "css/fill-stroke",
-   "generatedAt": "2026-12-25T23:07:09.133Z",
+   "generatedAt": "2026-12-26T23:42:00.351Z",
    "groups": [
     {
      "type": "pass",
@@ -29634,7 +29692,7 @@
   },
   {
    "path": "css/filter-effects",
-   "generatedAt": "2026-12-25T23:12:49.948Z",
+   "generatedAt": "2026-12-26T23:46:40.662Z",
    "groups": [
     {
      "type": "known-fail",
@@ -29698,7 +29756,6 @@
       "filter-outsets-clipped-by-document-edge.html",
       "filter-url-cross-origin-iframe-013.tentative.sub.html",
       "filtered-html-is-not-container.html",
-      "filtered-inline-applies-to-float.html",
       "fixed-pos-filter-clip-002.html",
       "hidpi-invert-filter-background.html",
       "remove-filter-repaint.html",
@@ -29878,6 +29935,7 @@
       "svg-mutation-single-to-multiple-001.html",
       "svg-mutation-single-to-multiple-002.html",
       "svg-mutation-url-to-function.html",
+      "svg-relative-urls-002.html",
       "svg-shorthand-drop-shadow-001.html",
       "svg-shorthand-hue-rotate-001.html",
       "svg-sourcegraphic-invalidation-001.html",
@@ -29925,6 +29983,7 @@
       "feDropShadow-negative-deviation.svg",
       "feGaussianBlur-negative-deviation.svg",
       "feGaussianBlur-stdDeviation-axis-zero.html",
+      "feImage-orientation.tentative.html",
       "feconvolve-divisor.html",
       "feconvolvematrix-order-removal.html",
       "feimage-element-ref-geometry.html",
@@ -30008,6 +30067,7 @@
       "filter-subregion-01.html",
       "filter-turbulence-invalid-001.html",
       "filter-url-same-origin-iframe-001.html",
+      "filtered-inline-applies-to-float.html",
       "lighting-region.html",
       "morphology-mirrored.html",
       "reference-filter-geometry-003.html",
@@ -30026,7 +30086,6 @@
       "svg-filter-user-space-viewport-change.html",
       "svg-filter-vs-clip-path.html",
       "svg-filter-vs-mask.html",
-      "svg-relative-urls-002.html",
       "svg-unknown-input-001.html",
       "svg-unknown-input-002.html",
       "svg-visibility-hidden-element-with-filter-001.html",
@@ -30058,7 +30117,6 @@
      "to": "FAIL",
      "tests": [
       "feGaussianBlur-edgeMode-duplicate.svg",
-      "feImage-orientation.tentative.html",
       "filter-target-offscreen-below-viewport-001.html",
       "filter-target-offscreen-below-viewport-002.html",
       "filter-target-offscreen-below-viewport-003.html",
@@ -30103,7 +30161,7 @@
   },
   {
    "path": "css/mediaqueries",
-   "generatedAt": "2026-12-25T23:13:30.294Z",
+   "generatedAt": "2026-12-26T23:47:22.718Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30135,6 +30193,7 @@
       "device-aspect-ratio-004.html",
       "device-aspect-ratio-006.html",
       "min-width-001.xht",
+      "min-width-tables-001.html",
       "mq-calc-006.html",
       "mq-calc-sign-function-006.html",
       "mq-deprecated-001.html",
@@ -30145,15 +30204,6 @@
       "prefers-color-scheme-svg-image-normal-with-meta-light.html",
       "prefers-color-scheme-svg-image-normal.html",
       "prefers-color-scheme-svg-image.html"
-     ]
-    },
-    {
-     "type": "regression",
-     "from": "PASS",
-     "to": "FAIL",
-     "tests": [
-      "min-width-tables-001.html",
-      "scripting-print-noscript.html"
      ]
     },
     {
@@ -30197,12 +30247,20 @@
      "tests": [
       "negation-001.html"
      ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "scripting-print-noscript.html"
+     ]
     }
    ]
   },
   {
    "path": "css/motion",
-   "generatedAt": "2026-12-25T23:14:47.694Z",
+   "generatedAt": "2026-12-26T23:48:31.654Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30343,7 +30401,7 @@
   },
   {
    "path": "css/printing",
-   "generatedAt": "2026-12-25T23:15:38.968Z",
+   "generatedAt": "2026-12-26T23:49:01.159Z",
    "groups": [
     {
      "type": "pass",
@@ -30405,7 +30463,7 @@
   },
   {
    "path": "css/selectors",
-   "generatedAt": "2026-12-25T23:20:26.892Z",
+   "generatedAt": "2026-12-26T23:53:55.598Z",
    "groups": [
     {
      "type": "pass",
@@ -30451,7 +30509,6 @@
       "invalidation/nth-child-of-attr-largedom.html",
       "is-default-ns-001.html",
       "is-default-ns-002.html",
-      "is-where-pseudo-elements.html",
       "not-default-ns-001.html",
       "not-default-ns-002.html",
       "not-links.html",
@@ -30582,8 +30639,6 @@
       "featureless-003.html",
       "featureless-004.html",
       "featureless-005.html",
-      "first-line-bidi-001.html",
-      "first-line-bidi-002.html",
       "focus-within-001.html",
       "focus-within-002.html",
       "focus-within-003.html",
@@ -30666,6 +30721,44 @@
       "not-default-ns-003.html",
       "nth-child-of-complex-selector-many-children.html",
       "nth-child-of-complex-selector.html",
+      "old-tests/css3-modsel-175c.xml",
+      "popover-open-with-has-sibling-selector.html",
+      "remove-hovered-element.html",
+      "selection-image-001.html",
+      "selection-image-002.html",
+      "selector-placeholder-shown-type-change-001.html",
+      "selector-read-write-type-change-002.html",
+      "selector-required-type-change-002.html",
+      "selectors-4/lang-002.html",
+      "selectors-4/lang-003.html",
+      "selectors-4/lang-004.html",
+      "selectors-4/lang-007.html",
+      "selectors-4/lang-008.html",
+      "selectors-4/lang-009.html",
+      "selectors-4/lang-010.html",
+      "selectors-4/lang-011.html",
+      "selectors-4/lang-012.html",
+      "selectors-4/lang-015.html",
+      "selectors-4/lang-017.html",
+      "selectors-4/lang-018.html",
+      "selectors-4/lang-020.html",
+      "selectors-4/lang-021.html",
+      "selectors-4/lang-022.html",
+      "selectors-4/lang-023.html",
+      "selectors-4/lang-024.html",
+      "selectors-4/lang-025.html",
+      "selectors-attr-white-space-001.html",
+      "user-invalid-form-submission-invalidation.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "first-letter-flag-001.html",
+      "first-line-bidi-001.html",
+      "first-line-bidi-002.html",
       "of-type-selectors.xhtml",
       "old-tests/css3-modsel-101.xml",
       "old-tests/css3-modsel-101b.xml",
@@ -30717,55 +30810,15 @@
       "old-tests/css3-modsel-172b.xml",
       "old-tests/css3-modsel-173a.xml",
       "old-tests/css3-modsel-173b.xml",
-      "old-tests/css3-modsel-175c.xml",
       "old-tests/css3-modsel-180a.xml",
       "old-tests/css3-modsel-48.xml",
       "old-tests/css3-modsel-49.xml",
       "old-tests/css3-modsel-99.xml",
       "old-tests/css3-modsel-99b.xml",
-      "popover-open-with-has-sibling-selector.html",
-      "remove-hovered-element.html",
-      "selection-image-001.html",
-      "selection-image-002.html",
-      "selector-placeholder-shown-type-change-001.html",
-      "selector-placeholder-shown-type-change-002.html",
-      "selector-placeholder-shown-type-change-003.html",
-      "selector-read-write-type-change-001.html",
-      "selector-read-write-type-change-002.html",
-      "selector-required-type-change-001.html",
-      "selector-required-type-change-002.html",
       "selector-required.html",
-      "selectors-4/lang-002.html",
-      "selectors-4/lang-003.html",
-      "selectors-4/lang-004.html",
-      "selectors-4/lang-007.html",
-      "selectors-4/lang-008.html",
-      "selectors-4/lang-009.html",
-      "selectors-4/lang-010.html",
-      "selectors-4/lang-011.html",
-      "selectors-4/lang-012.html",
-      "selectors-4/lang-015.html",
-      "selectors-4/lang-017.html",
-      "selectors-4/lang-018.html",
-      "selectors-4/lang-020.html",
-      "selectors-4/lang-021.html",
-      "selectors-4/lang-022.html",
-      "selectors-4/lang-023.html",
-      "selectors-4/lang-024.html",
-      "selectors-4/lang-025.html",
-      "selectors-attr-white-space-001.html",
+      "selectors-4/details-open-pseudo-001.html",
       "selectors-empty-001.xml",
-      "selectors-namespace-001.xml",
-      "user-invalid-form-submission-invalidation.html"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "first-letter-flag-001.html",
-      "selectors-4/details-open-pseudo-001.html"
+      "selectors-namespace-001.xml"
      ]
     },
     {
@@ -30777,21 +30830,26 @@
      ]
     },
     {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "selectors-4/details-open-pseudo-002.html",
-      "selectors-4/details-open-pseudo-003.html"
-     ]
-    },
-    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "is-where-pseudo-elements.html",
       "sharing-in-svg-use.html",
       "xml-class-selector.xml"
+     ]
+    },
+    {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "selector-placeholder-shown-type-change-002.html",
+      "selector-placeholder-shown-type-change-003.html",
+      "selector-read-write-type-change-001.html",
+      "selector-required-type-change-001.html",
+      "selectors-4/details-open-pseudo-002.html",
+      "selectors-4/details-open-pseudo-003.html"
      ]
     },
     {

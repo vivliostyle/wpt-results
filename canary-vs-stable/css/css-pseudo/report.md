@@ -1,12 +1,12 @@
 # canary vs v2.47.2 comparison report
 
 - Compared entries: 288
-- Entries with differences: 142 (improvement: 19, pending: 123, triaged: 0)
+- Entries with differences: 141 (improvement: 23, pending: 118, triaged: 0)
 - Entries with errors: 23 (pending: 23, triaged: 0)
 - Timeout entries: 23
 - Page count changed: 0
-- Screenshot mismatches: 43
-- Outcome summary: {"known-fail":99,"pass":116,"expected-change":2,"changed-fail":19,"improvement":19,"error":23,"regression":3,"unchanged":7}
+- Screenshot mismatches: 47
+- Outcome summary: {"known-fail":94,"pass":117,"expected-change":2,"changed-fail":20,"improvement":23,"error":23,"regression":2,"unchanged":7}
 
 ## Differences
 
@@ -15,9 +15,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0023137546752156324, diffPixels=1940
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023137546752156324, diffPixels=1940
@@ -28,9 +28,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-012-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.015183716891840317, diffPixels=12731
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.015183716891840317, diffPixels=12731
@@ -41,9 +41,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-014-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.012869962216624686, diffPixels=10791
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-014-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-014.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.012869962216624686, diffPixels=10791
@@ -54,9 +54,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-016-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-016.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-016.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001198620334325624, diffPixels=1005
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-016-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-016-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-016.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001198620334325624, diffPixels=1005
@@ -67,9 +67,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-018-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0010280703763071522, diffPixels=862
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-018-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-018.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0010280703763071522, diffPixels=862
@@ -80,9 +80,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-021-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-021.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-021.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.009825108770322876, diffPixels=8238
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-021-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-021-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-021.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.009825108770322876, diffPixels=8238
@@ -93,9 +93,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-025-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.012871154873673765, diffPixels=10792
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-025-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-025-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.012871154873673765, diffPixels=10792
@@ -106,9 +106,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-027-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.029285693840164873, diffPixels=24555
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-027-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-027-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.029285693840164873, diffPixels=24555
@@ -119,9 +119,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-031-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-031.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-031.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.05796313258529883, diffPixels=48600
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-031-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-031-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-031.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.05796313258529883, diffPixels=48600
@@ -132,9 +132,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/active-selection-041-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-041.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-041.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-041-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/active-selection-041-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-041.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -145,9 +145,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-063.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/active-selection-063.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/active-selection-063.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -157,7 +157,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0016816464392031142, diffPixels=1410
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/backdrop-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/backdrop-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/backdrop-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0021] [WPT reftest] css/css-pseudo/before-after-dynamic-custom-property-001.html
@@ -165,9 +165,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/before-after-dynamic-custom-property-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00015385275933134875, diffPixels=129
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/before-after-dynamic-custom-property-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00015385275933134875, diffPixels=129
@@ -178,9 +178,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/before-after-marker-sheet-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0003923841691473933, diffPixels=329
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/before-after-marker-sheet-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002588065796504084, diffPixels=217
@@ -191,9 +191,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_pass_below.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-dynamic-display-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/before-dynamic-display-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.011677305167544462, diffPixels=9791
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/pass_if_pass_below.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/pass_if_pass_below.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/before-dynamic-display-none.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011677305167544462, diffPixels=9791
@@ -204,9 +204,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/file-selector-button-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/file-selector-button-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -217,9 +217,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/file-selector-button-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-after-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-after-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/file-selector-button-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/file-selector-button-after-part.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -239,9 +239,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-block-to-inline-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-sibling-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-sibling-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00009064193573009694, diffPixels=76
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-and-sibling-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00009064193573009694, diffPixels=76
@@ -252,9 +252,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-and-whitespace-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00019678841309823678, diffPixels=165
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-and-whitespace.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00005844019540493092, diffPixels=49
@@ -265,9 +265,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-background-image-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00017293527211663232, diffPixels=145
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-background-image-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00017293527211663232, diffPixels=145
@@ -278,9 +278,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-multi-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00034229257308602396, diffPixels=287
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-multi.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00034229257308602396, diffPixels=287
@@ -291,9 +291,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-on-block-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00015266010228226853, diffPixels=128
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-on-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00015266010228226853, diffPixels=128
@@ -304,9 +304,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-punctuation-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00025284329440500725, diffPixels=212
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-punctuation.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00025284329440500725, diffPixels=212
@@ -317,9 +317,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-before-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00012403633310434318, diffPixels=104
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-before-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00012403633310434318, diffPixels=104
@@ -330,9 +330,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-block-to-inline-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00041027402488359667, diffPixels=344
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-block-to-inline.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00041027402488359667, diffPixels=344
@@ -343,9 +343,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-c0.tentative-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011735745362949394, diffPixels=984
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-c0.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0014836653690557973, diffPixels=1244
@@ -356,9 +356,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-digraph-document-lang-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-document-lang-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-document-lang-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00005844019540493092, diffPixels=49
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-document-lang-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-document-lang-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-document-lang-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00005844019540493092, diffPixels=49
@@ -369,9 +369,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/first-letter-digraph-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00017532058621479277, diffPixels=147
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/first-letter-digraph-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-digraph-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00017532058621479277, diffPixels=147
@@ -409,9 +409,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-float-insert-text-before-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0007990802228837493, diffPixels=670
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-float-insert-text-before.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0007990802228837493, diffPixels=670
@@ -436,13 +436,9 @@
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-hi-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0054] [WPT reftest] css/css-pseudo/first-letter-input-textarea.tentative.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/input-textarea-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-input-textarea.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0002719258071902908, diffPixels=228
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/input-textarea-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-input-textarea.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002719258071902908, diffPixels=228
@@ -453,9 +449,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-insert-text-node-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00008110067933745515, diffPixels=68
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0030532020456453704, diffPixels=2560
@@ -466,9 +462,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-punctuation-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00008706396458285627, diffPixels=73
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-punctuation-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00009302724982825738, diffPixels=78
@@ -497,9 +493,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/pass_if_letter_uppercase.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-text-and-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-text-and-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0004424757652087627, diffPixels=371
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/pass_if_letter_uppercase.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/pass_if_letter_uppercase.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-text-and-display-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0005199984733989772, diffPixels=436
@@ -519,9 +515,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-width-2-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-width-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-width-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0006440348065033203, diffPixels=540
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-width-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-width-2-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-width-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0006440348065033203, diffPixels=540
@@ -541,9 +537,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-with-quote-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00002504579803068468, diffPixels=21
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-with-quote.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0000035779711472406687, diffPixels=3
@@ -554,9 +550,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-letter-with-span-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000031009083276085796, diffPixels=26
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-span-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-with-span-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-with-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000005963285245401114, diffPixels=5
@@ -567,9 +563,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-and-marker-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-and-marker.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-and-marker.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008587130753377604, diffPixels=720
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-and-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-and-marker-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-and-marker.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008587130753377604, diffPixels=720
@@ -589,9 +585,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-change-inline-color-nested-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0004019254255400351, diffPixels=337
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-nested.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00037926494160751085, diffPixels=318
@@ -602,9 +598,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-change-inline-color-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0004019254255400351, diffPixels=337
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-change-inline-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00037926494160751085, diffPixels=318
@@ -615,31 +611,18 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-inherited-with-transition-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0031009083276085795, diffPixels=2600
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0031009083276085795, diffPixels=2600
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-inherited-with-transition-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
-- [0082] [WPT reftest] css/css-pseudo/first-line-inherited.html
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/reference/ref-filled-green-100px-square-only.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-inherited.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-
 - [0083] [WPT reftest] css/css-pseudo/first-line-input-textarea.tentative.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/input-textarea-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-input-textarea.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0002707331501412106, diffPixels=227
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/input-textarea-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-input-textarea.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002707331501412106, diffPixels=227
@@ -650,9 +633,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-insert-text-node-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0006750438897794061, diffPixels=566
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-insert-text-node-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0007072456301045722, diffPixels=593
@@ -663,9 +646,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-green-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-nested-gcs.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-nested-gcs.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0003816502557056713, diffPixels=320
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-green-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-green-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-nested-gcs.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0003816502557056713, diffPixels=320
@@ -690,26 +673,18 @@
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-on-list-item-with-block-children-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0094] [WPT reftest] css/css-pseudo/first-line-with-before-after.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/first-line-with-before-after-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-before-after.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0032762289138233724, diffPixels=2747
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-before-after-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-with-before-after.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0032762289138233724, diffPixels=2747
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-with-before-after-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0096] [WPT reftest] css/css-pseudo/first-line-with-inline-block.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-pseudo/reference/first-line-with-inline-block-ref.html (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-inline-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00011926570490802228, diffPixels=100
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/first-line-with-inline-block-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-with-inline-block.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00011926570490802228, diffPixels=100
@@ -720,9 +695,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-out-of-flow-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-div.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-div.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000017889855736203345, diffPixels=15
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-div.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0004090813678345164, diffPixels=343
@@ -733,9 +708,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/first-line-with-out-of-flow-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000017889855736203345, diffPixels=15
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-line-with-out-of-flow-and-nested-span.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0004090813678345164, diffPixels=343
@@ -755,9 +730,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/grammar-error-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011318315395771315, diffPixels=949
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/grammar-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011318315395771315, diffPixels=949
@@ -768,9 +743,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/grammar-spelling-errors-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.010033823753911915, diffPixels=8413
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.010033823753911915, diffPixels=8413
@@ -781,9 +756,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/grammar-spelling-errors-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0067730993817265855, diffPixels=5679
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/grammar-spelling-errors-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/grammar-spelling-errors-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0067730993817265855, diffPixels=5679
@@ -794,9 +769,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.013665464468361194, diffPixels=11458
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.013665464468361194, diffPixels=11458
@@ -807,9 +782,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.013665464468361194, diffPixels=11458
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.013665464468361194, diffPixels=11458
@@ -820,9 +795,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-004-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01364757461262499, diffPixels=11443
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01364757461262499, diffPixels=11443
@@ -833,9 +808,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/cascade-highlight-005-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01477225020990764, diffPixels=12386
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/cascade-highlight-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01477225020990764, diffPixels=12386
@@ -846,9 +821,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0034324669872528813, diffPixels=2878
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0034324669872528813, diffPixels=2878
@@ -859,9 +834,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.006556035798793985, diffPixels=5497
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-properties-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.006556035798793985, diffPixels=5497
@@ -872,9 +847,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00022660483932524235, diffPixels=190
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00022660483932524235, diffPixels=190
@@ -885,9 +860,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0009600889245095795, diffPixels=805
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-painting-text-shadow-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0009600889245095795, diffPixels=805
@@ -898,9 +873,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00015981604457674986, diffPixels=134
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-currentcolor-root-explicit-default-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00015981604457674986, diffPixels=134
@@ -911,9 +886,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.018282239905350738, diffPixels=15329
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.018282239905350738, diffPixels=15329
@@ -924,9 +899,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.019020494618731395, diffPixels=15948
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.019020494618731395, diffPixels=15948
@@ -937,9 +912,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.020931131211357912, diffPixels=17550
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.020931131211357912, diffPixels=17550
@@ -952,13 +927,13 @@
   reference: css/css-pseudo/highlight-painting-004-ref2.html (==)
   reference: css/css-pseudo/highlight-painting-004-ref3.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-pseudo/highlight-painting-004-ref1.html): diffRatio=0.02039682085336997, diffPixels=17102
-  canary reference render (css/css-pseudo/highlight-painting-004-ref1.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-pseudo/highlight-painting-004-ref1.html): https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-pseudo/highlight-painting-004-ref2.html): diffRatio=0.020322876116326997, diffPixels=17040
-  canary reference render (css/css-pseudo/highlight-painting-004-ref2.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-pseudo/highlight-painting-004-ref2.html): https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-pseudo/highlight-painting-004-ref3.html): diffRatio=0.02032049080222884, diffPixels=17038
-  canary reference render (css/css-pseudo/highlight-painting-004-ref3.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-pseudo/highlight-painting-004-ref3.html): https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-004-ref3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1 (css/css-pseudo/highlight-painting-004-ref1.html): diffRatio=0.02039682085336997, diffPixels=17102
@@ -973,9 +948,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008408232196015571, diffPixels=705
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008408232196015571, diffPixels=705
@@ -986,9 +961,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-001a-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008432085336997176, diffPixels=707
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-001a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008432085336997176, diffPixels=707
@@ -999,9 +974,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008300893061598351, diffPixels=696
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008300893061598351, diffPixels=696
@@ -1012,9 +987,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002a-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008408232196015571, diffPixels=705
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008408232196015571, diffPixels=705
@@ -1025,9 +1000,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-002b-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008300893061598351, diffPixels=696
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-002b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008300893061598351, diffPixels=696
@@ -1038,9 +1013,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008754102740248836, diffPixels=734
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008754102740248836, diffPixels=734
@@ -1051,9 +1026,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003a-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008599057323868407, diffPixels=721
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008599057323868407, diffPixels=721
@@ -1064,9 +1039,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-003b-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008789882451721243, diffPixels=737
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-003b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008789882451721243, diffPixels=737
@@ -1077,9 +1052,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011210976261354095, diffPixels=940
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011210976261354095, diffPixels=940
@@ -1090,9 +1065,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004a-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0009696301809022212, diffPixels=813
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004a.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0009696301809022212, diffPixels=813
@@ -1103,9 +1078,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-currentcolor-004b-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011222902831844897, diffPixels=941
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-currentcolor-004b.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011222902831844897, diffPixels=941
@@ -1116,9 +1091,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-painting-soft-hyphens-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000020275169834363788, diffPixels=17
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-soft-hyphens-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000020275169834363788, diffPixels=17
@@ -1129,9 +1104,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-styling-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.005947780703763072, diffPixels=4987
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-styling-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.005947780703763072, diffPixels=4987
@@ -1142,9 +1117,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/highlight-styling-004-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00017412792916571255, diffPixels=146
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-styling-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-styling-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00017412792916571255, diffPixels=146
@@ -1152,12 +1127,12 @@
 
 - [0158] [WPT reftest] css/css-pseudo/marker-and-other-pseudo-elements.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-and-other-pseudo-elements-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.00006559613769941226, diffPixels=55
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary page 1: diffRatio=0.000020275169834363788, diffPixels=17
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-and-other-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00006559613769941226, diffPixels=55
@@ -1168,9 +1143,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-animate-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000010733913441722006, diffPixels=9
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-animate-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-animate-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-animate-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000010733913441722006, diffPixels=9
@@ -1181,9 +1156,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-content-012-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.007949059232119686, diffPixels=6665
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-content-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.007949059232119686, diffPixels=6665
@@ -1194,9 +1169,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-content-013-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0034658613846271277, diffPixels=2906
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-013-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-content-013.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0034658613846271277, diffPixels=2906
@@ -1216,9 +1191,9 @@
   outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-pseudo/marker-content-020-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-020.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-020.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02910798793985192, diffPixels=24406
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-020-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-content-020-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0186] [WPT reftest] css/css-pseudo/marker-font-properties.html
   triage: not-needed
@@ -1233,7 +1208,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0007322914281352569, diffPixels=614
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-font-variant-numeric-normal-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0190] [WPT reftest] css/css-pseudo/marker-font-variant-numeric-normal.html
@@ -1250,9 +1225,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-intrinsic-contribution-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0011377948248225327, diffPixels=954
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-intrinsic-contribution-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0011377948248225327, diffPixels=954
@@ -1275,9 +1250,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-break-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00027908174948477213, diffPixels=234
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-line-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00027908174948477213, diffPixels=234
@@ -1288,9 +1263,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-height-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00003577971147240669, diffPixels=30
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-height-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-line-height.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00003577971147240669, diffPixels=30
@@ -1301,9 +1276,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-line-break-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-overflow-wrap.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-overflow-wrap.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00027908174948477213, diffPixels=234
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-line-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-overflow-wrap.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00027908174948477213, diffPixels=234
@@ -1314,9 +1289,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-combine-upright-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0013894454621784596, diffPixels=1165
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-text-combine-upright-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0013894454621784596, diffPixels=1165
@@ -1327,9 +1302,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-decoration-skip-ink-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0000727520799938936, diffPixels=61
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-text-decoration-skip-ink.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0000727520799938936, diffPixels=61
@@ -1340,9 +1315,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-text-transform-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0002719258071902908, diffPixels=228
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-text-transform-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0002719258071902908, diffPixels=228
@@ -1353,9 +1328,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/marker-word-break-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-word-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-word-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00014788947408594764, diffPixels=124
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-word-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/marker-word-break-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/marker-word-break.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00014788947408594764, diffPixels=124
@@ -1375,9 +1350,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/placeholder-input-number-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/placeholder-input-number.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/placeholder-input-number.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/placeholder-input-number-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/placeholder-input-number-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/placeholder-input-number.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1388,9 +1363,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/relative-box-order-of-pseudo-elements-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.007155942294481337, diffPixels=6000
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/relative-box-order-of-pseudo-elements.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.007155942294481337, diffPixels=6000
@@ -1401,9 +1376,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-background-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -1414,9 +1389,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-background-color-transparent-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-background-color-transparent.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1428,11 +1403,11 @@
   reference: css/css-pseudo/selection-background-painting-order-ref1.html (==)
   reference: css/css-pseudo/selection-background-painting-order-ref2.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-pseudo/selection-background-painting-order-ref1.html): diffRatio=0.006550072513548584, diffPixels=5492
-  canary reference render (css/css-pseudo/selection-background-painting-order-ref1.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order-ref1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-pseudo/selection-background-painting-order-ref1.html): https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order-ref1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1 (css/css-pseudo/selection-background-painting-order-ref2.html): diffRatio=0.006483283718800092, diffPixels=5436
-  canary reference render (css/css-pseudo/selection-background-painting-order-ref2.html): https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order-ref2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-pseudo/selection-background-painting-order-ref2.html): https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order-ref2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-background-painting-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1 (css/css-pseudo/selection-background-painting-order-ref1.html): diffRatio=0.006550072513548584, diffPixels=5492
@@ -1445,9 +1420,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-contenteditable-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-contenteditable-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-contenteditable-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.015180138920693077, diffPixels=12728
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-contenteditable-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-contenteditable-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-contenteditable-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.015180138920693077, diffPixels=12728
@@ -1458,9 +1433,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-input-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-input-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-input-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.02300158384856118, diffPixels=19286
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-input-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-input-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-input-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.02300158384856118, diffPixels=19286
@@ -1471,9 +1446,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-intercharacter-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.033163021906724675, diffPixels=27806
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.033163021906724675, diffPixels=27806
@@ -1484,9 +1459,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-intercharacter-012-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.03709759751164033, diffPixels=31105
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-intercharacter-012-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-intercharacter-012.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.03709759751164033, diffPixels=31105
@@ -1497,9 +1472,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-originating-decoration-color-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.007411170902984505, diffPixels=6214
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-originating-decoration-color.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.007411170902984505, diffPixels=6214
@@ -1510,9 +1485,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-originating-underline-order-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.007537592550187009, diffPixels=6320
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-originating-underline-order.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.007537592550187009, diffPixels=6320
@@ -1523,9 +1498,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-over-highlight-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.005443286772002137, diffPixels=4564
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-over-highlight-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.005443286772002137, diffPixels=4564
@@ -1536,9 +1511,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-overlay-and-grammar-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-grammar-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-grammar-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.04395060491565529, diffPixels=36851
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-grammar-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-grammar-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-grammar-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.04395060491565529, diffPixels=36851
@@ -1549,9 +1524,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-overlay-and-spelling-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-spelling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-spelling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.022342044500419815, diffPixels=18733
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-spelling-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-overlay-and-spelling-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-overlay-and-spelling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.022342044500419815, diffPixels=18733
@@ -1562,9 +1537,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-text-decoration-currentcolor-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0036566865124799636, diffPixels=3066
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0036566865124799636, diffPixels=3066
@@ -1575,9 +1550,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/selection-textarea-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-textarea-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-textarea-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.028067990993053966, diffPixels=23534
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-textarea-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/selection-textarea-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-textarea-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.028067990993053966, diffPixels=23534
@@ -1588,9 +1563,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/selection-transparent-text-invisible-ref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-ua-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-ua-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-invisible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-invisible-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/selection-transparent-text-ua-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1601,9 +1576,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1614,9 +1589,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-002-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1627,9 +1602,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-fill-003-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-fill-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1640,9 +1615,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-thumb-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-thumb-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1653,9 +1628,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-001-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-track-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1666,9 +1641,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-002-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-track-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1679,9 +1654,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/slider/slider-track-003-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/slider/slider-track-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1692,9 +1667,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/spelling-error-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/spelling-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/spelling-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0007322914281352569, diffPixels=614
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/spelling-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/spelling-error-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/spelling-error-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0007322914281352569, diffPixels=614
@@ -1705,9 +1680,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0022004522555530114, diffPixels=1845
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/svg-text-selection-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0022004522555530114, diffPixels=1845
@@ -1718,9 +1693,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-fill-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-fill-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.001037611632699794, diffPixels=870
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/svg-text-selection-fill-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.001037611632699794, diffPixels=870
@@ -1731,9 +1706,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-shadow-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-shadow.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-shadow.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000007155942294481337, diffPixels=6
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-shadow-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/svg-text-selection-shadow.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000007155942294481337, diffPixels=6
@@ -1744,9 +1719,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-stroke-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-stroke-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00032201740325166016, diffPixels=270
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/svg-text-selection-stroke-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00032201740325166016, diffPixels=270
@@ -1757,9 +1732,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-pseudo/reference/svg-text-selection-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-transparent-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/svg-text-selection-transparent-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00001669719868712312, diffPixels=14
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/reference/svg-text-selection-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/svg-text-selection-transparent-background.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00001669719868712312, diffPixels=14
@@ -1770,9 +1745,9 @@
   outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-pseudo/textpath-selection-011-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/textpath-selection-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/textpath-selection-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004497509732081521, diffPixels=3771
-  canary reference render: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/textpath-selection-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/textpath-selection-011-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 ## Errors
 
@@ -1783,7 +1758,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-of-html-root-refcrash.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/first-letter-of-html-root-refcrash.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/first-letter-of-html-root-refcrash.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0125] [WPT reftest] css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html
@@ -1799,7 +1774,7 @@
   v2.47.2-reference reference: css/css-pseudo/highlight-cascade/highlight-paired-cascade-004-notref.html
   v2.47.2-reference timeout: true
   v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-cascade/highlight-paired-cascade-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0148] [WPT reftest] css/css-pseudo/highlight-painting-shadows-horizontal.html
@@ -1809,7 +1784,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0149] [WPT reftest] css/css-pseudo/highlight-painting-shadows-vertical.html
@@ -1819,7 +1794,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/highlight-painting-shadows-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0262] [WPT reftest] css/css-pseudo/target-text-001.html
@@ -1829,7 +1804,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0263] [WPT reftest] css/css-pseudo/target-text-002.html
@@ -1839,7 +1814,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0264] [WPT reftest] css/css-pseudo/target-text-003.html
@@ -1849,7 +1824,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0265] [WPT reftest] css/css-pseudo/target-text-004.html
@@ -1859,7 +1834,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0266] [WPT reftest] css/css-pseudo/target-text-005.html
@@ -1869,7 +1844,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0267] [WPT reftest] css/css-pseudo/target-text-006.html
@@ -1879,7 +1854,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0268] [WPT reftest] css/css-pseudo/target-text-007.html
@@ -1889,7 +1864,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-007.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0269] [WPT reftest] css/css-pseudo/target-text-008.html
@@ -1905,7 +1880,7 @@
   v2.47.2-reference reference: css/css-pseudo/target-text-008-ref.html
   v2.47.2-reference timeout: true
   v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-008.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0270] [WPT reftest] css/css-pseudo/target-text-009.html
@@ -1915,7 +1890,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-009.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0271] [WPT reftest] css/css-pseudo/target-text-010.html
@@ -1925,7 +1900,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-010.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0272] [WPT reftest] css/css-pseudo/target-text-011.html
@@ -1941,7 +1916,7 @@
   v2.47.2-reference reference: css/css-pseudo/target-text-011-ref.html
   v2.47.2-reference timeout: true
   v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0273] [WPT reftest] css/css-pseudo/target-text-dynamic-001.html
@@ -1951,7 +1926,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0274] [WPT reftest] css/css-pseudo/target-text-dynamic-002.html
@@ -1961,7 +1936,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0275] [WPT reftest] css/css-pseudo/target-text-dynamic-003.html
@@ -1971,7 +1946,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0276] [WPT reftest] css/css-pseudo/target-text-dynamic-004.html
@@ -1979,9 +1954,9 @@
   side: canary, v2.47.2
   canary timeout: true
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: page.addStyleTag: Execution context was destroyed, most likely because of a navigation
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2 timeout: true
+  v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-dynamic-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0277] [WPT reftest] css/css-pseudo/target-text-shadow-horizontal.html
@@ -1990,8 +1965,8 @@
   canary timeout: true
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
-  v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  v2.47.2 error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-shadow-horizontal.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0278] [WPT reftest] css/css-pseudo/target-text-shadow-vertical.html
@@ -2001,7 +1976,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0279] [WPT reftest] css/css-pseudo/target-text-text-decoration-001.html
@@ -2011,7 +1986,7 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0280] [WPT reftest] css/css-pseudo/target-text-text-decoration-currentcolor.html
@@ -2021,6 +1996,6 @@
   canary error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  canary: https://vivliostyle-rc1uany76-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-p24grsryl-vivliostyle.vercel.app/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-text-decoration-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
