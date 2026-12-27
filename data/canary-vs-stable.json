@@ -4,9 +4,9 @@
  "kind": "canary",
  "actual": {
   "label": "canary",
-  "commit": "2a212e548b70fa56917c6d54f679d7f6fc3b878e",
-  "deployedAt": "2026-12-26T18:08:55Z",
-  "url": "https://vivliostyle-p24grsryl-vivliostyle.vercel.app/"
+  "commit": "8c639cc62dac343063af99c849bb7d8346e64f96",
+  "deployedAt": "2026-12-27T17:24:49Z",
+  "url": "https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/"
  },
  "baseline": {
   "label": "v2.47.2",
@@ -14,19 +14,19 @@
   "releasedAt": "2026-12-05T13:30:38Z",
   "url": "https://vivliostyle.github.io/viewer/v2.47.2/"
  },
- "startedAt": "2026-12-26T18:12:59.606Z",
+ "startedAt": "2026-12-27T17:38:50.363Z",
  "wpt": {
-  "revision": "632168c802cb34916c0400998424dbe0e4f65a9e"
+  "revision": "4ad746aa56904f76f7ae069c404c66de1e30564d"
  },
  "browser": {
   "name": "Chromium",
   "version": "161.0.8219.4"
  },
- "completedAt": "2026-12-26T23:53:55.598Z",
+ "completedAt": "2026-12-27T22:48:13.697Z",
  "modules": [
   {
    "path": "css/CSS2",
-   "generatedAt": "2026-12-26T19:32:47.996Z",
+   "generatedAt": "2026-12-27T18:54:18.963Z",
    "groups": [
     {
      "type": "pass",
@@ -150,9 +150,14 @@
       "backgrounds/background-188.xht",
       "backgrounds/background-190.xht",
       "backgrounds/background-194.xht",
+      "backgrounds/background-195.xht",
+      "backgrounds/background-196.xht",
+      "backgrounds/background-198.xht",
+      "backgrounds/background-201.xht",
       "backgrounds/background-204.xht",
       "backgrounds/background-326.xht",
       "backgrounds/background-327.xht",
+      "backgrounds/background-328.xht",
       "backgrounds/background-329.xht",
       "backgrounds/background-applies-to-001.xht",
       "backgrounds/background-applies-to-002.xht",
@@ -4995,7 +5000,6 @@
       "text/text-indent-020.xht",
       "text/text-indent-028.xht",
       "text/text-indent-029.xht",
-      "text/text-indent-030.xht",
       "text/text-indent-031.xht",
       "text/text-indent-032.xht",
       "text/text-indent-040.xht",
@@ -5508,7 +5512,6 @@
       "abspos/abspos-containing-block-initial-009b.xht",
       "abspos/abspos-containing-block-initial-009e.xht",
       "abspos/abspos-containing-block-initial-009f.xht",
-      "backgrounds/background-328.xht",
       "backgrounds/background-attachment-applies-to-001.xht",
       "backgrounds/background-attachment-applies-to-002.xht",
       "backgrounds/background-attachment-applies-to-003.xht",
@@ -6021,7 +6024,6 @@
      "tests": [
       "abspos/between-float-and-text.html",
       "abspos/remove-block-between-inline-and-abspos.html",
-      "backgrounds/background-195.xht",
       "backgrounds/background-applies-to-014.xht",
       "backgrounds/background-color-applies-to-014.xht",
       "backgrounds/background-image-applies-to-014.xht",
@@ -6219,19 +6221,7 @@
      "to": "FAIL",
      "tests": [
       "abspos/hypothetical-box-dynamic.html",
-      "backgrounds/background-198.xht",
-      "backgrounds/background-201.xht"
-     ]
-    },
-    {
-     "type": "error",
-     "from": "ERROR",
-     "to": "ERROR",
-     "tests": [
-      "backgrounds/background-196.xht",
-      "normal-flow/cross-domain-iframe-paint-order.sub.html",
-      "visufx/overflow-propagation-001b.html",
-      "visufx/overflow-propagation-001c.html"
+      "text/text-indent-030.xht"
      ]
     },
     {
@@ -6386,6 +6376,16 @@
       "pagination/rowgroup-page-break-inside-avoid-6-print.html",
       "pagination/table-page-break-inside-avoid-6-print.html",
       "pagination/table-page-break-inside-avoid-7-print.html"
+     ]
+    },
+    {
+     "type": "error",
+     "from": "ERROR",
+     "to": "ERROR",
+     "tests": [
+      "normal-flow/cross-domain-iframe-paint-order.sub.html",
+      "visufx/overflow-propagation-001b.html",
+      "visufx/overflow-propagation-001c.html"
      ]
     },
     {
@@ -6606,7 +6606,6 @@
       "backgrounds/background-324.xht",
       "backgrounds/background-325.xht",
       "backgrounds/background-330.xht",
-      "backgrounds/background-animated-001.xht",
       "backgrounds/background-attachment-001.xht",
       "backgrounds/background-attachment-002.xht",
       "backgrounds/background-attachment-003.xht",
@@ -6888,7 +6887,6 @@
       "ui/cursor-021.xht",
       "ui/cursor-022.xht",
       "ui/cursor-023.xht",
-      "ui/cursor-024.xht",
       "ui/cursor-applies-to-001.xht",
       "ui/cursor-applies-to-002.xht",
       "ui/cursor-applies-to-003.xht",
@@ -6927,6 +6925,7 @@
      "from": "MANUAL",
      "to": "MANUAL",
      "tests": [
+      "backgrounds/background-animated-001.xht",
       "floats-clear/floating-replaced-height-008.xht",
       "floats-clear/floats-129.xht",
       "floats-clear/floats-130.xht",
@@ -6957,6 +6956,7 @@
       "positioning/abspos-inline-001.xht",
       "positioning/abspos-inline-002.xht",
       "positioning/abspos-paged-002.xht",
+      "ui/cursor-024.xht",
       "ui/overflow-005.xht"
      ]
     }
@@ -6964,7 +6964,7 @@
   },
   {
    "path": "css/WOFF2",
-   "generatedAt": "2026-12-26T19:36:41.888Z",
+   "generatedAt": "2026-12-27T18:57:26.982Z",
    "groups": [
     {
      "type": "pass",
@@ -7282,7 +7282,7 @@
   },
   {
    "path": "css/compositing",
-   "generatedAt": "2026-12-26T19:37:27.511Z",
+   "generatedAt": "2026-12-27T18:58:05.700Z",
    "groups": [
     {
      "type": "pass",
@@ -7334,7 +7334,6 @@
       "mix-blend-mode/mix-blend-mode-stacking-context-002.html",
       "mix-blend-mode/mix-blend-mode-stacking-context-creates-isolation.html",
       "mix-blend-mode/mix-blend-mode-svg.html",
-      "mix-blend-mode/mix-blend-mode-video-sibling.html",
       "mix-blend-mode/mix-blend-mode-with-transform-and-preserve-3D.html",
       "root-element-background-transparency.html",
       "root-element-blend-mode.html",
@@ -7343,11 +7342,26 @@
      ]
     },
     {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "mix-blend-mode/mix-blend-mode-video-sibling.html"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "mix-blend-mode/mix-blend-mode-video.html"
+     ]
+    },
+    {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
-      "mix-blend-mode/mix-blend-mode-video.html",
       "root-element-background-image-transparency-001.html",
       "root-element-background-image-transparency-002.html",
       "root-element-background-image-transparency-003.html",
@@ -7362,7 +7376,7 @@
   },
   {
    "path": "css/css-align",
-   "generatedAt": "2026-12-26T19:38:37.377Z",
+   "generatedAt": "2026-12-27T18:59:09.724Z",
    "groups": [
     {
      "type": "pass",
@@ -7501,7 +7515,7 @@
   },
   {
    "path": "css/css-anchor-position",
-   "generatedAt": "2026-12-26T19:41:22.851Z",
+   "generatedAt": "2026-12-27T19:01:47.046Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7574,11 +7588,6 @@
       "position-visibility-no-overflow-scroll-002.html",
       "pseudo-element-implicit-anchor.html",
       "pseudo-element-with-slotted-anchor.html",
-      "scroll-to-anchored-fixed-000.html",
-      "scroll-to-anchored-fixed-001.html",
-      "scroll-to-anchored-fixed-002.html",
-      "scroll-to-anchored-fixed-003.html",
-      "scroll-to-anchored-fixed-004.html",
       "scroll-to-anchored-fixed-005.html",
       "scroll-to-anchored-fixed-006.html",
       "under-invalidation.html"
@@ -7724,7 +7733,10 @@
       "position-area-anchor-002.html",
       "position-area-scrolling-004.tentative.html",
       "position-area-visibility-change.html",
-      "pseudo-element-implicit-anchor-center.html"
+      "pseudo-element-implicit-anchor-center.html",
+      "scroll-to-anchored-fixed-000.html",
+      "scroll-to-anchored-fixed-003.html",
+      "scroll-to-anchored-fixed-004.html"
      ]
     },
     {
@@ -7771,6 +7783,8 @@
       "position-visibility-initial.html",
       "position-visibility-no-overflow-scroll.html",
       "position-visibility-remove-anchor-visible.html",
+      "scroll-to-anchored-fixed-001.html",
+      "scroll-to-anchored-fixed-002.html",
       "transform-018.html",
       "transform-020.html",
       "transform-022.html",
@@ -7797,7 +7811,7 @@
   },
   {
    "path": "css/css-animations",
-   "generatedAt": "2026-12-26T19:42:11.972Z",
+   "generatedAt": "2026-12-27T19:02:32.211Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7942,7 +7956,7 @@
   },
   {
    "path": "css/css-backgrounds",
-   "generatedAt": "2026-12-26T19:49:05.181Z",
+   "generatedAt": "2026-12-27T19:08:49.348Z",
    "groups": [
     {
      "type": "known-fail",
@@ -8584,7 +8598,7 @@
   },
   {
    "path": "css/css-borders",
-   "generatedAt": "2026-12-26T19:52:21.442Z",
+   "generatedAt": "2026-12-27T19:11:40.240Z",
    "groups": [
     {
      "type": "pass",
@@ -8900,7 +8914,7 @@
   },
   {
    "path": "css/css-box",
-   "generatedAt": "2026-12-26T19:52:52.861Z",
+   "generatedAt": "2026-12-27T19:12:05.220Z",
    "groups": [
     {
      "type": "pass",
@@ -8956,7 +8970,7 @@
   },
   {
    "path": "css/css-break",
-   "generatedAt": "2026-12-26T20:05:16.767Z",
+   "generatedAt": "2026-12-27T19:24:02.811Z",
    "groups": [
     {
      "type": "pass",
@@ -10238,7 +10252,7 @@
   },
   {
    "path": "css/css-cascade",
-   "generatedAt": "2026-12-26T20:05:50.039Z",
+   "generatedAt": "2026-12-27T19:24:35.741Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10325,7 +10339,7 @@
   },
   {
    "path": "css/css-color",
-   "generatedAt": "2026-12-26T20:09:21.386Z",
+   "generatedAt": "2026-12-27T19:27:50.173Z",
    "groups": [
     {
      "type": "pass",
@@ -10680,7 +10694,7 @@
   },
   {
    "path": "css/css-color-adjust",
-   "generatedAt": "2026-12-26T20:09:54.729Z",
+   "generatedAt": "2026-12-27T19:28:21.506Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10732,7 +10746,7 @@
   },
   {
    "path": "css/css-conditional",
-   "generatedAt": "2026-12-26T20:11:52.790Z",
+   "generatedAt": "2026-12-27T19:30:10.232Z",
    "groups": [
     {
      "type": "pass",
@@ -10798,7 +10812,6 @@
       "at-supports-selector-placeholder.html",
       "at-supports-selector-webkit-slider-thumb.tentative.html",
       "container-queries/chrome-legacy-skip-recalc.html",
-      "container-queries/container-for-cue.html",
       "container-queries/container-units-gradient.html",
       "container-queries/container-units-rule-cache.html",
       "container-queries/container-units-selection-pseudo.html",
@@ -10927,12 +10940,20 @@
       "container-queries/inner-first-line-non-matching.html",
       "container-queries/top-layer-dialog-backdrop.html"
      ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "container-queries/container-for-cue.html"
+     ]
     }
    ]
   },
   {
    "path": "css/css-contain",
-   "generatedAt": "2026-12-26T20:17:33.563Z",
+   "generatedAt": "2026-12-27T19:35:45.579Z",
    "groups": [
     {
      "type": "pass",
@@ -11188,13 +11209,11 @@
       "content-visibility/content-visibility-046.html",
       "content-visibility/content-visibility-058.html",
       "content-visibility/content-visibility-064.html",
-      "content-visibility/content-visibility-074.html",
       "content-visibility/content-visibility-079.html",
       "content-visibility/content-visibility-082.html",
       "content-visibility/content-visibility-096.html",
       "content-visibility/content-visibility-097.html",
       "content-visibility/content-visibility-098.html",
-      "content-visibility/content-visibility-099.html",
       "content-visibility/content-visibility-auto-img-001.html",
       "content-visibility/content-visibility-auto-in-iframe.html",
       "content-visibility/content-visibility-auto-intrinsic-width.html",
@@ -11203,6 +11222,7 @@
       "content-visibility/content-visibility-auto-single-axis-overflow-clip.html",
       "content-visibility/content-visibility-auto-svg-text.html",
       "content-visibility/content-visibility-fieldset-size.html",
+      "content-visibility/content-visibility-hidden-inside-auto-001.html",
       "content-visibility/content-visibility-hidden-with-column-spanner.html",
       "content-visibility/content-visibility-on-display-contents.html",
       "content-visibility/content-visibility-on-g.html",
@@ -11221,6 +11241,8 @@
       "content-visibility/element-reassigned-to-skipped-slot.html",
       "content-visibility/element-reassigned-to-slot-in-skipped-subtree.html",
       "counter-scoping-006.html",
+      "quote-scoping-002.html",
+      "quote-scoping-004.html",
       "quote-scoping-empty-style-boundaries.html",
       "quote-scoping-invalidation-002.html",
       "content-visibility/content-visibility-auto-print.html"
@@ -11307,7 +11329,6 @@
       "content-visibility/content-visibility-066.html",
       "content-visibility/content-visibility-067.html",
       "content-visibility/content-visibility-073.html",
-      "content-visibility/content-visibility-075.html",
       "content-visibility/content-visibility-078.html",
       "content-visibility/content-visibility-085.html",
       "content-visibility/content-visibility-animation-and-scroll.html",
@@ -11330,11 +11351,8 @@
       "counter-scoping-003.html",
       "counter-scoping-004.html",
       "counter-scoping-005.html",
-      "quote-scoping-001.html",
-      "quote-scoping-003.html",
       "quote-scoping-invalidation-001.html",
-      "quote-scoping-invalidation-003.html",
-      "quote-scoping-invalidation-004.html"
+      "quote-scoping-invalidation-003.html"
      ]
     },
     {
@@ -11356,6 +11374,7 @@
       "contain-size-replaced-006.html",
       "contain-size-select-elem-001.html",
       "contain-size-select-elem-003.html",
+      "content-visibility/content-visibility-074.html",
       "content-visibility/content-visibility-with-popover-top-layer-003.html"
      ]
     },
@@ -11365,10 +11384,9 @@
      "to": "FAIL",
      "tests": [
       "contain-html-t-o-002.html",
+      "content-visibility/content-visibility-099.html",
       "content-visibility/content-visibility-svg-resources.html",
-      "content-visibility/content-visibility-with-popover-top-layer-hide-after-movebefore.html",
-      "quote-scoping-002.html",
-      "quote-scoping-004.html"
+      "content-visibility/content-visibility-with-popover-top-layer-hide-after-movebefore.html"
      ]
     },
     {
@@ -11381,11 +11399,14 @@
       "contain-layout-cell-001.html",
       "contain-paint-clip-019.html",
       "contain-size-052.html",
+      "content-visibility/content-visibility-075.html",
       "content-visibility/content-visibility-with-popover-top-layer-004.html",
       "content-visibility/content-visibility-with-popover-top-layer-005.html",
       "content-visibility/content-visibility-with-popover-top-layer-and-auto-descendant.html",
       "content-visibility/content-visibility-with-top-layer-003.html",
-      "content-visibility/content-visibility-with-top-layer-in-auto-subtree-removal.html"
+      "content-visibility/content-visibility-with-top-layer-in-auto-subtree-removal.html",
+      "quote-scoping-001.html",
+      "quote-scoping-003.html"
      ]
     },
     {
@@ -11410,7 +11431,8 @@
       "content-visibility/content-visibility-with-popover-top-layer-hide-with-dirty-slots.html",
       "content-visibility/content-visibility-with-top-layer-001.html",
       "content-visibility/content-visibility-with-top-layer-002.html",
-      "content-visibility/content-visibility-with-top-layer-hide-after-addition.html"
+      "content-visibility/content-visibility-with-top-layer-hide-after-addition.html",
+      "quote-scoping-invalidation-004.html"
      ]
     },
     {
@@ -11439,7 +11461,7 @@
   },
   {
    "path": "css/css-content",
-   "generatedAt": "2026-12-26T20:18:33.213Z",
+   "generatedAt": "2026-12-27T19:36:36.666Z",
    "groups": [
     {
      "type": "pass",
@@ -11552,7 +11574,7 @@
   },
   {
    "path": "css/css-counter-styles",
-   "generatedAt": "2026-12-26T20:25:14.893Z",
+   "generatedAt": "2026-12-27T19:42:07.793Z",
    "groups": [
     {
      "type": "pass",
@@ -12024,7 +12046,7 @@
   },
   {
    "path": "css/css-display",
-   "generatedAt": "2026-12-26T20:28:08.730Z",
+   "generatedAt": "2026-12-27T19:45:37.114Z",
    "groups": [
     {
      "type": "pass",
@@ -12299,7 +12321,7 @@
   },
   {
    "path": "css/css-exclusions",
-   "generatedAt": "2026-12-26T20:28:14.514Z",
+   "generatedAt": "2026-12-27T19:45:42.005Z",
    "groups": [
     {
      "type": "known-fail",
@@ -12316,7 +12338,7 @@
   },
   {
    "path": "css/css-flexbox",
-   "generatedAt": "2026-12-26T20:40:54.931Z",
+   "generatedAt": "2026-12-27T19:56:28.635Z",
    "groups": [
     {
      "type": "pass",
@@ -13423,7 +13445,7 @@
   },
   {
    "path": "css/css-font-loading",
-   "generatedAt": "2026-12-26T20:41:03.557Z",
+   "generatedAt": "2026-12-27T19:56:35.069Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13450,7 +13472,7 @@
   },
   {
    "path": "css/css-fonts",
-   "generatedAt": "2026-12-26T20:46:00.170Z",
+   "generatedAt": "2026-12-27T20:00:42.959Z",
    "groups": [
     {
      "type": "improvement",
@@ -13888,7 +13910,7 @@
   },
   {
    "path": "css/css-forms",
-   "generatedAt": "2026-12-26T20:46:13.802Z",
+   "generatedAt": "2026-12-27T20:00:54.860Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13925,7 +13947,7 @@
   },
   {
    "path": "css/css-gaps",
-   "generatedAt": "2026-12-26T20:53:00.475Z",
+   "generatedAt": "2026-12-27T20:07:41.081Z",
    "groups": [
     {
      "type": "pass",
@@ -14536,7 +14558,7 @@
   },
   {
    "path": "css/css-gcpm",
-   "generatedAt": "2026-12-26T20:53:10.476Z",
+   "generatedAt": "2026-12-27T20:07:51.250Z",
    "groups": [
     {
      "type": "unchanged",
@@ -14576,7 +14598,7 @@
   },
   {
    "path": "css/css-grid",
-   "generatedAt": "2026-12-26T21:17:14.252Z",
+   "generatedAt": "2026-12-27T20:28:43.483Z",
    "groups": [
     {
      "type": "pass",
@@ -16509,7 +16531,7 @@
   },
   {
    "path": "css/css-highlight-api",
-   "generatedAt": "2026-12-26T21:18:45.885Z",
+   "generatedAt": "2026-12-27T20:29:53.149Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16674,7 +16696,7 @@
   },
   {
    "path": "css/css-image-animation",
-   "generatedAt": "2026-12-26T21:19:11.174Z",
+   "generatedAt": "2026-12-27T20:30:10.058Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16716,7 +16738,7 @@
   },
   {
    "path": "css/css-images",
-   "generatedAt": "2026-12-26T21:26:45.524Z",
+   "generatedAt": "2026-12-27T20:36:13.414Z",
    "groups": [
     {
      "type": "pass",
@@ -17076,6 +17098,7 @@
       "object-fit-cover-svg-005e.html",
       "object-fit-cover-svg-005o.html",
       "object-fit-cover-svg-006e.html",
+      "object-fit-cover-svg-006o.html",
       "object-fit-embedded-svg-root-will-change.html",
       "object-fit-embedded-svg-will-change.html",
       "object-fit-fill-svg-001e.html",
@@ -17085,7 +17108,11 @@
       "object-fit-fill-svg-003e.html",
       "object-fit-fill-svg-003o.html",
       "object-fit-fill-svg-004e.html",
+      "object-fit-fill-svg-004o.html",
+      "object-fit-fill-svg-005e.html",
+      "object-fit-fill-svg-005o.html",
       "object-fit-fill-svg-006e.html",
+      "object-fit-fill-svg-006o.html",
       "object-fit-none-svg-001e.html",
       "object-fit-none-svg-001o.html",
       "object-fit-none-svg-002e.html",
@@ -17256,24 +17283,12 @@
       "object-position-svg-002o.html",
       "object-view-box-embedded-svg-dynamic-change.html"
      ]
-    },
-    {
-     "type": "improvement",
-     "from": "ERROR",
-     "to": "PASS",
-     "tests": [
-      "object-fit-cover-svg-006o.html",
-      "object-fit-fill-svg-004o.html",
-      "object-fit-fill-svg-005e.html",
-      "object-fit-fill-svg-005o.html",
-      "object-fit-fill-svg-006o.html"
-     ]
     }
    ]
   },
   {
    "path": "css/css-inline",
-   "generatedAt": "2026-12-26T21:29:36.312Z",
+   "generatedAt": "2026-12-27T20:38:45.462Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17533,7 +17548,7 @@
   },
   {
    "path": "css/css-layout-api",
-   "generatedAt": "2026-12-26T21:31:23.623Z",
+   "generatedAt": "2026-12-27T20:40:32.474Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17688,7 +17703,7 @@
   },
   {
    "path": "css/css-lists",
-   "generatedAt": "2026-12-26T21:34:15.535Z",
+   "generatedAt": "2026-12-27T20:42:59.159Z",
    "groups": [
     {
      "type": "pass",
@@ -17817,6 +17832,7 @@
       "counter-reset-reversed-nested.html",
       "counter-reset-reversed-not-list-item-start.html",
       "counter-reset-reversed-not-list-item.html",
+      "counter-reset-reversed-pseudo-001.html",
       "counter-reset-reversed-pseudo-002.html",
       "counter-reset-reversed-pseudo-003.html",
       "counter-reset-reversed-siblings-001a.html",
@@ -17922,14 +17938,6 @@
      ]
     },
     {
-     "type": "error",
-     "from": "FAIL",
-     "to": "ERROR",
-     "tests": [
-      "counter-reset-reversed-pseudo-001.html"
-     ]
-    },
-    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
@@ -17941,7 +17949,7 @@
   },
   {
    "path": "css/css-logical",
-   "generatedAt": "2026-12-26T21:34:20.541Z",
+   "generatedAt": "2026-12-27T20:43:04.256Z",
    "groups": [
     {
      "type": "pass",
@@ -17967,7 +17975,7 @@
   },
   {
    "path": "css/css-masking",
-   "generatedAt": "2026-12-26T21:40:43.476Z",
+   "generatedAt": "2026-12-27T20:48:54.411Z",
    "groups": [
     {
      "type": "known-fail",
@@ -18052,8 +18060,7 @@
       "mask-image/mask-image-1c.html",
       "mask-image/mask-image-cors-001.sub.html",
       "mask-image/mask-image-multi-layer-while-loading.tentative.html",
-      "mask-image/mask-image-url-remote-mask.html",
-      "mask-image/mask-position-4d.html"
+      "mask-image/mask-image-url-remote-mask.html"
      ]
     },
     {
@@ -18378,6 +18385,7 @@
       "clip-path/clip-path-shape-winding.html",
       "clip-path/clip-path-svg-text-backdrop-filter.html",
       "clip-path/clip-path-union-trailing-moveto.html",
+      "clip-path/clip-path-url-reference-external-svg-element.html",
       "clip-path/clip-path-url-reference-svg-foreignobject-zoomed.html",
       "clip-path/clip-path-with-transform-and-zoom.html",
       "clip-path/reference-local-url-with-base-001.html",
@@ -18423,7 +18431,6 @@
       "clip-path-svg-content/clip-path-objectboundingbox-002.svg",
       "clip-path-svg-content/clip-path-objectboundingbox-004.svg",
       "clip-path-svg-content/clip-path-on-g-001.svg",
-      "clip-path-svg-content/clip-path-on-g-002.svg",
       "clip-path-svg-content/clip-path-on-g-003.svg",
       "clip-path-svg-content/clip-path-on-g-004.svg",
       "clip-path-svg-content/clip-path-on-g-005.svg",
@@ -18476,7 +18483,6 @@
       "mask-image/mask-image-3a.html",
       "mask-image/mask-image-3b.html",
       "mask-image/mask-image-3c.html",
-      "mask-image/mask-image-3d.html",
       "mask-image/mask-image-3e.html",
       "mask-image/mask-image-3f.html",
       "mask-image/mask-image-3g.html",
@@ -18487,6 +18493,7 @@
       "mask-image/mask-mode-to-mask-type-svg.html",
       "mask-image/mask-mode-to-mask-type.html",
       "mask-image/mask-opacity-1d.html",
+      "mask-image/mask-position-4d.html",
       "mask-svg-content/mask-ancestor-transform-scale-change.svg",
       "mask-svg-content/mask-content-filter-larger-than-content.svg",
       "mask-svg-content/mask-empty-container-with-filter.svg",
@@ -18526,9 +18533,10 @@
       "clip-path/clip-path-element-userSpaceOnUse-004.html",
       "clip-path/clip-path-nested-clippath-zoom.html",
       "clip-path/clip-path-svg-text-font-loading.html",
-      "clip-path/clip-path-url-reference-external-svg-element.html",
       "clip-path/clip-path-url-reference-text-clip-no-inherit-after-remove.html",
-      "clip-path-svg-content/clip-path-on-svg-003.svg"
+      "clip-path-svg-content/clip-path-on-g-002.svg",
+      "clip-path-svg-content/clip-path-on-svg-003.svg",
+      "mask-image/mask-image-3d.html"
      ]
     },
     {
@@ -18561,7 +18569,7 @@
   },
   {
    "path": "css/css-multicol",
-   "generatedAt": "2026-12-26T21:46:18.340Z",
+   "generatedAt": "2026-12-27T20:54:00.926Z",
    "groups": [
     {
      "type": "pass",
@@ -19091,7 +19099,7 @@
   },
   {
    "path": "css/css-namespaces",
-   "generatedAt": "2026-12-26T21:46:41.813Z",
+   "generatedAt": "2026-12-27T20:54:18.908Z",
    "groups": [
     {
      "type": "improvement",
@@ -19155,7 +19163,7 @@
   },
   {
    "path": "css/css-nesting",
-   "generatedAt": "2026-12-26T21:46:58.711Z",
+   "generatedAt": "2026-12-27T20:54:31.326Z",
    "groups": [
     {
      "type": "pass",
@@ -19185,7 +19193,7 @@
   },
   {
    "path": "css/css-overflow",
-   "generatedAt": "2026-12-26T21:56:55.068Z",
+   "generatedAt": "2026-12-27T21:03:26.090Z",
    "groups": [
     {
      "type": "pass",
@@ -19382,6 +19390,7 @@
       "overflow-scroll-intrinsic-001.html",
       "overflow-scroll-resize-visibility-hidden.html",
       "overflow-video-hidden.html",
+      "overflow-video.html",
       "paint-containment-svg.html",
       "rounded-overflow-clip-visible.html",
       "rounded-overflow-visible-clip.html",
@@ -19494,7 +19503,6 @@
       "clipped-scroller-add-content.html",
       "content-change-then-scroll-into-view.html",
       "document-element-overflow-hidden-scroll.html",
-      "incremental-scroll-002.html",
       "line-clamp/block-ellipsis-001.html",
       "line-clamp/block-ellipsis-002.html",
       "line-clamp/block-ellipsis-003.html",
@@ -19947,6 +19955,7 @@
      "to": "FAIL",
      "tests": [
       "column-style-change-triggers-relayout.html",
+      "incremental-scroll-002.html",
       "incremental-scroll.html",
       "line-clamp/block-ellipsis-008.html",
       "line-clamp/discard/discard-multicol-017.html",
@@ -19976,7 +19985,6 @@
       "overflow-clip-margin-mul-column-border-box.html",
       "overflow-clip-margin-mul-column-content-box.html",
       "overflow-clip-margin-mul-column-padding-box.html",
-      "overflow-replaced-element-002.html",
       "text-overflow-024.html",
       "text-overflow-025.html"
      ]
@@ -19989,7 +19997,7 @@
       "overflow-body-propagation-007.html",
       "overflow-body-propagation-008.html",
       "overflow-body-propagation-009.html",
-      "overflow-video.html"
+      "overflow-replaced-element-002.html"
      ]
     },
     {
@@ -20016,7 +20024,7 @@
   },
   {
    "path": "css/css-page",
-   "generatedAt": "2026-12-26T22:00:04.076Z",
+   "generatedAt": "2026-12-27T21:06:26.609Z",
    "groups": [
     {
      "type": "pass",
@@ -20323,7 +20331,7 @@
   },
   {
    "path": "css/css-paint-api",
-   "generatedAt": "2026-12-26T22:01:27.486Z",
+   "generatedAt": "2026-12-27T21:07:37.353Z",
    "groups": [
     {
      "type": "pass",
@@ -20459,7 +20467,7 @@
   },
   {
    "path": "css/css-position",
-   "generatedAt": "2026-12-26T22:04:46.506Z",
+   "generatedAt": "2026-12-27T21:10:12.000Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20484,7 +20492,6 @@
       "position-change-after-display-change.html",
       "position-fixed-dynamic-transformed-sibling.html",
       "position-fixed-scroll-nested-fixed-z-order.html",
-      "position-fixed-scroll-overlap.html",
       "position-relative-014.html",
       "position-relative-root-percentage-top.html",
       "replaced-object-backdrop.html",
@@ -20615,6 +20622,7 @@
       "position-relative-012.html",
       "position-relative-013.html",
       "position-relative-empty-inline.html",
+      "position-relative-inline-multiple-lines-001.html",
       "position-relative-table-caption.html",
       "position-relative-table-tbody-left-absolute-child.html",
       "position-relative-table-tbody-left.html",
@@ -20739,6 +20747,7 @@
       "position-absolute-dynamic-static-position-floats-003.html",
       "position-absolute-dynamic-static-position-floats-004.html",
       "position-absolute-under-non-containing-stacking-context.html",
+      "position-fixed-scroll-overlap.html",
       "static-position/htb-ltr-ltr.html",
       "static-position/htb-ltr-rtl.tentative.html",
       "static-position/htb-rtl-ltr.tentative.html",
@@ -20782,7 +20791,7 @@
   },
   {
    "path": "css/css-properties-values-api",
-   "generatedAt": "2026-12-26T22:04:52.580Z",
+   "generatedAt": "2026-12-27T21:10:16.973Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20816,7 +20825,7 @@
   },
   {
    "path": "css/css-pseudo",
-   "generatedAt": "2026-12-26T22:09:16.126Z",
+   "generatedAt": "2026-12-27T21:14:24.088Z",
    "groups": [
     {
      "type": "known-fail",
@@ -21166,7 +21175,7 @@
   },
   {
    "path": "css/css-rhythm",
-   "generatedAt": "2026-12-26T22:09:31.812Z",
+   "generatedAt": "2026-12-27T21:14:36.634Z",
    "groups": [
     {
      "type": "known-fail",
@@ -21204,7 +21213,7 @@
   },
   {
    "path": "css/css-ruby",
-   "generatedAt": "2026-12-26T22:11:15.281Z",
+   "generatedAt": "2026-12-27T21:16:00.502Z",
    "groups": [
     {
      "type": "pass",
@@ -21382,7 +21391,7 @@
   },
   {
    "path": "css/css-scroll-anchoring",
-   "generatedAt": "2026-12-26T22:11:20.178Z",
+   "generatedAt": "2026-12-27T21:16:03.901Z",
    "groups": [
     {
      "type": "pass",
@@ -21399,7 +21408,7 @@
   },
   {
    "path": "css/css-scroll-snap",
-   "generatedAt": "2026-12-26T22:11:41.157Z",
+   "generatedAt": "2026-12-27T21:16:19.351Z",
    "groups": [
     {
      "type": "improvement",
@@ -21459,7 +21468,7 @@
   },
   {
    "path": "css/css-scrollbars",
-   "generatedAt": "2026-12-26T22:12:06.291Z",
+   "generatedAt": "2026-12-27T21:16:40.916Z",
    "groups": [
     {
      "type": "pass",
@@ -21510,7 +21519,7 @@
   },
   {
    "path": "css/css-shadow",
-   "generatedAt": "2026-12-26T22:13:27.135Z",
+   "generatedAt": "2026-12-27T21:17:55.198Z",
    "groups": [
     {
      "type": "pass",
@@ -21666,7 +21675,7 @@
   },
   {
    "path": "css/css-shapes",
-   "generatedAt": "2026-12-26T22:16:02.605Z",
+   "generatedAt": "2026-12-27T21:20:26.527Z",
    "groups": [
     {
      "type": "pass",
@@ -21674,6 +21683,7 @@
      "to": "PASS",
      "tests": [
       "shape-functions/polygon-function-rounding-clamp.html",
+      "shape-outside/assorted/float-should-push.html",
       "shape-outside/formatting-context/shape-outside-formatting-context.tentative.html",
       "shape-outside/shape-box/shape-outside-border-box-003.html",
       "shape-outside/shape-box/shape-outside-border-box-border-radius-005.html",
@@ -21704,7 +21714,6 @@
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-015.html",
       "shape-outside/shape-image/gradients/shape-outside-linear-gradient-016.html",
       "shape-outside/shape-image/shape-image-001.html",
-      "shape-outside/shape-image/shape-image-007.html",
       "shape-outside/shape-image/shape-image-008.html",
       "shape-outside/shape-image/shape-image-009.html",
       "shape-outside/shape-image/shape-image-010.html",
@@ -21820,6 +21829,7 @@
       "shape-outside/shape-image/shape-image-004.html",
       "shape-outside/shape-image/shape-image-005.html",
       "shape-outside/shape-image/shape-image-006.html",
+      "shape-outside/shape-image/shape-image-007.html",
       "shape-outside/shape-image/shape-image-012.html",
       "shape-outside/shape-image/shape-image-013.html",
       "shape-outside/shape-image/shape-image-014.html",
@@ -21916,7 +21926,6 @@
      "to": "FAIL",
      "tests": [
       "shape-outside/assorted/float-shape-outside-removed.html",
-      "shape-outside/assorted/float-should-push.html",
       "shape-outside/shape-box/shape-outside-half-border-box-radii-001.tentative.html",
       "shape-outside/shape-box/shape-outside-half-border-box-radii-002.tentative.html",
       "shape-outside/shape-image/shape-image-029.html"
@@ -21959,7 +21968,7 @@
   },
   {
    "path": "css/css-sizing",
-   "generatedAt": "2026-12-26T22:23:43.790Z",
+   "generatedAt": "2026-12-27T21:27:28.168Z",
    "groups": [
     {
      "type": "pass",
@@ -22618,7 +22627,7 @@
   },
   {
    "path": "css/css-speech",
-   "generatedAt": "2026-12-26T22:23:50.638Z",
+   "generatedAt": "2026-12-27T21:27:33.140Z",
    "groups": [
     {
      "type": "unchanged",
@@ -22642,7 +22651,7 @@
   },
   {
    "path": "css/css-style-attr",
-   "generatedAt": "2026-12-26T22:24:01.781Z",
+   "generatedAt": "2026-12-27T21:27:45.299Z",
    "groups": [
     {
      "type": "improvement",
@@ -22678,7 +22687,7 @@
   },
   {
    "path": "css/css-syntax",
-   "generatedAt": "2026-12-26T22:24:03.375Z",
+   "generatedAt": "2026-12-27T21:27:47.105Z",
    "groups": [
     {
      "type": "pass",
@@ -22692,7 +22701,7 @@
   },
   {
    "path": "css/css-tables",
-   "generatedAt": "2026-12-26T22:26:27.126Z",
+   "generatedAt": "2026-12-27T21:29:50.688Z",
    "groups": [
     {
      "type": "known-fail",
@@ -22932,7 +22941,7 @@
   },
   {
    "path": "css/css-text",
-   "generatedAt": "2026-12-26T22:46:29.374Z",
+   "generatedAt": "2026-12-27T21:47:54.794Z",
    "groups": [
     {
      "type": "pass",
@@ -22955,6 +22964,8 @@
       "boundary-shaping/boundary-shaping-010.html",
       "hanging-punctuation/hanging-punctuation-allow-end-basic.html",
       "hanging-punctuation/hanging-punctuation-block-bound-001.html",
+      "hanging-punctuation/hanging-punctuation-first-bidi-001.html",
+      "hanging-punctuation/hanging-punctuation-first-ruby-001.html",
       "hanging-punctuation/hanging-punctuation-force-end-001.xht",
       "hanging-punctuation/hanging-punctuation-inline-001.html",
       "hanging-punctuation/hanging-punctuation-last-001.xht",
@@ -24289,6 +24300,8 @@
       "text-transform/text-transform-full-size-kana-008.html",
       "text-transform/text-transform-fullwidth-008.html",
       "text-transform/text-transform-tailoring-document-lang-dynamic.html",
+      "text-transform/text-transform-tailoring-dynamic.html",
+      "text-transform/text-transform-uppercase-dynamic.html",
       "text-transform/text-transform-upperlower-016.html",
       "white-space/break-spaces-003.html",
       "white-space/break-spaces-006.html",
@@ -24509,7 +24522,6 @@
       "line-breaking/line-breaking-019.html",
       "text-transform/text-transform-fullwidth-009.html",
       "text-transform/text-transform-multiple-001.html",
-      "text-transform/text-transform-tailoring-dynamic.html",
       "word-space-transform/word-space-transform-009.html"
      ]
     },
@@ -24572,7 +24584,6 @@
      "to": "FAIL",
      "tests": [
       "text-fit/text-emphasis.html",
-      "text-transform/text-transform-uppercase-dynamic.html",
       "white-space/text-wrap-balance-float-003.html",
       "white-space/text-wrap-balance-float-004.html"
      ]
@@ -24590,7 +24601,7 @@
   },
   {
    "path": "css/css-text-decor",
-   "generatedAt": "2026-12-26T22:51:21.756Z",
+   "generatedAt": "2026-12-27T21:52:04.510Z",
    "groups": [
     {
      "type": "pass",
@@ -25044,7 +25055,7 @@
   },
   {
    "path": "css/css-transforms",
-   "generatedAt": "2026-12-26T23:00:18.008Z",
+   "generatedAt": "2026-12-27T22:01:14.521Z",
    "groups": [
     {
      "type": "pass",
@@ -25884,7 +25895,7 @@
   },
   {
    "path": "css/css-transitions",
-   "generatedAt": "2026-12-26T23:00:42.335Z",
+   "generatedAt": "2026-12-27T22:01:35.103Z",
    "groups": [
     {
      "type": "known-fail",
@@ -25979,7 +25990,7 @@
   },
   {
    "path": "css/css-typed-om",
-   "generatedAt": "2026-12-26T23:00:46.758Z",
+   "generatedAt": "2026-12-27T22:01:38.672Z",
    "groups": [
     {
      "type": "pass",
@@ -25997,7 +26008,7 @@
   },
   {
    "path": "css/css-ui",
-   "generatedAt": "2026-12-26T23:12:29.222Z",
+   "generatedAt": "2026-12-27T22:12:05.704Z",
    "groups": [
     {
      "type": "pass",
@@ -27248,7 +27259,7 @@
   },
   {
    "path": "css/css-values",
-   "generatedAt": "2026-12-26T23:15:07.216Z",
+   "generatedAt": "2026-12-27T22:14:48.613Z",
    "groups": [
     {
      "type": "pass",
@@ -27390,6 +27401,7 @@
       "urls/integrity/url-import-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-after-load-without-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-negative.sub.html",
+      "vh-update-and-transition-in-subframe.html",
       "vh-zero-support.html",
       "viewport-unit-011.html",
       "viewport-units-scrollbars-dynamic-001.html",
@@ -27501,8 +27513,7 @@
      "to": "FAIL",
      "tests": [
       "attr-namespace-case-sensitivity.xhtml",
-      "vh-em-inherit.html",
-      "vh-update-and-transition-in-subframe.html"
+      "vh-em-inherit.html"
      ]
     },
     {
@@ -27535,7 +27546,7 @@
   },
   {
    "path": "css/css-variables",
-   "generatedAt": "2026-12-26T23:16:49.762Z",
+   "generatedAt": "2026-12-27T22:16:48.317Z",
    "groups": [
     {
      "type": "pass",
@@ -27738,7 +27749,7 @@
   },
   {
    "path": "css/css-view-transitions",
-   "generatedAt": "2026-12-26T23:22:58.122Z",
+   "generatedAt": "2026-12-27T22:21:27.854Z",
    "groups": [
     {
      "type": "pass",
@@ -27763,6 +27774,7 @@
       "fractional-translation-from-position.html",
       "fractional-translation-from-transform-old.html",
       "fractional-translation-from-transform.html",
+      "html-becomes-fixed.html",
       "iframe-new-has-scrollbar.html",
       "iframe-old-has-scrollbar.html",
       "named-element-with-fix-pos-child-new.html",
@@ -27795,7 +27807,7 @@
       "new-content-transform-change-001.html",
       "no-root-capture.html",
       "nothing-captured.html",
-      "paint-holding-in-iframe-overlap.html",
+      "paint-holding-in-iframe-ancestor-opacity.html",
       "paint-holding-in-iframe-transformed.html",
       "reset-state-after-scrolled-view-transition.html",
       "root-to-shared-animation-start.html",
@@ -27950,7 +27962,6 @@
       "new-content-inline-with-offset-from-containing-block-clipped.html",
       "new-content-intrinsic-aspect-ratio.html",
       "new-content-is-empty-div.html",
-      "new-content-is-inline.html",
       "new-content-object-fit-fill.html",
       "new-content-object-fit-none.html",
       "new-content-object-view-box-clip-path.html",
@@ -27965,6 +27976,7 @@
       "new-content-with-overflow-zoomed.html",
       "new-content-with-overflow.html",
       "new-element-on-start.html",
+      "new-root-vertical-writing-mode.html",
       "no-named-elements.html",
       "no-painting-while-render-blocked.html",
       "no-white-flash-before-activation.html",
@@ -27976,11 +27988,11 @@
       "old-content-captures-opacity.html",
       "old-content-captures-root.html",
       "old-content-container-writing-modes.html",
-      "old-content-element-writing-modes.html",
       "old-content-escapes-clip-with-abspos-child.html",
       "old-content-inline-with-offset-from-containing-block-clipped.html",
       "old-content-intrinsic-aspect-ratio.html",
       "old-content-is-empty-div.html",
+      "old-content-is-inline.html",
       "old-content-object-fit-fill.html",
       "old-content-object-fit-none.html",
       "old-content-object-view-box-clip-path.html",
@@ -27992,9 +28004,9 @@
       "old-root-vertical-writing-mode.html",
       "outer-padding-inner-background.html",
       "paint-holding-in-iframe-named-element.html",
-      "paint-holding-in-iframe-scrolled-into-view.html",
-      "paint-holding-in-iframe-skipped.html",
+      "paint-holding-in-iframe-no-captured-elements.html",
       "paint-holding-in-iframe-transparent.html",
+      "paint-holding-in-iframe.html",
       "pseudo-element-overflow-clip-with-border-radius.html",
       "pseudo-element-overflow-hidden.html",
       "pseudo-element-preserve-3d.html",
@@ -28021,7 +28033,6 @@
       "render-pass-backing-logical-bounds.html",
       "root-captured-as-different-tag.html",
       "root-style-change-during-animation.html",
-      "root-to-shared-animation-end.html",
       "root-to-shared-animation-incoming.html",
       "scoped/active-pseudo.html",
       "scoped/ancestor-display-change.html",
@@ -28081,25 +28092,14 @@
      "tests": [
       "dialog-in-top-layer-during-transition-old.html",
       "new-content-ancestor-clipped-2.html",
+      "new-content-is-inline.html",
       "new-content-object-view-box-clip-path-reference.html",
-      "new-root-vertical-writing-mode.html",
-      "old-content-is-inline.html",
+      "old-content-element-writing-modes.html",
       "old-content-object-view-box-clip-path-reference.html",
-      "paint-holding-in-iframe-no-captured-elements.html",
-      "paint-holding-in-iframe.html",
+      "paint-holding-in-iframe-skipped.html",
+      "root-to-shared-animation-end.html",
       "scoped/scope-replaced-elements.html",
-      "scoped/scroller-with-child.html",
       "view-transition-waituntil-animation-manipulation.html"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "html-becomes-fixed.html",
-      "new-content-has-scrollbars.html",
-      "old-content-has-scrollbars.html"
      ]
     },
     {
@@ -28112,11 +28112,22 @@
      ]
     },
     {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "new-content-has-scrollbars.html",
+      "old-content-has-scrollbars.html",
+      "scoped/scroller-with-child.html"
+     ]
+    },
+    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "paint-holding-in-iframe-ancestor-opacity.html"
+      "paint-holding-in-iframe-overlap.html",
+      "paint-holding-in-iframe-scrolled-into-view.html"
      ]
     },
     {
@@ -28131,7 +28142,7 @@
   },
   {
    "path": "css/css-viewport",
-   "generatedAt": "2026-12-26T23:24:38.699Z",
+   "generatedAt": "2026-12-27T22:22:41.486Z",
    "groups": [
     {
      "type": "pass",
@@ -28299,7 +28310,7 @@
   },
   {
    "path": "css/css-will-change",
-   "generatedAt": "2026-12-26T23:25:10.989Z",
+   "generatedAt": "2026-12-27T22:23:06.316Z",
    "groups": [
     {
      "type": "pass",
@@ -28373,7 +28384,7 @@
   },
   {
    "path": "css/css-writing-modes",
-   "generatedAt": "2026-12-26T23:41:57.990Z",
+   "generatedAt": "2026-12-27T22:37:57.337Z",
    "groups": [
     {
      "type": "pass",
@@ -28843,7 +28854,6 @@
       "orthogonal-root-resize-icb-002.html",
       "orthogonal-root-resize-icb-003.html",
       "orthogonal-root-resize-icb-004.html",
-      "orthogonal-root-resize-icb-005.html",
       "orthogonal-root-resize-icb-006.html",
       "orthogonal-root-resize-icb-007.html",
       "orthogonal-static-position-margin.html",
@@ -29585,6 +29595,14 @@
      ]
     },
     {
+     "type": "error",
+     "from": "PASS",
+     "to": "ERROR",
+     "tests": [
+      "orthogonal-root-resize-icb-005.html"
+     ]
+    },
+    {
      "type": "unchanged",
      "from": "MANUAL",
      "to": "MANUAL",
@@ -29678,7 +29696,7 @@
   },
   {
    "path": "css/fill-stroke",
-   "generatedAt": "2026-12-26T23:42:00.351Z",
+   "generatedAt": "2026-12-27T22:37:59.482Z",
    "groups": [
     {
      "type": "pass",
@@ -29692,7 +29710,7 @@
   },
   {
    "path": "css/filter-effects",
-   "generatedAt": "2026-12-26T23:46:40.662Z",
+   "generatedAt": "2026-12-27T22:42:16.718Z",
    "groups": [
     {
      "type": "known-fail",
@@ -29983,7 +30001,6 @@
       "feDropShadow-negative-deviation.svg",
       "feGaussianBlur-negative-deviation.svg",
       "feGaussianBlur-stdDeviation-axis-zero.html",
-      "feImage-orientation.tentative.html",
       "feconvolve-divisor.html",
       "feconvolvematrix-order-removal.html",
       "feimage-element-ref-geometry.html",
@@ -30117,6 +30134,7 @@
      "to": "FAIL",
      "tests": [
       "feGaussianBlur-edgeMode-duplicate.svg",
+      "feImage-orientation.tentative.html",
       "filter-target-offscreen-below-viewport-001.html",
       "filter-target-offscreen-below-viewport-002.html",
       "filter-target-offscreen-below-viewport-003.html",
@@ -30161,7 +30179,7 @@
   },
   {
    "path": "css/mediaqueries",
-   "generatedAt": "2026-12-26T23:47:22.718Z",
+   "generatedAt": "2026-12-27T22:42:55.638Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30176,6 +30194,7 @@
       "at-custom-media-basic.html",
       "device-aspect-ratio-002.html",
       "device-aspect-ratio-003.html",
+      "min-width-tables-001.html",
       "mq-calc-008.html",
       "mq-calc-sign-function-003.html",
       "mq-invalid-media-type-006.html",
@@ -30193,7 +30212,6 @@
       "device-aspect-ratio-004.html",
       "device-aspect-ratio-006.html",
       "min-width-001.xht",
-      "min-width-tables-001.html",
       "mq-calc-006.html",
       "mq-calc-sign-function-006.html",
       "mq-deprecated-001.html",
@@ -30260,7 +30278,7 @@
   },
   {
    "path": "css/motion",
-   "generatedAt": "2026-12-26T23:48:31.654Z",
+   "generatedAt": "2026-12-27T22:43:58.162Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30401,7 +30419,7 @@
   },
   {
    "path": "css/printing",
-   "generatedAt": "2026-12-26T23:49:01.159Z",
+   "generatedAt": "2026-12-27T22:44:28.309Z",
    "groups": [
     {
      "type": "pass",
@@ -30417,9 +30435,6 @@
       "filter-on-image-001-print.html",
       "filter-on-image-002-print.html",
       "fixed-container-query-removal-crash-print.html",
-      "fixed-generated-content-reconstruct-crash-print.html",
-      "fixed-generated-content-whitespace-crash-print.html",
-      "fixed-pos-object-pdf-crash-print.html",
       "fragmented-inline-block-001-print.html",
       "fragmented-inline-block-002-print.html",
       "huge-font-crash-print.html",
@@ -30458,12 +30473,29 @@
       "pseudo-animations-print.html",
       "table-overflow-quirks-frameset-crash-print.html"
      ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "fixed-generated-content-reconstruct-crash-print.html",
+      "fixed-generated-content-whitespace-crash-print.html"
+     ]
+    },
+    {
+     "type": "error",
+     "from": "PASS",
+     "to": "ERROR",
+     "tests": [
+      "fixed-pos-object-pdf-crash-print.html"
+     ]
     }
    ]
   },
   {
    "path": "css/selectors",
-   "generatedAt": "2026-12-26T23:53:55.598Z",
+   "generatedAt": "2026-12-27T22:48:13.697Z",
    "groups": [
     {
      "type": "pass",
