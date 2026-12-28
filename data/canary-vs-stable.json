@@ -4,9 +4,9 @@
  "kind": "canary",
  "actual": {
   "label": "canary",
-  "commit": "8c639cc62dac343063af99c849bb7d8346e64f96",
-  "deployedAt": "2026-12-27T17:24:49Z",
-  "url": "https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/"
+  "commit": "a1bf067c5abae71786c31e7799c070ebcf56d88b",
+  "deployedAt": "2026-12-28T18:25:23Z",
+  "url": "https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/"
  },
  "baseline": {
   "label": "v2.47.2",
@@ -14,19 +14,19 @@
   "releasedAt": "2026-12-05T13:30:38Z",
   "url": "https://vivliostyle.github.io/viewer/v2.47.2/"
  },
- "startedAt": "2026-12-27T17:38:50.363Z",
+ "startedAt": "2026-12-28T18:30:58.669Z",
  "wpt": {
-  "revision": "4ad746aa56904f76f7ae069c404c66de1e30564d"
+  "revision": "2c2e79b60e1c9448fe1bd76a8e851215fe6d038f"
  },
  "browser": {
   "name": "Chromium",
   "version": "161.0.8219.4"
  },
- "completedAt": "2026-12-27T22:48:13.697Z",
+ "completedAt": "2026-12-28T23:36:41.731Z",
  "modules": [
   {
    "path": "css/CSS2",
-   "generatedAt": "2026-12-27T18:54:18.963Z",
+   "generatedAt": "2026-12-28T19:44:54.821Z",
    "groups": [
     {
      "type": "pass",
@@ -321,7 +321,6 @@
       "backgrounds/background-root-006.xht",
       "backgrounds/background-root-011.xht",
       "backgrounds/background-root-013b.xht",
-      "backgrounds/background-root-014b.xht",
       "backgrounds/background-root-017.xht",
       "backgrounds/background-root-020.xht",
       "bidi-005.xht",
@@ -603,14 +602,10 @@
       "borders/border-left-color-applies-to-012.xht",
       "borders/border-left-color-applies-to-013.xht",
       "borders/border-left-color-applies-to-015.xht",
-      "borders/border-left-style-001.xht",
       "borders/border-left-style-002.xht",
-      "borders/border-left-style-005.xht",
-      "borders/border-left-width-001.xht",
       "borders/border-left-width-002.xht",
       "borders/border-left-width-003.xht",
       "borders/border-left-width-004.xht",
-      "borders/border-left-width-005.xht",
       "borders/border-left-width-006.xht",
       "borders/border-left-width-007.xht",
       "borders/border-left-width-012.xht",
@@ -3778,7 +3773,6 @@
       "positioning/bottom-offset-percentage-001.xht",
       "positioning/dynamic-top-change-001.xht",
       "positioning/dynamic-top-change-002.xht",
-      "positioning/dynamic-top-change-003.xht",
       "positioning/dynamic-top-change-004.xht",
       "positioning/left-004.xht",
       "positioning/left-005.xht",
@@ -5000,6 +4994,7 @@
       "text/text-indent-020.xht",
       "text/text-indent-028.xht",
       "text/text-indent-029.xht",
+      "text/text-indent-030.xht",
       "text/text-indent-031.xht",
       "text/text-indent-032.xht",
       "text/text-indent-040.xht",
@@ -5433,7 +5428,6 @@
       "visuren/emptyspan-2.html",
       "visuren/emptyspan-3.html",
       "visuren/emptyspan-4.html",
-      "visuren/fixed-pos-stacking-001.xht",
       "visuren/inherit-static-offset-001.xht",
       "visuren/inherit-static-offset-002.xht",
       "visuren/inherit-static-offset-003.xht",
@@ -5501,17 +5495,13 @@
      ]
     },
     {
-     "type": "known-fail",
+     "type": "changed-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
       "abspos/abspos-containing-block-initial-004b.xht",
       "abspos/abspos-containing-block-initial-004d.xht",
       "abspos/abspos-containing-block-initial-004f.xht",
-      "abspos/abspos-containing-block-initial-009a.xht",
-      "abspos/abspos-containing-block-initial-009b.xht",
-      "abspos/abspos-containing-block-initial-009e.xht",
-      "abspos/abspos-containing-block-initial-009f.xht",
       "backgrounds/background-attachment-applies-to-001.xht",
       "backgrounds/background-attachment-applies-to-002.xht",
       "backgrounds/background-attachment-applies-to-003.xht",
@@ -5524,6 +5514,148 @@
       "backgrounds/background-attachment-applies-to-013.xht",
       "backgrounds/background-attachment-applies-to-014.xht",
       "backgrounds/background-attachment-applies-to-015.xht",
+      "backgrounds/background-position-001.xht",
+      "backgrounds/background-position-002.xht",
+      "backgrounds/background-root-008.xht",
+      "backgrounds/background-root-023.xht",
+      "box-display/block-in-inline-relpos-002.xht",
+      "box-display/containing-block-007.xht",
+      "box-display/containing-block-010.xht",
+      "box-display/display-007.xht",
+      "colors/color-applies-to-014.xht",
+      "css1/c11-import-000.xht",
+      "css1/c5525-fltmult-000.xht",
+      "floats/float-nowrap-7.html",
+      "floats/float-nowrap-8.html",
+      "floats/float-nowrap-9.html",
+      "floats-clear/clear-applies-to-001.xht",
+      "floats-clear/clear-applies-to-002.xht",
+      "floats-clear/clear-applies-to-003.xht",
+      "floats-clear/clear-applies-to-004.xht",
+      "floats-clear/clear-applies-to-005.xht",
+      "floats-clear/clear-applies-to-006.xht",
+      "floats-clear/clear-applies-to-007.xht",
+      "floats-clear/clear-applies-to-012.xht",
+      "floats-clear/clear-applies-to-014.xht",
+      "floats-clear/clear-applies-to-015.xht",
+      "generated-content/before-after-positioned-002.html",
+      "generated-content/content-067.xht",
+      "generated-content/content-085.xht",
+      "generated-content/content-096.xht",
+      "generated-content/content-123.xht",
+      "generated-content/content-131.xht",
+      "generated-content/content-173.xht",
+      "linebox/vertical-align-baseline-004a.xht",
+      "linebox/vertical-align-baseline-005a.xht",
+      "margin-padding-clear/margin-collapse-020.xht",
+      "margin-padding-clear/margin-collapse-039.xht",
+      "margin-padding-clear/margin-collapse-040.xht",
+      "margin-padding-clear/margin-collapse-041.xht",
+      "margin-padding-clear/margin-collapse-103.xht",
+      "normal-flow/block-in-inline-remove-000.xht",
+      "normal-flow/blocks-025.xht",
+      "normal-flow/min-height-applies-to-014.xht",
+      "normal-flow/video-controls-paint-order.html",
+      "positioning/abspos-containing-block-001.xht",
+      "positioning/abspos-containing-block-003.xht",
+      "positioning/abspos-containing-block-005.xht",
+      "positioning/abspos-containing-block-006.xht",
+      "positioning/position-fixed-007.xht",
+      "selectors/first-letter-quote-002.xht",
+      "selectors/first-letter-quote-005.xht",
+      "selectors/first-line-pseudo-016.xht",
+      "syntax/declarations-009.xht",
+      "syntax/escapes-000.xht",
+      "syntax/uri-013.xht",
+      "tables/border-collapse-dynamic-rowgroup-001.xht",
+      "tables/border-collapse-dynamic-rowgroup-002.xht",
+      "tables/border-collapse-dynamic-rowgroup-003.xht",
+      "tables/border-collapse-dynamic-table-001.xht",
+      "tables/border-collapse-dynamic-table-002.xht",
+      "tables/border-collapse-dynamic-table-003.xht",
+      "tables/table-anonymous-objects-079.xht",
+      "tables/table-anonymous-objects-080.xht",
+      "tables/table-anonymous-objects-081.xht",
+      "tables/table-anonymous-objects-082.xht",
+      "tables/table-anonymous-objects-083.xht",
+      "tables/table-anonymous-objects-084.xht",
+      "tables/table-anonymous-objects-085.xht",
+      "tables/table-anonymous-objects-086.xht",
+      "tables/table-anonymous-objects-099.xht",
+      "tables/table-anonymous-objects-100.xht",
+      "tables/table-anonymous-objects-101.xht",
+      "tables/table-anonymous-objects-102.xht",
+      "tables/table-anonymous-objects-103.xht",
+      "tables/table-anonymous-objects-104.xht",
+      "tables/table-anonymous-objects-105.xht",
+      "tables/table-anonymous-objects-106.xht",
+      "tables/table-anonymous-objects-107.xht",
+      "tables/table-anonymous-objects-108.xht",
+      "tables/table-anonymous-objects-109.xht",
+      "tables/table-anonymous-objects-110.xht",
+      "tables/table-anonymous-objects-111.xht",
+      "tables/table-anonymous-objects-112.xht",
+      "tables/table-anonymous-objects-113.xht",
+      "tables/table-anonymous-objects-114.xht",
+      "tables/table-anonymous-objects-123.xht",
+      "tables/table-anonymous-objects-124.xht",
+      "tables/table-anonymous-objects-125.xht",
+      "tables/table-anonymous-objects-126.xht",
+      "tables/table-anonymous-objects-127.xht",
+      "tables/table-anonymous-objects-128.xht",
+      "tables/table-anonymous-objects-129.xht",
+      "tables/table-anonymous-objects-130.xht",
+      "tables/table-anonymous-objects-131.xht",
+      "tables/table-anonymous-objects-132.xht",
+      "tables/table-anonymous-objects-133.xht",
+      "tables/table-anonymous-objects-134.xht",
+      "tables/table-anonymous-objects-135.xht",
+      "tables/table-anonymous-objects-136.xht",
+      "tables/table-anonymous-objects-137.xht",
+      "tables/table-anonymous-objects-138.xht",
+      "tables/table-anonymous-objects-139.xht",
+      "tables/table-anonymous-objects-140.xht",
+      "tables/table-anonymous-objects-141.xht",
+      "tables/table-anonymous-objects-142.xht",
+      "tables/table-anonymous-objects-143.xht",
+      "tables/table-anonymous-objects-144.xht",
+      "tables/table-anonymous-objects-145.xht",
+      "tables/table-anonymous-objects-146.xht",
+      "tables/table-anonymous-objects-147.xht",
+      "tables/table-anonymous-objects-148.xht",
+      "tables/table-anonymous-objects-149.xht",
+      "tables/table-anonymous-objects-150.xht",
+      "tables/table-anonymous-objects-151.xht",
+      "tables/table-anonymous-objects-152.xht",
+      "tables/table-anonymous-objects-153.xht",
+      "tables/table-anonymous-objects-154.xht",
+      "tables/table-anonymous-objects-155.xht",
+      "tables/table-anonymous-objects-156.xht",
+      "tables/table-anonymous-objects-157.xht",
+      "tables/table-anonymous-objects-158.xht",
+      "tables/table-anonymous-objects-159.xht",
+      "tables/table-anonymous-objects-160.xht",
+      "tables/table-anonymous-objects-161.xht",
+      "tables/table-anonymous-objects-162.xht",
+      "tables/table-anonymous-objects-163.xht",
+      "tables/table-anonymous-objects-164.xht",
+      "tables/table-anonymous-objects-166.xht",
+      "text/word-spacing-applies-to-007.xht",
+      "visuren/remove-split-inline-1.html",
+      "pagination/float-page-break-inside-avoid-7-print.html",
+      "pagination/float-page-break-inside-avoid-8-print.html",
+      "pagination/table-page-break-inside-avoid-8-print.html"
+     ]
+    },
+    {
+     "type": "known-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "abspos/abspos-containing-block-initial-009a.xht",
+      "abspos/abspos-containing-block-initial-009b.xht",
+      "abspos/abspos-containing-block-initial-009e.xht",
+      "abspos/abspos-containing-block-initial-009f.xht",
       "backgrounds/background-bg-pos-204.xht",
       "backgrounds/background-bg-pos-206.xht",
       "backgrounds/background-bg-pos-208.xht",
@@ -5556,7 +5688,6 @@
       "backgrounds/background-position-applies-to-013e.xht",
       "backgrounds/background-root-002.xht",
       "backgrounds/background-root-007.xht",
-      "backgrounds/background-root-008.xht",
       "backgrounds/background-root-009.xht",
       "backgrounds/background-root-010.xht",
       "backgrounds/background-root-012b.xht",
@@ -5564,7 +5695,6 @@
       "backgrounds/background-root-016.xht",
       "backgrounds/background-root-018.xht",
       "backgrounds/background-root-019.xht",
-      "backgrounds/background-root-023.xht",
       "backgrounds/background-root-024.xht",
       "backgrounds/background-root-101.xht",
       "backgrounds/background-root-102.xht",
@@ -5589,8 +5719,6 @@
       "box/negative-margin-inline-004.html",
       "box/negative-margin-inline-005.html",
       "box/negative-margin-inline-006.html",
-      "box-display/containing-block-007.xht",
-      "box-display/containing-block-010.xht",
       "box-display/delete-block-in-inlines-beginning-001.xht",
       "box-display/delete-block-in-inlines-end-001.xht",
       "box-display/delete-block-in-inlines-middle-001.xht",
@@ -5633,7 +5761,6 @@
       "box-display/root-canvas-001.xht",
       "cascade/at-import-004.xht",
       "cascade/at-import-006.xht",
-      "cascade/at-import-009.xht",
       "cascade/inherit-computed-001.html",
       "cascade-import/cascade-import-dynamic-control.xht",
       "colors/color-applies-to-001.xht",
@@ -5698,7 +5825,6 @@
       "generated-content/before-after-002.xht",
       "generated-content/before-after-dynamic-attr-001.xht",
       "generated-content/before-after-dynamic-restyle-001.xht",
-      "generated-content/before-after-positioned-002.html",
       "generated-content/before-content-display-001.xht",
       "generated-content/before-content-display-005.xht",
       "generated-content/before-content-display-007.xht",
@@ -5738,7 +5864,6 @@
       "margin-padding-clear/margin-bottom-applies-to-014.xht",
       "margin-padding-clear/margin-bottom-applies-to-015.xht",
       "margin-padding-clear/margin-collapse-038.xht",
-      "margin-padding-clear/margin-collapse-103.xht",
       "margin-padding-clear/margin-collapse-min-height-001.xht",
       "media/media-dependency-001.xht",
       "media/media-dependency-002.xht",
@@ -5808,21 +5933,14 @@
       "positioning/absolute-non-replaced-width-022.xht",
       "positioning/absolute-non-replaced-width-023.xht",
       "positioning/absolute-non-replaced-width-024.xht",
-      "positioning/abspos-013.xht",
-      "positioning/abspos-015.xht",
-      "positioning/abspos-017.xht",
-      "positioning/abspos-019.xht",
       "positioning/abspos-024.xht",
-      "positioning/abspos-containing-block-001.xht",
       "positioning/abspos-containing-block-002.xht",
-      "positioning/abspos-containing-block-003.xht",
       "positioning/abspos-containing-block-004.xht",
       "positioning/abspos-containing-block-007.xht",
       "positioning/abspos-containing-block-008.xht",
       "positioning/abspos-containing-block-009.xht",
       "positioning/abspos-containing-block-010.xht",
       "positioning/abspos-inline-007.xht",
-      "positioning/position-fixed-007.xht",
       "positioning/position-relative-031.xht",
       "positioning/position-relative-035.xht",
       "selectors/dynamic-sibling-combinator-001.xht",
@@ -5886,7 +6004,6 @@
       "syntax/content-type-000.xht",
       "syntax/content-type-001.xht",
       "syntax/eof-004.xht",
-      "syntax/escaped-ident-002.xht",
       "syntax/escaped-url-001.xht",
       "syntax/escapes-014.xht",
       "syntax/escapes-015.xht",
@@ -6037,6 +6154,7 @@
       "borders/border-conflict-style-107.html",
       "box-display/containing-block-002.xht",
       "box-display/containing-block-005.xht",
+      "cascade/at-import-009.xht",
       "cascade-import/cascade-import-001.xht",
       "css-e-notation-test-2.html",
       "css1/c5525-fltmrgn-000.xht",
@@ -6112,6 +6230,10 @@
       "normal-flow/max-width-106.xht",
       "normal-flow/min-height-applies-to-013.xht",
       "normal-flow/width-applies-to-014.xht",
+      "positioning/abspos-013.xht",
+      "positioning/abspos-015.xht",
+      "positioning/abspos-017.xht",
+      "positioning/abspos-019.xht",
       "positioning/abspos-028.xht",
       "positioning/abspos-float-with-inline-container.html",
       "positioning/abspos-negative-margin-001.html",
@@ -6147,6 +6269,7 @@
       "syntax/core-syntax-001.xht",
       "syntax/eof-003.xht",
       "syntax/eof-005.xht",
+      "syntax/escaped-ident-002.xht",
       "syntax/escaped-ident-spaces-007.xht",
       "syntax/escaped-newline-001.xht",
       "syntax/malformed-decl-008.xht",
@@ -6221,136 +6344,7 @@
      "to": "FAIL",
      "tests": [
       "abspos/hypothetical-box-dynamic.html",
-      "text/text-indent-030.xht"
-     ]
-    },
-    {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "backgrounds/background-position-001.xht",
-      "backgrounds/background-position-002.xht",
-      "box-display/block-in-inline-relpos-002.xht",
-      "box-display/display-007.xht",
-      "colors/color-applies-to-014.xht",
-      "css1/c11-import-000.xht",
-      "css1/c5525-fltmult-000.xht",
-      "floats/float-nowrap-7.html",
-      "floats/float-nowrap-8.html",
-      "floats/float-nowrap-9.html",
-      "floats-clear/clear-applies-to-001.xht",
-      "floats-clear/clear-applies-to-002.xht",
-      "floats-clear/clear-applies-to-003.xht",
-      "floats-clear/clear-applies-to-004.xht",
-      "floats-clear/clear-applies-to-005.xht",
-      "floats-clear/clear-applies-to-006.xht",
-      "floats-clear/clear-applies-to-007.xht",
-      "floats-clear/clear-applies-to-012.xht",
-      "floats-clear/clear-applies-to-014.xht",
-      "floats-clear/clear-applies-to-015.xht",
-      "generated-content/content-067.xht",
-      "generated-content/content-085.xht",
-      "generated-content/content-096.xht",
-      "generated-content/content-123.xht",
-      "generated-content/content-131.xht",
-      "generated-content/content-173.xht",
-      "linebox/vertical-align-baseline-004a.xht",
-      "linebox/vertical-align-baseline-005a.xht",
-      "margin-padding-clear/margin-collapse-020.xht",
-      "margin-padding-clear/margin-collapse-039.xht",
-      "margin-padding-clear/margin-collapse-040.xht",
-      "margin-padding-clear/margin-collapse-041.xht",
-      "normal-flow/block-in-inline-remove-000.xht",
-      "normal-flow/blocks-025.xht",
-      "normal-flow/min-height-applies-to-014.xht",
-      "normal-flow/video-controls-paint-order.html",
-      "positioning/abspos-containing-block-005.xht",
-      "positioning/abspos-containing-block-006.xht",
-      "selectors/first-letter-quote-002.xht",
-      "selectors/first-letter-quote-005.xht",
-      "selectors/first-line-pseudo-016.xht",
-      "syntax/declarations-009.xht",
-      "syntax/escapes-000.xht",
-      "syntax/uri-013.xht",
-      "tables/border-collapse-dynamic-rowgroup-001.xht",
-      "tables/border-collapse-dynamic-rowgroup-002.xht",
-      "tables/border-collapse-dynamic-rowgroup-003.xht",
-      "tables/border-collapse-dynamic-table-001.xht",
-      "tables/border-collapse-dynamic-table-002.xht",
-      "tables/border-collapse-dynamic-table-003.xht",
-      "tables/table-anonymous-objects-079.xht",
-      "tables/table-anonymous-objects-080.xht",
-      "tables/table-anonymous-objects-081.xht",
-      "tables/table-anonymous-objects-082.xht",
-      "tables/table-anonymous-objects-083.xht",
-      "tables/table-anonymous-objects-084.xht",
-      "tables/table-anonymous-objects-085.xht",
-      "tables/table-anonymous-objects-086.xht",
-      "tables/table-anonymous-objects-099.xht",
-      "tables/table-anonymous-objects-100.xht",
-      "tables/table-anonymous-objects-101.xht",
-      "tables/table-anonymous-objects-102.xht",
-      "tables/table-anonymous-objects-103.xht",
-      "tables/table-anonymous-objects-104.xht",
-      "tables/table-anonymous-objects-105.xht",
-      "tables/table-anonymous-objects-106.xht",
-      "tables/table-anonymous-objects-107.xht",
-      "tables/table-anonymous-objects-108.xht",
-      "tables/table-anonymous-objects-109.xht",
-      "tables/table-anonymous-objects-110.xht",
-      "tables/table-anonymous-objects-111.xht",
-      "tables/table-anonymous-objects-112.xht",
-      "tables/table-anonymous-objects-113.xht",
-      "tables/table-anonymous-objects-114.xht",
-      "tables/table-anonymous-objects-123.xht",
-      "tables/table-anonymous-objects-124.xht",
-      "tables/table-anonymous-objects-125.xht",
-      "tables/table-anonymous-objects-126.xht",
-      "tables/table-anonymous-objects-127.xht",
-      "tables/table-anonymous-objects-128.xht",
-      "tables/table-anonymous-objects-129.xht",
-      "tables/table-anonymous-objects-130.xht",
-      "tables/table-anonymous-objects-131.xht",
-      "tables/table-anonymous-objects-132.xht",
-      "tables/table-anonymous-objects-133.xht",
-      "tables/table-anonymous-objects-134.xht",
-      "tables/table-anonymous-objects-135.xht",
-      "tables/table-anonymous-objects-136.xht",
-      "tables/table-anonymous-objects-137.xht",
-      "tables/table-anonymous-objects-138.xht",
-      "tables/table-anonymous-objects-139.xht",
-      "tables/table-anonymous-objects-140.xht",
-      "tables/table-anonymous-objects-141.xht",
-      "tables/table-anonymous-objects-142.xht",
-      "tables/table-anonymous-objects-143.xht",
-      "tables/table-anonymous-objects-144.xht",
-      "tables/table-anonymous-objects-145.xht",
-      "tables/table-anonymous-objects-146.xht",
-      "tables/table-anonymous-objects-147.xht",
-      "tables/table-anonymous-objects-148.xht",
-      "tables/table-anonymous-objects-149.xht",
-      "tables/table-anonymous-objects-150.xht",
-      "tables/table-anonymous-objects-151.xht",
-      "tables/table-anonymous-objects-152.xht",
-      "tables/table-anonymous-objects-153.xht",
-      "tables/table-anonymous-objects-154.xht",
-      "tables/table-anonymous-objects-155.xht",
-      "tables/table-anonymous-objects-156.xht",
-      "tables/table-anonymous-objects-157.xht",
-      "tables/table-anonymous-objects-158.xht",
-      "tables/table-anonymous-objects-159.xht",
-      "tables/table-anonymous-objects-160.xht",
-      "tables/table-anonymous-objects-161.xht",
-      "tables/table-anonymous-objects-162.xht",
-      "tables/table-anonymous-objects-163.xht",
-      "tables/table-anonymous-objects-164.xht",
-      "tables/table-anonymous-objects-166.xht",
-      "text/word-spacing-applies-to-007.xht",
-      "visuren/remove-split-inline-1.html",
-      "pagination/float-page-break-inside-avoid-7-print.html",
-      "pagination/float-page-break-inside-avoid-8-print.html",
-      "pagination/table-page-break-inside-avoid-8-print.html"
+      "positioning/dynamic-top-change-003.xht"
      ]
     },
     {
@@ -6358,6 +6352,7 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "backgrounds/background-root-014b.xht",
       "floats/float-nowrap-3-ref.html",
       "generated-content/before-after-display-types-001.xht",
       "generated-content/before-after-positioned-001.xht",
@@ -6366,6 +6361,7 @@
       "text/letter-spacing-applies-to-007.xht",
       "text/text-indent-applies-to-007.xht",
       "text/text-indent-rtl-002.xht",
+      "visuren/fixed-pos-stacking-001.xht",
       "visuren/float-inside-inline-between-blocks-1.html",
       "pagination/float-page-break-inside-avoid-5-print.html",
       "pagination/float-page-break-inside-avoid-6-print.html",
@@ -6383,6 +6379,10 @@
      "from": "ERROR",
      "to": "ERROR",
      "tests": [
+      "borders/border-left-style-001.xht",
+      "borders/border-left-style-005.xht",
+      "borders/border-left-width-001.xht",
+      "borders/border-left-width-005.xht",
       "normal-flow/cross-domain-iframe-paint-order.sub.html",
       "visufx/overflow-propagation-001b.html",
       "visufx/overflow-propagation-001c.html"
@@ -6395,18 +6395,12 @@
      "tests": [
       "backgrounds/background-012.xht",
       "backgrounds/background-019.xht",
-      "backgrounds/background-027.xht",
-      "backgrounds/background-032.xht",
-      "backgrounds/background-039.xht",
       "backgrounds/background-042.xht",
-      "backgrounds/background-044.xht",
       "backgrounds/background-045.xht",
       "backgrounds/background-046.xht",
       "backgrounds/background-049.xht",
       "backgrounds/background-054.xht",
       "backgrounds/background-057.xht",
-      "backgrounds/background-062.xht",
-      "backgrounds/background-065.xht",
       "backgrounds/background-066.xht",
       "backgrounds/background-067.xht",
       "backgrounds/background-069.xht",
@@ -6606,10 +6600,8 @@
       "backgrounds/background-324.xht",
       "backgrounds/background-325.xht",
       "backgrounds/background-330.xht",
+      "backgrounds/background-animated-001.xht",
       "backgrounds/background-attachment-001.xht",
-      "backgrounds/background-attachment-002.xht",
-      "backgrounds/background-attachment-003.xht",
-      "backgrounds/background-attachment-004.xht",
       "backgrounds/background-attachment-005.xht",
       "backgrounds/background-attachment-006.xht",
       "backgrounds/background-attachment-007.xht",
@@ -6619,7 +6611,6 @@
       "backgrounds/background-position-201.xht",
       "backgrounds/background-root-012a.xht",
       "backgrounds/background-root-013a.xht",
-      "backgrounds/background-root-014a.xht",
       "box-display/block-in-inline-004.xht",
       "box-display/block-in-inline-005.xht",
       "box-display/block-in-inline-006.xht",
@@ -6705,10 +6696,8 @@
       "page-box/page-container-000.xht",
       "page-box/page-container-001.xht",
       "page-box/page-container-002.xht",
-      "page-box/page-container-003.xht",
       "page-box/page-container-005.xht",
       "page-box/page-container-006.xht",
-      "page-box/page-container-007.xht",
       "page-box/page-container-008.xht",
       "page-box/page-container-009.xht",
       "page-box/page-container-010.xht",
@@ -6772,10 +6761,7 @@
       "positioning/abspos-inline-005.xht",
       "positioning/abspos-inline-006.xht",
       "positioning/abspos-paged-001.xht",
-      "positioning/position-004.xht",
       "positioning/position-fixed-003.xht",
-      "positioning/position-fixed-004.xht",
-      "positioning/position-fixed-005.xht",
       "positioning/position-relative-020.xht",
       "positioning/position-relative-021.xht",
       "positioning/position-relative-022.xht",
@@ -6916,7 +6902,6 @@
       "ui/overflow-print-001.xht",
       "visufx/overflow-007.xht",
       "visufx/overflow-008.xht",
-      "visufx/overflow-009.html",
       "visufx/visibility-collapse-001.xht"
      ]
     },
@@ -6925,14 +6910,25 @@
      "from": "MANUAL",
      "to": "MANUAL",
      "tests": [
-      "backgrounds/background-animated-001.xht",
+      "backgrounds/background-027.xht",
+      "backgrounds/background-032.xht",
+      "backgrounds/background-039.xht",
+      "backgrounds/background-044.xht",
+      "backgrounds/background-062.xht",
+      "backgrounds/background-065.xht",
+      "backgrounds/background-attachment-002.xht",
+      "backgrounds/background-attachment-003.xht",
+      "backgrounds/background-attachment-004.xht",
+      "backgrounds/background-root-014a.xht",
       "floats-clear/floating-replaced-height-008.xht",
       "floats-clear/floats-129.xht",
       "floats-clear/floats-130.xht",
       "floats-clear/floats-131.xht",
       "floats-clear/floats-137.xht",
       "normal-flow/inline-block-004.xht",
+      "page-box/page-container-003.xht",
       "page-box/page-container-004.xht",
+      "page-box/page-container-007.xht",
       "page-box/page-container-011.xht",
       "page-box/page-props-103.xht",
       "pagination/allowed-page-breaks-001a.xht",
@@ -6956,15 +6952,19 @@
       "positioning/abspos-inline-001.xht",
       "positioning/abspos-inline-002.xht",
       "positioning/abspos-paged-002.xht",
+      "positioning/position-004.xht",
+      "positioning/position-fixed-004.xht",
+      "positioning/position-fixed-005.xht",
       "ui/cursor-024.xht",
-      "ui/overflow-005.xht"
+      "ui/overflow-005.xht",
+      "visufx/overflow-009.html"
      ]
     }
    ]
   },
   {
    "path": "css/WOFF2",
-   "generatedAt": "2026-12-27T18:57:26.982Z",
+   "generatedAt": "2026-12-28T19:48:33.123Z",
    "groups": [
     {
      "type": "pass",
@@ -7282,7 +7282,7 @@
   },
   {
    "path": "css/compositing",
-   "generatedAt": "2026-12-27T18:58:05.700Z",
+   "generatedAt": "2026-12-28T19:49:14.674Z",
    "groups": [
     {
      "type": "pass",
@@ -7334,6 +7334,7 @@
       "mix-blend-mode/mix-blend-mode-stacking-context-002.html",
       "mix-blend-mode/mix-blend-mode-stacking-context-creates-isolation.html",
       "mix-blend-mode/mix-blend-mode-svg.html",
+      "mix-blend-mode/mix-blend-mode-video-sibling.html",
       "mix-blend-mode/mix-blend-mode-with-transform-and-preserve-3D.html",
       "root-element-background-transparency.html",
       "root-element-blend-mode.html",
@@ -7342,26 +7343,11 @@
      ]
     },
     {
-     "type": "expected-change",
-     "from": "PASS",
-     "to": "PASS",
-     "tests": [
-      "mix-blend-mode/mix-blend-mode-video-sibling.html"
-     ]
-    },
-    {
-     "type": "regression",
-     "from": "PASS",
-     "to": "FAIL",
-     "tests": [
-      "mix-blend-mode/mix-blend-mode-video.html"
-     ]
-    },
-    {
      "type": "known-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "mix-blend-mode/mix-blend-mode-video.html",
       "root-element-background-image-transparency-001.html",
       "root-element-background-image-transparency-002.html",
       "root-element-background-image-transparency-003.html",
@@ -7376,7 +7362,7 @@
   },
   {
    "path": "css/css-align",
-   "generatedAt": "2026-12-27T18:59:09.724Z",
+   "generatedAt": "2026-12-28T19:50:24.812Z",
    "groups": [
     {
      "type": "pass",
@@ -7515,10 +7501,10 @@
   },
   {
    "path": "css/css-anchor-position",
-   "generatedAt": "2026-12-27T19:01:47.046Z",
+   "generatedAt": "2026-12-28T19:53:07.902Z",
    "groups": [
     {
-     "type": "known-fail",
+     "type": "changed-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
@@ -7526,46 +7512,29 @@
       "anchor-abspos-to-fixedpos-002.html",
       "anchor-abspos-to-fixedpos-003.html",
       "anchor-center-safe-rtl.html",
-      "anchor-center-scroll-002.html",
-      "anchor-center-scroll-003.html",
-      "anchor-center-scroll-horizontal-wm-001.html",
-      "anchor-center-scroll-vertical-wm-001.html",
-      "anchor-fieldset-001.html",
-      "anchor-fixedpos-nested-scroll-001.html",
-      "anchor-name-dynamic-reflow-root.html",
-      "anchor-position-005.html",
-      "anchor-position-dynamic-006.html",
-      "anchor-position-non-anchored-fallback.html",
-      "anchor-scroll-composited-scrolling-paint-001.html",
-      "anchor-scroll-fixedpos-002.html",
-      "anchor-scroll-fixedpos-nested-001.html",
-      "anchor-scroll-fixedpos.html",
-      "anchor-scroll-nested.html",
-      "anchor-scroll-position-try-015.tentative.html",
-      "anchor-scroll-scrollable-anchor.html",
-      "anchor-scroll-to-sticky-005.html",
-      "anchor-scroll-to-sticky-006.html",
-      "anchor-scroll-update-001.html",
-      "anchor-scroll-update-004.html",
-      "anchor-scroll-update-009.html",
-      "container-queries/anchored-fallback-color-change.html",
-      "container-queries/anchored-fallback-style-containment.html",
-      "grid-lanes-position-area-basic.html",
-      "inherit-height-from-fallback.html",
-      "position-anchor-001.html",
-      "position-anchor-002.html",
-      "position-anchor-004.html",
-      "position-anchor-auto-pseudo-element-implicit-001.html",
-      "position-anchor-auto-pseudo-element-implicit-002.html",
+      "anchor-center-visibility-change.html",
+      "anchor-position-area-block-center-scroll.html",
+      "anchor-position-top-layer-001.html",
+      "anchor-position-top-layer-002.html",
+      "anchor-position-top-layer-003.html",
+      "anchor-position-top-layer-004.html",
+      "anchor-position-top-layer-005.html",
+      "anchor-position-top-layer-006.html",
+      "anchor-scroll-001.html",
+      "anchor-scroll-chained-fallback.html",
+      "anchor-scroll-fixedpos-nested-002.html",
+      "anchor-scroll-implicit-001.html",
+      "anchor-scroll-overflow-hidden.html",
+      "anchor-scroll-update-002.html",
+      "anchor-scroll-update-003.html",
+      "anchor-scroll-update-005.html",
+      "anchor-scroll-update-006.html",
+      "anchor-scroll-update-007.html",
+      "anchor-scroll-update-010.html",
       "position-anchor-match-parent-dynamic.html",
       "position-anchor-match-parent-rendering.html",
       "position-anchor-match-parent-shadow.html",
-      "position-anchor-normal-001.html",
-      "position-anchor-normal-pseudo-element-implicit-001.html",
-      "position-anchor-normal-pseudo-element-implicit-003.html",
-      "position-anchor-target-with-children.html",
-      "position-area-overflow-icb-001.html",
-      "position-area-overflow-icb-002.html",
+      "position-area-anchor-002.html",
       "position-area-overflow-icb-003-ltr.html",
       "position-area-overflow-icb-003-rtl.html",
       "position-area-overflow-icb-004-ltr.html",
@@ -7578,19 +7547,16 @@
       "position-area-overflow-icb-007-rtl.html",
       "position-area-overflow-icb-008-ltr.html",
       "position-area-overflow-icb-008-rtl.html",
-      "position-area-pseudo-element-implicit-anchor-dynamic.html",
-      "position-area-pseudo-element-implicit-anchor.html",
-      "position-try-fallbacks-004.html",
+      "position-area-scrolling-004.tentative.html",
+      "position-area-visibility-change.html",
       "position-try-order-include-base-001.html",
-      "position-try-order-logical.html",
       "position-try-switch-to-fixed-anchor.html",
-      "position-visibility-anchor-valid.tentative.html",
-      "position-visibility-no-overflow-scroll-002.html",
-      "pseudo-element-implicit-anchor.html",
-      "pseudo-element-with-slotted-anchor.html",
+      "pseudo-element-implicit-anchor-center.html",
+      "scroll-to-anchored-fixed-000.html",
+      "scroll-to-anchored-fixed-003.html",
+      "scroll-to-anchored-fixed-004.html",
       "scroll-to-anchored-fixed-005.html",
-      "scroll-to-anchored-fixed-006.html",
-      "under-invalidation.html"
+      "scroll-to-anchored-fixed-006.html"
      ]
     },
     {
@@ -7606,7 +7572,6 @@
       "anchor-center-overflow-003.html",
       "anchor-center-overflow-004.html",
       "anchor-center-overflow-005.html",
-      "anchor-center-safe.html",
       "anchor-center-scroll-001.html",
       "anchor-css-zoom.html",
       "anchor-function-chain-pseudo-elements.html",
@@ -7647,17 +7612,13 @@
       "anchored-transition-display-none-002.html",
       "auto-margins-position-area.html",
       "grid-position-area-basic.html",
-      "no-anchor-anchor-center.html",
       "position-anchor-005.html",
-      "position-anchor-dynamic-unset-raf-visibility-hidden.html",
-      "position-anchor-dynamic-unset-visibility-hidden.html",
       "position-anchor-none-pseudo-element-implicit-001.html",
       "position-anchor-none-pseudo-element-implicit-002.html",
       "position-anchor-none-pseudo-element-named.html",
       "position-anchor-normal-pseudo-element-implicit-002.html",
       "position-area-alignment-inset-001.html",
       "position-area-chain-pseudo-elements.html",
-      "position-area-change.html",
       "position-area-inline-container.html",
       "position-area-inset-one-side-auto.tentative.html",
       "position-area-justify-self-safe-001.html",
@@ -7667,7 +7628,6 @@
       "position-try-fallbacks-002.html",
       "position-try-fallbacks-multicol-001.html",
       "position-try-fallbacks-multicol-002.html",
-      "position-try-switch-from-fixed-anchor.html",
       "position-try-tree-scoped-pseudo.html",
       "position-visibility-add-no-overflow.html",
       "position-visibility-anchor-valid-001.html",
@@ -7675,7 +7635,6 @@
       "position-visibility-anchor-visible-after-scroll-in-document.html",
       "position-visibility-anchor-visible-after-scroll-in.html",
       "position-visibility-anchor-visible-after-scroll-out.html",
-      "position-visibility-anchor-visible-both-position-fixed.html",
       "position-visibility-anchor-visible-chained-001.html",
       "position-visibility-anchor-visible-chained-002.html",
       "position-visibility-anchor-visible-chained-003.html",
@@ -7707,48 +7666,73 @@
      ]
     },
     {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "anchor-center-visibility-change.html",
-      "anchor-position-area-block-center-scroll.html",
-      "anchor-position-top-layer-001.html",
-      "anchor-position-top-layer-002.html",
-      "anchor-position-top-layer-003.html",
-      "anchor-position-top-layer-004.html",
-      "anchor-position-top-layer-005.html",
-      "anchor-position-top-layer-006.html",
-      "anchor-scroll-001.html",
-      "anchor-scroll-chained-fallback.html",
-      "anchor-scroll-fixedpos-nested-002.html",
-      "anchor-scroll-implicit-001.html",
-      "anchor-scroll-overflow-hidden.html",
-      "anchor-scroll-update-002.html",
-      "anchor-scroll-update-003.html",
-      "anchor-scroll-update-005.html",
-      "anchor-scroll-update-006.html",
-      "anchor-scroll-update-007.html",
-      "anchor-scroll-update-010.html",
-      "position-area-anchor-002.html",
-      "position-area-scrolling-004.tentative.html",
-      "position-area-visibility-change.html",
-      "pseudo-element-implicit-anchor-center.html",
-      "scroll-to-anchored-fixed-000.html",
-      "scroll-to-anchored-fixed-003.html",
-      "scroll-to-anchored-fixed-004.html"
-     ]
-    },
-    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "anchor-center-safe.html",
       "anchor-fixed-pos-descendant.html",
       "anchor-scroll-vlr.html",
       "anchor-scroll-vrl.html",
+      "no-anchor-anchor-center.html",
+      "position-anchor-dynamic-unset-raf-visibility-hidden.html",
+      "position-anchor-dynamic-unset-visibility-hidden.html",
       "position-area-anchor-001.html",
-      "position-area-percents-001.html"
+      "position-area-percents-001.html",
+      "position-try-switch-from-fixed-anchor.html"
+     ]
+    },
+    {
+     "type": "known-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "anchor-center-scroll-002.html",
+      "anchor-center-scroll-003.html",
+      "anchor-center-scroll-horizontal-wm-001.html",
+      "anchor-center-scroll-vertical-wm-001.html",
+      "anchor-fieldset-001.html",
+      "anchor-fixedpos-nested-scroll-001.html",
+      "anchor-name-dynamic-reflow-root.html",
+      "anchor-position-005.html",
+      "anchor-position-dynamic-006.html",
+      "anchor-position-non-anchored-fallback.html",
+      "anchor-scroll-composited-scrolling-paint-001.html",
+      "anchor-scroll-fixedpos-002.html",
+      "anchor-scroll-fixedpos-nested-001.html",
+      "anchor-scroll-fixedpos.html",
+      "anchor-scroll-nested.html",
+      "anchor-scroll-position-try-015.tentative.html",
+      "anchor-scroll-scrollable-anchor.html",
+      "anchor-scroll-to-sticky-005.html",
+      "anchor-scroll-to-sticky-006.html",
+      "anchor-scroll-update-001.html",
+      "anchor-scroll-update-004.html",
+      "anchor-scroll-update-009.html",
+      "container-queries/anchored-fallback-color-change.html",
+      "container-queries/anchored-fallback-style-containment.html",
+      "grid-lanes-position-area-basic.html",
+      "inherit-height-from-fallback.html",
+      "position-anchor-001.html",
+      "position-anchor-002.html",
+      "position-anchor-004.html",
+      "position-anchor-auto-pseudo-element-implicit-001.html",
+      "position-anchor-auto-pseudo-element-implicit-002.html",
+      "position-anchor-normal-001.html",
+      "position-anchor-normal-pseudo-element-implicit-001.html",
+      "position-anchor-normal-pseudo-element-implicit-003.html",
+      "position-anchor-target-with-children.html",
+      "position-area-overflow-icb-001.html",
+      "position-area-overflow-icb-002.html",
+      "position-area-pseudo-element-implicit-anchor-dynamic.html",
+      "position-area-pseudo-element-implicit-anchor.html",
+      "position-try-fallbacks-004.html",
+      "position-try-order-logical.html",
+      "position-visibility-anchor-valid.tentative.html",
+      "position-visibility-no-overflow-scroll-002.html",
+      "pseudo-element-implicit-anchor.html",
+      "pseudo-element-with-slotted-anchor.html",
+      "under-invalidation.html"
      ]
     },
     {
@@ -7803,7 +7787,9 @@
       "anchor-scroll-fixedpos-004.html",
       "anchor-scroll-implicit-002.html",
       "anchor-scroll-update-008.html",
+      "position-area-change.html",
       "position-area-scroll-adjust.html",
+      "position-visibility-anchor-visible-both-position-fixed.html",
       "position-visibility-anchor-visible-cross-document-implicit.html"
      ]
     }
@@ -7811,7 +7797,7 @@
   },
   {
    "path": "css/css-animations",
-   "generatedAt": "2026-12-27T19:02:32.211Z",
+   "generatedAt": "2026-12-28T19:53:56.169Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7956,7 +7942,7 @@
   },
   {
    "path": "css/css-backgrounds",
-   "generatedAt": "2026-12-27T19:08:49.348Z",
+   "generatedAt": "2026-12-28T20:00:42.094Z",
    "groups": [
     {
      "type": "known-fail",
@@ -7989,9 +7975,6 @@
       "animations/two-background-color-animation-diff-length1.html",
       "animations/two-background-color-animation-diff-length2.html",
       "animations/two-background-color-animation-diff-length3.html",
-      "background-attachment-fixed-block-002.html",
-      "background-attachment-fixed-border-radius-offset.html",
-      "background-attachment-fixed-inline-002.html",
       "background-attachment-local/attachment-local-positioning-5.html",
       "background-attachment-local/attachment-scroll-positioning-1.html",
       "background-attachment-local-block-002.html",
@@ -8028,7 +8011,6 @@
       "background-origin/origin-padding-box_with_position.html",
       "background-origin/origin-padding-box_with_radius.html",
       "background-origin/origin-padding-box_with_size.html",
-      "background-origin-006.html",
       "background-position/background-position-right-in-body.html",
       "background-position-negative-percentage-comparison-002.html",
       "background-rounded-image-clip-001.html",
@@ -8498,7 +8480,6 @@
       "box-shadow-radius-001.html",
       "box-shadow-radius-002.html",
       "box-shadow-radius-generated.html",
-      "box-shadow-svg-root-fixed-position.html",
       "box-shadow-table-border-collapse-001.html",
       "box-shadow-table-row-display.html",
       "child-move-reveals-parent-background.html",
@@ -8525,13 +8506,29 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "background-attachment-fixed-block-002.html",
+      "background-attachment-fixed-border-radius-offset.html",
+      "background-attachment-fixed-inline-002.html",
+      "background-attachment-local/attachment-local-clipping-color-6.html",
+      "background-attachment-local/attachment-local-clipping-image-6.html",
+      "background-origin-006.html",
+      "first-letter-space-not-selected.html",
+      "table-cell-background-local.html"
+     ]
+    },
+    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
       "background-attachment-fixed-inline-scrolled.html",
       "background-clip/clip-text-scaled.html",
-      "background-multiple-layers-table-cell.html"
+      "background-multiple-layers-table-cell.html",
+      "box-shadow-svg-root-fixed-position.html"
      ]
     },
     {
@@ -8565,17 +8562,6 @@
      ]
     },
     {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "background-attachment-local/attachment-local-clipping-color-6.html",
-      "background-attachment-local/attachment-local-clipping-image-6.html",
-      "first-letter-space-not-selected.html",
-      "table-cell-background-local.html"
-     ]
-    },
-    {
      "type": "error",
      "from": "ERROR",
      "to": "ERROR",
@@ -8586,11 +8572,18 @@
      ]
     },
     {
+     "type": "changed",
+     "from": "MANUAL",
+     "to": "MANUAL",
+     "tests": [
+      "background-attachment-fixed.html"
+     ]
+    },
+    {
      "type": "unchanged",
      "from": "MANUAL",
      "to": "MANUAL",
      "tests": [
-      "background-attachment-fixed.html",
       "background-attachment-local.html"
      ]
     }
@@ -8598,7 +8591,7 @@
   },
   {
    "path": "css/css-borders",
-   "generatedAt": "2026-12-27T19:11:40.240Z",
+   "generatedAt": "2026-12-28T20:03:50.482Z",
    "groups": [
     {
      "type": "pass",
@@ -8775,7 +8768,6 @@
       "border-width-small-values-001-d.html",
       "border-width-small-values-001-e.html",
       "borders-on-sub-unit-sized-elements.html",
-      "corner-shape/corner-shape-ancestor-clip-dynamic.html",
       "corner-shape/corner-shape-backdrop-filter-overflow.html",
       "corner-shape/corner-shape-backdrop-filter-video-overflow.html",
       "corner-shape/corner-shape-backdrop-filter.html",
@@ -8907,6 +8899,7 @@
       "border-shape/border-shape-outline-auto-forms.html",
       "border-shape/border-shape-outline-auto-with-border.html",
       "border-shape/border-shape-outline-auto.html",
+      "corner-shape/corner-shape-ancestor-clip-dynamic.html",
       "ttwf-reftest-borderRadius.html"
      ]
     }
@@ -8914,7 +8907,7 @@
   },
   {
    "path": "css/css-box",
-   "generatedAt": "2026-12-27T19:12:05.220Z",
+   "generatedAt": "2026-12-28T20:04:16.422Z",
    "groups": [
     {
      "type": "pass",
@@ -8970,7 +8963,7 @@
   },
   {
    "path": "css/css-break",
-   "generatedAt": "2026-12-27T19:24:02.811Z",
+   "generatedAt": "2026-12-28T20:16:02.932Z",
    "groups": [
     {
      "type": "pass",
@@ -9129,7 +9122,6 @@
       "flexbox/flex-container-fragmentation-009.html",
       "flexbox/flex-container-fragmentation-010.html",
       "flexbox/flex-container-fragmentation-011.html",
-      "flexbox/flex-fragmented-with-float-descendant-001.html",
       "flexbox/flex-item-content-overflow-001a.html",
       "flexbox/flex-item-content-overflow-001b.html",
       "flexbox/flex-item-content-overflow-002a.html",
@@ -10163,36 +10155,15 @@
       "block-001-wm-vrl-print.html",
       "block-002-wm-vlr-print.html",
       "block-002-wm-vrl-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-063-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-064-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-075-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-076-print.html",
       "flexbox/multi-line-row-flex-fragmentation-080-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-081a-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-081b-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-081c-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-081d-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-082a-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-082b-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-082c-print.html",
-      "flexbox/multi-line-row-flex-fragmentation-082d-print.html",
-      "flexbox/single-line-column-flex-fragmentation-060-print.html",
       "flexbox/single-line-column-flex-fragmentation-065-print.html",
-      "flexbox/single-line-column-flex-fragmentation-066-print.html",
-      "flexbox/single-line-column-flex-fragmentation-068a-print.html",
-      "flexbox/single-line-column-flex-fragmentation-068b-print.html",
       "flexbox/single-line-column-flex-fragmentation-068c-print.html",
       "flexbox/single-line-column-flex-fragmentation-068d-print.html",
-      "flexbox/single-line-column-flex-fragmentation-069a-print.html",
-      "flexbox/single-line-column-flex-fragmentation-069b-print.html",
-      "flexbox/single-line-column-flex-fragmentation-069c-print.html",
-      "flexbox/single-line-column-flex-fragmentation-069d-print.html",
       "flexbox/single-line-row-flex-fragmentation-042-print.html",
       "flexbox/single-line-row-flex-fragmentation-045-print.html",
       "flexbox/single-line-row-flex-fragmentation-046-print.html",
       "ink-overflow-001-print.html",
       "overflowing-block-002-print.html",
-      "table/repeated-section/fixedpos-in-footer-forced-break-print.html",
       "table/table-fragmentation-001a-print.html",
       "table/table-fragmentation-001b-print.html",
       "table/table-fragmentation-001c-print.html",
@@ -10206,10 +10177,19 @@
       "table/table-fragmentation-003c-print.html",
       "table/table-fragmentation-003d-print.html",
       "table/table-row-group-break-inside-avoid-later-forced-break-print.html",
-      "trailing-margin-before-empty-block-002-print.html",
       "transform-022-print.html",
       "transform-024-print.html",
       "underflow-from-next-page-print.html"
+     ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "flexbox/flex-fragmented-with-float-descendant-001.html",
+      "break-inside-avoid-multicol-iframe-crash-print.html",
+      "firefox-bug-2026295-print.html"
      ]
     },
     {
@@ -10219,8 +10199,15 @@
      "tests": [
       "out-of-flow-in-multicolumn-105.html",
       "overflow-clip-025.html",
+      "flexbox/multi-line-row-flex-fragmentation-063-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-064-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-075-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-076-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-082b-print.html",
+      "flexbox/single-line-column-flex-fragmentation-060-print.html",
       "float-with-large-margin-bottom-cross-page-001-print.html",
-      "root-margin-001-print.html"
+      "root-margin-001-print.html",
+      "table/repeated-section/fixedpos-in-footer-forced-break-print.html"
      ]
     },
     {
@@ -10236,23 +10223,29 @@
       "table/monolithic-overflow-006.html",
       "table/table-rowspan-001.html",
       "break-inside-avoid-multicol-001-print.html",
-      "overflowed-abs-pos-with-percentage-height-print.html"
-     ]
-    },
-    {
-     "type": "expected-change",
-     "from": "PASS",
-     "to": "PASS",
-     "tests": [
-      "break-inside-avoid-multicol-iframe-crash-print.html",
-      "firefox-bug-2026295-print.html"
+      "flexbox/multi-line-row-flex-fragmentation-081a-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-081b-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-081c-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-081d-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-082a-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-082c-print.html",
+      "flexbox/multi-line-row-flex-fragmentation-082d-print.html",
+      "flexbox/single-line-column-flex-fragmentation-066-print.html",
+      "flexbox/single-line-column-flex-fragmentation-068a-print.html",
+      "flexbox/single-line-column-flex-fragmentation-068b-print.html",
+      "flexbox/single-line-column-flex-fragmentation-069a-print.html",
+      "flexbox/single-line-column-flex-fragmentation-069b-print.html",
+      "flexbox/single-line-column-flex-fragmentation-069c-print.html",
+      "flexbox/single-line-column-flex-fragmentation-069d-print.html",
+      "overflowed-abs-pos-with-percentage-height-print.html",
+      "trailing-margin-before-empty-block-002-print.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-cascade",
-   "generatedAt": "2026-12-27T19:24:35.741Z",
+   "generatedAt": "2026-12-28T20:16:37.826Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10339,7 +10332,7 @@
   },
   {
    "path": "css/css-color",
-   "generatedAt": "2026-12-27T19:27:50.173Z",
+   "generatedAt": "2026-12-28T20:19:56.618Z",
    "groups": [
     {
      "type": "pass",
@@ -10694,7 +10687,7 @@
   },
   {
    "path": "css/css-color-adjust",
-   "generatedAt": "2026-12-27T19:28:21.506Z",
+   "generatedAt": "2026-12-28T20:20:29.236Z",
    "groups": [
     {
      "type": "known-fail",
@@ -10746,7 +10739,7 @@
   },
   {
    "path": "css/css-conditional",
-   "generatedAt": "2026-12-27T19:30:10.232Z",
+   "generatedAt": "2026-12-28T20:22:13.506Z",
    "groups": [
     {
      "type": "pass",
@@ -10812,6 +10805,7 @@
       "at-supports-selector-placeholder.html",
       "at-supports-selector-webkit-slider-thumb.tentative.html",
       "container-queries/chrome-legacy-skip-recalc.html",
+      "container-queries/container-for-cue.html",
       "container-queries/container-units-gradient.html",
       "container-queries/container-units-rule-cache.html",
       "container-queries/container-units-selection-pseudo.html",
@@ -10881,7 +10875,6 @@
       "at-media-003.html",
       "at-media-content-001.html",
       "at-media-content-003.html",
-      "at-media-content-004.html",
       "at-media-dynamic-001.html",
       "at-supports-020.html",
       "at-supports-023.html",
@@ -10891,7 +10884,6 @@
       "at-supports-045.html",
       "at-supports-content-001.html",
       "at-supports-content-003.html",
-      "at-supports-content-004.html",
       "at-supports-namespace-001.html",
       "at-supports-namespace-002.html",
       "container-queries/canvas-as-container-001.html",
@@ -10930,30 +10922,24 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "at-media-content-004.html",
       "at-supports-at-rule-001.html",
       "at-supports-at-rule-002.html",
       "at-supports-at-rule-003.html",
       "at-supports-at-rule-006.html",
+      "at-supports-content-004.html",
       "at-supports-font-format-001.html",
       "at-supports-font-tech-001.html",
       "container-queries/first-letter-outside-size-container.html",
       "container-queries/inner-first-line-non-matching.html",
       "container-queries/top-layer-dialog-backdrop.html"
      ]
-    },
-    {
-     "type": "regression",
-     "from": "PASS",
-     "to": "FAIL",
-     "tests": [
-      "container-queries/container-for-cue.html"
-     ]
     }
    ]
   },
   {
    "path": "css/css-contain",
-   "generatedAt": "2026-12-27T19:35:45.579Z",
+   "generatedAt": "2026-12-28T20:27:32.256Z",
    "groups": [
     {
      "type": "pass",
@@ -10978,7 +10964,6 @@
       "contain-inline-size-flexitem.html",
       "contain-inline-size-grid-auto-fit.html",
       "contain-inline-size-grid-indefinite-height-min-height-flex-row.html",
-      "contain-inline-size-grid-stretches-auto-rows.html",
       "contain-inline-size-grid.html",
       "contain-inline-size-intrinsic.html",
       "contain-inline-size-legend.html",
@@ -10987,14 +10972,12 @@
       "contain-inline-size-removed.html",
       "contain-inline-size-table.html",
       "contain-inline-size-vertical-rl-.html",
-      "contain-layout-002.html",
       "contain-layout-003.html",
       "contain-layout-004.html",
       "contain-layout-005.html",
       "contain-layout-006.html",
       "contain-layout-007.html",
       "contain-layout-009.html",
-      "contain-layout-010.html",
       "contain-layout-011.html",
       "contain-layout-012.html",
       "contain-layout-013.html",
@@ -11003,13 +10986,11 @@
       "contain-layout-017.html",
       "contain-layout-018.html",
       "contain-layout-019.html",
-      "contain-layout-020.html",
       "contain-layout-021.html",
       "contain-layout-baseline-001.html",
       "contain-layout-baseline-002.html",
       "contain-layout-baseline-003.html",
       "contain-layout-breaks-001.html",
-      "contain-layout-breaks-002.html",
       "contain-layout-button-001.tentative.html",
       "contain-layout-button-002.tentative.html",
       "contain-layout-cell-002.html",
@@ -11023,7 +11004,6 @@
       "contain-layout-ignored-cases-ib-split-001.html",
       "contain-layout-ignored-cases-no-principal-box-001.html",
       "contain-layout-ignored-cases-no-principal-box-002.html",
-      "contain-layout-ignored-cases-no-principal-box-003.html",
       "contain-layout-independent-formatting-context-001.html",
       "contain-layout-independent-formatting-context-002.html",
       "contain-layout-independent-formatting-context-003.html",
@@ -11094,7 +11074,6 @@
       "contain-paint-ignored-cases-internal-table-001a.html",
       "contain-paint-ignored-cases-internal-table-001b.html",
       "contain-paint-ignored-cases-no-principal-box-001.html",
-      "contain-paint-ignored-cases-ruby-containing-block-001.html",
       "contain-paint-ignored-cases-ruby-stacking-and-clipping-001.html",
       "contain-paint-independent-formatting-context-001.html",
       "contain-paint-independent-formatting-context-002.html",
@@ -11367,8 +11346,11 @@
       "contain-html-t-o-001.html",
       "contain-html-t-o-003.html",
       "contain-html-t-o-004.html",
+      "contain-layout-020.html",
       "contain-layout-baseline-005.html",
+      "contain-layout-ignored-cases-no-principal-box-003.html",
       "contain-layout-suppress-baseline-001.html",
+      "contain-paint-ignored-cases-ruby-containing-block-001.html",
       "contain-size-button-002.html",
       "contain-size-replaced-005.html",
       "contain-size-replaced-006.html",
@@ -11410,6 +11392,23 @@
      ]
     },
     {
+     "type": "error",
+     "from": "ERROR",
+     "to": "ERROR",
+     "tests": [
+      "contain-inline-size-grid-stretches-auto-rows.html",
+      "contain-layout-002.html",
+      "contain-layout-010.html",
+      "contain-layout-breaks-002.html",
+      "content-visibility/content-visibility-049.html",
+      "content-visibility/content-visibility-055.html",
+      "content-visibility/content-visibility-076.html",
+      "content-visibility/content-visibility-083.html",
+      "content-visibility/content-visibility-084.html",
+      "content-visibility/content-visibility-with-top-layer-and-auto-descendant.html"
+     ]
+    },
+    {
      "type": "changed-fail",
      "from": "FAIL",
      "to": "FAIL",
@@ -11436,19 +11435,6 @@
      ]
     },
     {
-     "type": "error",
-     "from": "ERROR",
-     "to": "ERROR",
-     "tests": [
-      "content-visibility/content-visibility-049.html",
-      "content-visibility/content-visibility-055.html",
-      "content-visibility/content-visibility-076.html",
-      "content-visibility/content-visibility-083.html",
-      "content-visibility/content-visibility-084.html",
-      "content-visibility/content-visibility-with-top-layer-and-auto-descendant.html"
-     ]
-    },
-    {
      "type": "improvement",
      "from": "ERROR",
      "to": "PASS",
@@ -11461,7 +11447,7 @@
   },
   {
    "path": "css/css-content",
-   "generatedAt": "2026-12-27T19:36:36.666Z",
+   "generatedAt": "2026-12-28T20:28:24.936Z",
    "groups": [
     {
      "type": "pass",
@@ -11574,7 +11560,7 @@
   },
   {
    "path": "css/css-counter-styles",
-   "generatedAt": "2026-12-27T19:42:07.793Z",
+   "generatedAt": "2026-12-28T20:33:06.699Z",
    "groups": [
     {
      "type": "pass",
@@ -12046,7 +12032,7 @@
   },
   {
    "path": "css/css-display",
-   "generatedAt": "2026-12-27T19:45:37.114Z",
+   "generatedAt": "2026-12-28T20:35:34.313Z",
    "groups": [
     {
      "type": "pass",
@@ -12321,7 +12307,7 @@
   },
   {
    "path": "css/css-exclusions",
-   "generatedAt": "2026-12-27T19:45:42.005Z",
+   "generatedAt": "2026-12-28T20:35:38.739Z",
    "groups": [
     {
      "type": "known-fail",
@@ -12338,7 +12324,7 @@
   },
   {
    "path": "css/css-flexbox",
-   "generatedAt": "2026-12-27T19:56:28.635Z",
+   "generatedAt": "2026-12-28T20:46:13.794Z",
    "groups": [
     {
      "type": "pass",
@@ -12370,8 +12356,6 @@
       "abspos/position-absolute-009.html",
       "abspos/position-absolute-010.html",
       "abspos/position-absolute-011.html",
-      "abspos/position-absolute-containing-block-001.html",
-      "abspos/position-absolute-containing-block-002.html",
       "align-baseline.html",
       "align-content-001.htm",
       "align-content-002.htm",
@@ -13030,7 +13014,6 @@
       "flexbox_flow-column-wrap.html",
       "flexbox_flow-row-wrap-reverse.html",
       "flexbox_flow-row-wrap.html",
-      "flexbox_generated-flex.html",
       "flexbox_generated-nested-flex.html",
       "flexbox_generated.html",
       "flexbox_inline-float.html",
@@ -13313,6 +13296,8 @@
       "abspos/flex-abspos-staticpos-margin-001.html",
       "abspos/flex-abspos-staticpos-margin-002.html",
       "abspos/flex-abspos-staticpos-margin-003.html",
+      "abspos/position-absolute-containing-block-001.html",
+      "abspos/position-absolute-containing-block-002.html",
       "flex-item-aspect-ratio-svg-use-symbol-001.html",
       "flex-item-aspect-ratio-svg-use-symbol-002.html",
       "flexbox-align-self-baseline-horiz-002.xhtml",
@@ -13333,7 +13318,6 @@
       "balance/balance-dynamic-007.html",
       "content-height-with-scrollbars.html",
       "dynamic-isize-change-001.html",
-      "flex-aspect-ratio-img-column-010.html",
       "flex-basis-fit-content-function-001.html",
       "flex-basis-stretch-function-001.html",
       "flex-container-max-content-001.html",
@@ -13362,6 +13346,7 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "flex-aspect-ratio-img-column-010.html",
       "flexbox-align-self-baseline-horiz-001a.xhtml",
       "flexbox-align-self-baseline-horiz-001b.xhtml",
       "flexbox-align-self-baseline-horiz-008.xhtml",
@@ -13407,6 +13392,14 @@
     },
     {
      "type": "error",
+     "from": "PASS",
+     "to": "ERROR",
+     "tests": [
+      "flexbox_generated-flex.html"
+     ]
+    },
+    {
+     "type": "error",
      "from": "ERROR",
      "to": "ERROR",
      "tests": [
@@ -13445,7 +13438,7 @@
   },
   {
    "path": "css/css-font-loading",
-   "generatedAt": "2026-12-27T19:56:35.069Z",
+   "generatedAt": "2026-12-28T20:46:20.177Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13472,7 +13465,7 @@
   },
   {
    "path": "css/css-fonts",
-   "generatedAt": "2026-12-27T20:00:42.959Z",
+   "generatedAt": "2026-12-28T20:50:41.018Z",
    "groups": [
     {
      "type": "improvement",
@@ -13513,8 +13506,7 @@
       "font-variant-alternates-19.html",
       "font-variant-alternates-layers.html",
       "variations/variable-avar2-rvrn.html",
-      "variations/variable-avar2-warp.html",
-      "downloadable-font-in-iframe-print.html"
+      "variations/variable-avar2-warp.html"
      ]
     },
     {
@@ -13870,7 +13862,8 @@
       "downloadable-font-scoped-to-document.html",
       "font-display/font-display-feature-policy-02.tentative.html",
       "font-display/font-display.html",
-      "palette-values-rule-delete.html"
+      "palette-values-rule-delete.html",
+      "downloadable-font-in-iframe-print.html"
      ]
     },
     {
@@ -13910,7 +13903,7 @@
   },
   {
    "path": "css/css-forms",
-   "generatedAt": "2026-12-27T20:00:54.860Z",
+   "generatedAt": "2026-12-28T20:50:54.159Z",
    "groups": [
     {
      "type": "known-fail",
@@ -13934,11 +13927,18 @@
      ]
     },
     {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "datetime-stacking-context.html"
+     ]
+    },
+    {
      "type": "pass",
      "from": "PASS",
      "to": "PASS",
      "tests": [
-      "datetime-stacking-context.html",
       "input-no-resizer.html",
       "select-combobox-print.html"
      ]
@@ -13947,7 +13947,7 @@
   },
   {
    "path": "css/css-gaps",
-   "generatedAt": "2026-12-27T20:07:41.081Z",
+   "generatedAt": "2026-12-28T20:57:11.246Z",
    "groups": [
     {
      "type": "pass",
@@ -14315,7 +14315,6 @@
       "flex/flex-gap-decorations-023.html",
       "flex/flex-gap-decorations-negative-margin-junction-inset.html",
       "flex/flex-gap-decorations-repaint-on-container-shift.html",
-      "grid/fragmentation/grid-gap-decorations-fragmentation-015.html",
       "grid/grid-gap-decorations-012.html",
       "grid/grid-gap-decorations-014.html",
       "grid/grid-gap-decorations-015.html",
@@ -14544,6 +14543,14 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "grid/fragmentation/grid-gap-decorations-fragmentation-015.html"
+     ]
+    },
+    {
      "type": "improvement",
      "from": "FAIL",
      "to": "PASS",
@@ -14558,7 +14565,7 @@
   },
   {
    "path": "css/css-gcpm",
-   "generatedAt": "2026-12-27T20:07:51.250Z",
+   "generatedAt": "2026-12-28T20:57:19.630Z",
    "groups": [
     {
      "type": "unchanged",
@@ -14598,7 +14605,7 @@
   },
   {
    "path": "css/css-grid",
-   "generatedAt": "2026-12-27T20:28:43.483Z",
+   "generatedAt": "2026-12-28T21:18:30.472Z",
    "groups": [
     {
      "type": "pass",
@@ -14705,7 +14712,6 @@
       "abspos/positioned-grid-items-016.html",
       "abspos/positioned-grid-items-017.html",
       "abspos/positioned-grid-items-018.html",
-      "abspos/positioned-grid-items-019.html",
       "abspos/positioned-grid-items-020.html",
       "abspos/positioned-grid-items-021.html",
       "abspos/positioned-grid-items-022.html",
@@ -14800,20 +14806,10 @@
       "alignment/grid-gutters-explicit-placement.html",
       "alignment/grid-inline-axis-alignment-auto-margins-008.html",
       "alignment/grid-inline-baseline.html",
-      "alignment/grid-item-aspect-ratio-stretch-1.html",
-      "alignment/grid-item-aspect-ratio-stretch-2.html",
-      "alignment/grid-item-aspect-ratio-stretch-3.html",
-      "alignment/grid-item-aspect-ratio-stretch-4.html",
       "alignment/grid-item-auto-margins-001.html",
       "alignment/grid-item-auto-margins-002.html",
       "alignment/grid-item-auto-margins-overflow-001.html",
       "alignment/grid-item-auto-margins-overflow-002.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-1.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-2.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-3.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-4.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-5.html",
-      "alignment/grid-item-no-aspect-ratio-stretch-6.html",
       "alignment/grid-justify-baseline-001.html",
       "alignment/grid-justify-content-end-001.html",
       "alignment/grid-justify-content-space-between-001.html",
@@ -15528,7 +15524,6 @@
       "grid-lanes/abspos/column-grid-lanes-oof-track-reverse-002.tentative.html",
       "grid-lanes/abspos/column-grid-lanes-oof-track-reverse-003.tentative.html",
       "grid-lanes/abspos/column-grid-lanes-oof-track-reverse-rtl-001.tentative.html",
-      "grid-lanes/abspos/column-grid-lanes-out-of-flow-001.html",
       "grid-lanes/abspos/column-grid-lanes-out-of-flow-002.html",
       "grid-lanes/abspos/column-grid-lanes-out-of-flow-003.html",
       "grid-lanes/abspos/column-grid-lanes-positioned-item-dynamic-change.html",
@@ -15545,7 +15540,6 @@
       "grid-lanes/abspos/row-grid-lanes-oof-track-reverse-002.tentative.html",
       "grid-lanes/abspos/row-grid-lanes-oof-track-reverse-003.tentative.html",
       "grid-lanes/abspos/row-grid-lanes-oof-track-reverse-rtl-001.tentative.html",
-      "grid-lanes/abspos/row-grid-lanes-out-of-flow-001.html",
       "grid-lanes/abspos/row-grid-lanes-out-of-flow-002.html",
       "grid-lanes/abspos/row-grid-lanes-out-of-flow-003.html",
       "grid-lanes/abspos/row-grid-lanes-positioned-item-dynamic-change.html",
@@ -16342,6 +16336,7 @@
       "abspos/grid-abspos-staticpos-justify-self-rtl-002.html",
       "abspos/grid-abspos-staticpos-justify-self-vertWM-001.html",
       "abspos/grid-abspos-staticpos-justify-self-vertWM-002.html",
+      "abspos/positioned-grid-items-019.html",
       "alignment/grid-baseline-001.html",
       "grid-model/grid-container-scrollbar-vertical-lr-001.html",
       "grid-model/grid-container-scrollbar-vertical-rl-001.html",
@@ -16417,12 +16412,31 @@
      ]
     },
     {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "alignment/grid-item-aspect-ratio-stretch-1.html",
+      "alignment/grid-item-aspect-ratio-stretch-2.html",
+      "alignment/grid-item-aspect-ratio-stretch-3.html",
+      "alignment/grid-item-aspect-ratio-stretch-4.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-1.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-2.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-3.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-4.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-5.html",
+      "alignment/grid-item-no-aspect-ratio-stretch-6.html"
+     ]
+    },
+    {
      "type": "changed-fail",
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
       "grid-definition/grid-template-columns-fit-content-001.html",
       "grid-definition/grid-template-rows-fit-content-001.html",
+      "grid-lanes/abspos/column-grid-lanes-out-of-flow-001.html",
+      "grid-lanes/abspos/row-grid-lanes-out-of-flow-001.html",
       "grid-lanes/alignment/grid-lanes-align-content-003.html",
       "grid-lanes/alignment/grid-lanes-align-content-004.html",
       "grid-lanes/alignment/grid-lanes-justify-content-003.html",
@@ -16531,7 +16545,7 @@
   },
   {
    "path": "css/css-highlight-api",
-   "generatedAt": "2026-12-27T20:29:53.149Z",
+   "generatedAt": "2026-12-28T21:19:53.148Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16696,7 +16710,7 @@
   },
   {
    "path": "css/css-image-animation",
-   "generatedAt": "2026-12-27T20:30:10.058Z",
+   "generatedAt": "2026-12-28T21:20:15.896Z",
    "groups": [
     {
      "type": "known-fail",
@@ -16738,7 +16752,7 @@
   },
   {
    "path": "css/css-images",
-   "generatedAt": "2026-12-27T20:36:13.414Z",
+   "generatedAt": "2026-12-28T21:27:12.544Z",
    "groups": [
     {
      "type": "pass",
@@ -17033,7 +17047,6 @@
       "image-orientation/image-orientation-none-cross-origin-background-repeat.sub.html",
       "image-orientation/image-orientation-none-cross-origin-border-image-repeat.sub.html",
       "image-orientation/image-orientation-none-cross-origin-border-image.sub.html",
-      "image-orientation/image-orientation-none-cross-origin-svg.html",
       "image-orientation/image-orientation-none-cross-origin.html",
       "image-set/image-set-calc-x-rendering-2.html",
       "image-set/image-set-dpi-rendering-2.html",
@@ -17262,6 +17275,7 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "image-orientation/image-orientation-none-cross-origin-svg.html",
       "image-set/image-set-resolution-svg.html",
       "object-fit-contain-png-001c.html",
       "object-fit-contain-png-002c.html",
@@ -17288,7 +17302,7 @@
   },
   {
    "path": "css/css-inline",
-   "generatedAt": "2026-12-27T20:38:45.462Z",
+   "generatedAt": "2026-12-28T21:29:47.042Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17548,7 +17562,7 @@
   },
   {
    "path": "css/css-layout-api",
-   "generatedAt": "2026-12-27T20:40:32.474Z",
+   "generatedAt": "2026-12-28T21:31:20.087Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17703,7 +17717,7 @@
   },
   {
    "path": "css/css-lists",
-   "generatedAt": "2026-12-27T20:42:59.159Z",
+   "generatedAt": "2026-12-28T21:33:37.890Z",
    "groups": [
     {
      "type": "pass",
@@ -17743,6 +17757,7 @@
       "counters-006.html",
       "counters-scope-001.html",
       "counters-scope-004.html",
+      "counters-scope-wrapped-inline-list-dynamic.html",
       "implicit-and-explicit-list-item-counters.html",
       "inline-block-list-marker.html",
       "inline-block-list.html",
@@ -17949,7 +17964,7 @@
   },
   {
    "path": "css/css-logical",
-   "generatedAt": "2026-12-27T20:43:04.256Z",
+   "generatedAt": "2026-12-28T21:33:43.947Z",
    "groups": [
     {
      "type": "pass",
@@ -17975,7 +17990,7 @@
   },
   {
    "path": "css/css-masking",
-   "generatedAt": "2026-12-27T20:48:54.411Z",
+   "generatedAt": "2026-12-28T21:39:28.466Z",
    "groups": [
     {
      "type": "known-fail",
@@ -17983,8 +17998,6 @@
      "to": "FAIL",
      "tests": [
       "animations/clip-path-interpolation-shape-arc-direction-agnostic-radius.html",
-      "clip/clip-fixed-pos-transform-descendant-001.html",
-      "clip/clip-transform-order-2.html",
       "clip-path/animations/clip-path-animation-circle-0-percent.html",
       "clip-path/animations/clip-path-animation-custom-property.html",
       "clip-path/animations/clip-path-animation-custom-timing-function-reverse.html",
@@ -17994,7 +18007,6 @@
       "clip-path/animations/clip-path-animation-ensure-keyframe-update.html",
       "clip-path/animations/clip-path-animation-filter.html",
       "clip-path/animations/clip-path-animation-fixed-position-rounding-error.html",
-      "clip-path/animations/clip-path-animation-fixed-position.html",
       "clip-path/animations/clip-path-animation-font-size-inherited.html",
       "clip-path/animations/clip-path-animation-font-size-mixed-change.html",
       "clip-path/animations/clip-path-animation-font-size.html",
@@ -18058,9 +18070,11 @@
       "mask-image/mask-clip-no-clip-no-repeat.html",
       "mask-image/mask-clip-no-clip-repeat.html",
       "mask-image/mask-image-1c.html",
+      "mask-image/mask-image-3d.html",
       "mask-image/mask-image-cors-001.sub.html",
       "mask-image/mask-image-multi-layer-while-loading.tentative.html",
-      "mask-image/mask-image-url-remote-mask.html"
+      "mask-image/mask-image-url-remote-mask.html",
+      "mask-image/mask-position-4d.html"
      ]
     },
     {
@@ -18153,7 +18167,6 @@
       "clip-path/clip-path-fillBox-1b.html",
       "clip-path/clip-path-filter-order.html",
       "clip-path/clip-path-filter-radius-clips.html",
-      "clip-path/clip-path-fixed-scroll.html",
       "clip-path/clip-path-fractional-position-001.html",
       "clip-path/clip-path-fractional-position-002.html",
       "clip-path/clip-path-fractional-position-003.html",
@@ -18363,6 +18376,7 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "clip/clip-fixed-pos-transform-descendant-001.html",
       "clip-path/animations/clip-path-animation-reference-delay.html",
       "clip-path/clip-path-columns-shape-002.html",
       "clip-path/clip-path-descendant-text-mutated-001.html",
@@ -18385,7 +18399,6 @@
       "clip-path/clip-path-shape-winding.html",
       "clip-path/clip-path-svg-text-backdrop-filter.html",
       "clip-path/clip-path-union-trailing-moveto.html",
-      "clip-path/clip-path-url-reference-external-svg-element.html",
       "clip-path/clip-path-url-reference-svg-foreignobject-zoomed.html",
       "clip-path/clip-path-with-transform-and-zoom.html",
       "clip-path/reference-local-url-with-base-001.html",
@@ -18493,7 +18506,6 @@
       "mask-image/mask-mode-to-mask-type-svg.html",
       "mask-image/mask-mode-to-mask-type.html",
       "mask-image/mask-opacity-1d.html",
-      "mask-image/mask-position-4d.html",
       "mask-svg-content/mask-ancestor-transform-scale-change.svg",
       "mask-svg-content/mask-content-filter-larger-than-content.svg",
       "mask-svg-content/mask-empty-container-with-filter.svg",
@@ -18511,6 +18523,23 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "clip/clip-transform-order-2.html",
+      "clip-path/animations/clip-path-animation-fixed-position.html",
+      "clip-path/clip-path-element-userSpaceOnUse-003.html",
+      "clip-path/clip-path-element-userSpaceOnUse-004.html",
+      "clip-path/clip-path-nested-clippath-zoom.html",
+      "clip-path/clip-path-svg-text-font-loading.html",
+      "clip-path/clip-path-url-reference-external-svg-element.html",
+      "clip-path/clip-path-url-reference-text-clip-no-inherit-after-remove.html",
+      "clip-path-svg-content/clip-path-on-g-002.svg",
+      "clip-path-svg-content/clip-path-on-svg-003.svg"
+     ]
+    },
+    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
@@ -18521,22 +18550,8 @@
       "clip-path/animations/clip-path-shape-interpolation-002.html",
       "clip-path/animations/clip-path-shape-interpolation-003.html",
       "clip-path/animations/clip-path-shape-interpolation-004.html",
+      "clip-path/clip-path-fixed-scroll.html",
       "mask-image/mask-under-border-radius.html"
-     ]
-    },
-    {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "clip-path/clip-path-element-userSpaceOnUse-003.html",
-      "clip-path/clip-path-element-userSpaceOnUse-004.html",
-      "clip-path/clip-path-nested-clippath-zoom.html",
-      "clip-path/clip-path-svg-text-font-loading.html",
-      "clip-path/clip-path-url-reference-text-clip-no-inherit-after-remove.html",
-      "clip-path-svg-content/clip-path-on-g-002.svg",
-      "clip-path-svg-content/clip-path-on-svg-003.svg",
-      "mask-image/mask-image-3d.html"
      ]
     },
     {
@@ -18569,7 +18584,7 @@
   },
   {
    "path": "css/css-multicol",
-   "generatedAt": "2026-12-27T20:54:00.926Z",
+   "generatedAt": "2026-12-28T21:44:19.153Z",
    "groups": [
     {
      "type": "pass",
@@ -18989,7 +19004,6 @@
       "change-transform.html",
       "column-height-009.html",
       "column-wrap-no-constraints-002.html",
-      "fixedpos-static-pos-with-viewport-cb-003.html",
       "max-height-stretch-relayout.html",
       "multicol-block-no-clip-001.xht",
       "multicol-clip-scrolled-content-001.html",
@@ -19057,6 +19071,7 @@
      "to": "FAIL",
      "tests": [
       "column-height-023.html",
+      "fixedpos-static-pos-with-viewport-cb-003.html",
       "multicol-containing-001.xht",
       "multicol-span-all-dynamic-add-013.html"
      ]
@@ -19099,7 +19114,7 @@
   },
   {
    "path": "css/css-namespaces",
-   "generatedAt": "2026-12-27T20:54:18.908Z",
+   "generatedAt": "2026-12-28T21:44:35.805Z",
    "groups": [
     {
      "type": "improvement",
@@ -19163,7 +19178,7 @@
   },
   {
    "path": "css/css-nesting",
-   "generatedAt": "2026-12-27T20:54:31.326Z",
+   "generatedAt": "2026-12-28T21:44:46.318Z",
    "groups": [
     {
      "type": "pass",
@@ -19193,7 +19208,7 @@
   },
   {
    "path": "css/css-overflow",
-   "generatedAt": "2026-12-27T21:03:26.090Z",
+   "generatedAt": "2026-12-28T21:53:38.689Z",
    "groups": [
     {
      "type": "pass",
@@ -19389,7 +19404,6 @@
       "overflow-scroll-big-border-small-content.html",
       "overflow-scroll-intrinsic-001.html",
       "overflow-scroll-resize-visibility-hidden.html",
-      "overflow-video-hidden.html",
       "overflow-video.html",
       "paint-containment-svg.html",
       "rounded-overflow-clip-visible.html",
@@ -19503,6 +19517,7 @@
       "clipped-scroller-add-content.html",
       "content-change-then-scroll-into-view.html",
       "document-element-overflow-hidden-scroll.html",
+      "incremental-scroll-002.html",
       "line-clamp/block-ellipsis-001.html",
       "line-clamp/block-ellipsis-002.html",
       "line-clamp/block-ellipsis-003.html",
@@ -19612,7 +19627,6 @@
       "line-clamp/line-clamp-045.html",
       "line-clamp/line-clamp-046.html",
       "line-clamp/line-clamp-047.html",
-      "line-clamp/line-clamp-050.html",
       "line-clamp/line-clamp-051.html",
       "line-clamp/line-clamp-052.html",
       "line-clamp/line-clamp-054.html",
@@ -19763,10 +19777,6 @@
       "line-clamp/line-clamp-with-abspos-024.html",
       "line-clamp/line-clamp-with-abspos-026.html",
       "line-clamp/line-clamp-with-block-in-inline-001.html",
-      "line-clamp/line-clamp-with-fixed-pos-001.html",
-      "line-clamp/line-clamp-with-fixed-pos-002.html",
-      "line-clamp/line-clamp-with-fixed-pos-003.html",
-      "line-clamp/line-clamp-with-fixed-pos-004.html",
       "line-clamp/line-clamp-with-fixed-pos-005.html",
       "line-clamp/line-clamp-with-fixed-pos-006.html",
       "line-clamp/line-clamp-with-fixed-pos-007.html",
@@ -19821,6 +19831,7 @@
       "overflow-clip-margin-invalidation.html",
       "overflow-ellipsis-dynamic-001.html",
       "overflow-img-scroll-non-replaced.html",
+      "overflow-video-hidden.html",
       "scroll-markers/column-scroll-marker-001.html",
       "scroll-markers/column-scroll-marker-002.html",
       "scroll-markers/column-scroll-marker-004.html",
@@ -19868,7 +19879,6 @@
       "scroll-markers/scroll-marker-dynamic.html",
       "scroll-markers/scroll-marker-group-001.html",
       "scroll-markers/scroll-marker-group-002.html",
-      "scroll-markers/scroll-marker-group-005.html",
       "scroll-markers/scroll-marker-group-007.html",
       "scroll-markers/scroll-marker-group-008.html",
       "scroll-markers/scroll-marker-group-009.html",
@@ -19905,16 +19915,11 @@
       "scroll-markers/scroll-target-group-005.html",
       "scroll-markers/scroll-target-group-006.html",
       "scroll-markers/scroll-target-group-007.html",
-      "scroll-markers/scroll-target-group-012.html",
       "scroll-markers/targeted-column-scroll-marker-selection-001.html",
       "scroll-markers/targeted-column-scroll-marker-selection-002.html",
       "scroll-markers/targeted-column-scroll-marker-selection-003.html",
-      "scroll-markers/targeted-column-scroll-marker-selection-004.html",
       "scrollbar-gutter-002.html",
       "scrollbar-gutter-003.html",
-      "scrollbar-gutter-fixedpos-001.html",
-      "scrollbar-gutter-fixedpos-002.html",
-      "scrollbar-gutter-fixedpos-005.html",
       "scrollbar-gutter-fullscreen-001.html",
       "scrollbar-gutter-fullscreen-002.html",
       "scrollbar-gutter-fullscreen-004.html",
@@ -19955,11 +19960,15 @@
      "to": "FAIL",
      "tests": [
       "column-style-change-triggers-relayout.html",
-      "incremental-scroll-002.html",
       "incremental-scroll.html",
       "line-clamp/block-ellipsis-008.html",
       "line-clamp/discard/discard-multicol-017.html",
+      "line-clamp/line-clamp-050.html",
       "line-clamp/line-clamp-with-abspos-025.html",
+      "line-clamp/line-clamp-with-fixed-pos-001.html",
+      "line-clamp/line-clamp-with-fixed-pos-002.html",
+      "line-clamp/line-clamp-with-fixed-pos-003.html",
+      "line-clamp/line-clamp-with-fixed-pos-004.html",
       "line-clamp/line-clamp-with-popover-001.html",
       "scroll-markers/column-scroll-marker-007.html",
       "scroll-markers/scroll-buttons-disabled-vertical-ltr.html",
@@ -19969,7 +19978,12 @@
       "scroll-markers/scroll-target-group-009.html",
       "scroll-markers/scroll-target-group-010.html",
       "scroll-markers/scroll-target-group-011.html",
+      "scroll-markers/scroll-target-group-012.html",
       "scroll-markers/scroll-target-group-inline-targets.html",
+      "scroll-markers/targeted-column-scroll-marker-selection-004.html",
+      "scrollbar-gutter-fixedpos-001.html",
+      "scrollbar-gutter-fixedpos-002.html",
+      "scrollbar-gutter-fixedpos-005.html",
       "scrollbar-gutter-scroll-into-view.html",
       "text-overflow-scroll-001.html",
       "text-overflow-scroll-rtl-001.html",
@@ -20012,6 +20026,14 @@
      ]
     },
     {
+     "type": "error",
+     "from": "FAIL",
+     "to": "ERROR",
+     "tests": [
+      "scroll-markers/scroll-marker-group-005.html"
+     ]
+    },
+    {
      "type": "unchanged",
      "from": "MANUAL",
      "to": "MANUAL",
@@ -20024,7 +20046,7 @@
   },
   {
    "path": "css/css-page",
-   "generatedAt": "2026-12-27T21:06:26.609Z",
+   "generatedAt": "2026-12-28T21:56:38.142Z",
    "groups": [
     {
      "type": "pass",
@@ -20037,7 +20059,6 @@
       "basic-pagination-003-print.html",
       "basic-pagination-004-print.html",
       "basic-pagination-005-print.html",
-      "fixedpos-with-iframe-print.html",
       "layers-001-print.html",
       "layers-004-print.html",
       "margin-boxes/background-001-print.html",
@@ -20087,7 +20108,6 @@
       "page-margin-001-print.html",
       "page-margin-002-print.html",
       "page-margin-003-print.html",
-      "page-margin-005-print.html",
       "page-margin-auto-and-non-zero-print.html",
       "page-margin-auto-negative-print.tentative.html",
       "page-margin-auto-print.html",
@@ -20105,7 +20125,6 @@
       "page-name-canvas-003-print.html",
       "page-name-canvas-004-print.html",
       "page-name-display-none-child-print.html",
-      "page-name-fixed-pos-001-print.html",
       "page-name-flex-003-print.html",
       "page-name-float-001-print.html",
       "page-name-img-001-print.html",
@@ -20157,19 +20176,8 @@
       "body-background-vlr-print.html",
       "body-background-vrl-print.html",
       "cssom/dynamic-001-print.html",
-      "fixedpos-001-print.html",
-      "fixedpos-002-print.html",
-      "fixedpos-003-print.html",
-      "fixedpos-004-print.html",
-      "fixedpos-005-print.html",
-      "fixedpos-006-print.html",
-      "fixedpos-007-print.html",
-      "fixedpos-008-print.html",
-      "fixedpos-009-print.html",
       "fixedpos-010-print.html",
-      "fixedpos-011-print.html",
       "fixedpos-with-abspos-with-link-print.html",
-      "fixedpos-with-link-with-inline-child-print.html",
       "layers-002-print.html",
       "layers-003-print.html",
       "margin-boxes/alignment-001-print.html",
@@ -20195,10 +20203,6 @@
       "margin-boxes/paint-order-002-print.html",
       "media-queries-001-print.html",
       "media-queries-003-print.html",
-      "monolithic-overflow-005-print.html",
-      "monolithic-overflow-006-print.html",
-      "monolithic-overflow-009-print.html",
-      "monolithic-overflow-011-print.html",
       "monolithic-overflow-013-print.html",
       "monolithic-overflow-015-print.html",
       "monolithic-overflow-016-print.html",
@@ -20209,7 +20213,6 @@
       "monolithic-overflow-027-print.html",
       "monolithic-overflow-028-print.html",
       "monolithic-overflow-029-print.html",
-      "monolithic-overflow-030-print.html",
       "monolithic-overflow-031-print.html",
       "monolithic-overflow-032-print.tentative.html",
       "page-background-001-print.html",
@@ -20220,13 +20223,9 @@
       "page-box-002-print.html",
       "page-box-003-print.html",
       "page-box-004-print.html",
-      "page-box-005-print.html",
       "page-margin-006-print.html",
       "page-margin-007-print.html",
       "page-name-003-print.html",
-      "page-name-flex-001-print.html",
-      "page-name-flex-002-print.html",
-      "page-name-flex-004-print.html",
       "page-name-margin-001-print.html",
       "page-name-orthogonal-writing-001-print.html",
       "page-name-orthogonal-writing-003-print.html",
@@ -20256,9 +20255,16 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "fixedpos-001-print.html",
+      "fixedpos-002-print.html",
+      "fixedpos-004-print.html",
+      "fixedpos-with-link-with-inline-child-print.html",
       "margin-boxes/content-002-print.html",
       "margin-boxes/dimensions-010-print.html",
+      "monolithic-overflow-005-print.html",
+      "monolithic-overflow-006-print.html",
       "monolithic-overflow-012-print.html",
+      "page-box-005-print.html",
       "page-name-abspos-001-print.html",
       "page-name-canvas-002-print.html",
       "page-name-float-002-print.html",
@@ -20278,11 +20284,32 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "fixedpos-003-print.html",
+      "fixedpos-005-print.html",
+      "fixedpos-006-print.html",
+      "fixedpos-007-print.html",
+      "fixedpos-008-print.html",
+      "fixedpos-009-print.html",
+      "fixedpos-011-print.html",
       "margin-boxes/inapplicable-properties-print.html",
+      "monolithic-overflow-009-print.html",
+      "monolithic-overflow-011-print.html",
+      "monolithic-overflow-030-print.html",
       "page-margin-004-print.html",
+      "page-name-flex-001-print.html",
+      "page-name-flex-002-print.html",
+      "page-name-flex-004-print.html",
       "page-size-007-print.html",
       "page-size-008-print.html",
       "tentative/safe-printable-inset-003-print.html"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "fixedpos-with-iframe-print.html"
      ]
     },
     {
@@ -20290,7 +20317,9 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
-      "monolithic-overflow-020-print.html"
+      "monolithic-overflow-020-print.html",
+      "page-margin-005-print.html",
+      "page-name-fixed-pos-001-print.html"
      ]
     },
     {
@@ -20331,7 +20360,7 @@
   },
   {
    "path": "css/css-paint-api",
-   "generatedAt": "2026-12-27T21:07:37.353Z",
+   "generatedAt": "2026-12-28T21:57:53.060Z",
    "groups": [
     {
      "type": "pass",
@@ -20467,60 +20496,42 @@
   },
   {
    "path": "css/css-position",
-   "generatedAt": "2026-12-27T21:10:12.000Z",
+   "generatedAt": "2026-12-28T22:00:44.668Z",
    "groups": [
     {
-     "type": "known-fail",
+     "type": "improvement",
      "from": "FAIL",
-     "to": "FAIL",
+     "to": "PASS",
      "tests": [
       "absolute-pos-box-inside-fixed-pos-box-with-changing-height.html",
-      "containing-block-change-button.html",
-      "hypothetical-box-scroll-viewport.html",
-      "hypothetical-dynamic-change-002.html",
-      "hypothetical-dynamic-change-003.html",
-      "multicol/vlr-ltr-rtl-in-multicols.tentative.html",
-      "multicol/vlr-rtl-rtl-in-multicols.html",
-      "multicol/vrl-ltr-rtl-in-multicols.tentative.html",
-      "multicol/vrl-rtl-rtl-in-multicols.html",
-      "overlay/overlay-transition-backdrop.html",
-      "overlay/overlay-transition-finished.html",
-      "overlay/overlay-transition-out-rendering.html",
-      "position-absolute-dynamic-relayout-004.html",
-      "position-absolute-dynamic-relayout-006.html",
-      "position-absolute-root-element-dynamic-height.html",
-      "position-change-after-display-change.html",
-      "position-fixed-dynamic-transformed-sibling.html",
-      "position-fixed-scroll-nested-fixed-z-order.html",
-      "position-relative-014.html",
+      "overlay/overlay-button-appearance.html",
+      "position-absolute-dynamic-static-position-floats-001.html",
+      "position-absolute-dynamic-static-position-floats-002.html",
+      "position-absolute-dynamic-static-position-floats-003.html",
+      "position-absolute-dynamic-static-position-floats-004.html",
+      "position-absolute-under-non-containing-stacking-context.html",
+      "position-fixed-scroll-overlap.html",
       "position-relative-root-percentage-top.html",
-      "replaced-object-backdrop.html",
-      "static-position/block-level-absolute-after-static-position-change.html",
-      "static-position/inline-level-absolute-left-after-static-position-change.html",
-      "static-position/inline-level-absolute-top-after-static-position-change-vertical-rl.html",
-      "static-position/inline-level-absolute-top-after-static-position-change.html",
-      "sticky/position-sticky-bottom-002.html",
-      "sticky/position-sticky-bottom-003.html",
-      "sticky/position-sticky-change-top.html",
-      "sticky/position-sticky-escape-scroller-002.html",
-      "sticky/position-sticky-escape-scroller-004.html",
-      "sticky/position-sticky-fixed-ancestor-002.html",
-      "sticky/position-sticky-fixed-ancestor-003.html",
-      "sticky/position-sticky-fixed-ancestor-004.html",
-      "sticky/position-sticky-fixed-ancestor-005.html",
-      "sticky/position-sticky-fixed-ancestor.html",
-      "sticky/position-sticky-left-002.html",
-      "sticky/position-sticky-left-003.html",
-      "sticky/position-sticky-on-minimum-scale.html",
-      "sticky/position-sticky-right-002.html",
-      "sticky/position-sticky-right-003.html",
-      "sticky/position-sticky-scroll-with-clip-and-abspos.html",
-      "sticky/position-sticky-table-pixel-rounding.html",
-      "sticky/position-sticky-top-002.html",
-      "sticky/position-sticky-top-003.html",
-      "sticky/position-sticky-top-and-bottom-003.html",
-      "z-index-blend-will-change-overlapping-layers.html",
-      "position-fixed-overflow-print.html"
+      "static-position/htb-ltr-ltr.html",
+      "static-position/htb-ltr-rtl.tentative.html",
+      "static-position/htb-rtl-ltr.tentative.html",
+      "static-position/htb-rtl-rtl.html",
+      "static-position/inline-level-absolute-in-block-level-context-001.html",
+      "static-position/inline-level-absolute-in-block-level-context-002.html",
+      "static-position/inline-level-absolute-in-block-level-context-003.html",
+      "static-position/inline-level-absolute-in-block-level-context-005.html",
+      "static-position/inline-level-absolute-in-block-level-context-006.html",
+      "static-position/inline-level-absolute-in-block-level-context-008.html",
+      "static-position/inline-level-absolute-in-block-level-context-009.html",
+      "static-position/inline-level-absolute-in-block-level-context-010.html",
+      "static-position/inline-level-absolute-in-block-level-context-011.html",
+      "static-position/inline-level-absolute-in-block-level-context-012.html",
+      "sticky/position-sticky-escape-scroller-001.html",
+      "sticky/position-sticky-escape-scroller-003.html",
+      "sticky/position-sticky-flex-item-001.html",
+      "sticky/position-sticky-flex-item-002.html",
+      "sticky/position-sticky-flex-item-003.html",
+      "sticky/position-sticky-flex-item-004.html"
      ]
     },
     {
@@ -20529,7 +20540,11 @@
      "to": "PASS",
      "tests": [
       "backdrop-inherit-rendered.html",
+      "hypothetical-dynamic-change-001.html",
       "overlay/overlay-transition-dialog.html",
+      "position-fixed-root-element-flex.html",
+      "position-fixed-root-element-grid.html",
+      "sticky/position-sticky-in-fixed-container.html",
       "position-fixed-video-controls-print.html"
      ]
     },
@@ -20542,7 +20557,6 @@
       "change-insets-inside-strict-containment-nested.html",
       "fixed-z-index-blend.html",
       "hypothetical-box-scroll-parent.html",
-      "hypothetical-dynamic-change-001.html",
       "invalidate-opacity-negative-z-index.html",
       "multicol/vlr-ltr-ltr-in-multicols.html",
       "multicol/vlr-rtl-ltr-in-multicols.tentative.html",
@@ -20605,9 +20619,6 @@
       "position-change-after-width-change.html",
       "position-change-in-nested-containing-blocks.html",
       "position-change.html",
-      "position-fixed-root-element-flex.html",
-      "position-fixed-root-element-grid.html",
-      "position-fixed-scroll-nested-fixed.html",
       "position-relative-001.html",
       "position-relative-002.html",
       "position-relative-003.html",
@@ -20657,7 +20668,6 @@
       "sticky/position-sticky-fractional-offset.html",
       "sticky/position-sticky-grid.html",
       "sticky/position-sticky-hyperlink.html",
-      "sticky/position-sticky-in-fixed-container.html",
       "sticky/position-sticky-inline.html",
       "sticky/position-sticky-large-top-2.tentative.html",
       "sticky/position-sticky-large-top.tentative.html",
@@ -20696,8 +20706,50 @@
       "sticky/position-sticky-top-005.html",
       "sticky/position-sticky-top-006.html",
       "sticky/position-sticky-writing-modes.html",
-      "sticky/position-sticky-fixed-ancestor-001-print.html",
       "sticky/position-sticky-offset-print.html"
+     ]
+    },
+    {
+     "type": "known-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "containing-block-change-button.html",
+      "hypothetical-box-scroll-viewport.html",
+      "hypothetical-dynamic-change-002.html",
+      "hypothetical-dynamic-change-003.html",
+      "multicol/vlr-ltr-rtl-in-multicols.tentative.html",
+      "multicol/vlr-rtl-rtl-in-multicols.html",
+      "multicol/vrl-ltr-rtl-in-multicols.tentative.html",
+      "multicol/vrl-rtl-rtl-in-multicols.html",
+      "overlay/overlay-transition-backdrop.html",
+      "overlay/overlay-transition-finished.html",
+      "position-absolute-dynamic-relayout-004.html",
+      "position-absolute-dynamic-relayout-006.html",
+      "position-absolute-root-element-dynamic-height.html",
+      "position-change-after-display-change.html",
+      "position-fixed-dynamic-transformed-sibling.html",
+      "position-relative-014.html",
+      "replaced-object-backdrop.html",
+      "static-position/block-level-absolute-after-static-position-change.html",
+      "static-position/inline-level-absolute-left-after-static-position-change.html",
+      "static-position/inline-level-absolute-top-after-static-position-change-vertical-rl.html",
+      "static-position/inline-level-absolute-top-after-static-position-change.html",
+      "sticky/position-sticky-bottom-002.html",
+      "sticky/position-sticky-bottom-003.html",
+      "sticky/position-sticky-change-top.html",
+      "sticky/position-sticky-escape-scroller-004.html",
+      "sticky/position-sticky-fixed-ancestor-002.html",
+      "sticky/position-sticky-left-002.html",
+      "sticky/position-sticky-left-003.html",
+      "sticky/position-sticky-on-minimum-scale.html",
+      "sticky/position-sticky-right-002.html",
+      "sticky/position-sticky-right-003.html",
+      "sticky/position-sticky-table-pixel-rounding.html",
+      "sticky/position-sticky-top-002.html",
+      "sticky/position-sticky-top-003.html",
+      "sticky/position-sticky-top-and-bottom-003.html",
+      "z-index-blend-will-change-overlapping-layers.html"
      ]
     },
     {
@@ -20715,6 +20767,8 @@
       "multicol/static-position/vrl-rtl-ltr-in-multicol.tentative.html",
       "multicol/static-position/vrl-rtl-rtl-in-multicol.html",
       "overlay/overlay-transition-in-rendering.html",
+      "overlay/overlay-transition-out-rendering.html",
+      "position-fixed-scroll-nested-fixed-z-order.html",
       "static-position/top-layer-box-uses-icb-htb-ltr.html",
       "static-position/top-layer-box-uses-icb-htb-rtl.html",
       "static-position/top-layer-box-uses-icb-slr-ltr.html",
@@ -20733,41 +20787,14 @@
       "static-position/vrl-ltr-rtl.tentative.html",
       "static-position/vrl-rtl-ltr.tentative.html",
       "static-position/vrl-rtl-rtl.html",
-      "sticky/position-sticky-contained-by-display-table.html"
-     ]
-    },
-    {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "overlay/overlay-button-appearance.html",
-      "position-absolute-dynamic-static-position-floats-001.html",
-      "position-absolute-dynamic-static-position-floats-002.html",
-      "position-absolute-dynamic-static-position-floats-003.html",
-      "position-absolute-dynamic-static-position-floats-004.html",
-      "position-absolute-under-non-containing-stacking-context.html",
-      "position-fixed-scroll-overlap.html",
-      "static-position/htb-ltr-ltr.html",
-      "static-position/htb-ltr-rtl.tentative.html",
-      "static-position/htb-rtl-ltr.tentative.html",
-      "static-position/htb-rtl-rtl.html",
-      "static-position/inline-level-absolute-in-block-level-context-001.html",
-      "static-position/inline-level-absolute-in-block-level-context-002.html",
-      "static-position/inline-level-absolute-in-block-level-context-003.html",
-      "static-position/inline-level-absolute-in-block-level-context-005.html",
-      "static-position/inline-level-absolute-in-block-level-context-006.html",
-      "static-position/inline-level-absolute-in-block-level-context-008.html",
-      "static-position/inline-level-absolute-in-block-level-context-009.html",
-      "static-position/inline-level-absolute-in-block-level-context-010.html",
-      "static-position/inline-level-absolute-in-block-level-context-011.html",
-      "static-position/inline-level-absolute-in-block-level-context-012.html",
-      "sticky/position-sticky-escape-scroller-001.html",
-      "sticky/position-sticky-escape-scroller-003.html",
-      "sticky/position-sticky-flex-item-001.html",
-      "sticky/position-sticky-flex-item-002.html",
-      "sticky/position-sticky-flex-item-003.html",
-      "sticky/position-sticky-flex-item-004.html"
+      "sticky/position-sticky-contained-by-display-table.html",
+      "sticky/position-sticky-escape-scroller-002.html",
+      "sticky/position-sticky-fixed-ancestor-003.html",
+      "sticky/position-sticky-fixed-ancestor-004.html",
+      "sticky/position-sticky-fixed-ancestor-005.html",
+      "sticky/position-sticky-fixed-ancestor.html",
+      "sticky/position-sticky-scroll-with-clip-and-abspos.html",
+      "position-fixed-overflow-print.html"
      ]
     },
     {
@@ -20777,6 +20804,15 @@
      "tests": [
       "position-absolute-iframe-print-001.sub.html",
       "position-absolute-iframe-print-002.sub.html"
+     ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "position-fixed-scroll-nested-fixed.html",
+      "sticky/position-sticky-fixed-ancestor-001-print.html"
      ]
     },
     {
@@ -20791,7 +20827,7 @@
   },
   {
    "path": "css/css-properties-values-api",
-   "generatedAt": "2026-12-27T21:10:16.973Z",
+   "generatedAt": "2026-12-28T22:00:50.714Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20825,7 +20861,7 @@
   },
   {
    "path": "css/css-pseudo",
-   "generatedAt": "2026-12-27T21:14:24.088Z",
+   "generatedAt": "2026-12-28T22:04:56.558Z",
    "groups": [
     {
      "type": "known-fail",
@@ -20901,7 +20937,6 @@
       "marker-text-transform-dynamic.html",
       "marker-word-break.html",
       "placeholder-input-number.html",
-      "relative-box-order-of-pseudo-elements.html",
       "selection-background-color-001.html",
       "selection-background-color-transparent.html",
       "selection-background-painting-order.html",
@@ -20941,7 +20976,6 @@
       "active-selection-054.html",
       "active-selection-056.html",
       "active-selection-057.html",
-      "before-as-flex-container.html",
       "before-preceding-whitespace-dynamic.html",
       "file-selector-button-float.html",
       "first-letter-001.html",
@@ -21089,6 +21123,14 @@
      ]
     },
     {
+     "type": "error",
+     "from": "PASS",
+     "to": "ERROR",
+     "tests": [
+      "before-as-flex-container.html"
+     ]
+    },
+    {
      "type": "improvement",
      "from": "FAIL",
      "to": "PASS",
@@ -21158,6 +21200,14 @@
      ]
     },
     {
+     "type": "error",
+     "from": "FAIL",
+     "to": "ERROR",
+     "tests": [
+      "relative-box-order-of-pseudo-elements.html"
+     ]
+    },
+    {
      "type": "unchanged",
      "from": "MANUAL",
      "to": "MANUAL",
@@ -21175,7 +21225,7 @@
   },
   {
    "path": "css/css-rhythm",
-   "generatedAt": "2026-12-27T21:14:36.634Z",
+   "generatedAt": "2026-12-28T22:05:09.822Z",
    "groups": [
     {
      "type": "known-fail",
@@ -21213,7 +21263,7 @@
   },
   {
    "path": "css/css-ruby",
-   "generatedAt": "2026-12-27T21:16:00.502Z",
+   "generatedAt": "2026-12-28T22:06:49.591Z",
    "groups": [
     {
      "type": "pass",
@@ -21391,7 +21441,7 @@
   },
   {
    "path": "css/css-scroll-anchoring",
-   "generatedAt": "2026-12-27T21:16:03.901Z",
+   "generatedAt": "2026-12-28T22:06:54.125Z",
    "groups": [
     {
      "type": "pass",
@@ -21408,7 +21458,7 @@
   },
   {
    "path": "css/css-scroll-snap",
-   "generatedAt": "2026-12-27T21:16:19.351Z",
+   "generatedAt": "2026-12-28T22:07:12.148Z",
    "groups": [
     {
      "type": "improvement",
@@ -21468,7 +21518,7 @@
   },
   {
    "path": "css/css-scrollbars",
-   "generatedAt": "2026-12-27T21:16:40.916Z",
+   "generatedAt": "2026-12-28T22:07:37.365Z",
    "groups": [
     {
      "type": "pass",
@@ -21519,7 +21569,7 @@
   },
   {
    "path": "css/css-shadow",
-   "generatedAt": "2026-12-27T21:17:55.198Z",
+   "generatedAt": "2026-12-28T22:08:49.604Z",
    "groups": [
     {
      "type": "pass",
@@ -21675,7 +21725,7 @@
   },
   {
    "path": "css/css-shapes",
-   "generatedAt": "2026-12-27T21:20:26.527Z",
+   "generatedAt": "2026-12-28T22:11:28.721Z",
    "groups": [
     {
      "type": "pass",
@@ -21968,7 +22018,7 @@
   },
   {
    "path": "css/css-sizing",
-   "generatedAt": "2026-12-27T21:27:28.168Z",
+   "generatedAt": "2026-12-28T22:17:57.773Z",
    "groups": [
     {
      "type": "pass",
@@ -22345,7 +22395,6 @@
       "dynamic-change-inline-size-001.html",
       "dynamic-change-inline-size-002.html",
       "dynamic-change-inline-size-004.html",
-      "fit-content-block-size-fixedpos.html",
       "fit-content-contribution-001.html",
       "fit-content-max-inline-size.tentative.html",
       "fit-content-min-inline-size.html",
@@ -22530,7 +22579,6 @@
       "image-min-max-content-intrinsic-size-change-006.html",
       "image-min-max-content-intrinsic-size-change-007.html",
       "image-min-max-content-intrinsic-size-change-008.html",
-      "intrinsic-height-abspos-stretch-percentage-child.html",
       "intrinsic-percent-replaced-002.html",
       "intrinsic-percent-replaced-003.html",
       "intrinsic-percent-replaced-004.html",
@@ -22598,7 +22646,8 @@
      "to": "PASS",
      "tests": [
       "aspect-ratio/replaced-element-035.html",
-      "aspect-ratio/replaced-element-049.html"
+      "aspect-ratio/replaced-element-049.html",
+      "fit-content-block-size-fixedpos.html"
      ]
     },
     {
@@ -22606,6 +22655,7 @@
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "intrinsic-height-abspos-stretch-percentage-child.html",
       "intrinsic-percent-replaced-018.html",
       "stretch/bfc-next-to-float-1.html",
       "stretch/bfc-next-to-float-2.html",
@@ -22627,7 +22677,7 @@
   },
   {
    "path": "css/css-speech",
-   "generatedAt": "2026-12-27T21:27:33.140Z",
+   "generatedAt": "2026-12-28T22:18:02.790Z",
    "groups": [
     {
      "type": "unchanged",
@@ -22651,7 +22701,7 @@
   },
   {
    "path": "css/css-style-attr",
-   "generatedAt": "2026-12-27T21:27:45.299Z",
+   "generatedAt": "2026-12-28T22:18:13.600Z",
    "groups": [
     {
      "type": "improvement",
@@ -22687,7 +22737,7 @@
   },
   {
    "path": "css/css-syntax",
-   "generatedAt": "2026-12-27T21:27:47.105Z",
+   "generatedAt": "2026-12-28T22:18:14.999Z",
    "groups": [
     {
      "type": "pass",
@@ -22701,7 +22751,7 @@
   },
   {
    "path": "css/css-tables",
-   "generatedAt": "2026-12-27T21:29:50.688Z",
+   "generatedAt": "2026-12-28T22:20:11.992Z",
    "groups": [
     {
      "type": "known-fail",
@@ -22941,7 +22991,7 @@
   },
   {
    "path": "css/css-text",
-   "generatedAt": "2026-12-27T21:47:54.794Z",
+   "generatedAt": "2026-12-28T22:37:27.504Z",
    "groups": [
     {
      "type": "pass",
@@ -24127,7 +24177,6 @@
       "bidi/bidi-plaintext-003.html",
       "bidi/bidi-plaintext-004.html",
       "boundary-shaping/boundary-shaping-009.html",
-      "hanging-punctuation/hanging-punctuation-allow-end-001.xht",
       "hanging-punctuation/hanging-punctuation-first-001.xht",
       "hanging-punctuation/hanging-punctuation-first-002.html",
       "hanging-punctuation/hanging-punctuation-first-ascii-quote.html",
@@ -24512,39 +24561,11 @@
      ]
     },
     {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "hanging-punctuation/hanging-punctuation-allow-end-inlines.html",
-      "hanging-punctuation/hanging-punctuation-allow-end.html",
-      "hanging-punctuation/hanging-punctuation-first-and-last-together.html",
-      "line-breaking/line-breaking-019.html",
-      "text-transform/text-transform-fullwidth-009.html",
-      "text-transform/text-transform-multiple-001.html",
-      "word-space-transform/word-space-transform-009.html"
-     ]
-    },
-    {
-     "type": "expected-change",
-     "from": "PASS",
-     "to": "PASS",
-     "tests": [
-      "hanging-punctuation/hanging-punctuation-first-rtl.html",
-      "hanging-punctuation/hanging-punctuation-first-whitespace.html",
-      "hanging-punctuation/hanging-punctuation-first.html",
-      "hanging-punctuation/hanging-punctuation-last-rtl.html",
-      "hanging-punctuation/hanging-punctuation-last-whitespace.html",
-      "hanging-punctuation/hanging-punctuation-last.html",
-      "line-breaking/line-breaking-016.html",
-      "line-breaking/line-breaking-018.html"
-     ]
-    },
-    {
      "type": "improvement",
      "from": "FAIL",
      "to": "PASS",
      "tests": [
+      "hanging-punctuation/hanging-punctuation-allow-end-001.xht",
       "text-autospace/text-autospace-dynamic-text-001.html",
       "text-autospace/text-autospace-dynamic-text-002.html",
       "text-autospace/text-autospace-dynamic-text-003.html",
@@ -24579,6 +24600,35 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "hanging-punctuation/hanging-punctuation-allow-end-inlines.html",
+      "hanging-punctuation/hanging-punctuation-allow-end.html",
+      "hanging-punctuation/hanging-punctuation-first-and-last-together.html",
+      "line-breaking/line-breaking-019.html",
+      "text-transform/text-transform-fullwidth-009.html",
+      "text-transform/text-transform-multiple-001.html",
+      "word-space-transform/word-space-transform-009.html"
+     ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "hanging-punctuation/hanging-punctuation-first-rtl.html",
+      "hanging-punctuation/hanging-punctuation-first-whitespace.html",
+      "hanging-punctuation/hanging-punctuation-first.html",
+      "hanging-punctuation/hanging-punctuation-last-rtl.html",
+      "hanging-punctuation/hanging-punctuation-last-whitespace.html",
+      "hanging-punctuation/hanging-punctuation-last.html",
+      "line-breaking/line-breaking-016.html",
+      "line-breaking/line-breaking-018.html"
+     ]
+    },
+    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
@@ -24601,7 +24651,7 @@
   },
   {
    "path": "css/css-text-decor",
-   "generatedAt": "2026-12-27T21:52:04.510Z",
+   "generatedAt": "2026-12-28T22:41:49.132Z",
    "groups": [
     {
      "type": "pass",
@@ -25055,7 +25105,7 @@
   },
   {
    "path": "css/css-transforms",
-   "generatedAt": "2026-12-27T22:01:14.521Z",
+   "generatedAt": "2026-12-28T22:49:58.717Z",
    "groups": [
     {
      "type": "pass",
@@ -25176,12 +25226,6 @@
       "individual-transform/change-rotate-property.html",
       "individual-transform/change-scale-property.html",
       "individual-transform/change-translate-property.html",
-      "individual-transform/individual-transform-1.html",
-      "individual-transform/individual-transform-2a.html",
-      "individual-transform/individual-transform-2b.html",
-      "individual-transform/individual-transform-2c.html",
-      "individual-transform/individual-transform-2d.html",
-      "individual-transform/individual-transform-2e.html",
       "individual-transform/individual-transform-3.html",
       "individual-transform/stacking-context-002.html",
       "individual-transform/stacking-context-003.html",
@@ -25297,7 +25341,6 @@
       "subpixel-perspective-translate-z-0.html",
       "subpixel-transform-changes-001.html",
       "subpixel-transform-changes-002.html",
-      "subpixel-transform-changes-003.html",
       "subpixel-transform-changes-004.html",
       "text-perspective-001.html",
       "transform-3d-rotateY-stair-above-001.xht",
@@ -25614,11 +25657,9 @@
       "backface-visibility-hidden-animated-001.html",
       "backface-visibility-hidden-animated-002.html",
       "change-perspective-property.html",
-      "dynamic-fixed-pos-cb-change.html",
       "fractional-scale-gradient-bg-obscure-red-bg.html",
       "individual-transform/animation/individual-transform-combine.html",
       "individual-transform/stacking-context-001.html",
-      "perspective-containing-block-dynamic-1a.html",
       "perspective-svg-child-001.html",
       "perspective-svg-child-002.html",
       "scale-animation-with-var-001.html",
@@ -25853,12 +25894,28 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "dynamic-fixed-pos-cb-change.html",
+      "perspective-containing-block-dynamic-1a.html"
+     ]
+    },
+    {
      "type": "expected-change",
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "individual-transform/individual-transform-1.html",
+      "individual-transform/individual-transform-2a.html",
+      "individual-transform/individual-transform-2b.html",
+      "individual-transform/individual-transform-2c.html",
+      "individual-transform/individual-transform-2d.html",
+      "individual-transform/individual-transform-2e.html",
       "perspective-split-by-zero-w.html",
       "preserve3d-overflow-percent.html",
+      "subpixel-transform-changes-003.html",
       "transform-compound-001.html",
       "transform-list-separation/svg-transform-list-separations-001.html",
       "transform-list-separation/svg-transform-list-separations-002.html",
@@ -25895,7 +25952,7 @@
   },
   {
    "path": "css/css-transitions",
-   "generatedAt": "2026-12-27T22:01:35.103Z",
+   "generatedAt": "2026-12-28T22:50:21.483Z",
    "groups": [
     {
      "type": "known-fail",
@@ -25990,7 +26047,7 @@
   },
   {
    "path": "css/css-typed-om",
-   "generatedAt": "2026-12-27T22:01:38.672Z",
+   "generatedAt": "2026-12-28T22:50:25.615Z",
    "groups": [
     {
      "type": "pass",
@@ -26008,7 +26065,7 @@
   },
   {
    "path": "css/css-ui",
-   "generatedAt": "2026-12-27T22:12:05.704Z",
+   "generatedAt": "2026-12-28T23:00:47.006Z",
    "groups": [
     {
      "type": "pass",
@@ -26997,14 +27054,7 @@
       "compute-kind-widget-generated/kind-of-widget-fallback-progress-border-top-left-radius-001.html",
       "compute-kind-widget-generated/kind-of-widget-fallback-progress-border-top-right-radius-001.html",
       "compute-kind-widget-generated/kind-of-widget-fallback-progress-border-top-style-001.html",
-      "compute-kind-widget-generated/kind-of-widget-fallback-progress-border-top-width-001.html"
-     ]
-    },
-    {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
+      "compute-kind-widget-generated/kind-of-widget-fallback-progress-border-top-width-001.html",
       "outline-003.html"
      ]
     },
@@ -27259,7 +27309,7 @@
   },
   {
    "path": "css/css-values",
-   "generatedAt": "2026-12-27T22:14:48.613Z",
+   "generatedAt": "2026-12-28T23:03:13.495Z",
    "groups": [
     {
      "type": "pass",
@@ -27401,7 +27451,6 @@
       "urls/integrity/url-import-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-after-load-without-integrity-negative.sub.html",
       "urls/integrity/url-svg-filter-integrity-negative.sub.html",
-      "vh-update-and-transition-in-subframe.html",
       "vh-zero-support.html",
       "viewport-unit-011.html",
       "viewport-units-scrollbars-dynamic-001.html",
@@ -27504,7 +27553,8 @@
       "calc-in-media-queries-001.html",
       "calc-in-media-queries-002.html",
       "calc-positive-fraction-001.html",
-      "negative-calc-to-non-negative-integer.html"
+      "negative-calc-to-non-negative-integer.html",
+      "vh-update-and-transition-in-subframe.html"
      ]
     },
     {
@@ -27546,7 +27596,7 @@
   },
   {
    "path": "css/css-variables",
-   "generatedAt": "2026-12-27T22:16:48.317Z",
+   "generatedAt": "2026-12-28T23:04:56.115Z",
    "groups": [
     {
      "type": "pass",
@@ -27749,7 +27799,7 @@
   },
   {
    "path": "css/css-view-transitions",
-   "generatedAt": "2026-12-27T22:21:27.854Z",
+   "generatedAt": "2026-12-28T23:09:28.487Z",
    "groups": [
     {
      "type": "pass",
@@ -27771,14 +27821,8 @@
       "dialog-in-rtl-iframe.html",
       "empty-render-target-capture.html",
       "escaped-name.html",
-      "fractional-translation-from-position.html",
-      "fractional-translation-from-transform-old.html",
-      "fractional-translation-from-transform.html",
-      "html-becomes-fixed.html",
       "iframe-new-has-scrollbar.html",
       "iframe-old-has-scrollbar.html",
-      "named-element-with-fix-pos-child-new.html",
-      "named-element-with-fix-pos-child-old.html",
       "nested/adjust-transform-with-scale.tentative.html",
       "nested/adjust-transform.tentative.html",
       "nested/compute-explicit-name-direct.tentative.html",
@@ -27807,7 +27851,6 @@
       "new-content-transform-change-001.html",
       "no-root-capture.html",
       "nothing-captured.html",
-      "paint-holding-in-iframe-ancestor-opacity.html",
       "paint-holding-in-iframe-transformed.html",
       "reset-state-after-scrolled-view-transition.html",
       "root-to-shared-animation-start.html",
@@ -27843,7 +27886,6 @@
       "view-transition-name-is-backdrop-filter-root.html",
       "view-transition-name-is-grouping.html",
       "view-transition-name-on-document-root.html",
-      "view-transition-name-removed-mid-transition.html",
       "view-transition-types-removed.html"
      ]
     },
@@ -27868,14 +27910,12 @@
       "column-span-during-transition-doesnt-skip.html",
       "content-smaller-than-box-size.html",
       "content-visibility-auto-shared-element.html",
-      "content-with-child-with-transparent-background.html",
       "content-with-clip-root.html",
       "content-with-clip.html",
       "content-with-inline-child.html",
       "content-with-transform-new-image.html",
       "content-with-transform-old-image.html",
       "content-with-transformed-child-old-image.html",
-      "content-with-transparent-background.html",
       "css-tags-paint-order-with-entry.html",
       "css-tags-paint-order.html",
       "css-tags-shared-element.html",
@@ -27895,12 +27935,6 @@
       "fragmented-during-transition-skips.html",
       "hit-test-unpainted-element.html",
       "hit-test-unrelated-element.html",
-      "iframe-and-main-frame-transition-new-main-new-iframe.html",
-      "iframe-and-main-frame-transition-new-main-old-iframe.html",
-      "iframe-and-main-frame-transition-old-main-new-iframe.html",
-      "iframe-and-main-frame-transition-old-main-old-iframe.html",
-      "iframe-and-main-frame-transition-old-main.html",
-      "iframe-and-main-frame-transition-with-name-on-iframe.html",
       "iframe-cross-origin-svg-filter-dynamic.tentative.sub.https.html",
       "iframe-cross-origin-svg-filter.tentative.sub.https.html",
       "inline-child-with-composited-filter.html",
@@ -27911,8 +27945,6 @@
       "inline-with-block-child-old.html",
       "inline-with-offset-from-containing-block.html",
       "japanese-tag.html",
-      "massive-element-below-and-on-top-of-viewport-partially-onscreen-new.html",
-      "massive-element-below-and-on-top-of-viewport-partially-onscreen-old.html",
       "massive-element-below-viewport-offscreen-new.html",
       "massive-element-below-viewport-offscreen-old.html",
       "massive-element-below-viewport-partially-onscreen-new.html",
@@ -27921,12 +27953,8 @@
       "massive-element-left-of-viewport-offscreen-old.html",
       "massive-element-left-of-viewport-partially-onscreen-new.html",
       "massive-element-left-of-viewport-partially-onscreen-old.html",
-      "massive-element-on-top-of-viewport-offscreen-new.html",
-      "massive-element-on-top-of-viewport-offscreen-old.html",
       "massive-element-on-top-of-viewport-partially-onscreen-new.html",
       "massive-element-on-top-of-viewport-partially-onscreen-old.html",
-      "massive-element-right-and-left-of-viewport-partially-onscreen-new.html",
-      "massive-element-right-and-left-of-viewport-partially-onscreen-old.html",
       "massive-element-right-of-viewport-offscreen-new.html",
       "massive-element-right-of-viewport-offscreen-old.html",
       "massive-element-right-of-viewport-partially-onscreen-new.html",
@@ -27946,15 +27974,14 @@
       "nested/rotated-container.html",
       "nested/rounded-border-clipper.html",
       "nested-elements-in-overflow.html",
+      "new-content-ancestor-clipped-2.html",
       "new-content-ancestor-clipped.html",
       "new-content-captures-clip-path.html",
       "new-content-captures-opacity.html",
-      "new-content-captures-positioned-spans.html",
       "new-content-captures-root.html",
       "new-content-captures-spans.html",
       "new-content-changes-overflow-left.html",
       "new-content-changes-overflow.html",
-      "new-content-container-writing-modes.html",
       "new-content-element-writing-modes.html",
       "new-content-escapes-clip-with-abspos-child.html",
       "new-content-flat-transform-ancestor.html",
@@ -27970,7 +27997,6 @@
       "new-content-preserve-3d-ancestor.html",
       "new-content-root-scrollbar-with-fixed-background.html",
       "new-content-scaling.html",
-      "new-content-subpixel-last-frame.html",
       "new-content-transform-position-fixed.html",
       "new-content-with-object-view-box.html",
       "new-content-with-overflow-zoomed.html",
@@ -27988,11 +28014,9 @@
       "old-content-captures-opacity.html",
       "old-content-captures-root.html",
       "old-content-container-writing-modes.html",
-      "old-content-escapes-clip-with-abspos-child.html",
+      "old-content-element-writing-modes.html",
       "old-content-inline-with-offset-from-containing-block-clipped.html",
       "old-content-intrinsic-aspect-ratio.html",
-      "old-content-is-empty-div.html",
-      "old-content-is-inline.html",
       "old-content-object-fit-fill.html",
       "old-content-object-fit-none.html",
       "old-content-object-view-box-clip-path.html",
@@ -28003,8 +28027,9 @@
       "old-content-with-overflow.html",
       "old-root-vertical-writing-mode.html",
       "outer-padding-inner-background.html",
-      "paint-holding-in-iframe-named-element.html",
+      "paint-holding-in-iframe-ancestor-opacity.html",
       "paint-holding-in-iframe-no-captured-elements.html",
+      "paint-holding-in-iframe-skipped.html",
       "paint-holding-in-iframe-transparent.html",
       "paint-holding-in-iframe.html",
       "pseudo-element-overflow-clip-with-border-radius.html",
@@ -28061,9 +28086,7 @@
       "shadow-part-with-class.html",
       "shadow-part-with-name-nested.html",
       "shadow-part-with-name.html",
-      "sibling-frames-transition.html",
       "small-scale.html",
-      "snapshot-containing-block-absolute.html",
       "snapshot-containing-block-includes-scrollbar-gutter.html",
       "snapshot-containing-block-static.html",
       "span-with-overflowing-text-and-box-decorations.html",
@@ -28090,16 +28113,61 @@
      "from": "FAIL",
      "to": "FAIL",
      "tests": [
+      "content-with-child-with-transparent-background.html",
+      "content-with-transparent-background.html",
       "dialog-in-top-layer-during-transition-old.html",
-      "new-content-ancestor-clipped-2.html",
+      "iframe-and-main-frame-transition-new-main-new-iframe.html",
+      "iframe-and-main-frame-transition-new-main-old-iframe.html",
+      "iframe-and-main-frame-transition-old-main-new-iframe.html",
+      "iframe-and-main-frame-transition-old-main-old-iframe.html",
+      "iframe-and-main-frame-transition-old-main.html",
+      "iframe-and-main-frame-transition-with-name-on-iframe.html",
+      "massive-element-below-and-on-top-of-viewport-partially-onscreen-new.html",
+      "massive-element-below-and-on-top-of-viewport-partially-onscreen-old.html",
+      "massive-element-on-top-of-viewport-offscreen-new.html",
+      "massive-element-on-top-of-viewport-offscreen-old.html",
+      "massive-element-right-and-left-of-viewport-partially-onscreen-new.html",
+      "massive-element-right-and-left-of-viewport-partially-onscreen-old.html",
+      "new-content-captures-positioned-spans.html",
+      "new-content-container-writing-modes.html",
       "new-content-is-inline.html",
       "new-content-object-view-box-clip-path-reference.html",
-      "old-content-element-writing-modes.html",
+      "new-content-subpixel-last-frame.html",
+      "old-content-escapes-clip-with-abspos-child.html",
+      "old-content-is-empty-div.html",
+      "old-content-is-inline.html",
       "old-content-object-view-box-clip-path-reference.html",
-      "paint-holding-in-iframe-skipped.html",
+      "paint-holding-in-iframe-named-element.html",
       "root-to-shared-animation-end.html",
       "scoped/scope-replaced-elements.html",
+      "scoped/scroller-with-child.html",
+      "sibling-frames-transition.html",
+      "snapshot-containing-block-absolute.html",
+      "view-transition-name-removed-mid-transition.html",
       "view-transition-waituntil-animation-manipulation.html"
+     ]
+    },
+    {
+     "type": "expected-change",
+     "from": "PASS",
+     "to": "PASS",
+     "tests": [
+      "fractional-translation-from-position.html",
+      "fractional-translation-from-transform-old.html",
+      "fractional-translation-from-transform.html",
+      "named-element-with-fix-pos-child-new.html",
+      "named-element-with-fix-pos-child-old.html"
+     ]
+    },
+    {
+     "type": "improvement",
+     "from": "FAIL",
+     "to": "PASS",
+     "tests": [
+      "html-becomes-fixed.html",
+      "new-content-has-scrollbars.html",
+      "old-content-has-scrollbars.html",
+      "paint-holding-in-iframe-scrolled-into-view.html"
      ]
     },
     {
@@ -28112,22 +28180,11 @@
      ]
     },
     {
-     "type": "improvement",
-     "from": "FAIL",
-     "to": "PASS",
-     "tests": [
-      "new-content-has-scrollbars.html",
-      "old-content-has-scrollbars.html",
-      "scoped/scroller-with-child.html"
-     ]
-    },
-    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
      "tests": [
-      "paint-holding-in-iframe-overlap.html",
-      "paint-holding-in-iframe-scrolled-into-view.html"
+      "paint-holding-in-iframe-overlap.html"
      ]
     },
     {
@@ -28142,7 +28199,7 @@
   },
   {
    "path": "css/css-viewport",
-   "generatedAt": "2026-12-27T22:22:41.486Z",
+   "generatedAt": "2026-12-28T23:10:49.816Z",
    "groups": [
     {
      "type": "pass",
@@ -28226,7 +28283,6 @@
       "zoom/transform-translate.html",
       "zoom/translate.html",
       "zoom/vertical-align.html",
-      "zoom/view-timeline-inset.html",
       "zoom/zoom-precision.html"
      ]
     },
@@ -28305,12 +28361,20 @@
      "tests": [
       "zoom/svg-font-relative-units.html"
      ]
+    },
+    {
+     "type": "regression",
+     "from": "PASS",
+     "to": "FAIL",
+     "tests": [
+      "zoom/view-timeline-inset.html"
+     ]
     }
    ]
   },
   {
    "path": "css/css-will-change",
-   "generatedAt": "2026-12-27T22:23:06.316Z",
+   "generatedAt": "2026-12-28T23:11:17.986Z",
    "groups": [
     {
      "type": "pass",
@@ -28356,7 +28420,6 @@
       "will-change-stacking-context-z-index-4.html",
       "will-change-transform-add-content.html",
       "will-change-transform-image.html",
-      "will-change-transform-inline.html",
       "will-change-transform-zero-size-child-overflow-visible.html",
       "will-change-will-change-1.html"
      ]
@@ -28367,7 +28430,14 @@
      "to": "FAIL",
      "tests": [
       "will-change-fixedpos-cb-003.html",
-      "will-change-fixedpos-cb-006.html",
+      "will-change-fixedpos-cb-006.html"
+     ]
+    },
+    {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
       "will-change-fixpos-cb-height-1.html",
       "will-change-fixpos-cb-position-1.html"
      ]
@@ -28377,14 +28447,15 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
-      "will-change-transform-huge-offset-scrolled.html"
+      "will-change-transform-huge-offset-scrolled.html",
+      "will-change-transform-inline.html"
      ]
     }
    ]
   },
   {
    "path": "css/css-writing-modes",
-   "generatedAt": "2026-12-27T22:37:57.337Z",
+   "generatedAt": "2026-12-28T23:26:16.375Z",
    "groups": [
     {
      "type": "pass",
@@ -28854,6 +28925,7 @@
       "orthogonal-root-resize-icb-002.html",
       "orthogonal-root-resize-icb-003.html",
       "orthogonal-root-resize-icb-004.html",
+      "orthogonal-root-resize-icb-005.html",
       "orthogonal-root-resize-icb-006.html",
       "orthogonal-root-resize-icb-007.html",
       "orthogonal-static-position-margin.html",
@@ -29595,14 +29667,6 @@
      ]
     },
     {
-     "type": "error",
-     "from": "PASS",
-     "to": "ERROR",
-     "tests": [
-      "orthogonal-root-resize-icb-005.html"
-     ]
-    },
-    {
      "type": "unchanged",
      "from": "MANUAL",
      "to": "MANUAL",
@@ -29696,7 +29760,7 @@
   },
   {
    "path": "css/fill-stroke",
-   "generatedAt": "2026-12-27T22:37:59.482Z",
+   "generatedAt": "2026-12-28T23:26:18.469Z",
    "groups": [
     {
      "type": "pass",
@@ -29710,7 +29774,7 @@
   },
   {
    "path": "css/filter-effects",
-   "generatedAt": "2026-12-27T22:42:16.718Z",
+   "generatedAt": "2026-12-28T23:30:46.345Z",
    "groups": [
     {
      "type": "known-fail",
@@ -29742,8 +29806,6 @@
       "backdrop-filter-edge-clipping-2.html",
       "backdrop-filter-edge-clipping.html",
       "backdrop-filter-edge-pixels-2.html",
-      "backdrop-filter-fixed-clip.html",
-      "backdrop-filter-isolation-fixed.html",
       "backdrop-filter-nested-border-radius-clip-3.html",
       "backdrop-filter-nested-border-radius-clip-4.html",
       "backdrop-filter-nested-border-radius-clip.html",
@@ -29757,7 +29819,6 @@
       "dynamic-filter-changes-001.html",
       "effect-reference-feimage-003.html",
       "fespecularlighting-specularconstant-zero.html",
-      "filter-cb-dynamic-1a.html",
       "filter-function/filter-function-001.html",
       "filter-function/filter-function-002.html",
       "filter-function/filter-function-003.html",
@@ -29774,9 +29835,9 @@
       "filter-outsets-clipped-by-document-edge.html",
       "filter-url-cross-origin-iframe-013.tentative.sub.html",
       "filtered-html-is-not-container.html",
-      "fixed-pos-filter-clip-002.html",
       "hidpi-invert-filter-background.html",
       "remove-filter-repaint.html",
+      "svg-external-filter-resource.html",
       "svg-relative-urls-001.html",
       "svg-sourcegraphic-currentcolor-dynamic-001.html"
      ]
@@ -29841,7 +29902,6 @@
       "backdrop-filter-with-background-clip-padding-box.html",
       "backdrop-filter-with-mix-blend-mode-same-element.html",
       "backdrop-filter-zero-size.html",
-      "backdrop-filters-blur-large.html",
       "backdrop-filters-brightness.html",
       "backdrop-filters-contrast.html",
       "backdrop-filters-grayscale-001.html",
@@ -29995,6 +30055,7 @@
      "tests": [
       "azimuth-and-elevation.html",
       "backdrop-filter-plus-mask.html",
+      "backdrop-filters-blur-large.html",
       "effect-reference-after-001.html",
       "effect-reference-rename-001.html",
       "effect-reference-rename-002.html",
@@ -30032,6 +30093,7 @@
      "to": "PASS",
      "tests": [
       "backdrop-filter-edge-behavior.html",
+      "backdrop-filter-fixed-clip.html",
       "backdrop-filter-reference-filter-mutated.html",
       "backdrop-filter-reference-filter.html",
       "backdrop-filter-svg-displacement.html",
@@ -30090,7 +30152,6 @@
       "reference-filter-geometry-003.html",
       "reference-filter-geometry-006.html",
       "svg-empty-hidden-foreignobject-with-filter-001.html",
-      "svg-external-filter-resource.html",
       "svg-feflood-001.html",
       "svg-feimage-001.html",
       "svg-feimage-002.html",
@@ -30129,6 +30190,32 @@
      ]
     },
     {
+     "type": "changed-fail",
+     "from": "FAIL",
+     "to": "FAIL",
+     "tests": [
+      "backdrop-filter-isolation-fixed.html",
+      "fecolormatrix-display-p3.html",
+      "fecolormatrix-special-value.html",
+      "fecomponenttransfer-display-p3.html",
+      "feimage-huge-subregion.html",
+      "feimage-svg-fragment.html",
+      "feimage-svg-root-preserveaspectratio.html",
+      "filter-cb-dynamic-1a.html",
+      "filter-url-cross-origin-iframe-004.tentative.sub.html",
+      "filter-url-cross-origin-iframe-005.tentative.sub.html",
+      "filter-url-cross-origin-iframe-006.tentative.sub.html",
+      "filter-url-cross-origin-iframe-007.tentative.html",
+      "filter-url-cross-origin-iframe-011.tentative.sub.html",
+      "filter-url-cross-origin-iframe-014.tentative.sub.html",
+      "filter-url-same-origin-iframe-002.sub.html",
+      "fixed-pos-filter-clip-002.html",
+      "reference-filter-geometry-001.html",
+      "reference-filter-geometry-002.html",
+      "reference-filter-geometry-007.html"
+     ]
+    },
+    {
      "type": "regression",
      "from": "PASS",
      "to": "FAIL",
@@ -30151,35 +30238,12 @@
       "reference-filter-geometry-005.html",
       "reference-filter-update-on-attribute-change-001.html"
      ]
-    },
-    {
-     "type": "changed-fail",
-     "from": "FAIL",
-     "to": "FAIL",
-     "tests": [
-      "fecolormatrix-display-p3.html",
-      "fecolormatrix-special-value.html",
-      "fecomponenttransfer-display-p3.html",
-      "feimage-huge-subregion.html",
-      "feimage-svg-fragment.html",
-      "feimage-svg-root-preserveaspectratio.html",
-      "filter-url-cross-origin-iframe-004.tentative.sub.html",
-      "filter-url-cross-origin-iframe-005.tentative.sub.html",
-      "filter-url-cross-origin-iframe-006.tentative.sub.html",
-      "filter-url-cross-origin-iframe-007.tentative.html",
-      "filter-url-cross-origin-iframe-011.tentative.sub.html",
-      "filter-url-cross-origin-iframe-014.tentative.sub.html",
-      "filter-url-same-origin-iframe-002.sub.html",
-      "reference-filter-geometry-001.html",
-      "reference-filter-geometry-002.html",
-      "reference-filter-geometry-007.html"
-     ]
     }
    ]
   },
   {
    "path": "css/mediaqueries",
-   "generatedAt": "2026-12-27T22:42:55.638Z",
+   "generatedAt": "2026-12-28T23:31:25.809Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30278,7 +30342,7 @@
   },
   {
    "path": "css/motion",
-   "generatedAt": "2026-12-27T22:43:58.162Z",
+   "generatedAt": "2026-12-28T23:32:28.354Z",
    "groups": [
     {
      "type": "known-fail",
@@ -30419,7 +30483,7 @@
   },
   {
    "path": "css/printing",
-   "generatedAt": "2026-12-27T22:44:28.309Z",
+   "generatedAt": "2026-12-28T23:32:54.903Z",
    "groups": [
     {
      "type": "pass",
@@ -30434,7 +30498,6 @@
       "emoji-print.html",
       "filter-on-image-001-print.html",
       "filter-on-image-002-print.html",
-      "fixed-container-query-removal-crash-print.html",
       "fragmented-inline-block-001-print.html",
       "fragmented-inline-block-002-print.html",
       "huge-font-crash-print.html",
@@ -30450,7 +30513,6 @@
       "repeated-generated-content-whitespace-crash-print.html",
       "select-combobox-print.html",
       "table-container-query-crash-print.html",
-      "table-in-flex-overflow-print.html",
       "table-row-group-container-query-crash-print.html",
       "table-row-group-float-crash-print.html",
       "text-shadow-blur-print.html",
@@ -30479,23 +30541,18 @@
      "from": "PASS",
      "to": "PASS",
      "tests": [
+      "fixed-container-query-removal-crash-print.html",
       "fixed-generated-content-reconstruct-crash-print.html",
-      "fixed-generated-content-whitespace-crash-print.html"
-     ]
-    },
-    {
-     "type": "error",
-     "from": "PASS",
-     "to": "ERROR",
-     "tests": [
-      "fixed-pos-object-pdf-crash-print.html"
+      "fixed-generated-content-whitespace-crash-print.html",
+      "fixed-pos-object-pdf-crash-print.html",
+      "table-in-flex-overflow-print.html"
      ]
     }
    ]
   },
   {
    "path": "css/selectors",
-   "generatedAt": "2026-12-27T22:48:13.697Z",
+   "generatedAt": "2026-12-28T23:36:41.731Z",
    "groups": [
     {
      "type": "pass",
@@ -30753,7 +30810,6 @@
       "not-default-ns-003.html",
       "nth-child-of-complex-selector-many-children.html",
       "nth-child-of-complex-selector.html",
-      "old-tests/css3-modsel-175c.xml",
       "popover-open-with-has-sibling-selector.html",
       "remove-hovered-element.html",
       "selection-image-001.html",
@@ -30842,6 +30898,7 @@
       "old-tests/css3-modsel-172b.xml",
       "old-tests/css3-modsel-173a.xml",
       "old-tests/css3-modsel-173b.xml",
+      "old-tests/css3-modsel-175c.xml",
       "old-tests/css3-modsel-180a.xml",
       "old-tests/css3-modsel-48.xml",
       "old-tests/css3-modsel-49.xml",

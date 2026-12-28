@@ -1,12 +1,12 @@
 # canary vs v2.47.2 comparison report
 
 - Compared entries: 1196
-- Entries with differences: 142 (improvement: 98, pending: 44, triaged: 0)
+- Entries with differences: 142 (improvement: 99, pending: 43, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 12
-- Outcome summary: {"pass":823,"known-fail":32,"expected-change":9,"improvement":98,"changed-fail":1,"regression":2,"unchanged":231}
+- Outcome summary: {"pass":823,"known-fail":32,"expected-change":9,"improvement":99,"regression":2,"unchanged":231}
 
 ## Differences
 
@@ -15,9 +15,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/accentcolor-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-currentcolor-color-accentcolor-rendering-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-currentcolor-color-accentcolor-rendering-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.024808459277917715, diffPixels=20801
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/accent-color-currentcolor-color-accentcolor-rendering-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.024808459277917715, diffPixels=20801
@@ -28,9 +28,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/accent-color-invalidation-currentcolor-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-invalidation-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-invalidation-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0001359629035951454, diffPixels=114
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-invalidation-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accent-color-invalidation-currentcolor-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/accent-color-invalidation-currentcolor.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0001359629035951454, diffPixels=114
@@ -41,9 +41,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/accentcolor-dynamic-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.024808459277917715, diffPixels=20801
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/accentcolor-dynamic-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/accentcolor-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.024808459277917715, diffPixels=20801
@@ -53,7 +53,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0002671551789939699, diffPixels=224
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-auto-details-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-auto-details-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/appearance-auto-details-list-item.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0015] [WPT reftest] css/css-ui/appearance-invalidate-author-styling-001.html
@@ -61,9 +61,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/appearance-invalidate-author-styling-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-invalidate-author-styling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-invalidate-author-styling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0008038508510800702, diffPixels=674
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-invalidate-author-styling-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/appearance-invalidate-author-styling-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/appearance-invalidate-author-styling-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0008038508510800702, diffPixels=674
@@ -74,9 +74,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-color-block-shape-text-color-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0036793469964124877, diffPixels=3085
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0036793469964124877, diffPixels=3085
@@ -87,9 +87,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-color-block-shape-text-color-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00310448629875582, diffPixels=2603
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00310448629875582, diffPixels=2603
@@ -100,9 +100,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-color-block-shape-text-color-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004103932905885047, diffPixels=3441
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004103932905885047, diffPixels=3441
@@ -113,9 +113,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-color-block-shape-text-color-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004103932905885047, diffPixels=3441
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-color-block-shape-text-color-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004103932905885047, diffPixels=3441
@@ -126,9 +126,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/reference/caret-eol-001.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -139,9 +139,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/reference/caret-eol-001.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-eol-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -151,7 +151,7 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0011067857415464467, diffPixels=928
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-eol-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0060] [WPT reftest] css/css-ui/caret-eol-004.tentative.html
@@ -159,9 +159,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/reference/caret-eol-001.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-eol-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/reference/caret-eol-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-eol-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -172,9 +172,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-color-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00310448629875582, diffPixels=2603
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-color-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00310448629875582, diffPixels=2603
@@ -185,9 +185,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-color-002-ref.tentative.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-002.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-002.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00310448629875582, diffPixels=2603
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-002-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-002-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-color-002.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00310448629875582, diffPixels=2603
@@ -198,9 +198,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-color-003-ref.tentative.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-003.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-003.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00310448629875582, diffPixels=2603
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-003-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-003-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-color-003.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00310448629875582, diffPixels=2603
@@ -211,9 +211,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-color-004-ref.tentative.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.00310448629875582, diffPixels=2603
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-004-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-color-004-ref.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-color-004.tentative.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00310448629875582, diffPixels=2603
@@ -224,9 +224,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -237,9 +237,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-empty-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -250,9 +250,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-fallback-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-fallback-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-fallback-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.011807304785894207, diffPixels=9900
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-fallback-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-fallback-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-fallback-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.011807304785894207, diffPixels=9900
@@ -263,9 +263,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/caret-shape-block-zoom-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-zoom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-zoom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004485583161590719, diffPixels=3761
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-zoom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-block-zoom-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-block-zoom.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004485583161590719, diffPixels=3761
@@ -278,13 +278,13 @@
   reference: css/css-ui/caret-shape-underscore-001-notref-2.html (!=)
   reference: css/css-ui/caret-shape-underscore-001-notref-3.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality (css/css-ui/caret-shape-underscore-001-notref-1.html): comparison matched but relation is !=
-  canary reference render (css/css-ui/caret-shape-underscore-001-notref-1.html): https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-ui/caret-shape-underscore-001-notref-1.html): https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-1.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality (css/css-ui/caret-shape-underscore-001-notref-2.html): comparison matched but relation is !=
-  canary reference render (css/css-ui/caret-shape-underscore-001-notref-2.html): https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-ui/caret-shape-underscore-001-notref-2.html): https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-2.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality (css/css-ui/caret-shape-underscore-001-notref-3.html): comparison matched but relation is !=
-  canary reference render (css/css-ui/caret-shape-underscore-001-notref-3.html): https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render (css/css-ui/caret-shape-underscore-001-notref-3.html): https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001-notref-3.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/caret-shape-underscore-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality (css/css-ui/caret-shape-underscore-001-notref-1.html): comparison matched but relation is !=
@@ -1181,22 +1181,18 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/compute-kind-widget-no-fallback-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-props-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-props-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.009264559957255171, diffPixels=7768
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-props-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.009264559957255171, diffPixels=7768
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/compute-kind-widget-no-fallback-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0890] [WPT reftest] css/css-ui/outline-003.html
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
-  canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
-  canary page 1: diffRatio=0.0017889855736203343, diffPixels=1500
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.014413260438134493, diffPixels=12085
@@ -1206,35 +1202,35 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0007000896878100909, diffPixels=587
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-024.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-024.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-024.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0909] [WPT reftest] css/css-ui/outline-025.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0007000896878100909, diffPixels=587
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-025.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0910] [WPT reftest] css/css-ui/outline-026.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0007000896878100909, diffPixels=587
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-026.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-026.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-026.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0911] [WPT reftest] css/css-ui/outline-027.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.006826768948935196, diffPixels=5724
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-027.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0912] [WPT reftest] css/css-ui/outline-028.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.005003196320891535, diffPixels=4195
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-028.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-028.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-028.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0913] [WPT reftest] css/css-ui/outline-auto-dynamic-change.html
@@ -1242,9 +1238,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-auto-dynamic-change-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-auto-dynamic-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-auto-dynamic-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0010161438058163498, diffPixels=852
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-auto-dynamic-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-auto-dynamic-change-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-auto-dynamic-change.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0010161438058163498, diffPixels=852
@@ -1255,27 +1251,27 @@
   outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-ui/outline-color-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0006821998320738875, diffPixels=572
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0917] [WPT reftest] css/css-ui/outline-color-003.html
   triage: pending
   outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-ui/outline-color-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0024425616365162965, diffPixels=2048
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0918] [WPT reftest] css/css-ui/outline-color-004.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-color-004-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0010924738569574842, diffPixels=916
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-color-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-color-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0010924738569574842, diffPixels=916
@@ -1286,9 +1282,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-dynamic.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
@@ -1299,9 +1295,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-negative-offset-composited-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-negative-offset-composited-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary selected pages: test=[1, 2], reference=[1]
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-negative-offset-composited-scroll.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 selected pages: test=[1, 2], reference=[1]
@@ -1312,9 +1308,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-offset-inset-001-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.01755591176246088, diffPixels=14720
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-001-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01755591176246088, diffPixels=14720
@@ -1325,9 +1321,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-offset-inset-002-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.004904205785817876, diffPixels=4112
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-002-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-002.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004904205785817876, diffPixels=4112
@@ -1338,9 +1334,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-offset-inset-003-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.012155560644225632, diffPixels=10192
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-003-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-003.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.012155560644225632, diffPixels=10192
@@ -1351,9 +1347,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-offset-inset-004-ref.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.019082512785283567, diffPixels=16000
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-004-ref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-004.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.019082512785283567, diffPixels=16000
@@ -1364,9 +1360,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0004484390504541638, diffPixels=376
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-005.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0004484390504541638, diffPixels=376
@@ -1377,9 +1373,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-ui/outline-offset-inset-006-notref.html (!=)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary unexpected equality: comparison matched but relation is !=
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-006-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-offset-inset-006-notref.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-offset-inset-006.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 unexpected equality: comparison matched but relation is !=
@@ -1389,14 +1385,14 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0005390809861842607, diffPixels=452
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-svg-g-auto-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-svg-g-auto-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-svg-g-auto-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0939] [WPT reftest] css/css-ui/outline-with-padding-001.html
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.001359629035951454, diffPixels=1140
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-with-padding-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/outline-with-padding-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/outline-with-padding-001.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0944] [WPT reftest] css/css-ui/resize-generated-content.html
@@ -1404,9 +1400,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square-only.html (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/resize-generated-content.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-ui/resize-generated-content.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.000021467826883444013, diffPixels=18
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/reference/ref-filled-green-100px-square-only.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-ui/resize-generated-content.html&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.000021467826883444013, diffPixels=18

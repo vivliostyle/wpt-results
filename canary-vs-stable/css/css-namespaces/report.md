@@ -32,21 +32,21 @@
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.0048099858789405385, diffPixels=4033
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-003.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-003.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/prefix-003.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0004] [WPT reftest] css/css-namespaces/prefix-004.xml
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.023129198152812763, diffPixels=19393
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-004.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-004.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/prefix-004.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0005] [WPT reftest] css/css-namespaces/prefix-005.xml
   triage: pending
   outcome: expected-change (baseline=PASS, actual=PASS)
   page 1: diffRatio=0.023129198152812763, diffPixels=19393
-  canary: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-005.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-005.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/prefix-005.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
 
 - [0006] [WPT reftest] css/css-namespaces/prefix-006.xml
@@ -54,9 +54,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-namespaces/reference/ref-lime-2.xml (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/prefix-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.0048099858789405385, diffPixels=4033
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-2.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-2.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/prefix-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.009619971757881077, diffPixels=8066
@@ -112,9 +112,9 @@
   outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-namespaces/reference/ref-lime-1.xml (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/syntax-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/syntax-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.6385700519044347, diffPixels=535418
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-1.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-1.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/syntax-006.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.6385700519044347, diffPixels=535418
@@ -179,9 +179,9 @@
   outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-namespaces/reference/ref-lime-5.xml (==)
   canary result: FAIL
-  canary test: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/syntax-013.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary test: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/syntax-013.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   canary page 1: diffRatio=0.009710613693611175, diffPixels=8142
-  canary reference render: https://vivliostyle-je0m4xwvc-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-5.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
+  canary reference render: https://vivliostyle-mxs17j66v-vivliostyle.vercel.app/#src=https://wpt.live/css/css-namespaces/reference/ref-lime-5.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-namespaces/syntax-013.xml&pixelRatio=0&bookMode=false&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.014475278604686665, diffPixels=12137
