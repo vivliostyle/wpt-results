@@ -1,0 +1,22 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-11-03T09:05:10.182Z","labels":{"actual":"v2.46.0","baseline":"v2.45.2"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.46.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.45.2/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT manual","change":"changed","actual":"MANUAL","baseline":"MANUAL"}],"images":{"base":"../../../images/","names":["9c/8467245b524965cdd9.webp","0e/68c288331c288f2e3b.webp","94/e06341956050355360.webp","bb/e0b97e9efd58bc49db.webp","54/856f5ae7ee2824f921.webp","3c/50fd7ecd6450e89727.webp","ff/f453e78a08e1eee185.webp","e5/ef46fa45e8a10037fc.webp","64/5012c0561230b9f911.webp","ba/6bf350008f74a847f2.webp","85/7f360b5e94ee77dd6c.webp","19/ec74c5ef5d62b2f9e1.webp","bf/3ea7d19b2d7cf17818.webp","6a/08d33fe0e51dfc2e3c.webp","55/202cd5802a53e2b660.webp","fe/3972505969cf154b45.webp","9d/a504f4cf968dc670ac.webp","d8/b0ca1cf08bdabf15a0.webp","99/7c9dfd671531a3b891.webp","a1/4cf23b391147192128.webp","ea/b356c1ae6cd1b20d9d.webp","da/febc40125888742fe6.webp","ac/a199427cebe2978c15.webp","fd/0f998b06199b8cc08a.webp","1c/ef18cdbbc9ae585069.webp","6a/46cbb29317585fc40a.webp","70/3e6569f13f082d6a4e.webp","76/8867b9e3fdee326203.webp","76/1d82038cb403a5dd7e.webp","7d/1536b7600b485c9a47.webp","ec/c3de7a23ab79ad3874.webp","6b/3b83ce705ad216adce.webp","89/d5bf8c79bbbe6dc1da.webp","92/3369bd21e41c6e5f5b.webp","1b/e2adebae44a11a9034.webp","d0/18c5f42d020740d77d.webp","fb/238a768249696b9d22.webp","81/6df8186f3513eb01fd.webp","5c/c71e04d9edacc4d7eb.webp","a7/7af2b70fa224fb0a79.webp","e8/559eeba0f6eacebf74.webp","4f/fa228f360c78a03348.webp","9b/b59beb91c37291e245.webp","2b/b82b4b1f9e888e502e.webp","28/6021a0b7736de49572.webp","88/83aefb37c8ff061439.webp","29/34cf7c19afa20051a3.webp","45/176be9149c673faf93.webp","77/d5ed79baeecc5c3824.webp","50/e5f96e16ddcaf9dd7b.webp","da/4d675e34ef46de5825.webp","34/63b2e51f6351e3ebc3.webp","8c/dadb132a8900c5cc7d.webp","47/147c850d4aea3cb053.webp","5b/344fc5686531ca626d.webp","27/da606cd67a937fdf2d.webp"]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-gcpm/leader-001.html","images":{"a":[0],"b":[1]},"diffs":{"ab":[[1,1850]]}},
+{"name":"css/css-gcpm/leader-002.html","images":{"a":[2],"b":[3]},"diffs":{"ab":[[1,12218]]}},
+{"name":"css/css-gcpm/leader-003.html","images":{"a":[4],"b":[5]},"diffs":{"ab":[[1,2657]]}},
+{"name":"css/css-gcpm/string-set-001.html","images":{"a":[6],"b":[7]},"diffs":{"ab":[[1,2470]]}},
+{"name":"css/css-gcpm/string-set-002.html","images":{"a":[8],"b":[9]},"diffs":{"ab":[[1,2439]]}},
+{"name":"css/css-gcpm/string-set-003.html","images":{"a":[10],"b":[11]},"diffs":{"ab":[[1,2736]]}},
+{"name":"css/css-gcpm/string-set-004.html","images":{"a":[12],"b":[13]},"diffs":{"ab":[[1,2139]]}},
+{"name":"css/css-gcpm/string-set-005.html","images":{"a":[14],"b":[15]},"diffs":{"ab":[[1,1888]]}},
+{"name":"css/css-gcpm/string-set-006.html","images":{"a":[16],"b":[17]},"diffs":{"ab":[[1,2470]]}},
+{"name":"css/css-gcpm/string-set-007.html","images":{"a":[18],"b":[19]},"diffs":{"ab":[[1,2341]]}},
+{"name":"css/css-gcpm/string-set-008.html","images":{"a":[20],"b":[21]},"diffs":{"ab":[[1,3644]]}},
+{"name":"css/css-gcpm/string-set-009.html","images":{"a":[22],"b":[23]},"diffs":{"ab":[[1,1576]]}},
+{"name":"css/css-gcpm/string-set-010.html","images":{"a":[24],"b":[25]},"diffs":{"ab":[[1,988]]}},
+{"name":"css/css-gcpm/string-set-011.html","images":{"a":[26,27],"b":[28,29]},"diffs":{"ab":[[1,4732],[2,234]]}},
+{"name":"css/css-gcpm/string-set-012.html","images":{"a":[30],"b":[31]},"diffs":{"ab":[[1,1722]]}},
+{"name":"css/css-gcpm/using-strings-001.html","images":{"a":[32],"b":[33]},"diffs":{"ab":[[1,6070]]}},
+{"name":"css/css-gcpm/using-strings-002.html","images":{"a":[34],"b":[35]},"diffs":{"ab":[[1,6110]]}},
+{"name":"css/css-gcpm/using-strings-003.html","images":{"a":[36,37,38],"b":[39,40,41]},"diffs":{"ab":[[1,19807],[2,26716],[3,30099]]}},
+{"name":"css/css-gcpm/using-strings-004.html","images":{"a":[42,43,44,45],"b":[46,47,48,49]},"diffs":{"ab":[[1,3620],[2,169],[3,203],[4,1280]]}},
+{"name":"css/css-gcpm/using-strings-005.html","images":{"a":[50,51,52],"b":[53,54,55]},"diffs":{"ab":[[1,5589],[2,728],[3,1280]]}}
+]});

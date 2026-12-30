@@ -1,0 +1,3 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-05-14T00:30:11.884Z","labels":{"actual":"v2.42.1","baseline":"v2.42.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.42.1/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.42.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"known-fail","actual":"FAIL","baseline":"FAIL"}],"images":{"base":"../../../images/","names":[]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/fill-stroke/paint-order-001.html","refs":["reference/paint-order-001-ref.html"]}
+]});

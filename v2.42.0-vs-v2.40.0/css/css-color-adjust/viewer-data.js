@@ -1,0 +1,22 @@
+showReport({"schema":1,"mode":"reftest-diff","generatedAt":"2026-05-10T01:52:45.040Z","labels":{"actual":"v2.42.0","baseline":"v2.40.0"},"links":[{"label":"All modules","href":"../../"}],"sourceBase":"https://wpt.live/","viewerUrls":["https://vivliostyle.github.io/viewer/v2.42.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false","https://vivliostyle.github.io/viewer/v2.40.0/#src={}&pixelRatio=0&bookMode=false&zoom=1&spread=false"],"outcomes":[{"category":"WPT reftest","change":"known-fail","actual":"FAIL","baseline":"FAIL"},{"category":"WPT reftest","change":"pass","actual":"PASS","baseline":"PASS"},{"category":"WPT reftest","change":"changed-fail","actual":"FAIL","baseline":"FAIL"},{"category":"WPT reftest","change":"improvement","actual":"PASS","baseline":"FAIL"},{"category":"WPT reftest","change":"regression","actual":"FAIL","baseline":"PASS"}],"images":{"base":"../../../images/","names":[]},"site":{"label":"Vivliostyle.js Web Platform Tests results","href":"../../../"},"tests":[
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-change-checkbox.html","refs":["!color-scheme-change-checkbox-notref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-about-blank.tentative.html","outcome":1,"refs":["color-scheme-iframe-background-about-blank-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-alpha.html","outcome":2,"refs":["support/dark-frame-alpha.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-dynamic-cross-origin.sub.html","refs":["support/light-frame-scrolling.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-dynamic.html","refs":["support/light-frame-scrolling.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-opaque-cross-origin-001.sub.html","refs":["support/dark-frame-opaque.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-opaque-cross-origin-002.sub.html","refs":["support/light-frame.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-opaque-cross-origin-003.sub.html","outcome":1,"refs":["color-scheme-iframe-background-mismatch-opaque-cross-origin-003-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-opaque.html","outcome":2,"refs":["support/dark-frame-opaque.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background-mismatch-used-preferred.html","outcome":1,"refs":["color-scheme-iframe-background-mismatch-used-preferred-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-background.html","outcome":3,"refs":["color-scheme-iframe-background-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred-cross-origin.sub.html","refs":["color-scheme-iframe-preferred-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred-page-dark-cross-origin.sub.html","refs":["color-scheme-iframe-preferred-page-dark-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred-page-dark.html","outcome":2,"refs":["color-scheme-iframe-preferred-page-dark-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred-page-light-cross-origin.sub.html","refs":["color-scheme-iframe-preferred-page-light-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred-page-light.html","outcome":4,"refs":["color-scheme-iframe-preferred-page-light-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-iframe-preferred.html","refs":["color-scheme-iframe-preferred-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-rule-cache.html","outcome":1,"refs":["color-scheme-rule-cache-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-table-border-currentcolor-responsive.html","refs":["color-scheme-table-border-currentcolor-responsive-ref.html"]},
+{"name":"css/css-color-adjust/rendering/dark-color-scheme/color-scheme-visited-link-initial.html","refs":["color-scheme-visited-link-initial-ref.html"]}
+]});
