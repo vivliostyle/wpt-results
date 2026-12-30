@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 1242
-- Entries with differences: 260 (improvement: 24, pending: 236, triaged: 0)
-- Entries with errors: 15 (pending: 15, triaged: 0)
+- Entries with differences: 262 (improvement: 24, pending: 238, triaged: 0)
+- Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 24
 - Screenshot mismatches: 31
-- Outcome summary: {"pass":967,"known-fail":221,"expected-change":4,"error":15,"changed-fail":11,"improvement":24}
+- Outcome summary: {"pass":980,"known-fail":223,"expected-change":4,"changed-fail":11,"improvement":24}
 
 ## Differences
 
@@ -1258,6 +1258,32 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-010.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.007752270819021449, diffPixels=6500
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [0648] [WPT reftest] css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/reference/ref-filled-green-100px-square.xht (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.00029816426227005573, diffPixels=250
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.00029816426227005573, diffPixels=250
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [0650] [WPT reftest] css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001-ref.html (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.001192657049080223, diffPixels=1000
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.001192657049080223, diffPixels=1000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0656] [WPT reftest] css/css-break/grid/grid-lanes/grid-lanes-container-fragmentation-006.html
   triage: pending
@@ -3285,148 +3311,4 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/underflow-from-next-page-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00008467865048469583, diffPixels=71
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/underflow-from-next-page-print-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-## Errors
-
-- [0482] [WPT reftest] css/css-break/grid/grid-container-fragmentation-007.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-container-fragmentation-007.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-container-fragmentation-007.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-container-fragmentation-007.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-container-fragmentation-007.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0483] [WPT reftest] css/css-break/grid/grid-container-fragmentation-008.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-container-fragmentation-008.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-container-fragmentation-008.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-container-fragmentation-008.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-container-fragmentation-008.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0490] [WPT reftest] css/css-break/grid/grid-item-009.html
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-009.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-009.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-009.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0492] [WPT reftest] css/css-break/grid/grid-item-fragmentation-002.html
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-002.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-002.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-002.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0493] [WPT reftest] css/css-break/grid/grid-item-fragmentation-003.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-003.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-003.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-003.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-003.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0495] [WPT reftest] css/css-break/grid/grid-item-fragmentation-005.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-005.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-005.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-005.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-005.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0498] [WPT reftest] css/css-break/grid/grid-item-fragmentation-008.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-008.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-008.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-008.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-008.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0501] [WPT reftest] css/css-break/grid/grid-item-fragmentation-011.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-011.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-011.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0504] [WPT reftest] css/css-break/grid/grid-item-fragmentation-014.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-014.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-014.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-014.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-014.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0505] [WPT reftest] css/css-break/grid/grid-item-fragmentation-015.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-015.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-015.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-015.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-015.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0508] [WPT reftest] css/css-break/grid/grid-item-fragmentation-018.html
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-018.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-018.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-018.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0510] [WPT reftest] css/css-break/grid/grid-item-fragmentation-020.html
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-020.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-020.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-020.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0513] [WPT reftest] css/css-break/grid/grid-item-fragmentation-023.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-023.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-item-fragmentation-023.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-023.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-item-fragmentation-023.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0648] [WPT reftest] css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-single-lane-fragmentation-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0650] [WPT reftest] css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-break/grid/grid-lanes/column-subgrid-fragmentation-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 

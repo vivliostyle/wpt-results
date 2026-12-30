@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 22
-- Entries with differences: 20 (pending: 20, triaged: 0)
+- Entries with differences: 21 (pending: 21, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 0
-- Outcome summary: {"known-fail":20,"pass":2}
+- Screenshot mismatches: 1
+- Outcome summary: {"known-fail":20,"regression":1,"pass":1}
 
 ## Differences
 
@@ -62,18 +62,27 @@
   v2.47.2 page 1: diffRatio=0.00047706281963208914, diffPixels=400
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-image-animation/image-animation-background-stopped-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
-- [0006] [WPT reftest] css/css-image-animation/image-animation-body-background-root-propagation-paused.html
+- [0005] [WPT reftest] css/css-image-animation/image-animation-body-background-no-propagation-paused.html
   triage: pending
   outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/css-image-animation/image-animation-body-background-no-propagation-paused-ref.html (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-no-propagation-paused.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.6401992214334784, diffPixels=536784
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-no-propagation-paused-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-no-propagation-paused.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.6401992214334784, diffPixels=536784
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-no-propagation-paused-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [0006] [WPT reftest] css/css-image-animation/image-animation-body-background-root-propagation-paused.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
   reference: css/css-image-animation/image-animation-body-background-root-propagation-paused-ref.html (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-root-propagation-paused.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.6401992214334784, diffPixels=536784
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-root-propagation-paused-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-root-propagation-paused.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.6401992214334784, diffPixels=536784
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-image-animation/image-animation-body-background-root-propagation-paused-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0007] [WPT reftest] css/css-image-animation/image-animation-display-none-reset.html
   triage: pending

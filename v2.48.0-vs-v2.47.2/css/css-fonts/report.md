@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 53
-- Outcome summary: {"improvement":35,"pass":267,"known-fail":64,"changed-fail":5,"expected-change":17,"regression":2}
+- Screenshot mismatches: 52
+- Outcome summary: {"improvement":35,"pass":267,"known-fail":65,"changed-fail":4,"expected-change":17,"regression":2}
 
 ## Differences
 
@@ -47,11 +47,11 @@
 
 - [0008] [WPT reftest] css/css-fonts/downloadable-font-scoped-to-document.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-fonts/downloadable-font-scoped-to-document-ref.html (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-fonts/downloadable-font-scoped-to-document.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0040443000534310354, diffPixels=3391
+  v2.48.0 page 1: diffRatio=0.0006702732615830853, diffPixels=562
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-fonts/downloadable-font-scoped-to-document-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-fonts/downloadable-font-scoped-to-document.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false

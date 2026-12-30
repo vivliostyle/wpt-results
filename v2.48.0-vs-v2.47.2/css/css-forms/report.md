@@ -5,8 +5,8 @@
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 1
-- Outcome summary: {"known-fail":14,"expected-change":1,"pass":2}
+- Screenshot mismatches: 2
+- Outcome summary: {"known-fail":13,"expected-change":1,"pass":2,"changed-fail":1}
 
 ## Differences
 
@@ -162,7 +162,7 @@
 
 - [0014] [WPT reftest] css/css-forms/progress-base-appearance-rendering.tentative.html
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-forms/progress-base-appearance-rendering-ref.tentative.html (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-forms/progress-base-appearance-rendering.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false

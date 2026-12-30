@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 58
-- Entries with differences: 44 (improvement: 27, pending: 17, triaged: 0)
+- Entries with differences: 43 (improvement: 27, pending: 16, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
 - Screenshot mismatches: 29
-- Outcome summary: {"known-fail":15,"pass":14,"improvement":27,"changed-fail":1,"regression":1}
+- Outcome summary: {"known-fail":14,"pass":15,"improvement":27,"changed-fail":1,"regression":1}
 
 ## Differences
 
@@ -112,19 +112,6 @@
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/mediaqueries/device-aspect-ratio-003.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0013] [WPT reftest] css/mediaqueries/min-width-tables-001.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/reference/ref-filled-green-100px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/mediaqueries/min-width-tables-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.019559575604915655, diffPixels=16400
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/mediaqueries/min-width-tables-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.019559575604915655, diffPixels=16400
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0014] [WPT reftest] css/mediaqueries/mq-calc-001.html

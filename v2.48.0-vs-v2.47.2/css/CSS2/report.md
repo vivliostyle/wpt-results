@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 6869
-- Entries with differences: 912 (improvement: 217, pending: 695, triaged: 0)
-- Entries with errors: 57 (pending: 57, triaged: 0)
+- Entries with differences: 855 (improvement: 212, pending: 643, triaged: 0)
+- Entries with errors: 3 (pending: 3, triaged: 0)
 - Timeout entries: 3
-- Page count changed: 24
-- Screenshot mismatches: 394
-- Outcome summary: {"pass":5413,"changed-fail":124,"known-fail":495,"improvement":217,"regression":9,"expected-change":20,"error":49,"unchanged":495,"changed":47}
+- Page count changed: 25
+- Screenshot mismatches: 404
+- Outcome summary: {"pass":5505,"changed-fail":129,"known-fail":439,"improvement":212,"regression":2,"expected-change":21,"error":3,"unchanged":506,"changed":52}
 
 ## Differences
 
@@ -128,472 +128,156 @@
   v2.47.2 page 1: diffRatio=0.03577971147240669, diffPixels=30000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-200px-square.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
-- [0030] [WPT reftest] css/CSS2/backgrounds/background-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0031] [WPT reftest] css/CSS2/backgrounds/background-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0032] [WPT reftest] css/CSS2/backgrounds/background-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-003-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-003-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-003-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0035] [WPT reftest] css/CSS2/backgrounds/background-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0036] [WPT reftest] css/CSS2/backgrounds/background-007.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0037] [WPT reftest] css/CSS2/backgrounds/background-008.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-008.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-008.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0038] [WPT reftest] css/CSS2/backgrounds/background-009.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0039] [WPT reftest] css/CSS2/backgrounds/background-010.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-010.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-010.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0040] [WPT reftest] css/CSS2/backgrounds/background-014.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0043] [WPT reftest] css/CSS2/backgrounds/background-018.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-018.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-018.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0046] [WPT reftest] css/CSS2/backgrounds/background-022.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-022.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-022.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0135] [WPT reftest] css/CSS2/backgrounds/background-328.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-328-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-328.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.06776677352873826, diffPixels=56820
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-328-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-328.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.06776677352873826, diffPixels=56820
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-328-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0136] [WPT reftest] css/CSS2/backgrounds/background-329.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-329-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-329.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.06621035607968857, diffPixels=55515
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-329-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-329.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.06621035607968857, diffPixels=55515
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-329-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0137] [WPT reftest] css/CSS2/backgrounds/background-applies-to-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0138] [WPT reftest] css/CSS2/backgrounds/background-applies-to-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0139] [WPT reftest] css/CSS2/backgrounds/background-applies-to-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0140] [WPT reftest] css/CSS2/backgrounds/background-applies-to-004.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0141] [WPT reftest] css/CSS2/backgrounds/background-applies-to-005.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0142] [WPT reftest] css/CSS2/backgrounds/background-applies-to-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0143] [WPT reftest] css/CSS2/backgrounds/background-applies-to-007.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0144] [WPT reftest] css/CSS2/backgrounds/background-applies-to-009.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0145] [WPT reftest] css/CSS2/backgrounds/background-applies-to-012.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0146] [WPT reftest] css/CSS2/backgrounds/background-applies-to-013.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
 - [0147] [WPT reftest] css/CSS2/backgrounds/background-applies-to-014.xht
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011921799862605907, diffPixels=9996
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0148] [WPT reftest] css/CSS2/backgrounds/background-applies-to-015.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
+  v2.47.2 page 1: diffRatio=0.003205862147927639, diffPixels=2688
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0150] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-001.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0151] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-002.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0152] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-003.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0153] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-004.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0154] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-005.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0155] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-006.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0156] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-007.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0157] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-009.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0158] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-012.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0159] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-013.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0160] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-014.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.003681732310510648, diffPixels=3087
+  v2.48.0 page 1: diffRatio=0.004350812915044653, diffPixels=3648
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.003681732310510648, diffPixels=3087
+  v2.47.2 page 1: diffRatio=0.01305243874513396, diffPixels=10944
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0161] [WPT reftest] css/CSS2/backgrounds/background-attachment-applies-to-015.xht
@@ -602,24 +286,24 @@
   reference: css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010352263186016336, diffPixels=868
+  v2.48.0 page 1: diffRatio=0.0027478818410808336, diffPixels=2304
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.009821530799175636, diffPixels=8235
+  v2.47.2 page 1: diffRatio=0.0082436455232425, diffPixels=6912
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-attachment-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0162] [WPT reftest] css/CSS2/backgrounds/background-bg-pos-204.xht
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/backgrounds/background-bg-pos-204-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010423822608961147, diffPixels=874
+  v2.48.0 page 1: diffRatio=0.000023853140981604456, diffPixels=20
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
+  v2.47.2 page 1: diffRatio=0.000023853140981604456, diffPixels=20
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0163] [WPT reftest] css/CSS2/backgrounds/background-bg-pos-206.xht
@@ -628,11 +312,11 @@
   reference: css/CSS2/backgrounds/background-bg-pos-204-ref.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-206.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010423822608961147, diffPixels=874
+  v2.48.0 page 1: diffRatio=0.000023853140981604456, diffPixels=20
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-206.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010423822608961147, diffPixels=874
+  v2.47.2 page 1: diffRatio=0.000023853140981604456, diffPixels=20
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-204-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0164] [WPT reftest] css/CSS2/backgrounds/background-bg-pos-208.xht
@@ -645,75 +329,8 @@
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-208-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-208.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001204583619571025, diffPixels=1010
+  v2.47.2 page 1: diffRatio=0.00014311884588962676, diffPixels=120
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-bg-pos-208-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0166] [WPT reftest] css/CSS2/backgrounds/background-color-129.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-color-129-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-color-129.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.012705375543851614, diffPixels=10653
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-color-129-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-129.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.012705375543851614, diffPixels=10653
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-129-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0167] [WPT reftest] css/CSS2/backgrounds/background-color-174.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/backgrounds/background-color-001-ref.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-174.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.012067304022593695, diffPixels=10118
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0168] [WPT reftest] css/CSS2/backgrounds/background-color-175.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-color-175-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-color-175.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.012605192351728876, diffPixels=10569
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-color-175-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0170] [WPT reftest] css/CSS2/backgrounds/background-color-applies-to-002.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-applies-to-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0175] [WPT reftest] css/CSS2/backgrounds/background-color-applies-to-007.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0177] [WPT reftest] css/CSS2/backgrounds/background-color-applies-to-012.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-color-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0178] [WPT reftest] css/CSS2/backgrounds/background-color-applies-to-013.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-color-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011058316159071827, diffPixels=9272
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0179] [WPT reftest] css/CSS2/backgrounds/background-color-applies-to-014.xht
   triage: not-needed
@@ -724,222 +341,14 @@
   v2.47.2 page 1: diffRatio=0.003205862147927639, diffPixels=2688
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
-- [0183] [WPT reftest] css/CSS2/backgrounds/background-image-003.xht
+- [0195] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-014.xht
   triage: not-needed
   outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/reference/ref-filled-green-100px-square.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0187] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0188] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-004.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0189] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-005.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0190] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0191] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-007.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0192] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-009.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0193] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-012.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010209144340126708, diffPixels=856
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010209144340126708, diffPixels=856
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0194] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-013.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-013.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0195] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-014.xht
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001026877719258072, diffPixels=861
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-014.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001080547286466682, diffPixels=906
+  v2.47.2 page 1: diffRatio=0.003205862147927639, diffPixels=2688
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0196] [WPT reftest] css/CSS2/backgrounds/background-image-applies-to-015.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/reference/ref-filled-black-96px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-applies-to-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/ref-filled-black-96px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0197] [WPT reftest] css/CSS2/backgrounds/background-image-cover-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-image-cover-002-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-002-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-002-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0198] [WPT reftest] css/CSS2/backgrounds/background-image-cover-004.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-image-cover-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0199] [WPT reftest] css/CSS2/backgrounds/background-image-cover-attachment-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-image-cover-attachment-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-attachment-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-attachment-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-attachment-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.001000639264178307, diffPixels=839
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-cover-attachment-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0200] [WPT reftest] css/CSS2/backgrounds/background-image-transparency-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-001-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-image-transparency-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-image-transparency-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0357308125333944, diffPixels=29959
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0201] [WPT reftest] css/CSS2/backgrounds/background-intrinsic-001.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-intrinsic-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.009541256392641783, diffPixels=8000
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.009541256392641783, diffPixels=8000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0202] [WPT reftest] css/CSS2/backgrounds/background-intrinsic-002.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-intrinsic-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.007155942294481337, diffPixels=6000
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.007155942294481337, diffPixels=6000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-intrinsic-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0206] [WPT reftest] css/CSS2/backgrounds/background-intrinsic-006.xht
   triage: pending
@@ -979,117 +388,6 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0019225631631173193, diffPixels=1612
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-002-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0218] [WPT reftest] css/CSS2/backgrounds/background-position-016.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-016.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0221] [WPT reftest] css/CSS2/backgrounds/background-position-028.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-028.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.0010089878635218686, diffPixels=846
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0223] [WPT reftest] css/CSS2/backgrounds/background-position-030.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-030.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-030.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0225] [WPT reftest] css/CSS2/backgrounds/background-position-041.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-041.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0226] [WPT reftest] css/CSS2/backgrounds/background-position-042.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-042.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.010991527364323335, diffPixels=9216
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0227] [WPT reftest] css/CSS2/backgrounds/background-position-052.xht
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-052.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.010991527364323335, diffPixels=9216
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-052.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.010991527364323335, diffPixels=9216
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0228] [WPT reftest] css/CSS2/backgrounds/background-position-053.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-053.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0229] [WPT reftest] css/CSS2/backgrounds/background-position-054.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-054.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0231] [WPT reftest] css/CSS2/backgrounds/background-position-065.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-065.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-065.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.011170425921685368, diffPixels=9366
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0232] [WPT reftest] css/CSS2/backgrounds/background-position-066.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-066.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.010991527364323335, diffPixels=9216
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0235] [WPT reftest] css/CSS2/backgrounds/background-position-078.xht
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
-  reference: css/CSS2/backgrounds/background-position-004-ref.xht (==)
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-078.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.010991527364323335, diffPixels=9216
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-position-004-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0322] [WPT reftest] css/CSS2/backgrounds/background-position-applies-to-014.xht
   triage: not-needed
@@ -3258,30 +2556,14 @@
   v2.47.2 page 1: diffRatio=0.02198305472864667, diffPixels=18432
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/reference/float-applies-to-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
-- [1579] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-003.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1582] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-006.xht
-  triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1589] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-006.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
 - [1594] [WPT reftest] css/CSS2/floats-clear/floats-001.xht
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
-  page 1: diffRatio=0.02198305472864667, diffPixels=18432
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/floats-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/floats-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
+  reference: css/CSS2/floats-clear/floats-001-ref.xht (==)
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/floats-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.02198305472864667, diffPixels=18432
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/floats-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [1599] [WPT reftest] css/CSS2/floats-clear/floats-006.xht
   triage: not-needed
@@ -3395,11 +2677,13 @@
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-012-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [1694] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-015.xht
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
-  page 1: diffRatio=0.16983436378902375, diffPixels=142400
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
+  reference: css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht (==)
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.16983436378902375, diffPixels=142400
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [1697] [WPT reftest] css/CSS2/floats-clear/negative-clearance-after-adjoining-float.html
   triage: not-needed
@@ -4459,12 +3743,6 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-min-height-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0028862300587741392, diffPixels=2420
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-collapse-min-height-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2637] [WPT reftest] css/CSS2/margin-padding-clear/margin-left-103.xht
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-103.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-103.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [3130] [WPT reftest] css/CSS2/media/media-dependency-001.xht
   triage: pending
@@ -9836,17 +9114,12 @@
   v2.47.2 page 1: diffRatio=0.0003697236852148691, diffPixels=310
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/support/overflow-propagation-001-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
-- [6200] [WPT reftest] css/CSS2/visuren/box-offsets-rel-pos-002.xht
+- [6207] [WPT reftest] css/CSS2/visuren/fixed-pos-stacking-001.xht
   triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6206] [WPT reftest] css/CSS2/visuren/emptyspan-4.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/emptyspan-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/emptyspan-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.006106404091290741, diffPixels=5120
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/fixed-pos-stacking-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/fixed-pos-stacking-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [6208] [WPT reftest] css/CSS2/visuren/float-inside-inline-between-blocks-1.html
   triage: pending
@@ -9906,6 +9179,19 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-3.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.00048779673307381116, diffPixels=409
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-3-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [6223] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-4.html
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
+  reference: css/CSS2/visuren/remove-from-split-inline-4-ref.html (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.0011711892221967788, diffPixels=982
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.0011711892221967788, diffPixels=982
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [6225] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-5.html
   triage: pending
@@ -10285,6 +9571,13 @@
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-065.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-065.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
+- [6525] [WPT manual] css/CSS2/backgrounds/background-animated-001.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.00013954087474238607, diffPixels=117
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-animated-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-animated-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
 - [6527] [WPT manual] css/CSS2/backgrounds/background-attachment-002.xht
   triage: pending
   outcome: changed (baseline=MANUAL, actual=MANUAL)
@@ -10357,6 +9650,14 @@
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/normal-flow/inline-block-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
+- [6627] [WPT manual] css/CSS2/page-box/page-box-000.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page count: v2.48.0=1, v2.47.2=2
+  page 1: diffRatio=0.000931465155331654, diffPixels=781
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-box-000.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-box-000.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
 - [6631] [WPT manual] css/CSS2/page-box/page-container-003.xht
   triage: pending
   outcome: changed (baseline=MANUAL, actual=MANUAL)
@@ -10365,6 +9666,21 @@
   page 3: diffRatio=0.0007776123960003054, diffPixels=652
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [6632] [WPT manual] css/CSS2/page-box/page-container-004.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.009832264712617358, diffPixels=8244
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [6635] [WPT manual] css/CSS2/page-box/page-container-007.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.007390895733150141, diffPixels=6197
+  page 2: diffRatio=0.006321082360125181, diffPixels=5300
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [6639] [WPT manual] css/CSS2/page-box/page-container-011.xht
   triage: pending
@@ -10598,6 +9914,13 @@
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/positioning/position-fixed-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/positioning/position-fixed-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
+- [6837] [WPT manual] css/CSS2/ui/cursor-024.xht
+  triage: pending
+  outcome: changed (baseline=MANUAL, actual=MANUAL)
+  page 1: diffRatio=0.00013954087474238607, diffPixels=117
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/ui/cursor-024.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/ui/cursor-024.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
 - [6863] [WPT manual] css/CSS2/ui/overflow-005.xht
   triage: pending
   outcome: changed (baseline=MANUAL, actual=MANUAL)
@@ -10614,273 +9937,6 @@
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/overflow-009.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 ## Errors
-
-- [1568] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-003.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-003.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-003.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1569] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-004.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-004.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-004.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1570] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-005.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-005.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-005.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1571] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-007.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-007.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-007.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1572] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-008.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-008.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-008.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-008.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-008.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1573] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-009.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-009.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-009.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1575] [WPT reftest] css/CSS2/floats-clear/float-non-replaced-width-011.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-011.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-non-replaced-width-011.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-011.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-non-replaced-width-011.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1578] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-002.xht
-  triage: pending
-  side: v2.48.0, v2.48.0-reference, v2.47.2, v2.47.2-reference
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-002.xht (429)
-  v2.48.0-reference reference: css/CSS2/floats-clear/float-replaced-height-002-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-002-ref.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-002.xht (429)
-  v2.47.2-reference reference: css/CSS2/floats-clear/float-replaced-height-002-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-002-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1579] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-003.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/floats-clear/float-replaced-height-003-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-003-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/floats-clear/float-replaced-height-003-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-003-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-003-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1582] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-006.xht
-  triage: pending
-  side: v2.48.0-reference
-  reference: css/CSS2/floats-clear/float-replaced-height-006-ref.xht
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-006-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-006-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1583] [WPT reftest] css/CSS2/floats-clear/float-replaced-height-007.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-height-007.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-height-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1585] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-002.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-002.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-002.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1587] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-004.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-004.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-004.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1588] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-005.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-005.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1589] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-006.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/floats-clear/float-replaced-width-006-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-006-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/floats-clear/float-replaced-width-006-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-006-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-006-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1593] [WPT reftest] css/CSS2/floats-clear/float-replaced-width-011.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-011.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/float-replaced-width-011.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-011.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/floats-clear/float-replaced-width-011.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1594] [WPT reftest] css/CSS2/floats-clear/floats-001.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/floats-clear/floats-001-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/floats-001-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/floats-clear/floats-001-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/floats-001-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/floats-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/floats-001-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [1694] [WPT reftest] css/CSS2/floats-clear/margin-collapse-clear-015.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/floats-clear/margin-collapse-clear-015-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2320] [WPT reftest] css/CSS2/lists/counter-increment-applies-to-004.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-increment-applies-to-004.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-increment-applies-to-004.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/lists/counter-increment-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/lists/counter-increment-applies-to-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2325] [WPT reftest] css/CSS2/lists/counter-increment-applies-to-009.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-increment-applies-to-009.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/lists/counter-increment-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/lists/counter-increment-applies-to-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2334] [WPT reftest] css/CSS2/lists/counter-reset-005.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-reset-005.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-reset-005.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/lists/counter-reset-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/lists/counter-reset-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2338] [WPT reftest] css/CSS2/lists/counter-reset-009.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-reset-009.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-reset-009.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/lists/counter-reset-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/lists/counter-reset-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2345] [WPT reftest] css/CSS2/lists/counter-reset-027.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/lists/counter-reset-027.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/lists/counter-reset-027.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/lists/counter-reset-027.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2634] [WPT reftest] css/CSS2/margin-padding-clear/margin-left-100.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-100.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-100.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-100.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-100.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2637] [WPT reftest] css/CSS2/margin-padding-clear/margin-left-103.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/margin-padding-clear/margin-left-103-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-103-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/margin-padding-clear/margin-left-103-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-103-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-103.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-103-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [2653] [WPT reftest] css/CSS2/margin-padding-clear/margin-left-applies-to-012.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-applies-to-012.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/margin-padding-clear/margin-left-applies-to-012.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/margin-padding-clear/margin-left-applies-to-012.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [3313] [WPT reftest] css/CSS2/normal-flow/cross-domain-iframe-paint-order.sub.html
   triage: pending
@@ -10911,284 +9967,4 @@
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visufx/overflow-propagation-001c.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/overflow-propagation-001c.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6194] [WPT reftest] css/CSS2/visufx/visibility-005.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-005.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-005.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visufx/visibility-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/visibility-005.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6195] [WPT reftest] css/CSS2/visufx/visibility-block-001.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-block-001.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-block-001.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visufx/visibility-block-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/visibility-block-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6196] [WPT reftest] css/CSS2/visufx/visibility-descendants-002.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-descendants-002.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-descendants-002.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visufx/visibility-descendants-002.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/visibility-descendants-002.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6197] [WPT reftest] css/CSS2/visufx/visibility-descendants-003.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-descendants-003.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visufx/visibility-descendants-003.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visufx/visibility-descendants-003.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visufx/visibility-descendants-003.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6199] [WPT reftest] css/CSS2/visuren/anonymous-boxes-001b.xht
-  triage: pending
-  side: v2.48.0, v2.48.0-reference, v2.47.2, v2.47.2-reference
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/anonymous-boxes-001b.xht (429)
-  v2.48.0-reference reference: css/CSS2/visuren/anonymous-boxes-001b-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/anonymous-boxes-001b-ref.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/anonymous-boxes-001b.xht (429)
-  v2.47.2-reference reference: css/CSS2/visuren/anonymous-boxes-001b-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/anonymous-boxes-001b-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001b.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/anonymous-boxes-001b.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6200] [WPT reftest] css/CSS2/visuren/box-offsets-rel-pos-002.xht
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht (429)
-  v2.47.2-reference reference: css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/box-offsets-rel-pos-002-ref.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6204] [WPT reftest] css/CSS2/visuren/emptyspan-2.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/emptyspan-2.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/emptyspan-2.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/emptyspan-2.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/emptyspan-2.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6206] [WPT reftest] css/CSS2/visuren/emptyspan-4.html
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/CSS2/visuren/emptyspan-4-ref.html
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/emptyspan-4-ref.html (429)
-  v2.47.2-reference reference: css/CSS2/visuren/emptyspan-4-ref.html
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/emptyspan-4-ref.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/emptyspan-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/emptyspan-4-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6207] [WPT reftest] css/CSS2/visuren/fixed-pos-stacking-001.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/fixed-pos-stacking-001.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/fixed-pos-stacking-001.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/fixed-pos-stacking-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/fixed-pos-stacking-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6213] [WPT reftest] css/CSS2/visuren/left-offset-position-fixed-001.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/left-offset-position-fixed-001.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/left-offset-position-fixed-001.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/left-offset-position-fixed-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/left-offset-position-fixed-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6217] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-1-ref.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/remove-from-split-inline-1-ref.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/remove-from-split-inline-1-ref.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-1-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-1-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6223] [WPT reftest] css/CSS2/visuren/remove-from-split-inline-4.html
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/visuren/remove-from-split-inline-4.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/visuren/remove-from-split-inline-4.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6390] [WPT manual] css/CSS2/backgrounds/background-179.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-179.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-179.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-179.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-179.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6392] [WPT manual] css/CSS2/backgrounds/background-183.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-183.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-183.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-183.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6393] [WPT manual] css/CSS2/backgrounds/background-186.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-186.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/backgrounds/background-186.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/backgrounds/background-186.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/backgrounds/background-186.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6624] [WPT manual] css/CSS2/page-box/first-page-selectors-002.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-002.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-002.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6625] [WPT manual] css/CSS2/page-box/first-page-selectors-003.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-003.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-003.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-003.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6626] [WPT manual] css/CSS2/page-box/first-page-selectors-004.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-004.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/first-page-selectors-004.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/first-page-selectors-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6627] [WPT manual] css/CSS2/page-box/page-box-000.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-box-000.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-box-000.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-box-000.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-box-000.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6632] [WPT manual] css/CSS2/page-box/page-container-004.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-004.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-004.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-004.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6634] [WPT manual] css/CSS2/page-box/page-container-006.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-006.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-006.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-006.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6635] [WPT manual] css/CSS2/page-box/page-container-007.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-007.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-007.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6637] [WPT manual] css/CSS2/page-box/page-container-009.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-009.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-009.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-009.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6638] [WPT manual] css/CSS2/page-box/page-container-010.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-010.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-container-010.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-container-010.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-container-010.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6640] [WPT manual] css/CSS2/page-box/page-grammar-001.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-grammar-001.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-grammar-001.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-grammar-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-grammar-001.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6641] [WPT manual] css/CSS2/page-box/page-grammar-002.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-grammar-002.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-grammar-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-grammar-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6644] [WPT manual] css/CSS2/page-box/page-margin-002.xht
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-margin-002.xht (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-margin-002.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-margin-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-margin-002.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [6646] [WPT manual] css/CSS2/page-box/page-props-100-b.xht
-  triage: pending
-  side: v2.48.0
-  timeout: false
-  error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/CSS2/page-box/page-props-100-b.xht (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/CSS2/page-box/page-props-100-b.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/CSS2/page-box/page-props-100-b.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 

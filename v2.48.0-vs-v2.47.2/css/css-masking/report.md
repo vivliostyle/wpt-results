@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 540
-- Entries with differences: 252 (improvement: 152, pending: 100, triaged: 0)
-- Entries with errors: 3 (pending: 3, triaged: 0)
+- Entries with differences: 251 (improvement: 152, pending: 99, triaged: 0)
+- Entries with errors: 1 (pending: 1, triaged: 0)
 - Timeout entries: 1
 - Page count changed: 0
-- Screenshot mismatches: 153
-- Outcome summary: {"known-fail":71,"pass":286,"improvement":152,"changed-fail":11,"regression":7,"expected-change":11,"error":2}
+- Screenshot mismatches: 152
+- Outcome summary: {"known-fail":71,"pass":288,"improvement":152,"changed-fail":10,"regression":7,"expected-change":11,"error":1}
 
 ## Differences
 
@@ -1243,13 +1243,9 @@
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/clip-path/reference/green-100x100.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0267] [WPT reftest] css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/css-masking/clip-path/reference/green-circle-100x100.html (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.009120248454316464, diffPixels=7647
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/clip-path/reference/green-circle-100x100.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/clip-path/clip-path-url-reference-external-svg-element.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0023686168994733227, diffPixels=1986
@@ -2286,9 +2282,13 @@
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0437] [WPT reftest] css/css-masking/mask-image/mask-image-3d.html
-  triage: not-needed
-  outcome: improvement (baseline=FAIL, actual=PASS)
+  triage: pending
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/css-masking/mask-image/mask-image-3-ref.html (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3d.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.004637050606823906, diffPixels=3888
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-3d.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.004637050606823906, diffPixels=3888
@@ -2351,12 +2351,6 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-cors-001.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.005963285245401115, diffPixels=5000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-cors-001-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0453] [WPT reftest] css/css-masking/mask-image/mask-image-ib-split-2.html
-  triage: pending
-  outcome: known-fail (baseline=FAIL, actual=FAIL)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-ib-split-2.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-ib-split-2.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0456] [WPT reftest] css/css-masking/mask-image/mask-image-multi-layer-while-loading.tentative.html
   triage: pending
@@ -2588,26 +2582,4 @@
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-cross-site-iframe-offset.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-cross-site-iframe-offset.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0453] [WPT reftest] css/css-masking/mask-image/mask-image-ib-split-2.html
-  triage: pending
-  side: v2.48.0-reference, v2.47.2-reference
-  v2.48.0-reference reference: css/css-masking/mask-image/reference/mask-image-ib-split-2-ref.html
-  v2.48.0-reference timeout: false
-  v2.48.0-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-masking/mask-image/reference/mask-image-ib-split-2-ref.html (429)
-  v2.47.2-reference reference: css/css-masking/mask-image/reference/mask-image-ib-split-2-ref.html
-  v2.47.2-reference timeout: false
-  v2.47.2-reference error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-masking/mask-image/reference/mask-image-ib-split-2-ref.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-ib-split-2.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/reference/mask-image-ib-split-2-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-
-- [0455] [WPT reftest] css/css-masking/mask-image/mask-image-inline-sliced-1.html
-  triage: pending
-  side: v2.48.0, v2.47.2
-  v2.48.0 timeout: false
-  v2.48.0 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-masking/mask-image/mask-image-inline-sliced-1.html (429)
-  v2.47.2 timeout: false
-  v2.47.2 error: Error: Viewer error: Error: Failed to fetch a source document from https://raw.githack.com/web-platform-tests/wpt/master/css/css-masking/mask-image/mask-image-inline-sliced-1.html (429)
-  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-masking/mask-image/mask-image-inline-sliced-1.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-masking/mask-image/mask-image-inline-sliced-1.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 

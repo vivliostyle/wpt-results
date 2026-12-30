@@ -1507,7 +1507,7 @@
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.041250429356537666, diffPixels=34587
+  v2.47.2 page 1: diffRatio=0.041230154186703304, diffPixels=34570
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-video-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0407] [WPT reftest] css/css-contain/content-visibility/content-visibility-with-popover-top-layer-001.html
@@ -1884,11 +1884,17 @@
 
 - [0361] [WPT reftest] css/css-contain/content-visibility/content-visibility-083.html
   triage: pending
-  side: v2.48.0, v2.47.2
+  side: v2.48.0, v2.48.0-reference, v2.47.2, v2.47.2-reference
   v2.48.0 timeout: true
   v2.48.0 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  v2.48.0-reference reference: css/css-contain/content-visibility/spacer-and-container-ref.html
+  v2.48.0-reference timeout: true
+  v2.48.0-reference error: TimeoutError: Timeout (10000ms): capturing page 1
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  v2.47.2-reference reference: css/css-contain/content-visibility/spacer-and-container-ref.html
+  v2.47.2-reference timeout: true
+  v2.47.2-reference error: TimeoutError: Timeout (10000ms): capturing page 1
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-083.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-083.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
@@ -1896,7 +1902,7 @@
   triage: pending
   side: v2.48.0, v2.47.2
   v2.48.0 timeout: true
-  v2.48.0 error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
+  v2.48.0 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-contain/content-visibility/content-visibility-084.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false

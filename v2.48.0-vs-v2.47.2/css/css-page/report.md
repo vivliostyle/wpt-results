@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 252
-- Entries with differences: 114 (improvement: 22, pending: 92, triaged: 0)
+- Entries with differences: 115 (improvement: 22, pending: 93, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 14
-- Screenshot mismatches: 41
-- Outcome summary: {"pass":119,"known-fail":68,"improvement":22,"changed-fail":18,"regression":1,"expected-change":4,"unchanged":19,"changed":1}
+- Screenshot mismatches: 42
+- Outcome summary: {"pass":118,"known-fail":68,"improvement":22,"changed-fail":18,"regression":2,"expected-change":4,"unchanged":19,"changed":1}
 
 ## Differences
 
@@ -278,6 +278,15 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-page/layers-003-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.0001884398137546752, diffPixels=158
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-page/layers-003-print-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [0034] [WPT print-reftest] css/css-page/margin-boxes/background-001-print.html
+  triage: pending
+  outcome: regression (baseline=PASS, actual=FAIL)
+  reference: css/css-page/margin-boxes/background-001-print-ref.html (==)
+  v2.48.0 result: FAIL
+  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-page/margin-boxes/background-001-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.48.0 page 1: diffRatio=0.05083581405999542, diffPixels=42624
+  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-page/margin-boxes/background-001-print-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0036] [WPT print-reftest] css/css-page/margin-boxes/content-002-print.html
   triage: not-needed

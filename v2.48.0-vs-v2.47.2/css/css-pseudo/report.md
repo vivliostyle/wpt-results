@@ -1802,8 +1802,11 @@
   side: v2.48.0, v2.47.2
   v2.48.0 timeout: true
   v2.48.0 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
-  v2.47.2 timeout: true
-  v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  v2.47.2 timeout: false
+  v2.47.2 error: Error: page.evaluate: Error: Could not detect total pages (no spread container found).
+    at eval (eval at evaluate (:377:30), <anonymous>:10:11)
+    at UtilityScript.evaluate (<anonymous>:379:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
@@ -1914,8 +1917,8 @@
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.47.2-reference reference: css/css-pseudo/target-text-011-ref.html
-  v2.47.2-reference timeout: true
-  v2.47.2-reference error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  v2.47.2-reference timeout: false
+  v2.47.2-reference error: Error: page.addStyleTag: Execution context was destroyed, most likely because of a navigation
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/css-pseudo/target-text-011.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
@@ -1973,7 +1976,7 @@
   triage: pending
   side: v2.48.0, v2.47.2
   v2.48.0 timeout: true
-  v2.48.0 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
+  v2.48.0 error: TimeoutError: page.waitForFunction: Timeout 10000ms exceeded.
   v2.47.2 timeout: true
   v2.47.2 error: TimeoutError: Timeout (10000ms): waiting for viewer ready
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/css-pseudo/target-text-shadow-vertical.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false

@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 421
-- Entries with differences: 222 (improvement: 96, pending: 126, triaged: 0)
-- Entries with errors: 0 (pending: 0, triaged: 0)
+- Entries with differences: 222 (improvement: 97, pending: 125, triaged: 0)
+- Entries with errors: 2 (pending: 2, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 0
-- Screenshot mismatches: 165
-- Outcome summary: {"known-fail":56,"pass":199,"expected-change":32,"improvement":96,"changed-fail":21,"regression":17}
+- Screenshot mismatches: 161
+- Outcome summary: {"known-fail":60,"pass":198,"expected-change":33,"improvement":97,"changed-fail":21,"regression":11,"error":1}
 
 ## Differences
 
@@ -785,12 +785,10 @@
 
 - [0159] [WPT reftest] css/filter-effects/feImage-orientation.tentative.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
-  reference: css/filter-effects/reference/feImage-orientation-ref.html (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/feImage-orientation.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.024317084573696666, diffPixels=20389
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/reference/feImage-orientation-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.11156591099916037, diffPixels=93544
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/feImage-orientation.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/feImage-orientation.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0160] [WPT reftest] css/filter-effects/feImage-with-hidden-container-defs.html
   triage: not-needed
@@ -1543,48 +1541,56 @@
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-006-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-006.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.005963285245401115, diffPixels=5000
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-006-ref.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0275] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-007.tentative.html
-  triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  triage: not-needed
+  outcome: improvement (baseline=FAIL, actual=PASS)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
-  v2.48.0 result: FAIL
-  v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-007.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.005963285245401115, diffPixels=5000
-  v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-007.tentative.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.005963285245401115, diffPixels=5000
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0276] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-008.tentative.sub.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-008.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-008.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0277] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-009.tentative.sub.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-009.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-009.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0278] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-010.tentative.sub.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-010.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-010.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0279] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-011.tentative.sub.html
   triage: pending
@@ -1614,11 +1620,11 @@
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-013.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.48.0 page 1: diffRatio=0.005963285245401115, diffPixels=5000
+  v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 result: FAIL
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-013.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.005963285245401115, diffPixels=5000
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0282] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-014.tentative.sub.html
@@ -1636,21 +1642,29 @@
 
 - [0283] [WPT reftest] css/filter-effects/filter-url-cross-origin-iframe-015.tentative.sub.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: known-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-015.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-iframe-015.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0284] [WPT reftest] css/filter-effects/filter-url-cross-origin-object-001.tentative.sub.html
   triage: pending
-  outcome: regression (baseline=PASS, actual=FAIL)
+  outcome: changed-fail (baseline=FAIL, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-object-001.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 result: FAIL
+  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-cross-origin-object-001.tentative.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
+  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0285] [WPT reftest] css/filter-effects/filter-url-same-origin-iframe-001.html
   triage: not-needed
@@ -1663,16 +1677,12 @@
 
 - [0286] [WPT reftest] css/filter-effects/filter-url-same-origin-iframe-002.sub.html
   triage: pending
-  outcome: changed-fail (baseline=FAIL, actual=FAIL)
+  outcome: known-fail (baseline=ERROR, actual=FAIL)
   reference: css/reference/ref-filled-green-100px-square.xht (==)
   v2.48.0 result: FAIL
   v2.48.0 test: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-same-origin-iframe-002.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.48.0 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.48.0 reference render: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 result: FAIL
-  v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-same-origin-iframe-002.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
-  v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
-  v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/reference/ref-filled-green-100px-square.xht&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0290] [WPT reftest] css/filter-effects/filtered-html-is-not-container.html
   triage: pending
@@ -2251,4 +2261,24 @@
   v2.47.2 test: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/visibility-hidden-element-with-filter-001.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2 page 1: diffRatio=0.01192657049080223, diffPixels=10000
   v2.47.2 reference render: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/reference/green-100x100.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+## Errors
+
+- [0236] [WPT reftest] css/filter-effects/filter-function-cross-origin-iframe-001.sub.html
+  triage: pending
+  side: v2.48.0, v2.47.2
+  v2.48.0 timeout: false
+  v2.48.0 error: Error: Viewer error: Failed to load https://wpt.live/css/filter-effects/filter-function-cross-origin-iframe-001.sub.html. This may be caused by network error, incorrect URL, or the server not allowing cross-origin resource sharing (CORS).
+  v2.47.2 timeout: false
+  v2.47.2 error: Error: Viewer error: Failed to load https://wpt.live/css/filter-effects/filter-function-cross-origin-iframe-001.sub.html. This may be caused by network error, incorrect URL, or the server not allowing cross-origin resource sharing (CORS).
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-function-cross-origin-iframe-001.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-function-cross-origin-iframe-001.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+
+- [0286] [WPT reftest] css/filter-effects/filter-url-same-origin-iframe-002.sub.html
+  triage: pending
+  side: v2.47.2
+  timeout: false
+  error: Error: Viewer error: Failed to load https://wpt.live/css/filter-effects/filter-url-same-origin-iframe-002.sub.html. This may be caused by network error, incorrect URL, or the server not allowing cross-origin resource sharing (CORS).
+  v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/filter-effects/filter-url-same-origin-iframe-002.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
+  v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/filter-effects/filter-url-same-origin-iframe-002.sub.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 

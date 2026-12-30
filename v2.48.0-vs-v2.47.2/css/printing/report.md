@@ -1,12 +1,12 @@
 # v2.48.0 vs v2.47.2 comparison report
 
 - Compared entries: 42
-- Entries with differences: 12 (improvement: 1, pending: 11, triaged: 0)
+- Entries with differences: 12 (pending: 12, triaged: 0)
 - Entries with errors: 0 (pending: 0, triaged: 0)
 - Timeout entries: 0
 - Page count changed: 1
-- Screenshot mismatches: 5
-- Outcome summary: {"pass":30,"known-fail":6,"expected-change":5,"improvement":1}
+- Screenshot mismatches: 6
+- Outcome summary: {"pass":30,"known-fail":6,"expected-change":6}
 
 ## Differences
 
@@ -74,8 +74,10 @@
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/printing/fixed-generated-content-whitespace-crash-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
 - [0015] [WPT print-reftest] css/printing/fixed-pos-object-pdf-crash-print.html
-  triage: not-needed
-  outcome: improvement (baseline=ERROR, actual=PASS)
+  triage: pending
+  outcome: expected-change (baseline=PASS, actual=PASS)
+  page 1: diffRatio=0.030353121899091673, diffPixels=25450
+  page 2: diffRatio=0.01541151438821464, diffPixels=12922
   v2.48.0: https://vivliostyle.github.io/viewer/v2.48.0/#src=https://wpt.live/css/printing/fixed-pos-object-pdf-crash-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
   v2.47.2: https://vivliostyle.github.io/viewer/v2.47.2/#src=https://wpt.live/css/printing/fixed-pos-object-pdf-crash-print.html&pixelRatio=0&bookMode=false&userStyle=data:,body{margin:8px}&zoom=1&spread=false
 
